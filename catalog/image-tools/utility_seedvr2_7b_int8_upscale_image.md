@@ -61,8 +61,8 @@
 | `SeedVR2PostProcessing` | 1 | comfy-core |
 | `SeedVR2Preprocess` | 1 | comfy-core |
 | `UNETLoader` | 1 | comfy-core |
-| `VAEDecodeTiled` | 1 | comfy-core |
-| `VAEEncodeTiled` | 1 | comfy-core |
+| `VAEDecode` | 1 | comfy-core |
+| `VAEEncode` | 1 | comfy-core |
 | `VAELoader` | 1 | comfy-core |
 
 ## Notes embedded in the workflow

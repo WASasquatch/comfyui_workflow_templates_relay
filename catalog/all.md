@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-789 templates.
+800 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -10,7 +10,7 @@
 | [1 click Multiple Scene Angles](character-fashion/templates-1_click_multiple_scene_angles-v1.0.md) | Character & Fashion | image | Qwen-Image-Edit | Image Edit | 2025-12-08 | open source |
 | [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) | Character & Fashion | image | Qwen-Image-Edit, Wan2.2 | Video, Image to Video | 2026-03-18 | open source |
 | [1 Image to Car Product Shots](product-ads/templates-car_product.md) | Product & Ads | image | Kling, Seedream | API, FLF2V, Image to Video | 2025-12-18 | API |
-| [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) | Image | image | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-1.5, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream | API, Image Edit | 2026-02-18 | API |
+| [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) | Image | image | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-2.6, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream | API, Image Edit | 2026-02-18 | API |
 | [1 input and multiple editing model comparison](image/templates_all_in_one_image_edit_models.app.md) | Image | image | Nano Banana 2, Grok, Qwen-Image-Edit | API, Style Transfer, Image Edit | 2026-03-09 | API |
 | [1 input multiple styles from prompt](image/templates-1_input-multiple_styles_prompt.app.md) | Image | image | Grok | API, Image Edit | 2026-02-19 | API |
 | [360 Full-body Turnaround](character-fashion/templates-character_sheet.md) | Character & Fashion | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Character Reference | 2026-01-13 | API |
@@ -266,6 +266,9 @@
 | [HY 3D 2.0 MV](3d-model/3d_hunyuan3d_multiview_to_model.md) | 3D Model | 3d | Hunyuan3D, Tencent | 3D, Image to 3D | 2025-03-01 | open source |
 | [HY 3D 2.0 MV Turbo](3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) | 3D Model | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
 | [HY 3D 2.1: Single View to Model](3d-model/3d_hunyuan3d-v2.1.md) | 3D Model | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
+| [HY 3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
+| [HY 3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
+| [HY 3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Text to 3D | 2026-11-30 | API |
 | [HY 3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) | 3D Model | 3d | Hunyuan3D | 3D, API | 2026-02-13 | API |
 | [HY 3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-05-21 | API |
 | [HY 3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
@@ -615,6 +618,11 @@
 | [Seed Audio 1.0: Text + Audio to Audio](audio/api_bytedance_seed_audio1_0_ta2a.md) | Audio | audio | Seed Audio 1.0 | API, Audio, Audio Editing | 2026-07-06 | API |
 | [Seed Audio 1.0: Text + Image to Audio](audio/api_bytedance_seed_audio1_0_ti2a.md) | Audio | audio | Seed Audio 1.0 | API, Text to Audio | 2026-07-06 | API |
 | [Seed Audio 1.0: Text to Audio](audio/api_bytedance_seed_audio1_0_t2a.md) | Audio | audio | Seed Audio 1.0 | Text to Audio, API, Audio | 2026-07-06 | API |
+| [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) | Audio | audio | Seed Audio 1.5 | Audio, API, Audio Editing | 2026-11-30 | API |
+| [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) | Audio | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
+| [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) | Audio | audio | Seed Audio 1.5 | Text to Audio, API, Audio | 2026-11-30 | API |
+| [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
+| [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) | Video | video | Seedance1.0 Pro, ByteDance | API, Image to Video, Video | 2025-10-06 | API |
 | [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) | Video | video | Gemini-3.1-Pro, Seedance 2.0 | API, Reference to Video | 2026-05-10 | API |
 | [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) | Video | video | Seedance 2.0 | API, Image to Video, Reference to Video | 2026-06-25 | API |
@@ -683,6 +691,9 @@
 | [Tripo H3.1: Image to Model](3d-model/api_tripo3_1_image_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-05-09 | API |
 | [Tripo H3.1: Multiview to Model](3d-model/api_tripo3_1_multiview_to_model.md) | 3D Model | 3d | Tripo | API, 3D, Image to 3D | 2026-05-09 | API |
 | [Tripo H3.1: Text to Model](3d-model/api_tripo3_1_text_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Text to 3D | 2026-05-09 | API |
+| [Tripo H3.5: Image to Model](3d-model/api_tripo3_5_image_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Tripo H3.5: Multiview to Model](3d-model/api_tripo3_5_multiview_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Tripo H3.5: Text to Model](3d-model/api_tripo3_5_text_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Text to 3D | 2026-11-30 | API |
 | [Tripo P1: Image to Model](3d-model/api_tripo_p1_image_to_model.md) | 3D Model | 3d | Tripo P1 | 3D, API, Image to 3D | 2026-05-28 | API |
 | [Tripo P1: Multiview to Model](3d-model/api_tripo_p1_mv_to_model.md) | 3D Model | 3d | Tripo P1 | 3D, API, Image to 3D | 2026-05-28 | API |
 | [Tripo P1: Text to Model](3d-model/api_tripo_p1_text_to_model.md) | 3D Model | 3d | Tripo P1 | API, 3D, Text to 3D | 2026-05-28 | API |

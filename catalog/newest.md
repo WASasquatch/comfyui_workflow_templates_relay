@@ -2,10 +2,21 @@
 
 [← Catalog](README.md)
 
-789 templates.
+800 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [Tripo H3.5: Text to Model](3d-model/api_tripo3_5_text_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Text to 3D | 2026-11-30 | API |
+| [Tripo H3.5: Multiview to Model](3d-model/api_tripo3_5_multiview_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Tripo H3.5: Image to Model](3d-model/api_tripo3_5_image_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
+| [HY 3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Text to 3D | 2026-11-30 | API |
+| [HY 3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
+| [HY 3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
+| [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
+| [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) | Audio | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
+| [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) | Audio | audio | Seed Audio 1.5 | Text to Audio, API, Audio | 2026-11-30 | API |
+| [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) | Audio | audio | Seed Audio 1.5 | Audio, API, Audio Editing | 2026-11-30 | API |
 | [MAGI-2: Text to Video](video/api_magi2_t2v.md) | Video | video | MAGI-2 | API, Text to Video | 2026-11-28 | API |
 | [MAGI-2: Reference to Video](video/api_magi2_r2v.md) | Video | video | MAGI-2 | API, Reference to Video | 2026-11-28 | API |
 | [MAGI-2: Image to Video](video/api_magi2_i2v.md) | Video | video | MAGI-2 | API, Image to Video | 2026-11-28 | API |
@@ -515,7 +526,7 @@
 | [Image Upscale: Z-Image-Turbo 2K](image-tools/utility_z_image_turbo_2k_upscaler.app.md) | Image Tools | image | Z-Image-Turbo | Image Upscale | 2026-02-19 | open source |
 | [Audio-Driven Character Lip Sync Video](character-fashion/templates-wan2_1_infinitetalk_music.md) | Character & Fashion | video | Wan2.1 InfiniteTalk | Audio to Video, Lip Sync, Video | 2026-02-19 | open source |
 | [1 input multiple styles from prompt](image/templates-1_input-multiple_styles_prompt.app.md) | Image | image | Grok | API, Image Edit | 2026-02-19 | API |
-| [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) | Image | image | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-1.5, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream | API, Image Edit | 2026-02-18 | API |
+| [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) | Image | image | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-2.6, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream | API, Image Edit | 2026-02-18 | API |
 | [Recraft v4: Text to Vector](vector/api_recraft_v4_text_to_vector.md) | Vector | image | Recraft | API, Image, Vector | 2026-02-17 | API |
 | [Recraft v4: Text to Image](image/api_recraft_v4_t2i.md) | Image | image | Recraft | API, Image, Text to Image | 2026-02-17 | API |
 | [LTX-2: Audio to Video](video/video_ltx_2_audio_to_video.md) | Video | video | LTX-2 | Audio to Video, Video | 2026-02-16 | open source |

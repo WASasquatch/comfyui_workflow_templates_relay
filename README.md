@@ -2,15 +2,15 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@5a0d3d5`](https://github.com/Comfy-Org/workflow_templates/tree/5a0d3d5fe921e72d3dfcaa6627f45ee95bacd150/templates) (upstream commit 2026-11-28).
+Generated from [`Comfy-Org/workflow_templates@62cb4f8`](https://github.com/Comfy-Org/workflow_templates/tree/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates) (upstream commit 2026-12-01).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**789 templates** in 12 categories (328 open source, 461 API).
+**800 templates** in 12 categories (328 open source, 472 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1820 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 789 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 1842 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 800 workflow JSONs in that folder.
 
 ## Categories
 
@@ -20,8 +20,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | Foundation | [Image Tools](#dir-image-tools) | 58 | image | [thumbnails](catalog/image-tools/README.md) |
 | Foundation | [Video](#dir-video) | 225 | video | [thumbnails](catalog/video/README.md) |
 | Foundation | [Video Tools](#dir-video-tools) | 59 | video | [thumbnails](catalog/video-tools/README.md) |
-| Foundation | [Audio](#dir-audio) | 51 | audio | [thumbnails](catalog/audio/README.md) |
-| Foundation | [3D Model](#dir-3d-model) | 53 | 3d | [thumbnails](catalog/3d-model/README.md) |
+| Foundation | [Audio](#dir-audio) | 56 | audio | [thumbnails](catalog/audio/README.md) |
+| Foundation | [3D Model](#dir-3d-model) | 59 | 3d | [thumbnails](catalog/3d-model/README.md) |
 | Foundation | [Vector](#dir-vector) | 9 | image | [thumbnails](catalog/vector/README.md) |
 | Foundation | [LLM](#dir-llm) | 25 | llm | [thumbnails](catalog/llm/README.md) |
 | Foundation | [Node Basics](#dir-node-basics) | 7 | image | [thumbnails](catalog/node-basics/README.md) |
@@ -246,7 +246,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Flux.1 Kontext Multiple Image Input](catalog/image/api_bfl_flux_1_kontext_multiple_images_input.md) | FLUX.1 Kontext, FLUX | image | API | 2025-05-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux_1_kontext_multiple_images_input.json) |
 | [FLUX.2 Klein KV: Image Edit](catalog/image/image_flux2_klein_9b_kv_image_edit.md) | FLUX.2 Klein | image | open source | 2026-03-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux2_klein_9b_kv_image_edit.json) |
 | [Flux.1 Redux Model](catalog/image/flux_redux_model_example.md) | FLUX.1, FLUX | image | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_redux_model_example.json) |
-| [1 input and multiple editing model comparison](catalog/image/templates-all_in_one-image_edit_models.md) | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-1.5, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream | image | API | 2026-02-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-all_in_one-image_edit_models.json) |
+| [1 input and multiple editing model comparison](catalog/image/templates-all_in_one-image_edit_models.md) | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-2.6, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream | image | API | 2026-02-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-all_in_one-image_edit_models.json) |
 | [HiDream I1 Dev](catalog/image/hidream_i1_dev.md) | HiDream | image | open source | 2025-04-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/hidream_i1_dev.json) |
 | [HiDream I1 Full](catalog/image/hidream_i1_full.md) | HiDream | image | open source | 2025-04-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/hidream_i1_full.json) |
 | [HiDream I1 Fast](catalog/image/hidream_i1_fast.md) | HiDream | image | open source | 2025-04-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/hidream_i1_fast.json) |
@@ -663,7 +663,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-audio"></a>
 
-### Audio (51)
+### Audio (56)
 
 [Gallery with thumbnails](catalog/audio/README.md)
 
@@ -718,6 +718,11 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [ACE-Step v1 Text to Instrumentals Music](catalog/audio/audio_ace_step_1_t2a_instrumentals.md) | ACE-Step | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_t2a_instrumentals.json) |
 | [ACE Step v1 Text to Song](catalog/audio/audio_ace_step_1_t2a_song.md) | ACE-Step | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_t2a_song.json) |
 | [Seed Audio 1.0: Text + Image to Audio](catalog/audio/api_bytedance_seed_audio1_0_ti2a.md) | Seed Audio 1.0 | audio | API | 2026-07-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ti2a.json) |
+| [Seed Audio 1.5: Text to Audio](catalog/audio/api_bytedance_seed_audio1_5_t2a.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a.json) |
+| [Seed Audio 1.5: Text + Audio to Audio](catalog/audio/api_bytedance_seed_audio1_5_ta2a.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a.json) |
+| [Seed Audio 1.5: Video Dubbing](catalog/audio/api_bytedance_seed_audio1_5_video_dubbing.md) | Seed Audio 1.5 | video | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing.json) |
+| [Seed Audio 1.5: Video Translation](catalog/audio/api_bytedance_seed_audio1_5_video_translation.md) | Seed Audio 1.5 | video | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation.json) |
+| [Seed Audio 1.5: Stem Separation](catalog/audio/api_bytedance_seed_audio1_5_stem_separation.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation.json) |
 | [ElevenLabs: Speech to text](catalog/audio/api_elevenLabs_speech_to_text.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenLabs_speech_to_text.json) |
 | [YuE2: Text to Music](catalog/audio/audio_yue2_text2music.md) | YuE2 | audio | open source | 2026-09-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_yue2_text2music.json) |
 
@@ -725,7 +730,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-3d-model"></a>
 
-### 3D Model (53)
+### 3D Model (59)
 
 [Gallery with thumbnails](catalog/3d-model/README.md)
 
@@ -738,6 +743,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Tripo P2: Multiview to Model](catalog/3d-model/api_tripo_p2_multiview_to_model.md) | Tripo P2 | 3d | API | 2026-09-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_multiview_to_model.json) |
 | [Tripo P2: Image to Model](catalog/3d-model/api_tripo_p2_image_to_model.md) | Tripo P2 | 3d | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_image_to_model.json) |
 | [Tripo H3.1: Image to Model](catalog/3d-model/api_tripo3_1_image_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_image_to_model.json) |
+| [Tripo H3.5: Image to Model](catalog/3d-model/api_tripo3_5_image_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_image_to_model.json) |
 | [SAM 3D Body: 3D Human Mesh Extraction From Video](catalog/3d-model/utility_sam3d_body.md) | SAM 3D Body | 3d | open source | 2026-08-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_sam3d_body.json) |
 | [HY 3D 2.1: Single View to Model](catalog/3d-model/3d_hunyuan3d-v2.1.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d-v2.1.json) |
 | [HY 3D 2.0 MV](catalog/3d-model/3d_hunyuan3d_multiview_to_model.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model.json) |
@@ -747,10 +753,14 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Meshy 7: Image to 3D](catalog/3d-model/api_meshy7_image_to_model.md) | Meshy | 3d | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_image_to_model.json) |
 | [Meshy T2.5: Image to Model (Smart Topology)](catalog/3d-model/api_meshy_t2_5_smart_topology_i2m.md) | Meshy | 3d | API | 2026-10-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_t2_5_smart_topology_i2m.json) |
 | [Tripo H3.1: Multiview to Model](catalog/3d-model/api_tripo3_1_multiview_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_multiview_to_model.json) |
+| [Tripo H3.5: Multiview to Model](catalog/3d-model/api_tripo3_5_multiview_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_multiview_to_model.json) |
 | [Tripo3.0: Image to Model](catalog/3d-model/api_tripo3_0_image_to_model.md) | Tripo | 3d | API | 2025-12-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_0_image_to_model.json) |
 | [MoGe: Perspective Geometry Estimation](catalog/3d-model/3d_moge_perspective_to_mesh.md) | MoGe | 3d | open source | 2026-05-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_moge_perspective_to_mesh.json) |
 | [Rodin Gen2.5: Image to Model](catalog/3d-model/api_rodin3d_gen2_5_image_to_3d.md) | Rodin | 3d | API | 2026-05-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_gen2_5_image_to_3d.json) |
 | [HY 3D: Image to Model](catalog/3d-model/api_hunyuan3d_image_to_model.md) | Hunyuan3D | 3d | API | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model.json) |
+| [HY 3D 3.6: Image to Model](catalog/3d-model/api_hunyuan3d_3_6_image_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model.json) |
+| [HY 3D 3.6: Multiview to Model](catalog/3d-model/api_hunyuan3d_3_6_multiview_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model.json) |
+| [HY 3D 3.6: Text to Model](catalog/3d-model/api_hunyuan3d_3_6_text_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_text_to_model.json) |
 | [HY 3D 2.0 MV Turbo](catalog/3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model_turbo.json) |
 | [HY 3D: Smart Topology](catalog/3d-model/api_hunyuan3d_smart_topology.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology.json) |
 | [Single Image to 3D model](catalog/3d-model/templates_shane_single_image_to_3d_model.md) | Hunyuan3D, Qwen-Image-Edit | image | API | 2026-03-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_shane_single_image_to_3d_model.json) |
@@ -772,6 +782,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Rodin: Gen-2 Image to Model](catalog/3d-model/api_rodin_gen2.md) | Rodin | 3d | API | 2025-09-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin_gen2.json) |
 | [Tripo P1: Multiview to Model](catalog/3d-model/api_tripo_p1_mv_to_model.md) | Tripo P1 | 3d | API | 2026-05-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p1_mv_to_model.json) |
 | [Tripo H3.1: Text to Model](catalog/3d-model/api_tripo3_1_text_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_text_to_model.json) |
+| [Tripo H3.5: Text to Model](catalog/3d-model/api_tripo3_5_text_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_text_to_model.json) |
 | [Tripo3.0: Text to Model](catalog/3d-model/api_tripo3_0_text_to_model.md) | Tripo | 3d | API | 2025-12-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_0_text_to_model.json) |
 | [Tripo 2.5: Text to Model](catalog/3d-model/api_tripo_text_to_model.md) | Tripo | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_text_to_model.json) |
 | [Hunyuan3D: Model Retopology and UV Unwrapping](catalog/3d-model/api_hunyuan3d_retopo_uv.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_retopo_uv.json) |

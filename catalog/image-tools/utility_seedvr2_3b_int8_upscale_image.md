@@ -61,8 +61,8 @@
 | `SeedVR2PostProcessing` | 1 | comfy-core |
 | `SeedVR2Preprocess` | 1 | comfy-core |
 | `UNETLoader` | 1 | comfy-core |
-| `VAEDecodeTiled` | 1 | comfy-core |
-| `VAEEncodeTiled` | 1 | comfy-core |
+| `VAEDecode` | 1 | comfy-core |
+| `VAEEncode` | 1 | comfy-core |
 | `VAELoader` | 1 | comfy-core |
 
 ## Notes embedded in the workflow
@@ -83,6 +83,8 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 **diffusion_models**
 
 - [seedvr2_3b_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SeedVR2/resolve/main/diffusion_models/seedvr2_3b_int8_convrot.safetensors) (3.22 GB)
+
+**Optional:** [seedvr2_3b_old_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SeedVR2/resolve/main/diffusion_models/seedvr2_3b_old_int8_convrot.safetensors) (3.22 GB) — the earlier 3B checkpoint ByteDance replaced. Weaker, but softer and cleaner; set `unet_name` to it to compare.
 
 
 ## Model Storage Location

@@ -18,6 +18,7 @@ Model families as declared in `index.json`.
 | [Wan2.2](#wan2-2) | 16 |
 | [Grok](#grok) | 15 |
 | [LTX-2.3](#ltx-2-3) | 15 |
+| [Hunyuan3D](#hunyuan3d) | 14 |
 | [Nano Banana 2](#nano-banana-2) | 14 |
 | [FLUX.1](#flux-1) | 13 |
 | [Kling](#kling) | 13 |
@@ -27,8 +28,8 @@ Model families as declared in `index.json`.
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
 | [Ideogram](#ideogram) | 12 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
+| [Tripo](#tripo) | 12 |
 | [ByteDance](#bytedance) | 11 |
-| [Hunyuan3D](#hunyuan3d) | 11 |
 | [Meshy](#meshy) | 11 |
 | [Stability](#stability) | 11 |
 | [ACE-Step](#ace-step) | 10 |
@@ -42,7 +43,6 @@ Model families as declared in `index.json`.
 | [Lightricks](#lightricks) | 9 |
 | [LTX-2](#ltx-2) | 9 |
 | [Topaz](#topaz) | 9 |
-| [Tripo](#tripo) | 9 |
 | [Kling 3.0](#kling-3-0) | 8 |
 | [PixVerse](#pixverse) | 8 |
 | [FLUX 3 Image](#flux-3-image) | 7 |
@@ -70,6 +70,7 @@ Model families as declared in `index.json`.
 | [Nano Banana](#nano-banana) | 5 |
 | [Qwen Image 2.1](#qwen-image-2-1) | 5 |
 | [Rodin](#rodin) | 5 |
+| [Seed Audio 1.5](#seed-audio-1-5) | 5 |
 | [Tencent](#tencent) | 5 |
 | [Vidu Q2](#vidu-q2) | 5 |
 | [Capybara](#capybara) | 4 |
@@ -176,7 +177,7 @@ Model families as declared in `index.json`.
 | [Gemini-3.1-flash-lite](#gemini-3-1-flash-lite) | 1 |
 | [Gemma 4](#gemma-4) | 1 |
 | [Genjutsu 1.0](#genjutsu-1-0) | 1 |
-| [GPT-Image-1.5](#gpt-image-1-5) | 1 |
+| [GPT-Image-2.6](#gpt-image-2-6) | 1 |
 | [HeyGen Decision 1](#heygen-decision-1) | 1 |
 | [HeyGen Voice 1.0](#heygen-voice-1-0) | 1 |
 | [HuMo](#humo) | 1 |
@@ -562,6 +563,25 @@ Model families as declared in `index.json`.
 - [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) — Video Tools
 - [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
 
+<a id="hunyuan3d"></a>
+
+## Hunyuan3D
+
+- [Hunyuan3D: Model Retopology and UV Unwrapping](3d-model/api_hunyuan3d_retopo_uv.md) — 3D Model
+- [Hunyuan3D: Text to Model](3d-model/api_hunyuan3d_text_to_model.md) — 3D Model
+- [HY 3D 2.0](3d-model/3d_hunyuan3d_image_to_model.md) — 3D Model
+- [HY 3D 2.0 MV](3d-model/3d_hunyuan3d_multiview_to_model.md) — 3D Model
+- [HY 3D 2.0 MV Turbo](3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) — 3D Model
+- [HY 3D 2.1: Single View to Model](3d-model/3d_hunyuan3d-v2.1.md) — 3D Model
+- [HY 3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) — 3D Model
+- [HY 3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) — 3D Model
+- [HY 3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) — 3D Model
+- [HY 3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) — 3D Model
+- [HY 3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) — 3D Model
+- [HY 3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) — 3D Model
+- [HY 3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) — 3D Model
+- [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
+
 <a id="nano-banana-2"></a>
 
 ## Nano Banana 2
@@ -723,6 +743,23 @@ Model families as declared in `index.json`.
 - [Seedance2.0: First-Last-Frame to Video](video/api_seedance2_0_flf2v.md) — Video
 - [Storyboard To Video - Seedance 2.0](video/template_seedance2_storyboard_to_video.md) — Video
 
+<a id="tripo"></a>
+
+## Tripo
+
+- [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) — 3D Model
+- [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) — 3D Model
+- [Tripo 2.5: Text to Model](3d-model/api_tripo_text_to_model.md) — 3D Model
+- [Tripo H3.1: Image to Model](3d-model/api_tripo3_1_image_to_model.md) — 3D Model
+- [Tripo H3.1: Multiview to Model](3d-model/api_tripo3_1_multiview_to_model.md) — 3D Model
+- [Tripo H3.1: Text to Model](3d-model/api_tripo3_1_text_to_model.md) — 3D Model
+- [Tripo H3.5: Image to Model](3d-model/api_tripo3_5_image_to_model.md) — 3D Model
+- [Tripo H3.5: Multiview to Model](3d-model/api_tripo3_5_multiview_to_model.md) — 3D Model
+- [Tripo H3.5: Text to Model](3d-model/api_tripo3_5_text_to_model.md) — 3D Model
+- [Tripo P2: Text to Model](3d-model/api_tripo_p2_text_to_model.md) — 3D Model
+- [Tripo3.0: Image to Model](3d-model/api_tripo3_0_image_to_model.md) — 3D Model
+- [Tripo3.0: Text to Model](3d-model/api_tripo3_0_text_to_model.md) — 3D Model
+
 <a id="bytedance"></a>
 
 ## ByteDance
@@ -738,22 +775,6 @@ Model families as declared in `index.json`.
 - [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
 - [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
-
-<a id="hunyuan3d"></a>
-
-## Hunyuan3D
-
-- [Hunyuan3D: Model Retopology and UV Unwrapping](3d-model/api_hunyuan3d_retopo_uv.md) — 3D Model
-- [Hunyuan3D: Text to Model](3d-model/api_hunyuan3d_text_to_model.md) — 3D Model
-- [HY 3D 2.0](3d-model/3d_hunyuan3d_image_to_model.md) — 3D Model
-- [HY 3D 2.0 MV](3d-model/3d_hunyuan3d_multiview_to_model.md) — 3D Model
-- [HY 3D 2.0 MV Turbo](3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) — 3D Model
-- [HY 3D 2.1: Single View to Model](3d-model/3d_hunyuan3d-v2.1.md) — 3D Model
-- [HY 3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) — 3D Model
-- [HY 3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) — 3D Model
-- [HY 3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) — 3D Model
-- [HY 3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) — 3D Model
-- [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 
 <a id="meshy"></a>
 
@@ -945,20 +966,6 @@ Model families as declared in `index.json`.
 - [Video Upscale: Topaz Astra 2 Creative](video-tools/api_topaz_astra2.md) — Video Tools
 - [Video Upscale: Topaz Astra Fast](video-tools/api_topaz_video_enhance.md) — Video Tools
 - [Video Upscale: Topaz Starlight Precise 2.5](video-tools/api_topaz_starlight_precise25.md) — Video Tools
-
-<a id="tripo"></a>
-
-## Tripo
-
-- [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) — 3D Model
-- [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) — 3D Model
-- [Tripo 2.5: Text to Model](3d-model/api_tripo_text_to_model.md) — 3D Model
-- [Tripo H3.1: Image to Model](3d-model/api_tripo3_1_image_to_model.md) — 3D Model
-- [Tripo H3.1: Multiview to Model](3d-model/api_tripo3_1_multiview_to_model.md) — 3D Model
-- [Tripo H3.1: Text to Model](3d-model/api_tripo3_1_text_to_model.md) — 3D Model
-- [Tripo P2: Text to Model](3d-model/api_tripo_p2_text_to_model.md) — 3D Model
-- [Tripo3.0: Image to Model](3d-model/api_tripo3_0_image_to_model.md) — 3D Model
-- [Tripo3.0: Text to Model](3d-model/api_tripo3_0_text_to_model.md) — 3D Model
 
 <a id="kling-3-0"></a>
 
@@ -1251,6 +1258,16 @@ Model families as declared in `index.json`.
 - [Rodin: Gen-2 Image to Model](3d-model/api_rodin_gen2.md) — 3D Model
 - [Rodin: Image to Model](3d-model/api_rodin_image_to_model.md) — 3D Model
 - [Rodin: Multiview to Model](3d-model/api_rodin_multiview_to_model.md) — 3D Model
+
+<a id="seed-audio-1-5"></a>
+
+## Seed Audio 1.5
+
+- [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) — Audio
+- [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) — Audio
+- [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) — Audio
+- [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) — Audio
+- [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) — Audio
 
 <a id="tencent"></a>
 
@@ -2050,9 +2067,9 @@ Model families as declared in `index.json`.
 
 - [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
 
-<a id="gpt-image-1-5"></a>
+<a id="gpt-image-2-6"></a>
 
-## GPT-Image-1.5
+## GPT-Image-2.6
 
 - [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) — Image
 

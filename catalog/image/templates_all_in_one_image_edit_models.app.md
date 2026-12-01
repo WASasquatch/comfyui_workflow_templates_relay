@@ -24,7 +24,7 @@
 | Date | 2026-03-09 |
 | Author | hellorob |
 | Download size | 132.9 GB |
-| Min ComfyUI version | 0.34.0 |
+| Min ComfyUI version | 0.44.1 |
 | Distributions | cloud |
 | Usage | 8 |
 | Nodes | 82 |

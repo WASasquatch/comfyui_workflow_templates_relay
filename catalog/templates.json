@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "5a0d3d5fe921e72d3dfcaa6627f45ee95bacd150",
-  "commitDate": "2026-11-28T05:06:53+08:00",
+  "commit": "62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2",
+  "commitDate": "2026-12-01T02:28:56+08:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -14725,7 +14725,7 @@
    ],
    "mediaSubtype": "webp",
    "mediaType": "image",
-   "minComfyUIVersion": "0.34.0",
+   "minComfyUIVersion": "0.44.1",
    "modelFiles": [
     {
      "directory": "diffusion_models",
@@ -14771,7 +14771,7 @@
    "models": [
     "FLUX.2 Dev",
     "FLUX.2 Klein",
-    "GPT-Image-1.5",
+    "GPT-Image-2.6",
     "Grok",
     "Nano Banana Pro",
     "Qwen-Image-Edit",
@@ -15238,7 +15238,7 @@
    ],
    "mediaSubtype": "webp",
    "mediaType": "image",
-   "minComfyUIVersion": "0.34.0",
+   "minComfyUIVersion": "0.44.1",
    "modelFiles": [
     {
      "directory": "diffusion_models",
@@ -17539,8 +17539,8 @@
     "SeedVR2PostProcessing": 1,
     "SeedVR2Preprocess": 1,
     "UNETLoader": 1,
-    "VAEDecodeTiled": 1,
-    "VAEEncodeTiled": 1,
+    "VAEDecode": 1,
+    "VAEEncode": 1,
     "VAELoader": 1
    },
    "openSource": true,
@@ -18693,8 +18693,8 @@
     "SeedVR2PostProcessing": 1,
     "SeedVR2Preprocess": 1,
     "UNETLoader": 1,
-    "VAEDecodeTiled": 1,
-    "VAEEncodeTiled": 1,
+    "VAEDecode": 1,
+    "VAEEncode": 1,
     "VAELoader": 1
    },
    "openSource": true,
@@ -39020,8 +39020,8 @@
     "SeedVR2TemporalChunk": 1,
     "SeedVR2TemporalMerge": 1,
     "UNETLoader": 1,
-    "VAEDecodeTiled": 1,
-    "VAEEncodeTiled": 1,
+    "VAEDecode": 1,
+    "VAEEncode": 1,
     "VAELoader": 1,
     "Video Slice": 1
    },
@@ -45860,6 +45860,308 @@
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Turn one written scene into speech, ambience, sound effects and music in a single audio file with Seed Audio 1.5. Pick a preset voice or clone up to six from clips, and generate up to six minutes in 30 languages.",
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_t2a",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/audio/api_bytedance_seed_audio1_5_t2a.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Text to Audio",
+    "API",
+    "Audio"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_t2a-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Text to Audio",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a.json"
+  },
+  {
+   "category": "Audio",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Clone the voices in the clips you load and write the scene they should play. Seed Audio 1.5 takes up to six voice references, called as @Audio1, @Audio2 in the prompt, and returns speech, ambience and music in one file.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_1_5_voice_ref_woman.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     },
+     {
+      "file": "seed_audio_1_5_voice_ref_man.mp3",
+      "mediaType": "audio",
+      "nodeId": 3,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_ta2a",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15": 1,
+    "LoadAudio": 2,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/audio/api_bytedance_seed_audio1_5_ta2a.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Audio",
+    "Audio Editing"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_ta2a-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Text + Audio to Audio",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a.json"
+  },
+  {
+   "category": "Audio",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Re-voice a clip without moving the picture: write the new lines and Seed Audio 1.5 keeps the original sound effects and music while the speaker keeps their own voice. Outputs the dubbed video, the audio track and an SRT.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_1_5_dubbing_input.mp4",
+      "mediaType": "video",
+      "nodeId": 2,
+      "nodeType": "LoadVideo"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_bytedance_seed_audio1_5_video_dubbing.mp4",
+      "mediaType": "video",
+      "nodeId": 4,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_video_dubbing",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15VideoToAudio": 1,
+    "LoadVideo": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/audio/api_bytedance_seed_audio1_5_video_dubbing.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Video",
+    "Audio",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_video_dubbing-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Video Dubbing",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing.json"
+  },
+  {
+   "category": "Audio",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Translate the speech in a clip into 30 languages while the original sound effects, music and timing stay put. The speaker keeps their own voice; you get the translated video, the audio track and both subtitle tracks.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_1_5_dubbing_input.mp4",
+      "mediaType": "video",
+      "nodeId": 2,
+      "nodeType": "LoadVideo"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_bytedance_seed_audio1_5_video_translation.mp4",
+      "mediaType": "video",
+      "nodeId": 4,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_video_translation",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15VideoTranslation": 1,
+    "LoadVideo": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/audio/api_bytedance_seed_audio1_5_video_translation.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Video",
+    "Audio",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_video_translation-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Video Translation",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation.json"
+  },
+  {
+   "category": "Audio",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Split a finished track into vocals, sound effects and music with Seed Audio 1.5, so dialogue can be re-mixed, re-dubbed or removed without touching the score.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_1_5_stem_input.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_stem_separation",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15StemSeparation": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 3
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/audio/api_bytedance_seed_audio1_5_stem_separation.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Audio",
+    "API",
+    "Audio Editing"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_stem_separation-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Stem Separation",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation.json"
+  },
+  {
+   "category": "Audio",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
    "date": "2026-02-23",
    "description": "Upload an audio or video file to transcribe its speech into accurate, editable text.",
    "io": {
@@ -46584,6 +46886,78 @@
    "categoryGroup": "Foundation",
    "categoryType": "3d",
    "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Upload a reference image to generate a production-ready 3D model with Tripo H3.5, with high-density geometry and PBR materials. The optional upscale step keeps detail from small source images.",
+   "io": {
+    "inputs": [
+     {
+      "file": "api_tripo3_5_image_to_model_input.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "3d/Tripo3.5_i2m.glb",
+      "mediaType": "3d",
+      "nodeId": 3,
+      "nodeType": "SaveGLB"
+     },
+     {
+      "file": "3d/Tripo3.5_i2m.glb",
+      "mediaType": "3d",
+      "nodeId": 5,
+      "nodeType": "SaveGLB"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Tripo"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Tripo"
+   ],
+   "name": "api_tripo3_5_image_to_model",
+   "nodeTypes": {
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveGLB": 2,
+    "TripoConversionNode": 1,
+    "TripoImageToModelNodeV2": 1,
+    "TripoRetargetNode": 1,
+    "TripoRigNode": 1,
+    "TripoTextureNodeV2": 1
+   },
+   "openSource": false,
+   "outputType": "3d",
+   "page": "catalog/3d-model/api_tripo3_5_image_to_model.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "3D",
+    "API",
+    "Image to 3D"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_image_to_model-1.webp"
+   ],
+   "title": "Tripo H3.5: Image to Model",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_image_to_model.json"
+  },
+  {
+   "category": "3D Model",
+   "categoryGroup": "Foundation",
+   "categoryType": "3d",
+   "customNodes": [],
    "date": "2026-08-25",
    "description": "Extract a full-body 3D human mesh from a single video frame using SAM 3D Body, guided by a text prompt to refine pose and shape estimation. The workflow loads one video and one text prompt, then outputs a reconstructed video showing the recovered human rig. Ideal for motion capture prototyping, biomechanics analysis, and character animation previsualization.",
    "io": {
@@ -47194,6 +47568,96 @@
    "categoryGroup": "Foundation",
    "categoryType": "3d",
    "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Upload up to four views of the same object to generate a production-ready 3D model with Tripo H3.5. Extra views cover the shape more completely, including recessed and hidden areas.",
+   "io": {
+    "inputs": [
+     {
+      "file": "api_tripo3_5_multiview_to_model_front.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "api_tripo3_5_multiview_to_model_left.png",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "api_tripo3_5_multiview_to_model_back.png",
+      "mediaType": "image",
+      "nodeId": 3,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "api_tripo3_5_multiview_to_model_right.png",
+      "mediaType": "image",
+      "nodeId": 4,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "3d/Tripo3.5_mv.glb",
+      "mediaType": "3d",
+      "nodeId": 6,
+      "nodeType": "SaveGLB"
+     },
+     {
+      "file": "3d/Tripo3.5_mv.glb",
+      "mediaType": "3d",
+      "nodeId": 8,
+      "nodeType": "SaveGLB"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Tripo"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Tripo"
+   ],
+   "name": "api_tripo3_5_multiview_to_model",
+   "nodeTypes": {
+    "LoadImage": 4,
+    "MarkdownNote": 1,
+    "SaveGLB": 2,
+    "TripoConversionNode": 1,
+    "TripoMultiviewToModelNode": 1,
+    "TripoRetargetNode": 1,
+    "TripoRigNode": 1,
+    "TripoTextureNodeV2": 1
+   },
+   "openSource": false,
+   "outputType": "3d",
+   "page": "catalog/3d-model/api_tripo3_5_multiview_to_model.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "3D",
+    "API",
+    "Image to 3D"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_multiview_to_model-1.webp"
+   ],
+   "title": "Tripo H3.5: Multiview to Model",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_multiview_to_model.json"
+  },
+  {
+   "category": "3D Model",
+   "categoryGroup": "Foundation",
+   "categoryType": "3d",
+   "customNodes": [],
    "date": "2025-12-23",
    "description": "Transform images or sketches into 3D models with Tripo 3.0's sharp geometry and production-ready PBR textures.",
    "io": {
@@ -47424,6 +47888,294 @@
    "usage": 34,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model.json"
+  },
+  {
+   "category": "3D Model",
+   "categoryGroup": "Foundation",
+   "categoryType": "3d",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Upload a front-view image to reconstruct a textured 3D model with Hunyuan3D 3.6. Optional left, right and back views improve coverage. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
+   "io": {
+    "inputs": [
+     {
+      "file": "api_hunyuan3d_3_6_image_to_model_input.png",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "3d/hunyuan3d_3_6_image_to_model.glb",
+      "mediaType": "3d",
+      "nodeId": 4,
+      "nodeType": "SaveGLB"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_image_to_model.glb",
+      "mediaType": "3d",
+      "nodeId": 5,
+      "nodeType": "SaveGLB"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_i2m_texture.png",
+      "mediaType": "image",
+      "nodeId": 6,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_i2m_metallic.png",
+      "mediaType": "image",
+      "nodeId": 7,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_i2m_roughness.png",
+      "mediaType": "image",
+      "nodeId": 8,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_i2m_normal.png",
+      "mediaType": "image",
+      "nodeId": 9,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Hunyuan"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Hunyuan3D"
+   ],
+   "name": "api_hunyuan3d_3_6_image_to_model",
+   "nodeTypes": {
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveGLB": 2,
+    "SaveImage": 4,
+    "TencentHunyuan3D36ImageToModelNode": 1
+   },
+   "openSource": false,
+   "outputType": "3d",
+   "page": "catalog/3d-model/api_hunyuan3d_3_6_image_to_model.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "3D",
+    "API",
+    "Image to 3D"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model-1.webp"
+   ],
+   "title": "HY 3D 3.6: Image to Model",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model.json"
+  },
+  {
+   "category": "3D Model",
+   "categoryGroup": "Foundation",
+   "categoryType": "3d",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Upload up to four views of the same object to reconstruct a textured 3D model with Hunyuan3D 3.6. Extra views improve coverage of recessed shapes. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
+   "io": {
+    "inputs": [
+     {
+      "file": "api_hunyuan3d_3_6_multiview_to_model_front.png",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "api_hunyuan3d_3_6_multiview_to_model_left.png",
+      "mediaType": "image",
+      "nodeId": 7,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "api_hunyuan3d_3_6_multiview_to_model_right.png",
+      "mediaType": "image",
+      "nodeId": 8,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "api_hunyuan3d_3_6_multiview_to_model_back.png",
+      "mediaType": "image",
+      "nodeId": 9,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "3d/hunyuan3d_3_6_multiview_to_model.glb",
+      "mediaType": "3d",
+      "nodeId": 4,
+      "nodeType": "SaveGLB"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_multiview_to_model.glb",
+      "mediaType": "3d",
+      "nodeId": 5,
+      "nodeType": "SaveGLB"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_mv2m_roughness.png",
+      "mediaType": "image",
+      "nodeId": 10,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_mv2m_normal.png",
+      "mediaType": "image",
+      "nodeId": 11,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_mv2m_texture.png",
+      "mediaType": "image",
+      "nodeId": 12,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_mv2m_metallic.png",
+      "mediaType": "image",
+      "nodeId": 13,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Hunyuan"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Hunyuan3D"
+   ],
+   "name": "api_hunyuan3d_3_6_multiview_to_model",
+   "nodeTypes": {
+    "LoadImage": 4,
+    "MarkdownNote": 1,
+    "SaveGLB": 2,
+    "SaveImage": 4,
+    "TencentHunyuan3D36ImageToModelNode": 1
+   },
+   "openSource": false,
+   "outputType": "3d",
+   "page": "catalog/3d-model/api_hunyuan3d_3_6_multiview_to_model.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "3D",
+    "API",
+    "Image to 3D"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model-1.webp"
+   ],
+   "title": "HY 3D 3.6: Multiview to Model",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model.json"
+  },
+  {
+   "category": "3D Model",
+   "categoryGroup": "Foundation",
+   "categoryType": "3d",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Describe an object in a text prompt to generate a textured 3D model with Hunyuan3D 3.6. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
+   "io": {
+    "outputs": [
+     {
+      "file": "3d/hunyuan3d_3_6_text_to_model.glb",
+      "mediaType": "3d",
+      "nodeId": 3,
+      "nodeType": "SaveGLB"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_text_to_model.glb",
+      "mediaType": "3d",
+      "nodeId": 4,
+      "nodeType": "SaveGLB"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_t2m_texture.png",
+      "mediaType": "image",
+      "nodeId": 5,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_t2m_metallic.png",
+      "mediaType": "image",
+      "nodeId": 6,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_t2m_normal.png",
+      "mediaType": "image",
+      "nodeId": 7,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "3d/hunyuan3d_3_6_t2m_roughness.png",
+      "mediaType": "image",
+      "nodeId": 8,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Hunyuan"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Hunyuan3D"
+   ],
+   "name": "api_hunyuan3d_3_6_text_to_model",
+   "nodeTypes": {
+    "MarkdownNote": 1,
+    "SaveGLB": 2,
+    "SaveImage": 4,
+    "TencentHunyuan3D36TextToModelNode": 1
+   },
+   "openSource": false,
+   "outputType": "3d",
+   "page": "catalog/3d-model/api_hunyuan3d_3_6_text_to_model.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "3D",
+    "API",
+    "Text to 3D"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_text_to_model-1.webp"
+   ],
+   "title": "HY 3D 3.6: Text to Model",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_text_to_model.json"
   },
   {
    "category": "3D Model",
@@ -48714,6 +49466,63 @@
    "usage": 11,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_text_to_model.json"
+  },
+  {
+   "category": "3D Model",
+   "categoryGroup": "Foundation",
+   "categoryType": "3d",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Generate a production-ready 3D model from a text prompt with Tripo H3.5, with high-density geometry and PBR materials. The optional upscale step sharpens the generated concept image before it is modelled.",
+   "io": {
+    "outputs": [
+     {
+      "file": "3d/Tripo3.5_t2m.glb",
+      "mediaType": "3d",
+      "nodeId": 2,
+      "nodeType": "SaveGLB"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Tripo"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Tripo"
+   ],
+   "name": "api_tripo3_5_text_to_model",
+   "nodeTypes": {
+    "MarkdownNote": 1,
+    "SaveGLB": 1,
+    "TripoConversionNode": 1,
+    "TripoRetargetNode": 1,
+    "TripoRigNode": 1,
+    "TripoTextToModelNodeV2": 1,
+    "TripoTextureNodeV2": 1
+   },
+   "openSource": false,
+   "outputType": "3d",
+   "page": "catalog/3d-model/api_tripo3_5_text_to_model.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "3D",
+    "API",
+    "Text to 3D"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_text_to_model-1.webp"
+   ],
+   "title": "Tripo H3.5: Text to Model",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_text_to_model.json"
   },
   {
    "category": "3D Model",

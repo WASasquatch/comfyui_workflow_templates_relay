@@ -65,8 +65,8 @@
 | `SeedVR2TemporalChunk` | 1 | comfy-core |
 | `SeedVR2TemporalMerge` | 1 | comfy-core |
 | `UNETLoader` | 1 | comfy-core |
-| `VAEDecodeTiled` | 1 | comfy-core |
-| `VAEEncodeTiled` | 1 | comfy-core |
+| `VAEDecode` | 1 | comfy-core |
+| `VAEEncode` | 1 | comfy-core |
 | `VAELoader` | 1 | comfy-core |
 | `Video Slice` | 1 | comfy-core |
 
@@ -121,6 +121,13 @@ One-step video restoration / upscale (ICLR 2026). This workflow uses the **3B In
 
 - Project: [SeedVR2](https://iceclear.github.io/projects/seedvr2/)
 - ComfyUI native support: [PR #14424](https://github.com/Comfy-Org/ComfyUI/pull/14424)
+
+### Model choice: current 3B vs the original 3B
+
+ByteDance replaced the 3B checkpoint upstream; the file loaded here is the current one. The earlier 3B is what most custom-node setups run — weaker, but it renders softer, cleaner results many people prefer.
+
+- Set `unet_name` to [seedvr2_3b_old_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SeedVR2/resolve/main/diffusion_models/seedvr2_3b_old_int8_convrot.safetensors) (3.22 GB, same `diffusion_models/` folder) to compare the two.
+- Nothing else changes: same VAE, same nodes, same settings.
 
 ### Subgraph parameters
 

@@ -1,6 +1,6 @@
 # ComfyUI workflow template catalog
 
-Generated from [`Comfy-Org/workflow_templates@5a0d3d5`](https://github.com/Comfy-Org/workflow_templates/tree/5a0d3d5fe921e72d3dfcaa6627f45ee95bacd150/templates) (upstream commit 2026-11-28).
+Generated from [`Comfy-Org/workflow_templates@62cb4f8`](https://github.com/Comfy-Org/workflow_templates/tree/62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2/templates) (upstream commit 2026-12-01).
 
 ## Categories
 
@@ -10,8 +10,8 @@ Generated from [`Comfy-Org/workflow_templates@5a0d3d5`](https://github.com/Comfy
 | Foundation | [Image Tools](image-tools/README.md) | 58 | image |
 | Foundation | [Video](video/README.md) | 225 | video |
 | Foundation | [Video Tools](video-tools/README.md) | 59 | video |
-| Foundation | [Audio](audio/README.md) | 51 | audio |
-| Foundation | [3D Model](3d-model/README.md) | 53 | 3d |
+| Foundation | [Audio](audio/README.md) | 56 | audio |
+| Foundation | [3D Model](3d-model/README.md) | 59 | 3d |
 | Foundation | [Vector](vector/README.md) | 9 | image |
 | Foundation | [LLM](llm/README.md) | 25 | llm |
 | Foundation | [Node Basics](node-basics/README.md) | 7 | image |

@@ -18,13 +18,13 @@
 | Name | `templates-all_in_one-image_edit_models` |
 | Category | Foundation › Image |
 | Output | image |
-| Models | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-1.5, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream |
+| Models | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-2.6, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream |
 | Tags | API, Image Edit |
 | Type | API |
 | Date | 2026-02-18 |
 | Author | hellorob |
 | Download size | 124.8 GB |
-| Min ComfyUI version | 0.34.0 |
+| Min ComfyUI version | 0.44.1 |
 | Usage | 23 |
 | Nodes | 64 |
 
