@@ -1,10 +1,10 @@
-# HY 3D 3.6: Multiview to Model
+# Hy3D 3.6: Multiview to Model
 
 [← 3D Model](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_hunyuan3d_3_6_multiview_to_model)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model-1.webp" width="360" alt="HY 3D 3.6: Multiview to Model api_hunyuan3d_3_6_multiview_to_model-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model-1.webp" width="360" alt="Hy3D 3.6: Multiview to Model api_hunyuan3d_3_6_multiview_to_model-1.webp">
 
-> Upload up to four views of the same object to reconstruct a textured 3D model with Hunyuan3D 3.6. Extra views improve coverage of recessed shapes. Outputs a GLB mesh, an OBJ with its texture, and the texture map.
+> Upload up to four views of the same object to reconstruct a textured 3D model with Hy3D 3.6. Extra views improve coverage of recessed shapes. Outputs a GLB mesh, an OBJ with its texture, and the texture map.
 
 ## Get the workflow
 

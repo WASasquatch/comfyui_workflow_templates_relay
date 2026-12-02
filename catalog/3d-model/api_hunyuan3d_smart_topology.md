@@ -1,8 +1,8 @@
-# HY 3D: Smart Topology
+# Hy3D: Smart Topology
 
 [← 3D Model](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_hunyuan3d_smart_topology)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology-1.webp" width="360" alt="HY 3D: Smart Topology api_hunyuan3d_smart_topology-1.webp"> <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology-2.webp" width="360" alt="HY 3D: Smart Topology api_hunyuan3d_smart_topology-2.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology-1.webp" width="360" alt="Hy3D: Smart Topology api_hunyuan3d_smart_topology-1.webp"> <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology-2.webp" width="360" alt="Hy3D: Smart Topology api_hunyuan3d_smart_topology-2.webp">
 
 > Upload a high-poly 3D model file. Generate a lower-polygon, topologically optimized 3D model with a specified reduction level.
 

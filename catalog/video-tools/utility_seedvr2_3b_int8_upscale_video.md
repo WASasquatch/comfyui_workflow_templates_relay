@@ -117,6 +117,14 @@ Note: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/u
 
 ## SeedVR2
 
+## Model Links
+
+- [Hugging Face:Comfy-Org/SeedVR2](https://huggingface.co/Comfy-Org/SeedVR2)
+
+### Alternative Repos
+
+- [ModelScope:Comfy-Org/SeedVR2](https://modelscope.cn/models/Comfy-Org/SeedVR2)
+
 One-step video restoration / upscale (ICLR 2026). This workflow uses the **3B Int8** model for video upscaling.
 
 - Project: [SeedVR2](https://iceclear.github.io/projects/seedvr2/)

@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "62cb4f85d34b0656b5c6a8ee1c2ea644ca44b2a2",
-  "commitDate": "2026-12-01T02:28:56+08:00",
+  "commit": "a7fc73d64999de92a5447d6498010d1dcfdba5c1",
+  "commitDate": "2026-12-02T02:45:26+08:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -17230,80 +17230,6 @@
    "categoryGroup": "Foundation",
    "categoryType": "image",
    "customNodes": [],
-   "date": "2026-10-23",
-   "description": "Place a product into the hands of the person in a photo with Bria. One person photo plus one to three product shots is enough for a lifestyle image in which the face, pose and background stay untouched and the product is held naturally. Ideal for e-commerce and social content that would otherwise need a shoot.",
-   "io": {
-    "inputs": [
-     {
-      "file": "bria_holding_person.png",
-      "mediaType": "image",
-      "nodeId": 2,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "bria_holding_product.png",
-      "mediaType": "image",
-      "nodeId": 3,
-      "nodeType": "LoadImage"
-     }
-    ],
-    "outputs": [
-     {
-      "file": "api_bria_product_holding.png",
-      "mediaType": "image",
-      "nodeId": 5,
-      "nodeType": "SaveImage"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "BRIA"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.42.5",
-   "modelFiles": [],
-   "models": [
-    "BRIA"
-   ],
-   "name": "api_bria_product_holding",
-   "nodeTypes": {
-    "BriaProductHolding": 1,
-    "LoadImage": 2,
-    "MarkdownNote": 1,
-    "SaveImage": 1
-   },
-   "openSource": false,
-   "outputType": "image",
-   "page": "catalog/image/api_bria_product_holding.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Image",
-    "Image Edit"
-   ],
-   "thumbnail": [
-    "input/bria_holding_person.png",
-    "input/bria_holding_product.png"
-   ],
-   "thumbnailVariant": "compareSlider",
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_product_holding-1.webp",
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_product_holding-2.webp"
-   ],
-   "title": "Bria: Product Holding",
-   "usage": 0,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_product_holding.json"
-  },
-  {
-   "category": "Image",
-   "categoryGroup": "Foundation",
-   "categoryType": "image",
-   "customNodes": [],
    "date": "2026-05-10",
    "description": "Upload your target image and use the trigger phrase \"action the [thing]\" (e.g., \"action the scene\"). Generate a toy or action figure version of your subject with articulated joints, plastic materials, and painted details.",
    "includeOnDistributions": [
@@ -19924,6 +19850,74 @@
    "usage": 14,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_increase_resolution.json"
+  },
+  {
+   "category": "Image Tools",
+   "categoryGroup": "Foundation",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-12-01",
+   "description": "Upscale any image up to 4x with Bria Upscale Exact, which rebuilds fine texture and hard edges without inventing new content, so the enlarged frame stays faithful to the original photograph. The workflow takes one input image of at least 256x256 pixels and at most 16.8 megapixels, multiplies width and height by any factor from 1 to 4, and returns a single upscaled image capped at 70 megapixels. Turn on Auto Downscale to let the node lower the factor, or shrink an oversized input, instead of failing, and keep a fixed seed when you want the same detail back every run. Content moderation can be switched on separately for the input and the result, and the Image Compare node lets you scrub between the source and the upscaled output. Ideal for preparing a low-resolution photo for print, enlarging a product shot for a storefront, or giving a small still enough resolution for further editing.",
+   "io": {
+    "inputs": [
+     {
+      "file": "pocket_watch_on_linen.png",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "utility_bria_upscale_exact.png",
+      "mediaType": "image",
+      "nodeId": 3,
+      "nodeType": "SaveImageAdvanced"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "BRIA"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.1",
+   "modelFiles": [],
+   "models": [
+    "BRIA"
+   ],
+   "name": "utility_bria_upscale_exact",
+   "nodeTypes": {
+    "BriaUpscaleExact": 1,
+    "ImageCompare": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveImageAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/image-tools/utility_bria_upscale_exact.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image Upscale"
+   ],
+   "thumbnail": [
+    "input/pocket_watch_on_linen.png",
+    "output/utility_bria_upscale_exact.png"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_upscale_exact-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_upscale_exact-2.webp"
+   ],
+   "title": "Image Upscale: Bria Upscale Exact",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_upscale_exact.json"
   },
   {
    "category": "Image Tools",
@@ -24096,6 +24090,76 @@
    "usage": 765,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_image_to_video.json"
+  },
+  {
+   "category": "Video",
+   "categoryGroup": "Foundation",
+   "categoryType": "video",
+   "customNodes": [],
+   "date": "2026-12-02",
+   "description": "Turn one portrait and one audio track into a video of that person speaking or singing with ByteDance OmniHuman 2.0. The model drives lip sync, blinks and natural head motion from a single still; a short prompt adds gesture, emotion and camera direction, and with several people in frame you name who speaks. The clip keeps the portrait's framing and runs as long as the audio, 4 to 300 seconds - for narrated avatars, product presenters, character dialogue and localized spokesperson clips.",
+   "io": {
+    "inputs": [
+     {
+      "file": "curly_hair_portrait.png",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "window_notes_narration.mp3",
+      "mediaType": "audio",
+      "nodeId": 3,
+      "nodeType": "LoadAudio"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_bytedance_omnihuman_2_0.mp4",
+      "mediaType": "video",
+      "nodeId": 5,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.1",
+   "modelFiles": [],
+   "models": [
+    "OmniHuman 2.0",
+    "ByteDance"
+   ],
+   "name": "api_bytedance_omnihuman_2_0",
+   "nodeTypes": {
+    "ByteDanceTalkingAvatarNode": 1,
+    "LoadAudio": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/video/api_bytedance_omnihuman_2_0.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image to Video",
+    "Lip Sync"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_omnihuman_2_0-1.webp"
+   ],
+   "title": "ByteDance OmniHuman 2.0: Talking Avatar",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_omnihuman_2_0.json"
   },
   {
    "category": "Video",
@@ -47884,7 +47948,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model-1.webp"
    ],
-   "title": "HY 3D: Image to Model",
+   "title": "Hy3D: Image to Model",
    "usage": 34,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model.json"
@@ -47895,7 +47959,7 @@
    "categoryType": "3d",
    "customNodes": [],
    "date": "2026-11-30",
-   "description": "Upload a front-view image to reconstruct a textured 3D model with Hunyuan3D 3.6. Optional left, right and back views improve coverage. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
+   "description": "Upload a front-view image to reconstruct a textured 3D model with Hy3D 3.6. Optional left, right and back views improve coverage. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
    "io": {
     "inputs": [
      {
@@ -47977,7 +48041,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model-1.webp"
    ],
-   "title": "HY 3D 3.6: Image to Model",
+   "title": "Hy3D 3.6: Image to Model",
    "usage": 0,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model.json"
@@ -47988,7 +48052,7 @@
    "categoryType": "3d",
    "customNodes": [],
    "date": "2026-11-30",
-   "description": "Upload up to four views of the same object to reconstruct a textured 3D model with Hunyuan3D 3.6. Extra views improve coverage of recessed shapes. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
+   "description": "Upload up to four views of the same object to reconstruct a textured 3D model with Hy3D 3.6. Extra views improve coverage of recessed shapes. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
    "io": {
     "inputs": [
      {
@@ -48088,7 +48152,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model-1.webp"
    ],
-   "title": "HY 3D 3.6: Multiview to Model",
+   "title": "Hy3D 3.6: Multiview to Model",
    "usage": 0,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model.json"
@@ -48099,7 +48163,7 @@
    "categoryType": "3d",
    "customNodes": [],
    "date": "2026-11-30",
-   "description": "Describe an object in a text prompt to generate a textured 3D model with Hunyuan3D 3.6. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
+   "description": "Describe an object in a text prompt to generate a textured 3D model with Hy3D 3.6. Outputs a GLB mesh, an OBJ with its texture, and the texture map.",
    "io": {
     "outputs": [
      {
@@ -48172,7 +48236,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_text_to_model-1.webp"
    ],
-   "title": "HY 3D 3.6: Text to Model",
+   "title": "Hy3D 3.6: Text to Model",
    "usage": 0,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_text_to_model.json"
@@ -48309,7 +48373,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology-1.webp",
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology-2.webp"
    ],
-   "title": "HY 3D: Smart Topology",
+   "title": "Hy3D: Smart Topology",
    "usage": 17,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology.json"
@@ -49655,7 +49719,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_retopo_uv-1.webp",
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_retopo_uv-2.webp"
    ],
-   "title": "Hunyuan3D: Model Retopology and UV Unwrapping",
+   "title": "Hy3D: Model Retopology and UV Unwrapping",
    "usage": 12,
    "username": "shane",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_retopo_uv.json"
@@ -49691,7 +49755,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_text_to_model-1.webp"
    ],
-   "title": "Hunyuan3D: Text to Model",
+   "title": "Hy3D: Text to Model",
    "usage": 12,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_text_to_model.json"
@@ -49744,7 +49808,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_part-1.webp"
    ],
-   "title": "HY 3D: 3D Parts Decomposition",
+   "title": "Hy3D: 3D Parts Decomposition",
    "usage": 12,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_part.json"
@@ -49803,7 +49867,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_model2uv-1.webp",
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_model2uv-2.webp"
    ],
-   "title": "HY 3D: UV Unwrapping",
+   "title": "Hy3D: UV Unwrapping",
    "usage": 8,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_model2uv.json"
@@ -53212,6 +53276,174 @@
    "category": "Product & Ads",
    "categoryGroup": "Applied",
    "categoryType": "image",
+   "customNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "date": "2025-12-15",
+   "description": "Upload an image of your character and a flatlay image of your clothing items. Generate 4 fashion editorial photographs of your character in the outfit. Select which image to upscale and add back details.",
+   "io": {
+    "inputs": [
+     {
+      "file": "subject.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "outfit.png",
+      "mediaType": "image",
+      "nodeId": 35,
+      "nodeType": "LoadImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.15.0",
+   "modelFiles": [],
+   "models": [
+    "Google Gemini Image",
+    "Nano Banana Pro",
+    "Google",
+    "Gemini3 Pro Image Preview"
+   ],
+   "name": "templates-fashion_shoot_vton",
+   "nodeTypes": {
+    "BatchImagesNode": 2,
+    "GeminiImage2Node": 2,
+    "GetImageSize": 2,
+    "ImageBatchMulti": 1,
+    "ImageCropV2": 4,
+    "ImageFromBatch": 1,
+    "ImageResizeKJv2": 1,
+    "LoadImage": 2,
+    "Note": 1,
+    "PreviewImage": 6,
+    "PrimitiveBoundingBox": 4,
+    "PrimitiveInt": 1,
+    "PrimitiveStringMultiline": 1,
+    "Reroute": 7,
+    "ResizeAndPadImage": 1,
+    "SaveImage": 6,
+    "SimpleMath+": 8
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/product-ads/templates-fashion_shoot_vton.md",
+   "requiresCustomNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "searchRank": 8,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image Edit"
+   ],
+   "thumbnail": [
+    "thumbnail/templates-fashion_shoot_vton.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_vton-1.webp"
+   ],
+   "title": "Character + Clothing (OOTD) Flat Lay to Studio Photoshoot",
+   "usage": 63,
+   "username": "hellorob",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_vton.json"
+  },
+  {
+   "category": "Product & Ads",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
+   "customNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "date": "2026-03-09",
+   "description": "Upload an image of your character and a flatlay of an outfit to be tried on. Generate 4 images in 1 Nano Banana prompt.",
+   "includeOnDistributions": [
+    "cloud"
+   ],
+   "io": {
+    "inputs": [
+     {
+      "file": "subject-templates_rob_fashion_shoot_vton-4in1.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "outfit-templates_rob_fashion_shoot_vton-4in1.png",
+      "mediaType": "image",
+      "nodeId": 35,
+      "nodeType": "LoadImage"
+     }
+    ]
+   },
+   "isApp": true,
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.15.0",
+   "modelFiles": [],
+   "models": [
+    "Nano Banana Pro"
+   ],
+   "name": "templates_rob_fashion_shoot_vton-4in1.app",
+   "nodeTypes": {
+    "BatchImagesNode": 1,
+    "GeminiImage2Node": 1,
+    "GetImageSize": 2,
+    "ImageBatchMulti": 1,
+    "ImageCropV2": 4,
+    "ImageResizeKJv2": 1,
+    "LoadImage": 2,
+    "PrimitiveBoundingBox": 4,
+    "PrimitiveInt": 1,
+    "PrimitiveStringMultiline": 1,
+    "ResizeAndPadImage": 1,
+    "SaveImage": 5,
+    "SimpleMath+": 8
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/product-ads/templates_rob_fashion_shoot_vton-4in1.app.md",
+   "requiresCustomNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image Edit",
+    "Virtual Try-On"
+   ],
+   "thumbnail": [
+    "thumbnail/templates_rob_fashion_shoot_vton-4in1_app.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_fashion_shoot_vton-4in1.app-1.webp"
+   ],
+   "title": "Virtual Try On with Character - 4 in 1",
+   "usage": 39,
+   "username": "hellorob",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_fashion_shoot_vton-4in1.app.json"
+  },
+  {
+   "category": "Product & Ads",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
    "customNodes": [],
    "date": "2026-04-06",
    "description": "Upload an image to generate AI prompts and synthesize speech. Create a final video with accurate lip sync using ElevenLabs and LTX Video.",
@@ -53588,6 +53820,80 @@
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
+   "date": "2026-10-23",
+   "description": "Place a product into the hands of the person in a photo with Bria. One person photo plus one to three product shots is enough for a lifestyle image in which the face, pose and background stay untouched and the product is held naturally. Ideal for e-commerce and social content that would otherwise need a shoot.",
+   "io": {
+    "inputs": [
+     {
+      "file": "bria_holding_person.png",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "bria_holding_product.png",
+      "mediaType": "image",
+      "nodeId": 3,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_bria_product_holding.png",
+      "mediaType": "image",
+      "nodeId": 5,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "BRIA"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.42.5",
+   "modelFiles": [],
+   "models": [
+    "BRIA"
+   ],
+   "name": "api_bria_product_holding",
+   "nodeTypes": {
+    "BriaProductHolding": 1,
+    "LoadImage": 2,
+    "MarkdownNote": 1,
+    "SaveImage": 1
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/product-ads/api_bria_product_holding.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image",
+    "Image Edit"
+   ],
+   "thumbnail": [
+    "input/bria_holding_person.png",
+    "input/bria_holding_product.png"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_product_holding-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_product_holding-2.webp"
+   ],
+   "title": "Bria: Product Holding",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_product_holding.json"
+  },
+  {
+   "category": "Product & Ads",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
+   "customNodes": [],
    "date": "2025-12-18",
    "description": "Upload a photo of your character and your product. Generate an image of that character holding the product.",
    "io": {
@@ -53905,7 +54211,432 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_sferro21_product_ad.app.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Product & Ads",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-06-04",
+   "description": "Upload a person photo and a garment image. Generate a virtual try-on result with the garment applied to the person while preserving face and pose.",
+   "io": {
+    "inputs": [
+     {
+      "file": "portrait_floral_headshot.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "green_chiffon_short_dress.png",
+      "mediaType": "image",
+      "nodeId": 5,
+      "nodeType": "LoadImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Black Forest Labs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.23.0",
+   "modelFiles": [],
+   "models": [
+    "FLUX"
+   ],
+   "name": "api_flux_vto",
+   "nodeTypes": {
+    "FluxVTONode": 1,
+    "ImageCompare": 1,
+    "ImageStitch": 1,
+    "LoadImage": 2,
+    "MarkdownNote": 1,
+    "SaveImage": 1
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/product-ads/api_flux_vto.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Virtual Try-On"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_vto-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_vto-2.webp"
+   ],
+   "title": "Virtual Try-On: Flux",
+   "usage": 29,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_vto.json"
+  },
+  {
+   "category": "Product & Ads",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-03-08",
+   "description": "Upload your character portrait and outfit reference. Generate a new portrait with the specific outfit applied for consistent wardrobe control. Affordable alternative to Nano Banana Pro and Nano Banana 2.",
+   "io": {
+    "inputs": [
+     {
+      "file": "subject_far.png",
+      "mediaType": "image",
+      "nodeId": 16,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "clothing.png",
+      "mediaType": "image",
+      "nodeId": 26,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "subject_close.png",
+      "mediaType": "image",
+      "nodeId": 226,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "template_eric_seedance_5_subject_and_outfit_combine-2.png",
+      "mediaType": "image",
+      "nodeId": 11,
+      "nodeType": "SaveImage"
+     },
+     {
+      "file": "template_eric_seedance_5_subject_and_outfit_combine-1.png",
+      "mediaType": "image",
+      "nodeId": 258,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.34.0",
+   "modelFiles": [],
+   "models": [
+    "Seedream 4.5"
+   ],
+   "name": "template_eric_seedance_5_subject_and_outfit_combine",
+   "nodeTypes": {
+    "BatchImagesNode": 1,
+    "ByteDanceSeedreamNodeV3": 2,
+    "GetImageSize": 1,
+    "LoadImage": 3,
+    "PrimitiveStringMultiline": 2,
+    "RegexReplace": 2,
+    "ResizeAndPadImage": 2,
+    "SaveImage": 2
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/product-ads/template_eric_seedance_5_subject_and_outfit_combine.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Virtual Try-On"
+   ],
+   "thumbnail": [
+    "thumbnail/template_eric_seedance_5_subject_and_outfit_combine.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_eric_seedance_5_subject_and_outfit_combine-1.webp"
+   ],
+   "title": "Outfit Application for Character Portraits",
+   "usage": 27,
+   "username": "enigmatic_e",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_eric_seedance_5_subject_and_outfit_combine.json"
+  },
+  {
+   "category": "Product & Ads",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
+   "customNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "date": "2025-12-18",
+   "description": "Upload your character and clothing items or accessories. Generate a fashion photograph base and use as a reference to 8x grid images, together with Multi-Keyframe Video Stitching.",
+   "io": {
+    "inputs": [
+     {
+      "file": "subject_leopard_hair_croc_jacket.png",
+      "mediaType": "image",
+      "nodeId": 16,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "cartier-glasses-1.jpg",
+      "mediaType": "image",
+      "nodeId": 26,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "outfit_image-2.png",
+      "mediaType": "image",
+      "nodeId": 27,
+      "nodeType": "LoadImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "label": "Multi-Provider",
+     "provider": [
+      "Google",
+      "Kling",
+      "OpenAI"
+     ]
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.36.0",
+   "modelFiles": [],
+   "models": [
+    "Google Gemini Image",
+    "Nano Banana Pro",
+    "Google",
+    "Kling",
+    "Kling O1",
+    "OpenAI"
+   ],
+   "name": "templates-stitched_vid_contact_sheet",
+   "nodeTypes": {
+    "AudioMerge": 7,
+    "BatchImagesNode": 21,
+    "ComfyMathExpression": 8,
+    "ComfySwitchNode": 14,
+    "CreateVideo": 7,
+    "EmptyAudio": 7,
+    "GeminiImage2Node": 3,
+    "GeminiNodeV3": 8,
+    "GetImageSize": 12,
+    "GetImagesFromBatchIndexed": 1,
+    "GetVideoComponents": 14,
+    "ImageBatchMulti": 2,
+    "ImageCropV2": 8,
+    "ImageFromBatch": 16,
+    "ImageResizeKJv2": 2,
+    "KlingStartEndFrameNode": 8,
+    "LoadImage": 3,
+    "PreviewAny": 8,
+    "PreviewImage": 12,
+    "PrimitiveBoolean": 14,
+    "PrimitiveBoundingBox": 8,
+    "PrimitiveInt": 10,
+    "PrimitiveStringMultiline": 4,
+    "RegexReplace": 1,
+    "Reroute": 2,
+    "ResizeAndPadImage": 13,
+    "SaveImage": 11,
+    "SaveVideo": 9,
+    "SimpleMath+": 16
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/product-ads/templates-stitched_vid_contact_sheet.md",
+   "requiresCustomNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "searchRank": 8,
+   "size": 0,
+   "tags": [
+    "Image to Video",
+    "FLF2V",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/templates-stitched_vid_contact_sheet.mp4"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-stitched_vid_contact_sheet-1.webp"
+   ],
+   "title": "Character & Outfit to Fashion Video",
+   "usage": 9,
+   "username": "hellorob",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-stitched_vid_contact_sheet.json"
+  },
+  {
+   "category": "Product & Ads",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
+   "customNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "date": "2026-01-13",
+   "description": "Upload your character, background scene and product. Generate a 2x2 grid, select your desired image and upscale",
+   "io": {
+    "inputs": [
+     {
+      "file": "snake_on_jacket.jpg",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "forest_background.jpg",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "brown_moisturizer_bottle.jpg",
+      "mediaType": "image",
+      "nodeId": 5,
+      "nodeType": "LoadImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.15.0",
+   "modelFiles": [],
+   "models": [
+    "Nano Banana Pro",
+    "Google",
+    "Google Gemini Image"
+   ],
+   "name": "templates-2x2_grid-character_bg_product",
+   "nodeTypes": {
+    "BatchImagesNode": 2,
+    "GeminiImage2Node": 2,
+    "GetImageSize": 3,
+    "ImageBatchMulti": 1,
+    "ImageCropV2": 4,
+    "ImageFromBatch": 1,
+    "ImageResizeKJv2": 1,
+    "LoadImage": 3,
+    "PreviewImage": 6,
+    "PrimitiveBoundingBox": 4,
+    "PrimitiveInt": 2,
+    "Reroute": 7,
+    "ResizeAndPadImage": 3,
+    "SaveImage": 6,
+    "SimpleMath+": 9
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/product-ads/templates-2x2_grid-character_bg_product.md",
+   "requiresCustomNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "tags": [
+    "API",
+    "Image Edit"
+   ],
+   "thumbnail": [
+    "thumbnail/templates-2x2_grid-character_bg_product.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-2x2_grid-character_bg_product-1.webp"
+   ],
+   "title": "Fashion Editorial Shots",
+   "usage": 2,
+   "username": "hellorob",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-2x2_grid-character_bg_product.json"
+  },
+  {
+   "category": "Product & Ads",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
+   "customNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "date": "2025-12-15",
+   "description": "Upload a selfie and describe your outfit in the prompt. Generate 4 fashion editorial photographs with fun doodle illustrations. Select which image to upscale and add back face details.",
+   "io": {
+    "inputs": [
+     {
+      "file": "character-1.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.15.0",
+   "modelFiles": [],
+   "models": [
+    "Google Gemini Image",
+    "Nano Banana Pro",
+    "Google",
+    "Gemini3 Pro Image Preview"
+   ],
+   "name": "templates-fashion_shoot_prompt_doodle",
+   "nodeTypes": {
+    "BatchImagesNode": 1,
+    "GeminiImage2Node": 3,
+    "GetImageSize": 1,
+    "ImageBatchMulti": 1,
+    "ImageCropV2": 4,
+    "ImageFromBatch": 1,
+    "ImageResizeKJv2": 1,
+    "LoadImage": 1,
+    "Note": 1,
+    "PreviewImage": 6,
+    "PrimitiveBoundingBox": 4,
+    "PrimitiveInt": 1,
+    "PrimitiveStringMultiline": 2,
+    "RegexReplace": 1,
+    "Reroute": 7,
+    "SaveImage": 7,
+    "SimpleMath+": 8
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/product-ads/templates-fashion_shoot_prompt_doodle.md",
+   "requiresCustomNodes": [
+    "comfyui-kjnodes",
+    "comfyui_essentials"
+   ],
+   "searchRank": 8,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image Edit"
+   ],
+   "thumbnail": [
+    "thumbnail/templates-fashion_shoot_prompt_doodle.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_prompt_doodle-1.webp"
+   ],
+   "title": "Selfie + Text Prompt to Studio Photoshoot Doodle",
+   "usage": 2,
+   "username": "hellorob",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_prompt_doodle.json"
+  },
+  {
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -53977,7 +54708,7 @@
    },
    "openSource": true,
    "outputType": "video",
-   "page": "catalog/character-fashion/templates-wan2_1_infinitetalk_music.md",
+   "page": "catalog/characters-avatars/templates-wan2_1_infinitetalk_music.md",
    "requiresCustomNodes": [
     "ComfyUI-WanVideoWrapper",
     "audio-separation-nodes-comfyui",
@@ -54002,7 +54733,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-wan2_1_infinitetalk_music.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -54111,7 +54842,7 @@
    },
    "openSource": true,
    "outputType": "video",
-   "page": "catalog/character-fashion/template_purz_wan22_animate_auto_character_replace.md",
+   "page": "catalog/characters-avatars/template_purz_wan22_animate_auto_character_replace.md",
    "requiresCustomNodes": [
     "ComfyUI-WanAnimatePreprocess",
     "ComfyUI-segment-anything-2",
@@ -54139,7 +54870,79 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_purz_wan22_animate_auto_character_replace.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
+   "categoryGroup": "Applied",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-12-01",
+   "description": "Turn one still photo and a speech track into a lip-synced talking video with VEED Fabric H3. An optional prompt directs gestures, object handling, emotion and camera movement, so the performance follows your script as well as the audio. The clip keeps the image's aspect ratio and runs as long as the audio, up to 14 seconds at 768p - ideal for short avatar replies, product explainers and localized spokesperson clips.",
+   "io": {
+    "inputs": [
+     {
+      "file": "woman_with_hawk_portrait.png",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "hawk_portrait_narration.mp3",
+      "mediaType": "audio",
+      "nodeId": 3,
+      "nodeType": "LoadAudio"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_veed_fabric_h3.mp4",
+      "mediaType": "video",
+      "nodeId": 5,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "VEED"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.1",
+   "modelFiles": [],
+   "models": [
+    "VEED"
+   ],
+   "name": "api_veed_fabric_h3",
+   "nodeTypes": {
+    "LoadAudio": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveVideo": 1,
+    "VeedFabricH3Node": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/characters-avatars/api_veed_fabric_h3.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image to Video",
+    "Lip Sync"
+   ],
+   "thumbnail": [
+    "output/api_veed_fabric_h3.mp4"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_h3-1.webp"
+   ],
+   "title": "VEED Fabric H3: Talking Photo",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_h3.json"
+  },
+  {
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -54213,7 +55016,7 @@
    },
    "openSource": true,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates-1_click_multiple_character_angles-v1.0.md",
+   "page": "catalog/characters-avatars/templates-1_click_multiple_character_angles-v1.0.md",
    "searchRank": 8,
    "size": 31245887078,
    "tags": [
@@ -54231,7 +55034,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-1_click_multiple_character_angles-v1.0.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -54271,7 +55074,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates-character_sheet.md",
+   "page": "catalog/characters-avatars/templates-character_sheet.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -54290,92 +55093,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-character_sheet.json"
   },
   {
-   "category": "Character & Fashion",
-   "categoryGroup": "Applied",
-   "categoryType": "image",
-   "customNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "date": "2025-12-15",
-   "description": "Upload an image of your character and a flatlay image of your clothing items. Generate 4 fashion editorial photographs of your character in the outfit. Select which image to upscale and add back details.",
-   "io": {
-    "inputs": [
-     {
-      "file": "subject.png",
-      "mediaType": "image",
-      "nodeId": 1,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "outfit.png",
-      "mediaType": "image",
-      "nodeId": 35,
-      "nodeType": "LoadImage"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Google"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.15.0",
-   "modelFiles": [],
-   "models": [
-    "Google Gemini Image",
-    "Nano Banana Pro",
-    "Google",
-    "Gemini3 Pro Image Preview"
-   ],
-   "name": "templates-fashion_shoot_vton",
-   "nodeTypes": {
-    "BatchImagesNode": 2,
-    "GeminiImage2Node": 2,
-    "GetImageSize": 2,
-    "ImageBatchMulti": 1,
-    "ImageCropV2": 4,
-    "ImageFromBatch": 1,
-    "ImageResizeKJv2": 1,
-    "LoadImage": 2,
-    "Note": 1,
-    "PreviewImage": 6,
-    "PrimitiveBoundingBox": 4,
-    "PrimitiveInt": 1,
-    "PrimitiveStringMultiline": 1,
-    "Reroute": 7,
-    "ResizeAndPadImage": 1,
-    "SaveImage": 6,
-    "SimpleMath+": 8
-   },
-   "openSource": false,
-   "outputType": "image",
-   "page": "catalog/character-fashion/templates-fashion_shoot_vton.md",
-   "requiresCustomNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "searchRank": 8,
-   "size": 0,
-   "tags": [
-    "API",
-    "Image Edit"
-   ],
-   "thumbnail": [
-    "thumbnail/templates-fashion_shoot_vton.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_vton-1.webp"
-   ],
-   "title": "Character + Clothing (OOTD) Flat Lay to Studio Photoshoot",
-   "usage": 63,
-   "username": "hellorob",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_vton.json"
-  },
-  {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -54465,7 +55183,7 @@
    },
    "openSource": true,
    "outputType": "video",
-   "page": "catalog/character-fashion/template_ltx2_3_ic_lora_ingredients.md",
+   "page": "catalog/characters-avatars/template_ltx2_3_ic_lora_ingredients.md",
    "searchRank": 0,
    "size": 39621073306,
    "tags": [
@@ -54480,7 +55198,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_ic_lora_ingredients.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -54550,7 +55268,7 @@
     "VAELoader": 1
    },
    "outputType": "image",
-   "page": "catalog/character-fashion/templates-1_click_multiple_scene_angles-v1.0.md",
+   "page": "catalog/characters-avatars/templates-1_click_multiple_scene_angles-v1.0.md",
    "searchRank": 8,
    "size": 31198642438,
    "tags": [
@@ -54568,7 +55286,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-1_click_multiple_scene_angles-v1.0.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -54656,7 +55374,7 @@
    },
    "openSource": true,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates_rob_portrait_light_migration.app.md",
+   "page": "catalog/characters-avatars/templates_rob_portrait_light_migration.app.md",
    "searchRank": 0,
    "size": 31138512896,
    "tags": [
@@ -54679,7 +55397,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_portrait_light_migration.app.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -54802,7 +55520,7 @@
    },
    "openSource": true,
    "outputType": "image",
-   "page": "catalog/character-fashion/template_rob_split_stack_qwen_multi_wan22.md",
+   "page": "catalog/characters-avatars/template_rob_split_stack_qwen_multi_wan22.md",
    "requiresCustomNodes": [
     "comfyui-frame-interpolation",
     "comfyui-kjnodes",
@@ -54828,7 +55546,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_rob_split_stack_qwen_multi_wan22.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -54880,7 +55598,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates-multiple_consistent_shots-nb_pro.md",
+   "page": "catalog/characters-avatars/templates-multiple_consistent_shots-nb_pro.md",
    "requiresCustomNodes": [
     "comfyui-kjnodes",
     "comfyui_essentials"
@@ -54904,7 +55622,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-multiple_consistent_shots-nb_pro.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -54955,7 +55673,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/template_contact_sheet-step_1.app.md",
+   "page": "catalog/characters-avatars/template_contact_sheet-step_1.app.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -54975,90 +55693,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_contact_sheet-step_1.app.json"
   },
   {
-   "category": "Character & Fashion",
-   "categoryGroup": "Applied",
-   "categoryType": "image",
-   "customNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "date": "2026-03-09",
-   "description": "Upload an image of your character and a flatlay of an outfit to be tried on. Generate 4 images in 1 Nano Banana prompt.",
-   "includeOnDistributions": [
-    "cloud"
-   ],
-   "io": {
-    "inputs": [
-     {
-      "file": "subject-templates_rob_fashion_shoot_vton-4in1.png",
-      "mediaType": "image",
-      "nodeId": 1,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "outfit-templates_rob_fashion_shoot_vton-4in1.png",
-      "mediaType": "image",
-      "nodeId": 35,
-      "nodeType": "LoadImage"
-     }
-    ]
-   },
-   "isApp": true,
-   "logos": [
-    {
-     "provider": "Google"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.15.0",
-   "modelFiles": [],
-   "models": [
-    "Nano Banana Pro"
-   ],
-   "name": "templates_rob_fashion_shoot_vton-4in1.app",
-   "nodeTypes": {
-    "BatchImagesNode": 1,
-    "GeminiImage2Node": 1,
-    "GetImageSize": 2,
-    "ImageBatchMulti": 1,
-    "ImageCropV2": 4,
-    "ImageResizeKJv2": 1,
-    "LoadImage": 2,
-    "PrimitiveBoundingBox": 4,
-    "PrimitiveInt": 1,
-    "PrimitiveStringMultiline": 1,
-    "ResizeAndPadImage": 1,
-    "SaveImage": 5,
-    "SimpleMath+": 8
-   },
-   "openSource": false,
-   "outputType": "image",
-   "page": "catalog/character-fashion/templates_rob_fashion_shoot_vton-4in1.app.md",
-   "requiresCustomNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Image Edit",
-    "Virtual Try-On"
-   ],
-   "thumbnail": [
-    "thumbnail/templates_rob_fashion_shoot_vton-4in1_app.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_fashion_shoot_vton-4in1.app-1.webp"
-   ],
-   "title": "Virtual Try On with Character - 4 in 1",
-   "usage": 39,
-   "username": "hellorob",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_fashion_shoot_vton-4in1.app.json"
-  },
-  {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -55094,7 +55729,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/template_character_portrait_relighting.md",
+   "page": "catalog/characters-avatars/template_character_portrait_relighting.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -55111,7 +55746,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_character_portrait_relighting.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -55169,7 +55804,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/template_seedance2_0_viral_videos_character_swap.md",
+   "page": "catalog/characters-avatars/template_seedance2_0_viral_videos_character_swap.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -55188,7 +55823,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_seedance2_0_viral_videos_character_swap.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -55306,7 +55941,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/templates_purz_wan22_animate_auto_full_scene.md",
+   "page": "catalog/characters-avatars/templates_purz_wan22_animate_auto_full_scene.md",
    "requiresCustomNodes": [
     "ComfyUI-WanAnimatePreprocess",
     "ComfyUI-segment-anything-2",
@@ -55335,7 +55970,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_purz_wan22_animate_auto_full_scene.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -55384,7 +56019,7 @@
    },
    "openSource": true,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates_liveportrait.app.md",
+   "page": "catalog/characters-avatars/templates_liveportrait.app.md",
    "requiresCustomNodes": [
     "comfyui-kjnodes",
     "comfyui-liveportraitkj",
@@ -55411,70 +56046,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_liveportrait.app.json"
   },
   {
-   "category": "Character & Fashion",
-   "categoryGroup": "Applied",
-   "categoryType": "image",
-   "customNodes": [],
-   "date": "2026-06-04",
-   "description": "Upload a person photo and a garment image. Generate a virtual try-on result with the garment applied to the person while preserving face and pose.",
-   "io": {
-    "inputs": [
-     {
-      "file": "portrait_floral_headshot.png",
-      "mediaType": "image",
-      "nodeId": 1,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "green_chiffon_short_dress.png",
-      "mediaType": "image",
-      "nodeId": 5,
-      "nodeType": "LoadImage"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Black Forest Labs"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.23.0",
-   "modelFiles": [],
-   "models": [
-    "FLUX"
-   ],
-   "name": "api_flux_vto",
-   "nodeTypes": {
-    "FluxVTONode": 1,
-    "ImageCompare": 1,
-    "ImageStitch": 1,
-    "LoadImage": 2,
-    "MarkdownNote": 1,
-    "SaveImage": 1
-   },
-   "openSource": false,
-   "outputType": "image",
-   "page": "catalog/character-fashion/api_flux_vto.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Virtual Try-On"
-   ],
-   "thumbnailVariant": "compareSlider",
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_vto-1.webp",
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_vto-2.webp"
-   ],
-   "title": "Virtual Try-On: Flux",
-   "usage": 29,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_vto.json"
-  },
-  {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -55523,7 +56095,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/template_3x3_contact_sheet.md",
+   "page": "catalog/characters-avatars/template_3x3_contact_sheet.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -55540,7 +56112,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_3x3_contact_sheet.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -55592,7 +56164,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/template_contact_sheet-step_2.app.md",
+   "page": "catalog/characters-avatars/template_contact_sheet-step_2.app.md",
    "requiresCustomNodes": [
     "comfyui_essentials"
    ],
@@ -55615,7 +56187,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_contact_sheet-step_2.app.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -55695,7 +56267,7 @@
    },
    "openSource": true,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates-portrait_light_migration.md",
+   "page": "catalog/characters-avatars/templates-portrait_light_migration.md",
    "searchRank": 0,
    "size": 31138512896,
    "tags": [
@@ -55715,7 +56287,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-portrait_light_migration.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -55768,7 +56340,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates-split_stack.md",
+   "page": "catalog/characters-avatars/templates-split_stack.md",
    "requiresCustomNodes": [
     "comfyui-kjnodes",
     "comfyui_essentials"
@@ -55790,7 +56362,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-split_stack.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -55873,7 +56445,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/template_contact_sheet-step_3.app.md",
+   "page": "catalog/characters-avatars/template_contact_sheet-step_3.app.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -55893,204 +56465,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_contact_sheet-step_3.app.json"
   },
   {
-   "category": "Character & Fashion",
-   "categoryGroup": "Applied",
-   "categoryType": "image",
-   "customNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "date": "2025-12-18",
-   "description": "Upload your character and clothing items or accessories. Generate a fashion photograph base and use as a reference to 8x grid images, together with Multi-Keyframe Video Stitching.",
-   "io": {
-    "inputs": [
-     {
-      "file": "subject_leopard_hair_croc_jacket.png",
-      "mediaType": "image",
-      "nodeId": 16,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "cartier-glasses-1.jpg",
-      "mediaType": "image",
-      "nodeId": 26,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "outfit_image-2.png",
-      "mediaType": "image",
-      "nodeId": 27,
-      "nodeType": "LoadImage"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "label": "Multi-Provider",
-     "provider": [
-      "Google",
-      "Kling",
-      "OpenAI"
-     ]
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.36.0",
-   "modelFiles": [],
-   "models": [
-    "Google Gemini Image",
-    "Nano Banana Pro",
-    "Google",
-    "Kling",
-    "Kling O1",
-    "OpenAI"
-   ],
-   "name": "templates-stitched_vid_contact_sheet",
-   "nodeTypes": {
-    "AudioMerge": 7,
-    "BatchImagesNode": 21,
-    "ComfyMathExpression": 8,
-    "ComfySwitchNode": 14,
-    "CreateVideo": 7,
-    "EmptyAudio": 7,
-    "GeminiImage2Node": 3,
-    "GeminiNodeV3": 8,
-    "GetImageSize": 12,
-    "GetImagesFromBatchIndexed": 1,
-    "GetVideoComponents": 14,
-    "ImageBatchMulti": 2,
-    "ImageCropV2": 8,
-    "ImageFromBatch": 16,
-    "ImageResizeKJv2": 2,
-    "KlingStartEndFrameNode": 8,
-    "LoadImage": 3,
-    "PreviewAny": 8,
-    "PreviewImage": 12,
-    "PrimitiveBoolean": 14,
-    "PrimitiveBoundingBox": 8,
-    "PrimitiveInt": 10,
-    "PrimitiveStringMultiline": 4,
-    "RegexReplace": 1,
-    "Reroute": 2,
-    "ResizeAndPadImage": 13,
-    "SaveImage": 11,
-    "SaveVideo": 9,
-    "SimpleMath+": 16
-   },
-   "openSource": false,
-   "outputType": "image",
-   "page": "catalog/character-fashion/templates-stitched_vid_contact_sheet.md",
-   "requiresCustomNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "searchRank": 8,
-   "size": 0,
-   "tags": [
-    "Image to Video",
-    "FLF2V",
-    "API"
-   ],
-   "thumbnail": [
-    "thumbnail/templates-stitched_vid_contact_sheet.mp4"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-stitched_vid_contact_sheet-1.webp"
-   ],
-   "title": "Character & Outfit to Fashion Video",
-   "usage": 9,
-   "username": "hellorob",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-stitched_vid_contact_sheet.json"
-  },
-  {
-   "category": "Character & Fashion",
-   "categoryGroup": "Applied",
-   "categoryType": "image",
-   "customNodes": [],
-   "date": "2026-03-08",
-   "description": "Upload your character portrait and outfit reference. Generate a new portrait with the specific outfit applied for consistent wardrobe control. Affordable alternative to Nano Banana Pro and Nano Banana 2.",
-   "io": {
-    "inputs": [
-     {
-      "file": "subject_far.png",
-      "mediaType": "image",
-      "nodeId": 16,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "clothing.png",
-      "mediaType": "image",
-      "nodeId": 26,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "subject_close.png",
-      "mediaType": "image",
-      "nodeId": 226,
-      "nodeType": "LoadImage"
-     }
-    ],
-    "outputs": [
-     {
-      "file": "template_eric_seedance_5_subject_and_outfit_combine-2.png",
-      "mediaType": "image",
-      "nodeId": 11,
-      "nodeType": "SaveImage"
-     },
-     {
-      "file": "template_eric_seedance_5_subject_and_outfit_combine-1.png",
-      "mediaType": "image",
-      "nodeId": 258,
-      "nodeType": "SaveImage"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.34.0",
-   "modelFiles": [],
-   "models": [
-    "Seedream 4.5"
-   ],
-   "name": "template_eric_seedance_5_subject_and_outfit_combine",
-   "nodeTypes": {
-    "BatchImagesNode": 1,
-    "ByteDanceSeedreamNodeV3": 2,
-    "GetImageSize": 1,
-    "LoadImage": 3,
-    "PrimitiveStringMultiline": 2,
-    "RegexReplace": 2,
-    "ResizeAndPadImage": 2,
-    "SaveImage": 2
-   },
-   "openSource": false,
-   "outputType": "image",
-   "page": "catalog/character-fashion/template_eric_seedance_5_subject_and_outfit_combine.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Virtual Try-On"
-   ],
-   "thumbnail": [
-    "thumbnail/template_eric_seedance_5_subject_and_outfit_combine.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_eric_seedance_5_subject_and_outfit_combine-1.webp"
-   ],
-   "title": "Outfit Application for Character Portraits",
-   "usage": 27,
-   "username": "enigmatic_e",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_eric_seedance_5_subject_and_outfit_combine.json"
-  },
-  {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -56143,7 +56518,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates-2x2_grid-iso_miniatures.md",
+   "page": "catalog/characters-avatars/templates-2x2_grid-iso_miniatures.md",
    "requiresCustomNodes": [
     "comfyui-kjnodes",
     "comfyui_essentials"
@@ -56164,172 +56539,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-2x2_grid-iso_miniatures.json"
   },
   {
-   "category": "Character & Fashion",
-   "categoryGroup": "Applied",
-   "categoryType": "image",
-   "customNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "date": "2026-01-13",
-   "description": "Upload your character, background scene and product. Generate a 2x2 grid, select your desired image and upscale",
-   "io": {
-    "inputs": [
-     {
-      "file": "snake_on_jacket.jpg",
-      "mediaType": "image",
-      "nodeId": 1,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "forest_background.jpg",
-      "mediaType": "image",
-      "nodeId": 2,
-      "nodeType": "LoadImage"
-     },
-     {
-      "file": "brown_moisturizer_bottle.jpg",
-      "mediaType": "image",
-      "nodeId": 5,
-      "nodeType": "LoadImage"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Google"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.15.0",
-   "modelFiles": [],
-   "models": [
-    "Nano Banana Pro",
-    "Google",
-    "Google Gemini Image"
-   ],
-   "name": "templates-2x2_grid-character_bg_product",
-   "nodeTypes": {
-    "BatchImagesNode": 2,
-    "GeminiImage2Node": 2,
-    "GetImageSize": 3,
-    "ImageBatchMulti": 1,
-    "ImageCropV2": 4,
-    "ImageFromBatch": 1,
-    "ImageResizeKJv2": 1,
-    "LoadImage": 3,
-    "PreviewImage": 6,
-    "PrimitiveBoundingBox": 4,
-    "PrimitiveInt": 2,
-    "Reroute": 7,
-    "ResizeAndPadImage": 3,
-    "SaveImage": 6,
-    "SimpleMath+": 9
-   },
-   "openSource": false,
-   "outputType": "image",
-   "page": "catalog/character-fashion/templates-2x2_grid-character_bg_product.md",
-   "requiresCustomNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "tags": [
-    "API",
-    "Image Edit"
-   ],
-   "thumbnail": [
-    "thumbnail/templates-2x2_grid-character_bg_product.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-2x2_grid-character_bg_product-1.webp"
-   ],
-   "title": "Fashion Editorial Shots",
-   "usage": 2,
-   "username": "hellorob",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-2x2_grid-character_bg_product.json"
-  },
-  {
-   "category": "Character & Fashion",
-   "categoryGroup": "Applied",
-   "categoryType": "image",
-   "customNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "date": "2025-12-15",
-   "description": "Upload a selfie and describe your outfit in the prompt. Generate 4 fashion editorial photographs with fun doodle illustrations. Select which image to upscale and add back face details.",
-   "io": {
-    "inputs": [
-     {
-      "file": "character-1.png",
-      "mediaType": "image",
-      "nodeId": 1,
-      "nodeType": "LoadImage"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Google"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.15.0",
-   "modelFiles": [],
-   "models": [
-    "Google Gemini Image",
-    "Nano Banana Pro",
-    "Google",
-    "Gemini3 Pro Image Preview"
-   ],
-   "name": "templates-fashion_shoot_prompt_doodle",
-   "nodeTypes": {
-    "BatchImagesNode": 1,
-    "GeminiImage2Node": 3,
-    "GetImageSize": 1,
-    "ImageBatchMulti": 1,
-    "ImageCropV2": 4,
-    "ImageFromBatch": 1,
-    "ImageResizeKJv2": 1,
-    "LoadImage": 1,
-    "Note": 1,
-    "PreviewImage": 6,
-    "PrimitiveBoundingBox": 4,
-    "PrimitiveInt": 1,
-    "PrimitiveStringMultiline": 2,
-    "RegexReplace": 1,
-    "Reroute": 7,
-    "SaveImage": 7,
-    "SimpleMath+": 8
-   },
-   "openSource": false,
-   "outputType": "image",
-   "page": "catalog/character-fashion/templates-fashion_shoot_prompt_doodle.md",
-   "requiresCustomNodes": [
-    "comfyui-kjnodes",
-    "comfyui_essentials"
-   ],
-   "searchRank": 8,
-   "size": 0,
-   "tags": [
-    "API",
-    "Image Edit"
-   ],
-   "thumbnail": [
-    "thumbnail/templates-fashion_shoot_prompt_doodle.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_prompt_doodle-1.webp"
-   ],
-   "title": "Selfie + Text Prompt to Studio Photoshoot Doodle",
-   "usage": 2,
-   "username": "hellorob",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_prompt_doodle.json"
-  },
-  {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [
@@ -56381,7 +56591,7 @@
    },
    "openSource": false,
    "outputType": "image",
-   "page": "catalog/character-fashion/templates-8x8_grid-pfp.md",
+   "page": "catalog/characters-avatars/templates-8x8_grid-pfp.md",
    "requiresCustomNodes": [
     "comfyui-kjnodes",
     "comfyui_essentials"
@@ -56404,7 +56614,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-8x8_grid-pfp.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -56482,7 +56692,7 @@
    },
    "openSource": true,
    "outputType": "image",
-   "page": "catalog/character-fashion/image_minimax_h3_image_character_swap.md",
+   "page": "catalog/characters-avatars/image_minimax_h3_image_character_swap.md",
    "searchRank": 0,
    "size": 66679367270,
    "tags": [
@@ -56505,7 +56715,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_character_swap.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -56561,7 +56771,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/api_heygen_avatar_6_id2v.md",
+   "page": "catalog/characters-avatars/api_heygen_avatar_6_id2v.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -56578,7 +56788,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_id2v.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -56631,7 +56841,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/api_heygen_avatar_6_i2v.md",
+   "page": "catalog/characters-avatars/api_heygen_avatar_6_i2v.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -56650,7 +56860,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_i2v.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -56707,7 +56917,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/api_creatify_aurora_2_avatar.md",
+   "page": "catalog/characters-avatars/api_creatify_aurora_2_avatar.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -56724,7 +56934,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_creatify_aurora_2_avatar.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -56765,7 +56975,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/api_heygen_avatar_video.md",
+   "page": "catalog/characters-avatars/api_heygen_avatar_video.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -56785,7 +56995,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_video.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -56829,7 +57039,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/api_heygen_talking_photo.md",
+   "page": "catalog/characters-avatars/api_heygen_talking_photo.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -56849,7 +57059,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_talking_photo.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -56884,7 +57094,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/api_heygen_video_1_t2v.md",
+   "page": "catalog/characters-avatars/api_heygen_video_1_t2v.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -56900,7 +57110,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_t2v.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -56951,7 +57161,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/api_heygen_video_1_r2v.md",
+   "page": "catalog/characters-avatars/api_heygen_video_1_r2v.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -56970,7 +57180,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_r2v.json"
   },
   {
-   "category": "Character & Fashion",
+   "category": "Characters & Avatars",
    "categoryGroup": "Applied",
    "categoryType": "image",
    "customNodes": [],
@@ -57015,7 +57225,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/character-fashion/api_heygen_video_1_i2v.md",
+   "page": "catalog/characters-avatars/api_heygen_video_1_i2v.md",
    "searchRank": 0,
    "size": 0,
    "tags": [

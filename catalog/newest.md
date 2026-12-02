@@ -2,16 +2,19 @@
 
 [← Catalog](README.md)
 
-800 templates.
+803 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) | Video | video | OmniHuman 2.0, ByteDance | API, Image to Video, Lip Sync | 2026-12-02 | API |
+| [Image Upscale: Bria Upscale Exact](image-tools/utility_bria_upscale_exact.md) | Image Tools | image | BRIA | API, Image Upscale | 2026-12-01 | API |
+| [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-01 | API |
 | [Tripo H3.5: Text to Model](3d-model/api_tripo3_5_text_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Text to 3D | 2026-11-30 | API |
 | [Tripo H3.5: Multiview to Model](3d-model/api_tripo3_5_multiview_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
 | [Tripo H3.5: Image to Model](3d-model/api_tripo3_5_image_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
-| [HY 3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Text to 3D | 2026-11-30 | API |
-| [HY 3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
-| [HY 3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Hy3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Text to 3D | 2026-11-30 | API |
+| [Hy3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Hy3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
 | [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) | Audio | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
@@ -31,7 +34,7 @@
 | [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md) | 3D Model | 3d | UltraTex, FLUX.2 Klein | 3D, 3D Texturing | 2026-11-22 | open source |
 | [Remove Background: RMBG 3.0](image-tools/utility_rmbg3_remove_background.md) | Image Tools | image | RMBG 3.0 | Remove Background | 2026-11-21 | open source |
 | [HeyGen Decision 1: Gate and Pick](llm/api_heygen_decision_1.md) | LLM | llm | HeyGen Decision 1 | API, Image, LLM | 2026-11-21 | API |
-| [Creatify Aurora 2.0: Talking Avatar](character-fashion/api_creatify_aurora_2_avatar.md) | Character & Fashion | video | Creatify Aurora 2.0 | API, Lip Sync, Video | 2026-11-20 | API |
+| [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) | Characters & Avatars | video | Creatify Aurora 2.0 | API, Lip Sync, Video | 2026-11-20 | API |
 | [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) | Image | image | Ideogram | API, Text to Image | 2026-11-19 | API |
 | [Ideogram 4.6 Precise Edit](image/api_ideogram_v4_6_precise_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-11-19 | API |
 | [Ideogram 4.6: Image Edit](image/api_ideogram_v4_6_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-11-19 | API |
@@ -39,8 +42,8 @@
 | [Kling 4.0: Long Image (Webpage)](image/api_kling4_long_image.md) | Image | image | Kling, Kling 4.0 | API, Image, Long Image, Web Design | 2026-11-17 | API |
 | [Kling 4.0: Text to Image](image/api_kling4_image_t2i.md) | Image | image | Kling, Kling 4.0 | API, Image, Text to Image | 2026-11-17 | API |
 | [Kling 4.0: Image Edit](image/api_kling4_image_edit.md) | Image | image | Kling, Kling 4.0 | API, Image, Image Edit | 2026-11-17 | API |
-| [HeyGen Avatar 6: Identity to Video](character-fashion/api_heygen_avatar_6_id2v.md) | Character & Fashion | video | HeyGen Avatar 6 | API, Lip Sync, Text to Video | 2026-11-17 | API |
-| [HeyGen Avatar 6: Photo to Video](character-fashion/api_heygen_avatar_6_i2v.md) | Character & Fashion | video | HeyGen Avatar 6 | API, Image to Video | 2026-11-17 | API |
+| [HeyGen Avatar 6: Identity to Video](characters-avatars/api_heygen_avatar_6_id2v.md) | Characters & Avatars | video | HeyGen Avatar 6 | API, Lip Sync, Text to Video | 2026-11-17 | API |
+| [HeyGen Avatar 6: Photo to Video](characters-avatars/api_heygen_avatar_6_i2v.md) | Characters & Avatars | video | HeyGen Avatar 6 | API, Image to Video | 2026-11-17 | API |
 | [Seedance 2.5 Flash: Text to Video](video/api_bytedance_seedance2_5_flash_t2v.md) | Video | video | Seedance 2.5 | API, Text to Video | 2026-11-15 | API |
 | [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-11-15 | API |
 | [Seedance 2.5 Flash: Image to Video](video/api_bytedance_seedance2_5_flash_i2v.md) | Video | video | Seedance 2.5 | API, Image to Video | 2026-11-15 | API |
@@ -50,7 +53,7 @@
 | [Video Upscale: RelayVSR 2x](video-tools/utility_relayvsr_video_x2_upscale.md) | Video Tools | video | RelayVSR | Video Upscale, 2x, Restoration | 2026-11-10 | open source |
 | [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) | Image | image | MiniMax H3 Image | Text to Image | 2026-11-10 | open source |
 | [MiniMax-H3-Image: Image Edit](image/image_minimax_h3_image_edit.md) | Image | image | MiniMax H3 Image | Image, Image Edit | 2026-11-10 | open source |
-| [MiniMax-H3-Image: Character Swap](character-fashion/image_minimax_h3_image_character_swap.md) | Character & Fashion | image | MiniMax H3 Image | Character Replacement, Image, Image Edit | 2026-11-10 | open source |
+| [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) | Characters & Avatars | image | MiniMax H3 Image | Character Replacement, Image, Image Edit | 2026-11-10 | open source |
 | [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) | Image | image | MiniMax H3 Image | API, Text to Image | 2026-11-10 | API |
 | [MiniMax-H3-Image: Image Edit (API)](image/api_minimax_h3_image_image_edit.md) | Image | image | MiniMax H3 Image | API, Image, Image Edit | 2026-11-10 | API |
 | [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) | Video Tools | video | LTX-2.5 | API, Upscale, Video | 2026-11-10 | API |
@@ -103,7 +106,7 @@
 | [Meshy T2.5: Text to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_t2m.md) | 3D Model | 3d | Meshy | API, Text to 3D | 2026-10-23 | API |
 | [Meshy T2.5: Image to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_i2m.md) | 3D Model | 3d | Meshy | API, Image to 3D | 2026-10-23 | API |
 | [Bria: Virtual Try-On](image/api_bria_virtual_try_on.md) | Image | image | BRIA | API, Fashion, Image, Image Edit | 2026-10-23 | API |
-| [Bria: Product Holding](image/api_bria_product_holding.md) | Image | image | BRIA | API, Image, Image Edit | 2026-10-23 | API |
+| [Bria: Product Holding](product-ads/api_bria_product_holding.md) | Product & Ads | image | BRIA | API, Image, Image Edit | 2026-10-23 | API |
 | [Bria: Guided Background Removal](image/api_bria_guided_remove_background.md) | Image | image | BRIA | API, Image, Remove Background | 2026-10-23 | API |
 | [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) | Video Tools | video | VEED | API, Remove Background, Video | 2026-10-22 | API |
 | [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) | Video | video | VEED | API, Lip Sync, Video Edit | 2026-10-22 | API |
@@ -155,9 +158,9 @@
 | [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) | Image | image | Ideogram | Text to Image, API | 2026-09-30 | API |
 | [Ideogram 4.5 Precise Edit](image/api_ideogram_v4_5_precise_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-09-30 | API |
 | [Ideogram 4.5: Image Edit](image/api_ideogram_v4_5_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-09-30 | API |
-| [HeyGen Video 1.0: Text to Video](character-fashion/api_heygen_video_1_t2v.md) | Character & Fashion | video | HeyGen | API, Text to Video | 2026-09-30 | API |
-| [HeyGen Video 1.0: Reference to Video](character-fashion/api_heygen_video_1_r2v.md) | Character & Fashion | video | HeyGen | API, Reference to Video | 2026-09-30 | API |
-| [HeyGen Video 1.0: Image to Video](character-fashion/api_heygen_video_1_i2v.md) | Character & Fashion | video | HeyGen | API, Image to Video | 2026-09-30 | API |
+| [HeyGen Video 1.0: Text to Video](characters-avatars/api_heygen_video_1_t2v.md) | Characters & Avatars | video | HeyGen | API, Text to Video | 2026-09-30 | API |
+| [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) | Characters & Avatars | video | HeyGen | API, Reference to Video | 2026-09-30 | API |
+| [HeyGen Video 1.0: Image to Video](characters-avatars/api_heygen_video_1_i2v.md) | Characters & Avatars | video | HeyGen | API, Image to Video | 2026-09-30 | API |
 | [Seedance2.5 Draft: Text to Video](video/api_seedance2_5_draft_t2v.md) | Video | video | Seedance 2.5 | API | 2026-09-25 | API |
 | [Seedance2.5 Draft: Reference to Video](video/api_seedance2_5_draft_r2v.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-09-25 | API |
 | [Seedance2.5 Draft: Image to Video](video/api_seedance2_5_draft_i2v.md) | Video | video | Seedance 2.5 | API, Image to Video | 2026-09-25 | API |
@@ -287,8 +290,8 @@
 | [Anima Lllite: Depth Control to Image](image/image_anima_lllite_depth_control_to_image.md) | Image | image | Anima | Anime | 2026-07-21 | open source |
 | [HeyGen: Video Translate](video/api_heygen_video_translate.md) | Video | video | HeyGen | API, Lip Sync | 2026-07-21 | API |
 | [HeyGen: Text to Speech](audio/api_heygen_text_to_speech.md) | Audio | audio | HeyGen | API, Text to Speech | 2026-07-21 | API |
-| [HeyGen: Talking Photo](character-fashion/api_heygen_talking_photo.md) | Character & Fashion | video | HeyGen | API, Image to Video, Lip Sync | 2026-07-21 | API |
-| [HeyGen: Avatar Video](character-fashion/api_heygen_avatar_video.md) | Character & Fashion | video | HeyGen | API, Lip Sync, Video | 2026-07-21 | API |
+| [HeyGen: Talking Photo](characters-avatars/api_heygen_talking_photo.md) | Characters & Avatars | video | HeyGen | API, Image to Video, Lip Sync | 2026-07-21 | API |
+| [HeyGen: Avatar Video](characters-avatars/api_heygen_avatar_video.md) | Characters & Avatars | video | HeyGen | API, Lip Sync, Video | 2026-07-21 | API |
 | [Krea-2 Int8: Image Style Reference](image/image_krea2_turbo_int8_image_style_reference.md) | Image | image | Krea 2 | Style Reference, Image, Int8 | 2026-07-20 | open source |
 | [JoyAI Image Edit](image/image_joyai_image_edit.md) | Image | image | JoyAI Image Edit | Image, Image Edit, Int8 | 2026-07-20 | open source |
 | [Anima Lllite: Any Control to Image](image/image_anima_lllite_any_control_to_image.md) | Image | image | Anima | Anime, ControlNet | 2026-07-20 | open source |
@@ -299,7 +302,7 @@
 | [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) | Video | video | SCAIL-2 | Character Replacement, Int8 | 2026-07-13 | open source |
 | [Image Upscale: SeedVR2 7B Int8](image-tools/utility_seedvr2_7b_int8_upscale_image.md) | Image Tools | image | SeedVR2 | Image Upscale, Int8 | 2026-07-13 | open source |
 | [Image Upscale: SeedVR2 3B Int8](image-tools/utility_seedvr2_3b_int8_upscale_image.md) | Image Tools | image | SeedVR2 | Image Upscale, Int8 | 2026-07-13 | open source |
-| [LTX-2.3 IC-LoRA: Reference Sheet Control](character-fashion/template_ltx2_3_ic_lora_ingredients.md) | Character & Fashion | video | LTX-2.3 | Reference to Video | 2026-07-13 | open source |
+| [LTX-2.3 IC-LoRA: Reference Sheet Control](characters-avatars/template_ltx2_3_ic_lora_ingredients.md) | Characters & Avatars | video | LTX-2.3 | Reference to Video | 2026-07-13 | open source |
 | [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-07-13 | open source |
 | [Z-Image Int8: Text to Image](image/image_z_image_int8.md) | Image | image | Z-Image | Text to Image, Int8 | 2026-07-10 | open source |
 | [Qwen Image Edit 2511 Int8: Image Edit](image/image_qwen_image_edit_2511_int8.md) | Image | image | Qwen Image Edit 2511 | Image Edit, Int8 | 2026-07-10 | open source |
@@ -338,7 +341,7 @@
 | [Depth Map: Depth Anything 3](video-tools/utility_depth_anything3_video_depth_estimation.md) | Video Tools | video | Depth Anything v3 | ControlNet | 2026-06-12 | open source |
 | [Depth Estimation: Depth Anything 3](image-tools/utility_depth_anything3_image_depth_estimation.md) | Image Tools | image | Depth Anything v3 | ControlNet | 2026-06-12 | open source |
 | [Replace Background: Bria](video-tools/api_bria_video_replace_background.md) | Video Tools | video | BRIA | API, Video Edit, Remove Background | 2026-06-10 | API |
-| [Virtual Try-On: Flux](character-fashion/api_flux_vto.md) | Character & Fashion | image | FLUX | API, Virtual Try-On | 2026-06-04 | API |
+| [Virtual Try-On: Flux](product-ads/api_flux_vto.md) | Product & Ads | image | FLUX | API, Virtual Try-On | 2026-06-04 | API |
 | [Object Removal: Flux](image-tools/api_flux_erase_image.md) | Image Tools | image | FLUX | API, Inpainting | 2026-06-04 | API |
 | [Green Screen: Bria](video-tools/api_bria_video_green_screen.md) | Video Tools | video | BRIA | Remove Background, API | 2026-06-04 | API |
 | [Remove Background: Bria Transparent](video-tools/api_bria_remove_video_background_transparent.md) | Video Tools | video | BRIA | API, Remove Background | 2026-06-04 | API |
@@ -367,14 +370,14 @@
 | [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) | Video Tools | video | LTX-2.3 | Video Edit, LoRA | 2026-05-21 | open source |
 | [Remove Subtitles from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_lora_remove_subtitles_from_video.md) | Video Tools | video | LTX-2.3 | Video Edit, LoRA | 2026-05-21 | open source |
 | [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) | Video | video | LTX-2.3 | Video Edit, LoRA | 2026-05-21 | open source |
-| [3x3 Contact Sheet](character-fashion/template_3x3_contact_sheet.md) | Character & Fashion | image | Nano Banana 2 | API, Image, Image Edit | 2026-05-21 | API |
+| [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) | Characters & Avatars | image | Nano Banana 2 | API, Image, Image Edit | 2026-05-21 | API |
 | [OpenRouter LLM](llm/api_openrouter_llm.md) | LLM | llm | OpenRouter | Text Generation, API | 2026-05-21 | API |
-| [HY 3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-05-21 | API |
+| [Hy3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-05-21 | API |
 | [Depth Estimation: MoGe](image-tools/utility_moge_depth_estimation.md) | Image Tools | image | MoGe | ControlNet | 2026-05-20 | open source |
 | [Stable Audio 3.0 Medium Base](audio/audio_stable_audio_3_medium_base.md) | Audio | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
 | [Stable Audio 3.0 Medium](audio/audio_stable_audio_3_medium.md) | Audio | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
 | [Image Upscale: PiD Latent Decode](image-tools/utility_pid_latent_upscale_dit.md) | Image Tools | image | PiD | Image Upscale | 2026-05-19 | open source |
-| [Seedance 2.0: Viral Videos Character Swap](character-fashion/template_seedance2_0_viral_videos_character_swap.md) | Character & Fashion | image | GPT Image 2, Google Gemini, Seedance 2.0 | API, Character Replacement, Image to Video | 2026-05-19 | API |
+| [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) | Characters & Avatars | image | GPT Image 2, Google Gemini, Seedance 2.0 | API, Character Replacement, Image to Video | 2026-05-19 | API |
 | [Qwen Image 2512: 360 Panorama Image](image/template_qwen_Image_2512_360_lora.md) | Image | image | Qwen-Image 2512 | Text to Image, LoRA | 2026-05-19 | open source |
 | [ByteDance: Seed 2.0](llm/api_bytedance_seed.md) | LLM | llm | Seed 2.0 | API, Text Generation | 2026-05-19 | API |
 | [MoGe: Panorama to Mesh](3d-model/3d_moge_panorama_to_mesh.md) | 3D Model | 3d | MoGe | 3D, Image to 3D | 2026-05-19 | open source |
@@ -421,7 +424,7 @@
 | [ACE-Step 1.5XL SFT: Text to Music](audio/audio_ace_step1_5_xl_sft.md) | Audio | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
 | [ACE-Step 1.5XL Base: Text to Music](audio/audio_ace_step1_5_xl_base.md) | Audio | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
 | [Generate UGC Video With Voice Clone](product-ads/template_image_speech_to_video.md) | Product & Ads | video | ElevenLabs, LTX-2.3 | API, Lip Sync | 2026-04-06 | API |
-| [Character Portrait Relighting](character-fashion/template_character_portrait_relighting.md) | Character & Fashion | image | Nano Banana Pro | Relight, Portrait, API | 2026-04-06 | API |
+| [Character Portrait Relighting](characters-avatars/template_character_portrait_relighting.md) | Characters & Avatars | image | Nano Banana Pro | Relight, Portrait, API | 2026-04-06 | API |
 | [Wan2.7: Video Edit](video/api_wan2_7_video_edit.md) | Video | video | Wan2.7 | API, Video, Video Edit | 2026-04-02 | API |
 | [Wan2.7: Text to Video](video/api_wan2_7_t2v.md) | Video | video | Wan2.7 | API, Lip Sync, Text to Video, Video | 2026-04-02 | API |
 | [Wan2.7: Reference to Video](video/api_wan2_7_r2v.md) | Video | video | Wan2.7 | API, Video, Reference to Video | 2026-04-02 | API |
@@ -438,9 +441,9 @@
 | [LTX-2.3 Style Transition](video/template_ltx2_3_style_transition.md) | Video | video | LTX-2.3 | FLF2V, LoRA, Video | 2026-03-30 | open source |
 | [Aspect Ratio Extend: Kling O3](video-tools/template_horizontal_vertical_extension.md) | Video Tools | video | Kling O3 | API, Video, Video Edit, Outpainting | 2026-03-30 | API |
 | [Graphic Design Recomposer](brand-design/template_graphic_color_remixer.md) | Brand & Design | image | Nano Banana Pro | API, Image Edit, Image | 2026-03-30 | API |
-| [Step 3: Contact Sheet Workflow](character-fashion/template_contact_sheet-step_3.app.md) | Character & Fashion | image | Gemini-3.1-flash-lite, Kling 3.0 | API, FLF2V, Video | 2026-03-30 | API |
-| [Step 2: Contact Sheet Workflow](character-fashion/template_contact_sheet-step_2.app.md) | Character & Fashion | image | Nano Banana Pro | API, Video, Image Edit | 2026-03-30 | API |
-| [Step 1: Contact Sheet Workflow](character-fashion/template_contact_sheet-step_1.app.md) | Character & Fashion | image | Nano Banana Pro | API, Image, Image Edit | 2026-03-30 | API |
+| [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) | Characters & Avatars | image | Gemini-3.1-flash-lite, Kling 3.0 | API, FLF2V, Video | 2026-03-30 | API |
+| [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) | Characters & Avatars | image | Nano Banana Pro | API, Video, Image Edit | 2026-03-30 | API |
+| [Step 1: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_1.app.md) | Characters & Avatars | image | Nano Banana Pro | API, Image, Image Edit | 2026-03-30 | API |
 | [Animate Diff High Res Loops](video/template_animate_diff_loops.md) | Video | video | IP Adapter | Image to Video | 2026-03-30 | open source |
 | [Switch Node](node-basics/basic_switch_node.md) | Node Basics | image | Z-Image-Turbo | Node Basics | 2026-03-30 | open source |
 | [MelBandRoFormer Audio Separation](audio/audio_melbandroformer_audio_separation.md) | Audio | audio | None | Audio, Audio Editing | 2026-03-30 | open source |
@@ -454,7 +457,7 @@
 | [LongCat Image Edit](image/image_longcat_image_edit.md) | Image | image | LongCat Image Edit | Image, Image Edit | 2026-03-23 | open source |
 | [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-03-23 | API |
 | [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-03-23 | API |
-| [Wan Animate 2.2 Character Replacement Workflow](character-fashion/templates_purz_wan22_animate_auto_full_scene.md) | Character & Fashion | video | wan2.2 Animate | API, Character Replacement, Image to Video, Video | 2026-03-21 | API |
+| [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) | Characters & Avatars | video | wan2.2 Animate | API, Character Replacement, Image to Video, Video | 2026-03-21 | API |
 | [Pixel Sort Glitch Effect Image Transformation](image/templates_purz_pixel_sort_image.md) | Image | image | None | Image, Style Transfer | 2026-03-21 | open source |
 | [Prompt Multi Batch Generation](node-basics/templates_purz_batch_generation.md) | Node Basics | image | Z-Image-Turbo | Batch Generation, Image | 2026-03-21 | open source |
 | [Realistic Poster Redesign With Character Transformation](brand-design/templates_doc_workbox_poster_recreator.md) | Brand & Design | image | Nano Banana Pro | API, Image Edit | 2026-03-21 | API |
@@ -467,16 +470,16 @@
 | [Image Outpainting: FLUX.2 Klein 9B](image-tools/templates_doc_workbox_klein_9b_image_extend.md) | Image Tools | image | FLUX.2 Klein | Image, Outpainting | 2026-03-19 | open source |
 | [Wan ATI Motion Control](video/templates_rob_wan_ati_motion_control.md) | Video | video | Wan ATI | Motion Control, Image to Video | 2026-03-18 | open source |
 | [Kling 3.0: 1 Click Multishot](product-ads/templates_rob_kling3_0_multishot_llm_product.md) | Product & Ads | image | Kling 3.0 | API, Text to Video, Video | 2026-03-18 | API |
-| [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) | Character & Fashion | image | Qwen-Image-Edit, Wan2.2 | Video, Image to Video | 2026-03-18 | open source |
+| [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) | Characters & Avatars | image | Qwen-Image-Edit, Wan2.2 | Video, Image to Video | 2026-03-18 | open source |
 | [LTX-2.3: FLF2V](video/video_ltx2_3_flf2v.md) | Video | video | LTX-2.3 | FLF2V, Video | 2026-03-16 | open source |
 | [Product Ad Cinematic Sequence Generator](product-ads/template_sferro21_product_ad.app.md) | Product & Ads | image | Nano Banana Pro | API, Image Edit, Style Transfer | 2026-03-16 | API |
 | [Image Upscale: Wan 2.2 Two-Stage](image-tools/utility_sirolim_image_controlled_upscale.md) | Image Tools | image | Wan2.2 | API, Image Upscale | 2026-03-12 | API |
 | [FLUX.2 Klein KV: Image Edit](image/image_flux2_klein_9b_kv_image_edit.md) | Image | image | FLUX.2 Klein | Image, Image Edit | 2026-03-12 | open source |
 | [LTX-2.3: Image Audio to Video](video/video_ltx2_3_ia2v.md) | Video | video | LTX-2.3 | Image to Video, Lip Sync, Video | 2026-03-09 | open source |
 | [Generate Realistic Variations](image/templates_rob_realistic_2k_images_quick_variations.app.md) | Image | image | Grok, Z-Image-Turbo | API, Image, Image Upscale | 2026-03-09 | API |
-| [Portrait Relight](character-fashion/templates_rob_portrait_light_migration.app.md) | Character & Fashion | image | Qwen-Image-Edit | Image Edit, LoRA, Relight | 2026-03-09 | open source |
+| [Portrait Relight](characters-avatars/templates_rob_portrait_light_migration.app.md) | Characters & Avatars | image | Qwen-Image-Edit | Image Edit, LoRA, Relight | 2026-03-09 | open source |
 | [Illustration to Realism](image/templates_rob_image_to_real.app.md) | Image | image | Qwen-Image-Edit | Image, Image Edit, LoRA | 2026-03-09 | open source |
-| [Virtual Try On with Character - 4 in 1](character-fashion/templates_rob_fashion_shoot_vton-4in1.app.md) | Character & Fashion | image | Nano Banana Pro | API, Image Edit, Virtual Try-On | 2026-03-09 | API |
+| [Virtual Try On with Character - 4 in 1](product-ads/templates_rob_fashion_shoot_vton-4in1.app.md) | Product & Ads | image | Nano Banana Pro | API, Image Edit, Virtual Try-On | 2026-03-09 | API |
 | [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) | Video | video | wan2.2 Animate | Video, Image to Video | 2026-03-09 | open source |
 | [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) | Image Tools | image | Z-Image-Turbo, SDXL | Image Upscale | 2026-03-09 | open source |
 | [1 input and multiple editing model comparison](image/templates_all_in_one_image_edit_models.app.md) | Image | image | Nano Banana 2, Grok, Qwen-Image-Edit | API, Style Transfer, Image Edit | 2026-03-09 | API |
@@ -484,14 +487,14 @@
 | [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) | Video Tools | video | Wan2.1 VACE | API, Video Edit | 2026-03-08 | API |
 | [Any Image → Any Aspect Ratio](image-tools/template_sirolim_any_aspect_ratio_nb2.md) | Image Tools | image | Nano Banana 2 | API, Image, Outpainting, Image Edit | 2026-03-08 | API |
 | [Realistic 2k Images - Quick Variations](image/template_rob_realistic_2k_images_quick_variations.md) | Image | image | Grok, Z-Image-Turbo | API, Image Upscale, Text to Image | 2026-03-08 | API |
-| [Wan2.2 Animate: Automatic Character Replacement](character-fashion/template_purz_wan22_animate_auto_character_replace.md) | Character & Fashion | video | wan2.2 Animate | Video, Character Replacement, Video Edit | 2026-03-08 | open source |
+| [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) | Characters & Avatars | video | wan2.2 Animate | Video, Character Replacement, Video Edit | 2026-03-08 | open source |
 | [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) | Brand & Design | image | Nano Banana 2 | API, Game | 2026-03-08 | API |
-| [Outfit Application for Character Portraits](character-fashion/template_eric_seedance_5_subject_and_outfit_combine.md) | Character & Fashion | image | Seedream 4.5 | API, Virtual Try-On | 2026-03-08 | API |
-| [HY 3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
-| [Hunyuan3D: Model Retopology and UV Unwrapping](3d-model/api_hunyuan3d_retopo_uv.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
-| [HY 3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
+| [Outfit Application for Character Portraits](product-ads/template_eric_seedance_5_subject_and_outfit_combine.md) | Product & Ads | image | Seedream 4.5 | API, Virtual Try-On | 2026-03-08 | API |
+| [Hy3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
+| [Hy3D: Model Retopology and UV Unwrapping](3d-model/api_hunyuan3d_retopo_uv.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
+| [Hy3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
 | [Equirectangular HDR Skybox Generator](brand-design/templates_text_prompt_to_360hdr.app.md) | Brand & Design | image | Qwen-Image, SeedVR2 | Game, LoRA, 3D | 2026-03-06 | open source |
-| [LivePortrait for Facial Expression](character-fashion/templates_liveportrait.app.md) | Character & Fashion | image | LivePortrait | Video, Lip Sync | 2026-03-06 | open source |
+| [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) | Characters & Avatars | image | LivePortrait | Video, Lip Sync | 2026-03-06 | open source |
 | [Game Asset Style Transfer Sprite Generator](brand-design/templates_3d_match_game_art_style.app.md) | Brand & Design | image | Nano Banana Pro | API, Game, Style Reference | 2026-03-06 | API |
 | [Exploded View Animation](product-ads/template_eric_exploded_view.md) | Product & Ads | video | Nano Banana 2, Seedance 2.0 | API, FLF2V, Video | 2026-03-06 | API |
 | [FireRed Image Edit 1.1: Image Edit](image/image_firered_image_edit1_1.md) | Image | image | FireRed Image Edit 1.1 | Image Edit | 2026-03-06 | open source |
@@ -524,7 +527,7 @@
 | [ElevenLabs: Voice Isolation](audio/api_elevenlabs_voice_isolation.md) | Audio | audio | ElevenLabs | API, Audio Editing | 2026-02-21 | API |
 | [ElevenLabs: Text to Sound Effects](audio/api_elevenlabs_text_to_sound_effects.md) | Audio | audio | ElevenLabs | Audio, Text to Audio, API | 2026-02-21 | API |
 | [Image Upscale: Z-Image-Turbo 2K](image-tools/utility_z_image_turbo_2k_upscaler.app.md) | Image Tools | image | Z-Image-Turbo | Image Upscale | 2026-02-19 | open source |
-| [Audio-Driven Character Lip Sync Video](character-fashion/templates-wan2_1_infinitetalk_music.md) | Character & Fashion | video | Wan2.1 InfiniteTalk | Audio to Video, Lip Sync, Video | 2026-02-19 | open source |
+| [Audio-Driven Character Lip Sync Video](characters-avatars/templates-wan2_1_infinitetalk_music.md) | Characters & Avatars | video | Wan2.1 InfiniteTalk | Audio to Video, Lip Sync, Video | 2026-02-19 | open source |
 | [1 input multiple styles from prompt](image/templates-1_input-multiple_styles_prompt.app.md) | Image | image | Grok | API, Image Edit | 2026-02-19 | API |
 | [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) | Image | image | FLUX.2 Dev, FLUX.2 Klein, GPT-Image-2.6, Grok, Nano Banana Pro, Qwen-Image-Edit, Seedream | API, Image Edit | 2026-02-18 | API |
 | [Recraft v4: Text to Vector](vector/api_recraft_v4_text_to_vector.md) | Vector | image | Recraft | API, Image, Vector | 2026-02-17 | API |
@@ -535,7 +538,7 @@
 | [Qwen-Image 2512: Fun Union ControlNet](image/image_qwen_Image_2512_controlnet.md) | Image | image | Qwen-Image 2512 | ControlNet, Image | 2026-02-16 | open source |
 | [Image Upscale: Magnific Precise](image-tools/api_magnific_image_upscale_precise.md) | Image Tools | image | Magnific | API, Image Upscale | 2026-02-13 | API |
 | [Image Upscale: Magnific Creative](image-tools/api_magnific_image_upscale_creative.md) | Image Tools | image | Magnific | API, Image Upscale | 2026-02-13 | API |
-| [HY 3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) | 3D Model | 3d | Hunyuan3D | 3D, API | 2026-02-13 | API |
+| [Hy3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) | 3D Model | 3d | Hunyuan3D | 3D, API | 2026-02-13 | API |
 | [Style Transfer - Recraft Text-to-Image](image/template-recraft_create_style.md) | Image | image | Recraft | API, Style Transfer | 2026-02-11 | API |
 | [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) | Product & Ads | video | Kling, Nano Banana Pro, Wan | API, Style Transfer, Video | 2026-02-10 | API |
 | [Kling 3.0: Video Generation](video/api_kling_v3_video.md) | Video | video | Kling 3.0 | API, Image to Video, Video | 2026-02-10 | API |
@@ -580,11 +583,11 @@
 | [Z-Image: Text to Image](image/image_z_image.md) | Image | image | Z-Image | Image, Text to Image | 2026-01-27 | open source |
 | [InfiniteTalk: Audio-Driven Full-Body Video Dubbing](video/video_wan2_1_infinitetalk.md) | Video | video | Wan2.1 InfiniteTalk | Audio to Video, Lip Sync, Video | 2026-01-26 | open source |
 | [Video Upscale: Real-ESRGAN](video-tools/utility-gan_upscaler.md) | Video Tools | video | Real-ESRGAN | Video Upscale, API | 2026-01-26 | open source |
-| [Single Image to Multiple Consistent Shots](character-fashion/templates-multiple_consistent_shots-nb_pro.md) | Character & Fashion | image | Nano Banana Pro | API, Image Edit, Character Reference | 2026-01-26 | API |
+| [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) | Characters & Avatars | image | Nano Banana Pro | API, Image Edit, Character Reference | 2026-01-26 | API |
 | [Portrait Enhancement: Magnific](image-tools/api_magnific_skin_enhancer.md) | Image Tools | image | Magnific | API, Portrait | 2026-01-26 | API |
 | [Magnific: Style Reference](image/api_magnific_image_style_transfer.md) | Image | image | Magnific | API, Style Reference | 2026-01-26 | API |
 | [Relight: Magnific](image-tools/api_magnific_image_relight.md) | Image Tools | image | Magnific | API, Relight | 2026-01-26 | API |
-| [Hunyuan3D: Text to Model](3d-model/api_hunyuan3d_text_to_model.md) | 3D Model | 3d | Hunyuan3D | API, 3D, Text to 3D | 2026-01-26 | API |
+| [Hy3D: Text to Model](3d-model/api_hunyuan3d_text_to_model.md) | 3D Model | 3d | Hunyuan3D | API, 3D, Text to 3D | 2026-01-26 | API |
 | [Image Upscale: WaveSpeed](image-tools/api_wavespeed_image_upscale.md) | Image Tools | image | WaveSpeed | API, Image Upscale | 2026-01-23 | API |
 | [Video Upscale: WaveSpeed FlashVSR](video-tools/api_wavespeed_flshvsr_video_upscale.md) | Video Tools | video | FlashVSR, WaveSpeed | API, Video Upscale | 2026-01-23 | API |
 | [Video Upscale: Wan 2.2 Creative](video-tools/utility_video_upscale.md) | Video Tools | video | Wan2.2 | Video Upscale | 2026-01-22 | open source |
@@ -595,7 +598,7 @@
 | [Bria: Image Outpainting](image/api_bria_image_outpainting.md) | Image | image | BRIA | API, Outpainting | 2026-01-20 | API |
 | [Wan2.1 SCAIL](video/video-wan21_scail.md) | Video | video | Wan2.1 SCAIL | Motion Control, Video | 2026-01-19 | open source |
 | [LED Billboard Message](brand-design/templates-led_billboard.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Kling, Nano Banana Pro | API, Brand Design | 2026-01-19 | API |
-| [Isometric Miniatures from a Selfie](character-fashion/templates-2x2_grid-iso_miniatures.md) | Character & Fashion | image | Nano Banana Pro, Gemini3 Pro Image Preview, Google | API, Portrait | 2026-01-19 | API |
+| [Isometric Miniatures from a Selfie](characters-avatars/templates-2x2_grid-iso_miniatures.md) | Characters & Avatars | image | Nano Banana Pro, Gemini3 Pro Image Preview, Google | API, Portrait | 2026-01-19 | API |
 | [Meshy 6: Text to Model](3d-model/api_meshy_text_to_model.md) | 3D Model | 3d | Meshy | 3D, Text to 3D, API | 2026-01-19 | API |
 | [Meshy 6: Multi-Image to Model](3d-model/api_meshy_multi_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-01-19 | API |
 | [Meshy 6: Image to Model](3d-model/api_meshy_image_to_model.md) | 3D Model | 3d | Meshy | 3D, Image to 3D, API | 2026-01-19 | API |
@@ -606,11 +609,11 @@
 | [FLUX.2 [Klein] 4B Distilled: Image Edit](image/image_flux2_klein_image_edit_4b_distilled.md) | Image | image | FLUX, FLUX.2 Klein | Image, Image Edit | 2026-01-16 | open source |
 | [FLUX.2 [Klein] 4B: Image Edit](image/image_flux2_klein_image_edit_4b_base.md) | Image | image | FLUX, FLUX.2 Klein | Image, Image Edit | 2026-01-16 | open source |
 | [Layer Decomposition: Qwen-Image-Layered Control](image-tools/image_qwen_image_layered_control.md) | Image Tools | image | Qwen-Image-Layered | Layer Decompose | 2026-01-15 | open source |
-| [Character × 4 Scene Explorer](character-fashion/templates-split_stack.md) | Character & Fashion | image | Google Gemini Image, Nano Banana Pro | API, Image Edit, Character Reference | 2026-01-13 | API |
-| [Light Migration for Character Portrait](character-fashion/templates-portrait_light_migration.md) | Character & Fashion | image | Qwen, Qwen-Image-Edit | Relight, LoRA, Portrait | 2026-01-13 | open source |
-| [360 Full-body Turnaround](character-fashion/templates-character_sheet.md) | Character & Fashion | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Character Reference | 2026-01-13 | API |
+| [Character × 4 Scene Explorer](characters-avatars/templates-split_stack.md) | Characters & Avatars | image | Google Gemini Image, Nano Banana Pro | API, Image Edit, Character Reference | 2026-01-13 | API |
+| [Light Migration for Character Portrait](characters-avatars/templates-portrait_light_migration.md) | Characters & Avatars | image | Qwen, Qwen-Image-Edit | Relight, LoRA, Portrait | 2026-01-13 | open source |
+| [360 Full-body Turnaround](characters-avatars/templates-character_sheet.md) | Characters & Avatars | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Character Reference | 2026-01-13 | API |
 | [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Brand Design, Image Edit | 2026-01-13 | API |
-| [Fashion Editorial Shots](character-fashion/templates-2x2_grid-character_bg_product.md) | Character & Fashion | image | Nano Banana Pro, Google, Google Gemini Image | API, Image Edit | 2026-01-13 | API |
+| [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) | Product & Ads | image | Nano Banana Pro, Google, Google Gemini Image | API, Image Edit | 2026-01-13 | API |
 | [Pose Map: DWPose OpenPose](video-tools/utility-openpose-video.md) | Video Tools | video | DWPose | Pose Map | 2026-01-12 | open source |
 | [Normal Map: NormalCrafter](video-tools/utility-normal_crafter-video.md) | Video Tools | video |  | ControlNet | 2026-01-12 | open source |
 | [Lineart Map: LineArt Preprocessor](video-tools/utility-lineart-video.md) | Video Tools | video | None | ControlNet | 2026-01-12 | open source |
@@ -649,17 +652,17 @@
 | [NewBie Exp0.1: Anime Generation](image/image_newbieimage_exp0_1-t2i.md) | Image | image | NewBie | Anime, Image, Text to Image | 2025-12-19 | open source |
 | [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) | Product & Ads | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Image Edit | 2025-12-18 | API |
 | [Add Product to Character’s Hand, AI UGC](product-ads/templates-subject_holding_product.app.md) | Product & Ads | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Portrait | 2025-12-18 | API |
-| [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) | Character & Fashion | image | Google Gemini Image, Nano Banana Pro, Google, Kling, Kling O1, OpenAI | Image to Video, FLF2V, API | 2025-12-18 | API |
+| [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) | Product & Ads | image | Google Gemini Image, Nano Banana Pro, Google, Kling, Kling O1, OpenAI | Image to Video, FLF2V, API | 2025-12-18 | API |
 | [Phone Image to Product Video: Shoe](product-ads/templates-photo_to_product_vid.md) | Product & Ads | image | Seedream, MiniMax | Image to Video, API | 2025-12-18 | API |
 | [1 Image to Car Product Shots](product-ads/templates-car_product.md) | Product & Ads | image | Kling, Seedream | API, FLF2V, Image to Video | 2025-12-18 | API |
-| [Profile Picture Stylized Variations](character-fashion/templates-8x8_grid-pfp.md) | Character & Fashion | image | Nano Banana Pro, Google, Gemini3 Pro Image Preview | API, Image Edit | 2025-12-18 | API |
+| [Profile Picture Stylized Variations](characters-avatars/templates-8x8_grid-pfp.md) | Characters & Avatars | image | Nano Banana Pro, Google, Gemini3 Pro Image Preview | API, Image Edit | 2025-12-18 | API |
 | [Fashion Billboard Generator](image/api_openai_fashion_billboard_generator.md) | Image | image | GPT Image 2.6, OpenAI | Image Edit, Image, API | 2025-12-18 | API |
 | [WanMove: Daydream Illusion](video/video_wanmove_480p_hallucination.md) | Video | video | Wan2.1, Wan | Image to Video, Motion Control, Video | 2025-12-15 | open source |
 | [Wan-Move Motion-Control Image to Video](video/video_wanmove_480p.md) | Video | video | Wan, Wan2.1 | Image to Video, Motion Control, Video | 2025-12-15 | open source |
 | [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) | Product & Ads | image | ByteDance, Seedream | API, Image Edit, Relight | 2025-12-15 | API |
 | [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) | Product & Ads | image | ByteDance, Google Gemini, Seedream | API, Image Edit | 2025-12-15 | API |
-| [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](character-fashion/templates-fashion_shoot_vton.md) | Character & Fashion | image | Google Gemini Image, Nano Banana Pro, Google, Gemini3 Pro Image Preview | API, Image Edit | 2025-12-15 | API |
-| [Selfie + Text Prompt to Studio Photoshoot Doodle](character-fashion/templates-fashion_shoot_prompt_doodle.md) | Character & Fashion | image | Google Gemini Image, Nano Banana Pro, Google, Gemini3 Pro Image Preview | API, Image Edit | 2025-12-15 | API |
+| [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](product-ads/templates-fashion_shoot_vton.md) | Product & Ads | image | Google Gemini Image, Nano Banana Pro, Google, Gemini3 Pro Image Preview | API, Image Edit | 2025-12-15 | API |
+| [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) | Product & Ads | image | Google Gemini Image, Nano Banana Pro, Google, Gemini3 Pro Image Preview | API, Image Edit | 2025-12-15 | API |
 | [Generate Brand Packaging from Dieline](product-ads/templates-assemble_dieline.md) | Product & Ads | image | Google, Google Gemini Image, Nano Banana Pro | API, Image Edit | 2025-12-15 | API |
 | [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) | Brand & Design | image | ByteDance, Seedream, Google Gemini, Nano Banana Pro | API, Brand Design, FLF2V | 2025-12-15 | API |
 | [Image Relight](image/image_qwen_image_edit_2509_relight.md) | Image | image | Qwen-Image-Edit | Image Edit, Relight | 2025-12-15 | open source |
@@ -668,8 +671,8 @@
 | [Animation Trajectory Control](video/template-Animation_Trajectory_Control_Wan_ATI.md) | Video | video | Wan2.1 | Image to Video | 2025-12-11 | open source |
 | [Kandinsky 5.0 Video Lite Text to Video](video/video_kandinsky5_t2v.md) | Video | video | Kandinsky | Text to Video, Video | 2025-12-09 | open source |
 | [Kandinsky 5.0 Video Lite Image to Video](video/video_kandinsky5_i2v.md) | Video | video | Kandinsky | Image to Video, Video | 2025-12-09 | open source |
-| [1 click Multiple Scene Angles](character-fashion/templates-1_click_multiple_scene_angles-v1.0.md) | Character & Fashion | image | Qwen-Image-Edit | Image Edit | 2025-12-08 | open source |
-| [1 Click Multiple Character Angles](character-fashion/templates-1_click_multiple_character_angles-v1.0.md) | Character & Fashion | image | Qwen-Image-Edit | Image Edit | 2025-12-08 | open source |
+| [1 click Multiple Scene Angles](characters-avatars/templates-1_click_multiple_scene_angles-v1.0.md) | Characters & Avatars | image | Qwen-Image-Edit | Image Edit | 2025-12-08 | open source |
+| [1 Click Multiple Character Angles](characters-avatars/templates-1_click_multiple_character_angles-v1.0.md) | Characters & Avatars | image | Qwen-Image-Edit | Image Edit | 2025-12-08 | open source |
 | [Poster Scene Mockups](brand-design/templates-poster_to_2x2_mockups-v2.0.md) | Brand & Design | image | Nano Banana Pro, Google | API, Image Edit | 2025-12-06 | API |
 | [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) | Product & Ads | image | Nano Banana Pro, Google | API, Image Edit, Image | 2025-12-06 | API |
 | [Magazine Cover & Package Design](brand-design/template-multistyle-magazine-cover-nanobananapro.md) | Brand & Design | image | Nano Banana Pro, Google | API, Image Edit, Brand Design | 2025-12-06 | API |

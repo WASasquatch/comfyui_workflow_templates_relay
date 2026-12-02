@@ -12,7 +12,7 @@ Model families as declared in `index.json`.
 | [Google](#google) | 30 |
 | [MiniMax H3](#minimax-h3) | 29 |
 | [Wan2.1](#wan2-1) | 20 |
-| [BRIA](#bria) | 16 |
+| [BRIA](#bria) | 17 |
 | [Gemini3 Pro Image Preview](#gemini3-pro-image-preview) | 16 |
 | [Qwen-Image-Edit](#qwen-image-edit) | 16 |
 | [Wan2.2](#wan2-2) | 16 |
@@ -26,10 +26,10 @@ Model families as declared in `index.json`.
 | [Recraft](#recraft) | 13 |
 | [Seedance 2.5](#seedance-2-5) | 13 |
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
+| [ByteDance](#bytedance) | 12 |
 | [Ideogram](#ideogram) | 12 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
 | [Tripo](#tripo) | 12 |
-| [ByteDance](#bytedance) | 11 |
 | [Meshy](#meshy) | 11 |
 | [Stability](#stability) | 11 |
 | [ACE-Step](#ace-step) | 10 |
@@ -50,12 +50,12 @@ Model families as declared in `index.json`.
 | [Kling 4.0](#kling-4-0) | 7 |
 | [Kling O3](#kling-o3) | 7 |
 | [SeedVR2](#seedvr2) | 7 |
+| [VEED](#veed) | 7 |
 | [Claude](#claude) | 6 |
 | [Google Gemini Image](#google-gemini-image) | 6 |
 | [MOSS-Image](#moss-image) | 6 |
 | [SDXL](#sdxl) | 6 |
 | [Seedream](#seedream) | 6 |
-| [VEED](#veed) | 6 |
 | [Anima](#anima) | 5 |
 | [ChatGPT](#chatgpt) | 5 |
 | [Fish Audio](#fish-audio) | 5 |
@@ -194,6 +194,7 @@ Model families as declared in `index.json`.
 | [MiniMax Music 3](#minimax-music-3) | 1 |
 | [NewBie](#newbie) | 1 |
 | [Nvidia](#nvidia) | 1 |
+| [OmniHuman 2.0](#omnihuman-2-0) | 1 |
 | [OpenRouter](#openrouter) | 1 |
 | [Ovis-Image](#ovis-image) | 1 |
 | [PiD](#pid) | 1 |
@@ -224,19 +225,19 @@ Model families as declared in `index.json`.
 ## Nano Banana Pro
 
 - [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) — Image
-- [360 Full-body Turnaround](character-fashion/templates-character_sheet.md) — Character & Fashion
+- [360 Full-body Turnaround](characters-avatars/templates-character_sheet.md) — Characters & Avatars
 - [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) — Brand & Design
 - [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) — Product & Ads
 - [Add Color to Line Art Illustration](image/templates-color_illustration.md) — Image
 - [Add Product to Character’s Hand, AI UGC](product-ads/templates-subject_holding_product.app.md) — Product & Ads
 - [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
 - [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
-- [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) — Character & Fashion
-- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](character-fashion/templates-fashion_shoot_vton.md) — Character & Fashion
-- [Character Portrait Relighting](character-fashion/template_character_portrait_relighting.md) — Character & Fashion
-- [Character × 4 Scene Explorer](character-fashion/templates-split_stack.md) — Character & Fashion
+- [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
+- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](product-ads/templates-fashion_shoot_vton.md) — Product & Ads
+- [Character Portrait Relighting](characters-avatars/template_character_portrait_relighting.md) — Characters & Avatars
+- [Character × 4 Scene Explorer](characters-avatars/templates-split_stack.md) — Characters & Avatars
 - [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
-- [Fashion Editorial Shots](character-fashion/templates-2x2_grid-character_bg_product.md) — Character & Fashion
+- [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
 - [Game Asset Style Transfer Sprite Generator](brand-design/templates_3d_match_game_art_style.app.md) — Brand & Design
 - [Generate Brand Packaging from Dieline](product-ads/templates-assemble_dieline.md) — Product & Ads
 - [Graphic Design Recomposer](brand-design/template_graphic_color_remixer.md) — Brand & Design
@@ -245,7 +246,7 @@ Model families as declared in `index.json`.
 - [Image Upscale: Nano Banana Pro](image-tools/utility_nanobanana_pro_ai_image_fix.md) — Image Tools
 - [Image Upscale: Nano Banana Pro Illustration](image-tools/utility_nanobanana_pro_illustration_upscale.md) — Image Tools
 - [Image Upscale: Nano Banana Pro Product](image-tools/utility_nanobanana_pro_product_upscale.md) — Image Tools
-- [Isometric Miniatures from a Selfie](character-fashion/templates-2x2_grid-iso_miniatures.md) — Character & Fashion
+- [Isometric Miniatures from a Selfie](characters-avatars/templates-2x2_grid-iso_miniatures.md) — Characters & Avatars
 - [LED Billboard Message](brand-design/templates-led_billboard.md) — Brand & Design
 - [Magazine Cover & Package Design](brand-design/template-multistyle-magazine-cover-nanobananapro.md) — Brand & Design
 - [Nano Banana Pro](image/api_nano_banana_pro.md) — Image
@@ -254,16 +255,16 @@ Model families as declared in `index.json`.
 - [Poster Scene Mockups](brand-design/templates-poster_to_2x2_mockups-v2.0.md) — Brand & Design
 - [Product Ad Cinematic Sequence Generator](product-ads/template_sferro21_product_ad.app.md) — Product & Ads
 - [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) — Product & Ads
-- [Profile Picture Stylized Variations](character-fashion/templates-8x8_grid-pfp.md) — Character & Fashion
+- [Profile Picture Stylized Variations](characters-avatars/templates-8x8_grid-pfp.md) — Characters & Avatars
 - [Realistic Poster Redesign With Character Transformation](brand-design/templates_doc_workbox_poster_recreator.md) — Brand & Design
-- [Selfie + Text Prompt to Studio Photoshoot Doodle](character-fashion/templates-fashion_shoot_prompt_doodle.md) — Character & Fashion
-- [Single Image to Multiple Consistent Shots](character-fashion/templates-multiple_consistent_shots-nb_pro.md) — Character & Fashion
+- [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
+- [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
 - [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
-- [Step 1: Contact Sheet Workflow](character-fashion/template_contact_sheet-step_1.app.md) — Character & Fashion
-- [Step 2: Contact Sheet Workflow](character-fashion/template_contact_sheet-step_2.app.md) — Character & Fashion
+- [Step 1: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_1.app.md) — Characters & Avatars
+- [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
-- [Virtual Try On with Character - 4 in 1](character-fashion/templates_rob_fashion_shoot_vton-4in1.app.md) — Character & Fashion
+- [Virtual Try On with Character - 4 in 1](product-ads/templates_rob_fashion_shoot_vton-4in1.app.md) — Product & Ads
 - [YouTube Thumbnail Generator](brand-design/template_eric_thumbnail_generator.md) — Brand & Design
 
 <a id="wan"></a>
@@ -343,22 +344,22 @@ Model families as declared in `index.json`.
 - [Image Outpainting: Flux.1](image-tools/api_bfl_flux1_expand_image.md) — Image Tools
 - [Object Removal: Flux](image-tools/api_flux_erase_image.md) — Image Tools
 - [Product Mockup(FLUX.2 Dev FP8)](image/image_flux2_fp8.md) — Image
-- [Virtual Try-On: Flux](character-fashion/api_flux_vto.md) — Character & Fashion
+- [Virtual Try-On: Flux](product-ads/api_flux_vto.md) — Product & Ads
 
 <a id="google"></a>
 
 ## Google
 
-- [360 Full-body Turnaround](character-fashion/templates-character_sheet.md) — Character & Fashion
+- [360 Full-body Turnaround](characters-avatars/templates-character_sheet.md) — Characters & Avatars
 - [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) — Brand & Design
 - [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) — Product & Ads
 - [Add Color to Line Art Illustration](image/templates-color_illustration.md) — Image
 - [Add Product to Character’s Hand, AI UGC](product-ads/templates-subject_holding_product.app.md) — Product & Ads
 - [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
 - [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
-- [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) — Character & Fashion
-- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](character-fashion/templates-fashion_shoot_vton.md) — Character & Fashion
-- [Fashion Editorial Shots](character-fashion/templates-2x2_grid-character_bg_product.md) — Character & Fashion
+- [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
+- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](product-ads/templates-fashion_shoot_vton.md) — Product & Ads
+- [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
 - [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
 - [Generate Brand Packaging from Dieline](product-ads/templates-assemble_dieline.md) — Product & Ads
 - [Google Gemini](llm/api_google_gemini.md) — LLM
@@ -366,7 +367,7 @@ Model families as declared in `index.json`.
 - [Image Edit](image/api_google_nano_banana2_image_edit_continuation.md) — Image
 - [Image Upscale: Nano Banana Pro](image-tools/utility_nanobanana_pro_ai_image_fix.md) — Image Tools
 - [Image Upscale: Nano Banana Pro Illustration](image-tools/utility_nanobanana_pro_illustration_upscale.md) — Image Tools
-- [Isometric Miniatures from a Selfie](character-fashion/templates-2x2_grid-iso_miniatures.md) — Character & Fashion
+- [Isometric Miniatures from a Selfie](characters-avatars/templates-2x2_grid-iso_miniatures.md) — Characters & Avatars
 - [LED Billboard Message](brand-design/templates-led_billboard.md) — Brand & Design
 - [Magazine Cover & Package Design](brand-design/template-multistyle-magazine-cover-nanobananapro.md) — Brand & Design
 - [Nano Banana](image/api_google_gemini_image.md) — Image
@@ -374,8 +375,8 @@ Model families as declared in `index.json`.
 - [Nano Banana Pro](image/api_nano_banana_pro.md) — Image
 - [Photo to Blueprint to Model](image/api_from_photo_2_miniature.md) — Image
 - [Poster Scene Mockups](brand-design/templates-poster_to_2x2_mockups-v2.0.md) — Brand & Design
-- [Profile Picture Stylized Variations](character-fashion/templates-8x8_grid-pfp.md) — Character & Fashion
-- [Selfie + Text Prompt to Studio Photoshoot Doodle](character-fashion/templates-fashion_shoot_prompt_doodle.md) — Character & Fashion
+- [Profile Picture Stylized Variations](characters-avatars/templates-8x8_grid-pfp.md) — Characters & Avatars
+- [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 - [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
@@ -447,11 +448,12 @@ Model families as declared in `index.json`.
 - [Bria: FIBO 2.0 Text to Image](image/api_bria_fibo2_t2i.md) — Image
 - [Bria: Guided Background Removal](image/api_bria_guided_remove_background.md) — Image
 - [Bria: Image Outpainting](image/api_bria_image_outpainting.md) — Image
-- [Bria: Product Holding](image/api_bria_product_holding.md) — Image
+- [Bria: Product Holding](product-ads/api_bria_product_holding.md) — Product & Ads
 - [Bria: Virtual Try-On](image/api_bria_virtual_try_on.md) — Image
 - [Green Screen: Bria](video-tools/api_bria_video_green_screen.md) — Video Tools
 - [Image Outpainting: Bria](image-tools/api_bria_expand_image.md) — Image Tools
 - [Image Upscale: Bria Increase Resolution](image-tools/utility_bria_increase_resolution.md) — Image Tools
+- [Image Upscale: Bria Upscale Exact](image-tools/utility_bria_upscale_exact.md) — Image Tools
 - [Inpainting: Bria Generative Fill](image-tools/api_bria_genfill.md) — Image Tools
 - [Object Removal: Bria Eraser](image-tools/api_bria_eraser.md) — Image Tools
 - [Remove Background: Bria](image-tools/utility_bria_remove_image_background.md) — Image Tools
@@ -464,20 +466,20 @@ Model families as declared in `index.json`.
 
 ## Gemini3 Pro Image Preview
 
-- [360 Full-body Turnaround](character-fashion/templates-character_sheet.md) — Character & Fashion
+- [360 Full-body Turnaround](characters-avatars/templates-character_sheet.md) — Characters & Avatars
 - [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) — Brand & Design
 - [Add Color to Line Art Illustration](image/templates-color_illustration.md) — Image
 - [Add Product to Character’s Hand, AI UGC](product-ads/templates-subject_holding_product.app.md) — Product & Ads
 - [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
 - [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
-- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](character-fashion/templates-fashion_shoot_vton.md) — Character & Fashion
+- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](product-ads/templates-fashion_shoot_vton.md) — Product & Ads
 - [Image Upscale: Nano Banana Pro Illustration](image-tools/utility_nanobanana_pro_illustration_upscale.md) — Image Tools
-- [Isometric Miniatures from a Selfie](character-fashion/templates-2x2_grid-iso_miniatures.md) — Character & Fashion
+- [Isometric Miniatures from a Selfie](characters-avatars/templates-2x2_grid-iso_miniatures.md) — Characters & Avatars
 - [LED Billboard Message](brand-design/templates-led_billboard.md) — Brand & Design
 - [Nano Banana Pro](image/api_nano_banana_pro.md) — Image
 - [Photo to Blueprint to Model](image/api_from_photo_2_miniature.md) — Image
-- [Profile Picture Stylized Variations](character-fashion/templates-8x8_grid-pfp.md) — Character & Fashion
-- [Selfie + Text Prompt to Studio Photoshoot Doodle](character-fashion/templates-fashion_shoot_prompt_doodle.md) — Character & Fashion
+- [Profile Picture Stylized Variations](characters-avatars/templates-8x8_grid-pfp.md) — Characters & Avatars
+- [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
 
@@ -485,9 +487,9 @@ Model families as declared in `index.json`.
 
 ## Qwen-Image-Edit
 
-- [1 Click Multiple Character Angles](character-fashion/templates-1_click_multiple_character_angles-v1.0.md) — Character & Fashion
-- [1 click Multiple Scene Angles](character-fashion/templates-1_click_multiple_scene_angles-v1.0.md) — Character & Fashion
-- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) — Character & Fashion
+- [1 Click Multiple Character Angles](characters-avatars/templates-1_click_multiple_character_angles-v1.0.md) — Characters & Avatars
+- [1 click Multiple Scene Angles](characters-avatars/templates-1_click_multiple_scene_angles-v1.0.md) — Characters & Avatars
+- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
 - [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) — Image
 - [1 input and multiple editing model comparison](image/templates_all_in_one_image_edit_models.app.md) — Image
 - [Generate Multiple Angles with 3D Camera Node](image-tools/template_qwen_multiangle.app.md) — Image Tools
@@ -495,8 +497,8 @@ Model families as declared in `index.json`.
 - [Illustration to Realism](image/templates_rob_image_to_real.app.md) — Image
 - [Image Inflation Effect with INFL8 LoRA](image/image-qwen_image_edit_2511_lora_inflation.md) — Image
 - [Image Relight](image/image_qwen_image_edit_2509_relight.md) — Image
-- [Light Migration for Character Portrait](character-fashion/templates-portrait_light_migration.md) — Character & Fashion
-- [Portrait Relight](character-fashion/templates_rob_portrait_light_migration.app.md) — Character & Fashion
+- [Light Migration for Character Portrait](characters-avatars/templates-portrait_light_migration.md) — Characters & Avatars
+- [Portrait Relight](characters-avatars/templates_rob_portrait_light_migration.app.md) — Characters & Avatars
 - [Qwen Image Edit](image/image_qwen_image_edit.md) — Image
 - [Qwen Image Edit 2511 - Material Replacement](image/image_qwen_image_edit_2511.md) — Image
 - [Relight Composited Product](product-ads/templates-qwen_image_edit-crop_and_stitch-fusion.md) — Product & Ads
@@ -506,7 +508,7 @@ Model families as declared in `index.json`.
 
 ## Wan2.2
 
-- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) — Character & Fashion
+- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
 - [AIrt MAchIne](video/templates_mjm_airt_machIne.md) — Video
 - [Image Upscale: Wan 2.2 Two-Stage](image-tools/utility_sirolim_image_controlled_upscale.md) — Image Tools
 - [Looped Restyler](video/templates_mjm_looped_restyler.md) — Video
@@ -550,7 +552,7 @@ Model families as declared in `index.json`.
 - [Generate UGC Video With Voice Clone](product-ads/template_image_speech_to_video.md) — Product & Ads
 - [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) — Video
 - [LTX 2.3 IC-LoRA Union Control](video/video_ltx2_3_ic_lora.md) — Video
-- [LTX-2.3 IC-LoRA: Reference Sheet Control](character-fashion/template_ltx2_3_ic_lora_ingredients.md) — Character & Fashion
+- [LTX-2.3 IC-LoRA: Reference Sheet Control](characters-avatars/template_ltx2_3_ic_lora_ingredients.md) — Characters & Avatars
 - [LTX-2.3 Style Transition](video/template_ltx2_3_style_transition.md) — Video
 - [LTX-2.3: FLF2V](video/video_ltx2_3_flf2v.md) — Video
 - [LTX-2.3: ID LoRA](video/video_ltx2_3_id_lora.md) — Video
@@ -567,19 +569,19 @@ Model families as declared in `index.json`.
 
 ## Hunyuan3D
 
-- [Hunyuan3D: Model Retopology and UV Unwrapping](3d-model/api_hunyuan3d_retopo_uv.md) — 3D Model
-- [Hunyuan3D: Text to Model](3d-model/api_hunyuan3d_text_to_model.md) — 3D Model
 - [HY 3D 2.0](3d-model/3d_hunyuan3d_image_to_model.md) — 3D Model
 - [HY 3D 2.0 MV](3d-model/3d_hunyuan3d_multiview_to_model.md) — 3D Model
 - [HY 3D 2.0 MV Turbo](3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) — 3D Model
 - [HY 3D 2.1: Single View to Model](3d-model/3d_hunyuan3d-v2.1.md) — 3D Model
-- [HY 3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) — 3D Model
-- [HY 3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) — 3D Model
-- [HY 3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) — 3D Model
-- [HY 3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) — 3D Model
-- [HY 3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) — 3D Model
-- [HY 3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) — 3D Model
-- [HY 3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) — 3D Model
+- [Hy3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) — 3D Model
+- [Hy3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) — 3D Model
+- [Hy3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) — 3D Model
+- [Hy3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) — 3D Model
+- [Hy3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) — 3D Model
+- [Hy3D: Model Retopology and UV Unwrapping](3d-model/api_hunyuan3d_retopo_uv.md) — 3D Model
+- [Hy3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) — 3D Model
+- [Hy3D: Text to Model](3d-model/api_hunyuan3d_text_to_model.md) — 3D Model
+- [Hy3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) — 3D Model
 - [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 
 <a id="nano-banana-2"></a>
@@ -587,7 +589,7 @@ Model families as declared in `index.json`.
 ## Nano Banana 2
 
 - [1 input and multiple editing model comparison](image/templates_all_in_one_image_edit_models.app.md) — Image
-- [3x3 Contact Sheet](character-fashion/template_3x3_contact_sheet.md) — Character & Fashion
+- [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) — Characters & Avatars
 - [Any Image → Any Aspect Ratio](image-tools/template_sirolim_any_aspect_ratio_nb2.md) — Image Tools
 - [Exploded View Animation](product-ads/template_eric_exploded_view.md) — Product & Ads
 - [Generate 3D Model From Single Image](3d-model/templates_mjm_image_to_3d.md) — 3D Model
@@ -624,7 +626,7 @@ Model families as declared in `index.json`.
 ## Kling
 
 - [1 Image to Car Product Shots](product-ads/templates-car_product.md) — Product & Ads
-- [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) — Character & Fashion
+- [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
 - [Kling 3.0: Text to Image](image/api_kling_v3_t2i.md) — Image
 - [Kling 4.0: Image Edit](image/api_kling4_image_edit.md) — Image
 - [Kling 4.0: Long Image (Webpage)](image/api_kling4_long_image.md) — Image
@@ -709,6 +711,23 @@ Model families as declared in `index.json`.
 - [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
 - [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
 
+<a id="bytedance"></a>
+
+## ByteDance
+
+- [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
+- [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
+- [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) — Video
+- [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
+- [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
+- [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
+- [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
+- [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
+- [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
+- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
+- [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
+- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
+
 <a id="ideogram"></a>
 
 ## Ideogram
@@ -736,7 +755,7 @@ Model families as declared in `index.json`.
 - [Seedance 2.0 Mini: Text to Video](video/api_seedance2_0_mini_t2v.md) — Video
 - [Seedance 2.0: Reference to Video](video/api_seedance2_0_r2v.md) — Video
 - [Seedance 2.0: Text to Video](video/api_seedance2_0_t2v.md) — Video
-- [Seedance 2.0: Viral Videos Character Swap](character-fashion/template_seedance2_0_viral_videos_character_swap.md) — Character & Fashion
+- [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
 - [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
 - [Seedance2.0 Real Human: FLF2V](video/api_seedance2_0_flf2v_real_human.md) — Video
 - [Seedance2.0 Real Human: Reference to Video](video/api_seedance2_0_r2v_real_human.md) — Video
@@ -759,22 +778,6 @@ Model families as declared in `index.json`.
 - [Tripo P2: Text to Model](3d-model/api_tripo_p2_text_to_model.md) — 3D Model
 - [Tripo3.0: Image to Model](3d-model/api_tripo3_0_image_to_model.md) — 3D Model
 - [Tripo3.0: Text to Model](3d-model/api_tripo3_0_text_to_model.md) — 3D Model
-
-<a id="bytedance"></a>
-
-## ByteDance
-
-- [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
-- [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
-- [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
-- [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
-- [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
-- [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
-- [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
-- [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
-- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
-- [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
-- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
 
 <a id="meshy"></a>
 
@@ -909,19 +912,19 @@ Model families as declared in `index.json`.
 - [Google: Gemini 4 Hydrogen](llm/api_google_gemini_4_hydrogen.md) — LLM
 - [Image to Script to Kling Video Generation](video/template_sirolim_image_script_video.md) — Video
 - [Looped Restyler](video/templates_mjm_looped_restyler.md) — Video
-- [Seedance 2.0: Viral Videos Character Swap](character-fashion/template_seedance2_0_viral_videos_character_swap.md) — Character & Fashion
+- [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
 
 <a id="heygen"></a>
 
 ## HeyGen
 
-- [HeyGen Video 1.0: Image to Video](character-fashion/api_heygen_video_1_i2v.md) — Character & Fashion
-- [HeyGen Video 1.0: Reference to Video](character-fashion/api_heygen_video_1_r2v.md) — Character & Fashion
-- [HeyGen Video 1.0: Text to Video](character-fashion/api_heygen_video_1_t2v.md) — Character & Fashion
+- [HeyGen Video 1.0: Image to Video](characters-avatars/api_heygen_video_1_i2v.md) — Characters & Avatars
+- [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) — Characters & Avatars
+- [HeyGen Video 1.0: Text to Video](characters-avatars/api_heygen_video_1_t2v.md) — Characters & Avatars
 - [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](audio/api_heygen_voice_1_turbo.md) — Audio
 - [HeyGen Voice 1.0: Voice Clone to Speech](audio/api_heygen_voice_1.md) — Audio
-- [HeyGen: Avatar Video](character-fashion/api_heygen_avatar_video.md) — Character & Fashion
-- [HeyGen: Talking Photo](character-fashion/api_heygen_talking_photo.md) — Character & Fashion
+- [HeyGen: Avatar Video](characters-avatars/api_heygen_avatar_video.md) — Characters & Avatars
+- [HeyGen: Talking Photo](characters-avatars/api_heygen_talking_photo.md) — Characters & Avatars
 - [HeyGen: Text to Speech](audio/api_heygen_text_to_speech.md) — Audio
 - [HeyGen: Video Translate](video/api_heygen_video_translate.md) — Video
 
@@ -978,7 +981,7 @@ Model families as declared in `index.json`.
 - [Kling 3.0: Text to Image](image/api_kling_v3_t2i.md) — Image
 - [Kling 3.0: Video Generation](video/api_kling_v3_video.md) — Video
 - [Product Placement](product-ads/template_product_placement.md) — Product & Ads
-- [Step 3: Contact Sheet Workflow](character-fashion/template_contact_sheet-step_3.app.md) — Character & Fashion
+- [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) — Characters & Avatars
 
 <a id="pixverse"></a>
 
@@ -1053,6 +1056,18 @@ Model families as declared in `index.json`.
 - [Video Upscale: SeedVR2](video-tools/utility_seedvr2_video_upscale.md) — Video Tools
 - [Video Upscale: SeedVR2 3B Int8](video-tools/utility_seedvr2_3b_int8_upscale_video.md) — Video Tools
 
+<a id="veed"></a>
+
+## VEED
+
+- [VEED Clean Audio: Speech Cleanup](audio/api_veed_clean_audio.md) — Audio
+- [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
+- [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) — Video Tools
+- [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
+- [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) — Characters & Avatars
+- [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
+- [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) — Video Tools
+
 <a id="claude"></a>
 
 ## Claude
@@ -1068,12 +1083,12 @@ Model families as declared in `index.json`.
 
 ## Google Gemini Image
 
-- [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) — Character & Fashion
-- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](character-fashion/templates-fashion_shoot_vton.md) — Character & Fashion
-- [Character × 4 Scene Explorer](character-fashion/templates-split_stack.md) — Character & Fashion
-- [Fashion Editorial Shots](character-fashion/templates-2x2_grid-character_bg_product.md) — Character & Fashion
+- [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
+- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](product-ads/templates-fashion_shoot_vton.md) — Product & Ads
+- [Character × 4 Scene Explorer](characters-avatars/templates-split_stack.md) — Characters & Avatars
+- [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
 - [Generate Brand Packaging from Dieline](product-ads/templates-assemble_dieline.md) — Product & Ads
-- [Selfie + Text Prompt to Studio Photoshoot Doodle](character-fashion/templates-fashion_shoot_prompt_doodle.md) — Character & Fashion
+- [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 
 <a id="moss-image"></a>
 
@@ -1107,17 +1122,6 @@ Model families as declared in `index.json`.
 - [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
 - [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
 - [Phone Image to Product Video: Shoe](product-ads/templates-photo_to_product_vid.md) — Product & Ads
-
-<a id="veed"></a>
-
-## VEED
-
-- [VEED Clean Audio: Speech Cleanup](audio/api_veed_clean_audio.md) — Audio
-- [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
-- [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) — Video Tools
-- [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
-- [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
-- [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) — Video Tools
 
 <a id="anima"></a>
 
@@ -1183,7 +1187,7 @@ Model families as declared in `index.json`.
 
 ## Kling O1
 
-- [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) — Character & Fashion
+- [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
 - [Kling O1: Image](image/api_kling_omni_image.md) — Image
 - [Kling O1: Image to Video](video/api_kling_omni_i2v.md) — Video
 - [Kling O1: Text to Video](video/api_kling_omni_t2v.md) — Video
@@ -1223,7 +1227,7 @@ Model families as declared in `index.json`.
 
 ## MiniMax H3 Image
 
-- [MiniMax-H3-Image: Character Swap](character-fashion/image_minimax_h3_image_character_swap.md) — Character & Fashion
+- [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) — Characters & Avatars
 - [MiniMax-H3-Image: Image Edit](image/image_minimax_h3_image_edit.md) — Image
 - [MiniMax-H3-Image: Image Edit (API)](image/api_minimax_h3_image_image_edit.md) — Image
 - [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) — Image
@@ -1456,9 +1460,9 @@ Model families as declared in `index.json`.
 ## wan2.2 Animate
 
 - [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) — Video
-- [Wan Animate 2.2 Character Replacement Workflow](character-fashion/templates_purz_wan22_animate_auto_full_scene.md) — Character & Fashion
+- [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
 - [Wan2.2 Animate, Character Animation and Replacement](video/video_wan2_2_14B_animate.md) — Video
-- [Wan2.2 Animate: Automatic Character Replacement](character-fashion/template_purz_wan22_animate_auto_character_replace.md) — Character & Fashion
+- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
 
 <a id="wan2-7"></a>
 
@@ -1491,7 +1495,7 @@ Model families as declared in `index.json`.
 
 - [GPT Image 2: Image Edit](image/api_openai_gpt_image_2_image_edit.md) — Image
 - [GPT Image 2: Text to Image](image/api_openai_gpt_image_2_t2i.md) — Image
-- [Seedance 2.0: Viral Videos Character Swap](character-fashion/template_seedance2_0_viral_videos_character_swap.md) — Character & Fashion
+- [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
 
 <a id="happyhorse-1-1"></a>
 
@@ -1750,8 +1754,8 @@ Model families as declared in `index.json`.
 
 ## HeyGen Avatar 6
 
-- [HeyGen Avatar 6: Identity to Video](character-fashion/api_heygen_avatar_6_id2v.md) — Character & Fashion
-- [HeyGen Avatar 6: Photo to Video](character-fashion/api_heygen_avatar_6_i2v.md) — Character & Fashion
+- [HeyGen Avatar 6: Identity to Video](characters-avatars/api_heygen_avatar_6_id2v.md) — Characters & Avatars
+- [HeyGen Avatar 6: Photo to Video](characters-avatars/api_heygen_avatar_6_i2v.md) — Characters & Avatars
 
 <a id="hitpaw"></a>
 
@@ -1820,7 +1824,7 @@ Model families as declared in `index.json`.
 
 ## OpenAI
 
-- [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) — Character & Fashion
+- [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
 - [Fashion Billboard Generator](image/api_openai_fashion_billboard_generator.md) — Image
 
 <a id="p-h3-image"></a>
@@ -1855,7 +1859,7 @@ Model families as declared in `index.json`.
 
 ## Qwen
 
-- [Light Migration for Character Portrait](character-fashion/templates-portrait_light_migration.md) — Character & Fashion
+- [Light Migration for Character Portrait](characters-avatars/templates-portrait_light_migration.md) — Characters & Avatars
 - [Qwen Image 2512](image/image_qwen_Image_2512.md) — Image
 
 <a id="qwen-3-0"></a>
@@ -1960,7 +1964,7 @@ Model families as declared in `index.json`.
 
 ## Wan2.1 InfiniteTalk
 
-- [Audio-Driven Character Lip Sync Video](character-fashion/templates-wan2_1_infinitetalk_music.md) — Character & Fashion
+- [Audio-Driven Character Lip Sync Video](characters-avatars/templates-wan2_1_infinitetalk_music.md) — Characters & Avatars
 - [InfiniteTalk: Audio-Driven Full-Body Video Dubbing](video/video_wan2_1_infinitetalk.md) — Video
 
 <a id="yue2"></a>
@@ -1999,7 +2003,7 @@ Model families as declared in `index.json`.
 
 ## Creatify Aurora 2.0
 
-- [Creatify Aurora 2.0: Talking Avatar](character-fashion/api_creatify_aurora_2_avatar.md) — Character & Fashion
+- [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) — Characters & Avatars
 
 <a id="depth-anything-v2"></a>
 
@@ -2053,7 +2057,7 @@ Model families as declared in `index.json`.
 
 ## Gemini-3.1-flash-lite
 
-- [Step 3: Contact Sheet Workflow](character-fashion/template_contact_sheet-step_3.app.md) — Character & Fashion
+- [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) — Characters & Avatars
 
 <a id="gemma-4"></a>
 
@@ -2125,7 +2129,7 @@ Model families as declared in `index.json`.
 
 ## LivePortrait
 
-- [LivePortrait for Facial Expression](character-fashion/templates_liveportrait.app.md) — Character & Fashion
+- [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) — Characters & Avatars
 
 <a id="longcat"></a>
 
@@ -2168,6 +2172,12 @@ Model families as declared in `index.json`.
 ## Nvidia
 
 - [ChronoEdit 14B: Image Edit](image/image_chrono_edit_14B.md) — Image
+
+<a id="omnihuman-2-0"></a>
+
+## OmniHuman 2.0
+
+- [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) — Video
 
 <a id="openrouter"></a>
 
@@ -2257,7 +2267,7 @@ Model families as declared in `index.json`.
 
 ## Seedream 4.5
 
-- [Outfit Application for Character Portraits](character-fashion/template_eric_seedance_5_subject_and_outfit_combine.md) — Character & Fashion
+- [Outfit Application for Character Portraits](product-ads/template_eric_seedance_5_subject_and_outfit_combine.md) — Product & Ads
 
 <a id="supir"></a>
 

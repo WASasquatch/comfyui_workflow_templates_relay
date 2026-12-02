@@ -1,8 +1,8 @@
-# HY 3D: Image to Model
+# Hy3D: Image to Model
 
 [← 3D Model](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_hunyuan3d_image_to_model)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model-1.webp" width="360" alt="HY 3D: Image to Model api_hunyuan3d_image_to_model-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model-1.webp" width="360" alt="Hy3D: Image to Model api_hunyuan3d_image_to_model-1.webp">
 
 > Upload an image to generate a 3D model with geometry and PBR textures.
 

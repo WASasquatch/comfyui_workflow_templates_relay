@@ -1,8 +1,8 @@
-# HY 3D: 3D Parts Decomposition
+# Hy3D: 3D Parts Decomposition
 
 [← 3D Model](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_hunyuan3d_part)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_part-1.webp" width="360" alt="HY 3D: 3D Parts Decomposition api_hunyuan3d_part-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_part-1.webp" width="360" alt="Hy3D: 3D Parts Decomposition api_hunyuan3d_part-1.webp">
 
 > Upload a 3D model to automatically segment it into its constituent parts, generating a fully decomposed 3D asset for reuse and editing.
 

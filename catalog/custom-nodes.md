@@ -51,80 +51,80 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 
 ## [comfyui-kjnodes](https://registry.comfy.org/nodes/comfyui-kjnodes)
 
-- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) — Character & Fashion
+- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
 - [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) — Brand & Design
 - [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) — Product & Ads
 - [AIrt MAchIne](video/templates_mjm_airt_machIne.md) — Video
 - [AIrt MAchIne (API version)](video/templates_mjm_airt_machine_api.md) — Video
 - [AnimateDiff - IPAdapters Looping Animation](video/templates_purz_animatediff_simple_weighted_ipadapters_looping_animation.md) — Video
-- [Audio-Driven Character Lip Sync Video](character-fashion/templates-wan2_1_infinitetalk_music.md) — Character & Fashion
+- [Audio-Driven Character Lip Sync Video](characters-avatars/templates-wan2_1_infinitetalk_music.md) — Characters & Avatars
 - [Change Any Objects](video-tools/templates_shane_change_any_objects.md) — Video Tools
-- [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) — Character & Fashion
-- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](character-fashion/templates-fashion_shoot_vton.md) — Character & Fashion
-- [Character × 4 Scene Explorer](character-fashion/templates-split_stack.md) — Character & Fashion
-- [Fashion Editorial Shots](character-fashion/templates-2x2_grid-character_bg_product.md) — Character & Fashion
+- [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
+- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](product-ads/templates-fashion_shoot_vton.md) — Product & Ads
+- [Character × 4 Scene Explorer](characters-avatars/templates-split_stack.md) — Characters & Avatars
+- [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
 - [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) — Video
 - [Graphic Design Recomposer](brand-design/template_graphic_color_remixer.md) — Brand & Design
 - [Image Outpainting: FLUX.2 Klein 9B](image-tools/templates_doc_workbox_klein_9b_image_extend.md) — Image Tools
 - [Image Restoration: SUPIR](image-tools/utility_image_upscale_supir.md) — Image Tools
 - [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) — Video
-- [Isometric Miniatures from a Selfie](character-fashion/templates-2x2_grid-iso_miniatures.md) — Character & Fashion
+- [Isometric Miniatures from a Selfie](characters-avatars/templates-2x2_grid-iso_miniatures.md) — Characters & Avatars
 - [Kling 3.0: 1 Click Multishot](product-ads/templates_rob_kling3_0_multishot_llm_product.md) — Product & Ads
-- [LivePortrait for Facial Expression](character-fashion/templates_liveportrait.app.md) — Character & Fashion
+- [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) — Characters & Avatars
 - [LTX-2: Audio to Video](video/video_ltx_2_audio_to_video.md) — Video
 - [LTX2.3 LoRA: Video Outpainting](video-tools/template_ltx2_3_lora_video_outpainting.md) — Video Tools
 - [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) — Product & Ads
-- [Profile Picture Stylized Variations](character-fashion/templates-8x8_grid-pfp.md) — Character & Fashion
+- [Profile Picture Stylized Variations](characters-avatars/templates-8x8_grid-pfp.md) — Characters & Avatars
 - [Remove Object from Video - LTX 2.3 Obscura Remova LoRA](video-tools/template_ltx2_3_obscura_remova_lora_remove_object_from_video.md) — Video Tools
 - [Remove Subtitles from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_lora_remove_subtitles_from_video.md) — Video Tools
 - [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) — Video Tools
 - [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
-- [Selfie + Text Prompt to Studio Photoshoot Doodle](character-fashion/templates-fashion_shoot_prompt_doodle.md) — Character & Fashion
+- [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 - [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) — Brand & Design
-- [Single Image to Multiple Consistent Shots](character-fashion/templates-multiple_consistent_shots-nb_pro.md) — Character & Fashion
+- [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
 - [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) — Image Tools
 - [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
 - [Video Restyle](video/templates_shane_video_restyle.md) — Video
 - [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) — Video Tools
-- [Virtual Try On with Character - 4 in 1](character-fashion/templates_rob_fashion_shoot_vton-4in1.app.md) — Character & Fashion
-- [Wan Animate 2.2 Character Replacement Workflow](character-fashion/templates_purz_wan22_animate_auto_full_scene.md) — Character & Fashion
+- [Virtual Try On with Character - 4 in 1](product-ads/templates_rob_fashion_shoot_vton-4in1.app.md) — Product & Ads
+- [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
 - [Wan ATI Motion Control](video/templates_rob_wan_ati_motion_control.md) — Video
 - [Wan2.1 SCAIL](video/video-wan21_scail.md) — Video
 - [Wan2.2 Animate, Character Animation and Replacement](video/video_wan2_2_14B_animate.md) — Video
-- [Wan2.2 Animate: Automatic Character Replacement](character-fashion/template_purz_wan22_animate_auto_character_replace.md) — Character & Fashion
+- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
 
 <a id="comfyui-essentials"></a>
 
 ## [comfyui_essentials](https://registry.comfy.org/nodes/comfyui_essentials)
 
-- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) — Character & Fashion
+- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
 - [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) — Brand & Design
 - [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) — Product & Ads
 - [Any Image → Any Aspect Ratio](image-tools/template_sirolim_any_aspect_ratio_nb2.md) — Image Tools
 - [Aspect Ratio Extend: Kling O3](video-tools/template_horizontal_vertical_extension.md) — Video Tools
 - [Change Any Objects](video-tools/templates_shane_change_any_objects.md) — Video Tools
-- [Character & Outfit to Fashion Video](character-fashion/templates-stitched_vid_contact_sheet.md) — Character & Fashion
-- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](character-fashion/templates-fashion_shoot_vton.md) — Character & Fashion
-- [Character × 4 Scene Explorer](character-fashion/templates-split_stack.md) — Character & Fashion
+- [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
+- [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](product-ads/templates-fashion_shoot_vton.md) — Product & Ads
+- [Character × 4 Scene Explorer](characters-avatars/templates-split_stack.md) — Characters & Avatars
 - [Equirectangular HDR Skybox Generator](brand-design/templates_text_prompt_to_360hdr.app.md) — Brand & Design
-- [Fashion Editorial Shots](character-fashion/templates-2x2_grid-character_bg_product.md) — Character & Fashion
+- [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
 - [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
 - [Graphic Design Recomposer](brand-design/template_graphic_color_remixer.md) — Brand & Design
 - [Image Upscale: SeedVR2](image-tools/utility_seedvr2_image_upscale.md) — Image Tools
-- [Isometric Miniatures from a Selfie](character-fashion/templates-2x2_grid-iso_miniatures.md) — Character & Fashion
+- [Isometric Miniatures from a Selfie](characters-avatars/templates-2x2_grid-iso_miniatures.md) — Characters & Avatars
 - [LED Billboard Message](brand-design/templates-led_billboard.md) — Brand & Design
 - [Outpaint to Any Aspect Ratio - Nano Banana Pro](image-tools/template_outpaint_to_any_aspect_ratio_nano_banana_pro.md) — Image Tools
 - [Poster Scene Mockups](brand-design/templates-poster_to_2x2_mockups-v2.0.md) — Brand & Design
 - [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) — Product & Ads
-- [Profile Picture Stylized Variations](character-fashion/templates-8x8_grid-pfp.md) — Character & Fashion
-- [Selfie + Text Prompt to Studio Photoshoot Doodle](character-fashion/templates-fashion_shoot_prompt_doodle.md) — Character & Fashion
+- [Profile Picture Stylized Variations](characters-avatars/templates-8x8_grid-pfp.md) — Characters & Avatars
+- [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 - [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) — Brand & Design
-- [Single Image to Multiple Consistent Shots](character-fashion/templates-multiple_consistent_shots-nb_pro.md) — Character & Fashion
+- [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
 - [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) — Image Tools
 - [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
-- [Step 2: Contact Sheet Workflow](character-fashion/template_contact_sheet-step_2.app.md) — Character & Fashion
+- [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
 - [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) — Video Tools
-- [Virtual Try On with Character - 4 in 1](character-fashion/templates_rob_fashion_shoot_vton-4in1.app.md) — Character & Fashion
+- [Virtual Try On with Character - 4 in 1](product-ads/templates_rob_fashion_shoot_vton-4in1.app.md) — Product & Ads
 - [Wan2.1 SCAIL](video/video-wan21_scail.md) — Video
 
 <a id="comfyui-videohelpersuite"></a>
@@ -142,7 +142,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 - [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) — Video
 - [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) — Video
 - [Lineart Map: LineArt Preprocessor](video-tools/utility-lineart-video.md) — Video Tools
-- [LivePortrait for Facial Expression](character-fashion/templates_liveportrait.app.md) — Character & Fashion
+- [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) — Characters & Avatars
 - [LTX2.3 LoRA: Video Outpainting](video-tools/template_ltx2_3_lora_video_outpainting.md) — Video Tools
 - [Noise Injected VideoGen](video/templates_mjm_Injected.md) — Video
 - [Normal Map: NormalCrafter](video-tools/utility-normal_crafter-video.md) — Video Tools
@@ -175,7 +175,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 ## [ComfyUI-WanVideoWrapper](https://registry.comfy.org/nodes/ComfyUI-WanVideoWrapper)
 
 - [Animation Trajectory Control](video/template-Animation_Trajectory_Control_Wan_ATI.md) — Video
-- [Audio-Driven Character Lip Sync Video](character-fashion/templates-wan2_1_infinitetalk_music.md) — Character & Fashion
+- [Audio-Driven Character Lip Sync Video](characters-avatars/templates-wan2_1_infinitetalk_music.md) — Characters & Avatars
 - [Change Any Objects](video-tools/templates_shane_change_any_objects.md) — Video Tools
 - [Image Upscale: Wan 2.2 Two-Stage](image-tools/utility_sirolim_image_controlled_upscale.md) — Image Tools
 - [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) — Video
@@ -213,18 +213,18 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 ## [ComfyUI-segment-anything-2](https://registry.comfy.org/nodes/ComfyUI-segment-anything-2)
 
 - [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) — Video
-- [Wan Animate 2.2 Character Replacement Workflow](character-fashion/templates_purz_wan22_animate_auto_full_scene.md) — Character & Fashion
+- [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
 - [Wan2.2 Animate, Character Animation and Replacement](video/video_wan2_2_14B_animate.md) — Video
-- [Wan2.2 Animate: Automatic Character Replacement](character-fashion/template_purz_wan22_animate_auto_character_replace.md) — Character & Fashion
+- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
 
 <a id="comfyui-wananimatepreprocess"></a>
 
 ## [ComfyUI-WanAnimatePreprocess](https://registry.comfy.org/nodes/ComfyUI-WanAnimatePreprocess)
 
 - [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) — Video
-- [Wan Animate 2.2 Character Replacement Workflow](character-fashion/templates_purz_wan22_animate_auto_full_scene.md) — Character & Fashion
+- [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
 - [Wan2.1 SCAIL](video/video-wan21_scail.md) — Video
-- [Wan2.2 Animate: Automatic Character Replacement](character-fashion/template_purz_wan22_animate_auto_character_replace.md) — Character & Fashion
+- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
 
 <a id="comfyui-fill-chatterbox"></a>
 
@@ -256,7 +256,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 
 ## [masquerade-nodes-comfyui](https://registry.comfy.org/nodes/masquerade-nodes-comfyui)
 
-- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) — Character & Fashion
+- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
 - [Any Image → Any Aspect Ratio](image-tools/template_sirolim_any_aspect_ratio_nb2.md) — Image Tools
 - [Aspect Ratio Extend: Kling O3](video-tools/template_horizontal_vertical_extension.md) — Video Tools
 
@@ -278,14 +278,14 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 
 ## [comfyui-frame-interpolation](https://registry.comfy.org/nodes/comfyui-frame-interpolation)
 
-- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) — Character & Fashion
+- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
 - [Noise Injected VideoGen](video/templates_mjm_Injected.md) — Video
 
 <a id="comfyui-qwenmultiangle"></a>
 
 ## [comfyui-qwenmultiangle](https://registry.comfy.org/nodes/comfyui-qwenmultiangle)
 
-- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](character-fashion/template_rob_split_stack_qwen_multi_wan22.md) — Character & Fashion
+- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
 - [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 
 <a id="comfyui-wanvideowrapper"></a>
@@ -327,7 +327,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 
 ## [audio-separation-nodes-comfyui](https://registry.comfy.org/nodes/audio-separation-nodes-comfyui)
 
-- [Audio-Driven Character Lip Sync Video](character-fashion/templates-wan2_1_infinitetalk_music.md) — Character & Fashion
+- [Audio-Driven Character Lip Sync Video](characters-avatars/templates-wan2_1_infinitetalk_music.md) — Characters & Avatars
 
 <a id="comfyui-color-matcher"></a>
 
@@ -351,7 +351,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 
 ## [comfyui-liveportraitkj](https://registry.comfy.org/nodes/comfyui-liveportraitkj)
 
-- [LivePortrait for Facial Expression](character-fashion/templates_liveportrait.app.md) — Character & Fashion
+- [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) — Characters & Avatars
 
 <a id="comfyui-melbandroformer"></a>
 
