@@ -2,7 +2,7 @@
 
 [← All categories](../README.md) · [All templates](../all.md)
 
-9 templates · Foundation.
+10 templates · Foundation.
 
 | Preview | Template | Models | Date |
 |---|---|---|---|
@@ -15,3 +15,4 @@
 | <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow2_text_to_svg-1.webp" width="200" alt="Arrow2: Text to SVG"> | **[Arrow2: Text to SVG](api_quiver_arrow2_text_to_svg.md)**<br>Generate editable SVG vector graphics directly from text prompts using Arrow 2, producing one image output with no file inputs required. Ideal for illustrations, technical diagrams, logo design, and turning written briefs into clean, scalable vector assets.<br><sub>image · API</sub> | Quiver | 2026-09-23 |
 | <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_text_to_svg-1.webp" width="200" alt="Arrow 2: Text to SVG"> | **[Arrow 2: Text to SVG](api_quiver_text_to_svg.md)**<br>Input a text prompt and optional reference images to generate one or more SVG vector graphics.<br><sub>image · API</sub> | Quiver | 2026-03-23 |
 | <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_text_to_svg-1.webp" width="200" alt="Ideogram Vector 1: Text to SVG"> | **[Ideogram Vector 1: Text to SVG](api_ideogram_vector_1_text_to_svg.md)**<br>Generate a fully editable SVG from a text prompt with Ideogram Vector 1, optionally guided by up to five reference images, and save it as one vector file. Ideal for logos, posters, flat illustration, patterns and line art that stays crisp at any size and opens directly in a vector editor.<br><sub>image · API</sub> | Ideogram | 2026-10-22 |
+| <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_svg-1.webp" width="200" alt="GPT Image 2.6 Sunburst: Vector SVG"> | **[GPT Image 2.6 Sunburst: Vector SVG](api_openai_gpt_image_26_sunburst_svg.md)**<br>Returns a real SVG document instead of pixels. GPT Image 2.6 Sunburst plans a detailed reference render and then authors it as paths, so the result stays crisp at any size and opens in any vector editor. Best for flat graphics — icons, emblems and editorial illustration — where the edges have to hold up when scaled.<br><sub>image · API</sub> | GPT Image 2.6 | 2026-11-29 |

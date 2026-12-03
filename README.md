@@ -2,31 +2,31 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@a7fc73d`](https://github.com/Comfy-Org/workflow_templates/tree/a7fc73d64999de92a5447d6498010d1dcfdba5c1/templates) (upstream commit 2026-12-02).
+Generated from [`Comfy-Org/workflow_templates@9718128`](https://github.com/Comfy-Org/workflow_templates/tree/97181282ce2832175ca70e76b5c355c013e3a9a8/templates) (upstream commit 2026-12-02).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**803 templates** in 12 categories (328 open source, 475 API).
+**808 templates** in 12 categories (328 open source, 480 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1849 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 803 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 1860 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 808 workflow JSONs in that folder.
 
 ## Categories
 
 | Group | Category | Templates | Output | Gallery |
 |---|---|---|---|---|
-| Foundation | [Image](#dir-image) | 233 | image | [thumbnails](catalog/image/README.md) |
+| Foundation | [Image](#dir-image) | 234 | image | [thumbnails](catalog/image/README.md) |
 | Foundation | [Image Tools](#dir-image-tools) | 59 | image | [thumbnails](catalog/image-tools/README.md) |
-| Foundation | [Video](#dir-video) | 226 | video | [thumbnails](catalog/video/README.md) |
+| Foundation | [Video](#dir-video) | 228 | video | [thumbnails](catalog/video/README.md) |
 | Foundation | [Video Tools](#dir-video-tools) | 59 | video | [thumbnails](catalog/video-tools/README.md) |
 | Foundation | [Audio](#dir-audio) | 56 | audio | [thumbnails](catalog/audio/README.md) |
 | Foundation | [3D Model](#dir-3d-model) | 59 | 3d | [thumbnails](catalog/3d-model/README.md) |
-| Foundation | [Vector](#dir-vector) | 9 | image | [thumbnails](catalog/vector/README.md) |
+| Foundation | [Vector](#dir-vector) | 10 | image | [thumbnails](catalog/vector/README.md) |
 | Foundation | [LLM](#dir-llm) | 25 | llm | [thumbnails](catalog/llm/README.md) |
 | Foundation | [Node Basics](#dir-node-basics) | 7 | image | [thumbnails](catalog/node-basics/README.md) |
 | Applied | [Product & Ads](#dir-product-ads) | 24 | image | [thumbnails](catalog/product-ads/README.md) |
-| Applied | [Characters & Avatars](#dir-characters-avatars) | 31 | image | [thumbnails](catalog/characters-avatars/README.md) |
+| Applied | [Characters & Avatars](#dir-characters-avatars) | 32 | image | [thumbnails](catalog/characters-avatars/README.md) |
 | Applied | [Brand & Design](#dir-brand-design) | 15 | image | [thumbnails](catalog/brand-design/README.md) |
 
 ## Indexes
@@ -43,7 +43,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-image"></a>
 
-### Image (233)
+### Image (234)
 
 [Gallery with thumbnails](catalog/image/README.md)
 
@@ -99,6 +99,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [GPT Image 2.6 Flare: Image Edit](catalog/image/api_openai_gpt_image_26_flare_image_edit.md) | GPT Image 2.6 | image | API | 2026-11-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_image_edit.json) |
 | [GPT Image 2.6 Sunburst: Image Edit](catalog/image/api_openai_gpt_image_26_sunburst_image_edit.md) | GPT Image 2.6 | image | API | 2026-11-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_image_edit.json) |
 | [GPT Image 2.6 Flare: Text to Image](catalog/image/api_openai_gpt_image_26_flare_t2i.md) | GPT Image 2.6 | image | API | 2026-11-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_t2i.json) |
+| [GPT Image 2.6 Flare: Animated GIF Loop](catalog/image/api_openai_gpt_image_26_flare_gif.md) | GPT Image 2.6 | image | API | 2026-11-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_gif.json) |
 | [Grok Imagine Image 2.0: Image Edit](catalog/image/api_grok_imagine_image_2_image_edit.md) | Grok Imagine Image 2.0 | image | API | 2026-08-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_image_2_image_edit.json) |
 | [Anima Base v1: Text to Image](catalog/image/image_anima_base_v1.md) | Anima | image | open source | 2026-05-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_anima_base_v1.json) |
 | [Anima Anime Text-to-Image Generation](catalog/image/image_anima_preview.md) | Anima | image | open source | 2025-05-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_anima_preview.json) |
@@ -357,7 +358,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-video"></a>
 
-### Video (226)
+### Video (228)
 
 [Gallery with thumbnails](catalog/video/README.md)
 
@@ -377,6 +378,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Pika H3 Flex: Reference to Video](catalog/video/video_pika_h3_flex_ref2va.md) | MiniMax H3 | video | open source | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_ref2va.json) |
 | [Pika H3 Flex: Text to Video](catalog/video/video_pika_h3_flex_t2v.md) | MiniMax H3 | video | open source | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_t2v.json) |
 | [Seedance 2.5: Reference to Video](catalog/video/api_seedance2_5_r2v.md) | Seedance 2.5 | video | API | 2026-08-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_r2v.json) |
+| [Seedance 2.5: 3D Blockout to Video](catalog/video/api_seedance2_5_blockout_to_video.md) | Seedance 2.5 | video | API | 2026-12-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_blockout_to_video.json) |
 | [Seedance2.5 1080P: Image to Video](catalog/video/api_seedance2_5_i2v_1080p.md) | Seedance 2.5 | video | API | 2026-08-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_i2v_1080p.json) |
 | [Seedance2.5 Draft: Reference to Video](catalog/video/api_seedance2_5_draft_r2v.md) | Seedance 2.5 | video | API | 2026-09-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_r2v.json) |
 | [FastVideo FastH3: Image to Video](catalog/video/video_fastvideo_fasth3_i2v.md) | MiniMax H3 | video | open source | 2026-09-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastvideo_fasth3_i2v.json) |
@@ -453,6 +455,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [VEED Lipsync 2.0: Lip Sync](catalog/video/api_veed_lipsync_2_0.md) | VEED | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_lipsync_2_0.json) |
 | [VEED Fabric 1.0: Talking Photo](catalog/video/api_veed_fabric_1_0.md) | VEED | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_1_0.json) |
 | [Pruna P-Video 2: Image to Video](catalog/video/api_pruna_p_video_i2v.md) | P-Video-2 | video | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_i2v.json) |
+| [Pruna P-Video-2 Pro Reference: Put a Subject in Another World](catalog/video/api_pruna_p_video_2_pro_reference.md) | P-Video-2 | video | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_2_pro_reference.json) |
 | [MiniMax H3 Max Turbo: Image to Video](catalog/video/api_minimax_h3_max_turbo_i2v.md) | MiniMax H3 | video | API | 2026-09-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_turbo_i2v.json) |
 | [MiniMax H3: FLF2V](catalog/video/api_minimax_h3_flf2v.md) | MiniMax H3 | video | API | 2026-07-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_flf2v.json) |
 | [MiniMax H3 Max: FLF2V](catalog/video/api_minimax_h3_max_flf2v.md) | MiniMax H3 | video | API | 2026-09-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_flf2v.json) |
@@ -801,7 +804,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-vector"></a>
 
-### Vector (9)
+### Vector (10)
 
 [Gallery with thumbnails](catalog/vector/README.md)
 
@@ -816,6 +819,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Arrow2: Text to SVG](catalog/vector/api_quiver_arrow2_text_to_svg.md) | Quiver | image | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow2_text_to_svg.json) |
 | [Arrow 2: Text to SVG](catalog/vector/api_quiver_text_to_svg.md) | Quiver | image | API | 2026-03-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_text_to_svg.json) |
 | [Ideogram Vector 1: Text to SVG](catalog/vector/api_ideogram_vector_1_text_to_svg.md) | Ideogram | image | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_text_to_svg.json) |
+| [GPT Image 2.6 Sunburst: Vector SVG](catalog/vector/api_openai_gpt_image_26_sunburst_svg.md) | GPT Image 2.6 | image | API | 2026-11-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_svg.json) |
 
 [↑ Top](#categories)
 
@@ -910,43 +914,44 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-characters-avatars"></a>
 
-### Characters & Avatars (31)
+### Characters & Avatars (32)
 
 [Gallery with thumbnails](catalog/characters-avatars/README.md)
 
 | Template | Models | Output | Type | Date | JSON |
 |---|---|---|---|---|---|
-| [Audio-Driven Character Lip Sync Video](catalog/characters-avatars/templates-wan2_1_infinitetalk_music.md) | Wan2.1 InfiniteTalk | video | open source | 2026-02-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-wan2_1_infinitetalk_music.json) |
+| [MiniMax-H3-Image: Character Swap](catalog/characters-avatars/image_minimax_h3_image_character_swap.md) | MiniMax H3 Image | image | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_character_swap.json) |
 | [Wan2.2 Animate: Automatic Character Replacement](catalog/characters-avatars/template_purz_wan22_animate_auto_character_replace.md) | wan2.2 Animate | video | open source | 2026-03-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_purz_wan22_animate_auto_character_replace.json) |
-| [VEED Fabric H3: Talking Photo](catalog/characters-avatars/api_veed_fabric_h3.md) | VEED | video | API | 2026-12-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_h3.json) |
+| [Audio-Driven Character Lip Sync Video](catalog/characters-avatars/templates-wan2_1_infinitetalk_music.md) | Wan2.1 InfiniteTalk | video | open source | 2026-02-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-wan2_1_infinitetalk_music.json) |
+| [HeyGen Avatar 6: Photo to Video](catalog/characters-avatars/api_heygen_avatar_6_i2v.md) | HeyGen Avatar 6 | video | API | 2026-11-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_i2v.json) |
 | [1 Click Multiple Character Angles](catalog/characters-avatars/templates-1_click_multiple_character_angles-v1.0.md) | Qwen-Image-Edit | image | open source | 2025-12-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-1_click_multiple_character_angles-v1.0.json) |
+| [HeyGen Video 1.0: Image to Video](catalog/characters-avatars/api_heygen_video_1_i2v.md) | HeyGen | video | API | 2026-09-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_i2v.json) |
 | [360 Full-body Turnaround](catalog/characters-avatars/templates-character_sheet.md) | Gemini3 Pro Image Preview, Google, Nano Banana Pro | image | API | 2026-01-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-character_sheet.json) |
-| [LTX-2.3 IC-LoRA: Reference Sheet Control](catalog/characters-avatars/template_ltx2_3_ic_lora_ingredients.md) | LTX-2.3 | video | open source | 2026-07-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_ic_lora_ingredients.json) |
+| [3x3 Contact Sheet](catalog/characters-avatars/template_3x3_contact_sheet.md) | Nano Banana 2 | image | API | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_3x3_contact_sheet.json) |
+| [HeyGen Video 1.0: Reference to Video](catalog/characters-avatars/api_heygen_video_1_r2v.md) | HeyGen | video | API | 2026-09-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_r2v.json) |
 | [1 click Multiple Scene Angles](catalog/characters-avatars/templates-1_click_multiple_scene_angles-v1.0.md) | Qwen-Image-Edit | image | open source | 2025-12-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-1_click_multiple_scene_angles-v1.0.json) |
-| [Portrait Relight](catalog/characters-avatars/templates_rob_portrait_light_migration.app.md) | Qwen-Image-Edit | image | open source | 2026-03-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_portrait_light_migration.app.json) |
-| [1 image input Split Stack - Qwen Multiangle + Wan 2.2](catalog/characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) | Qwen-Image-Edit, Wan2.2 | image | open source | 2026-03-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_rob_split_stack_qwen_multi_wan22.json) |
-| [Single Image to Multiple Consistent Shots](catalog/characters-avatars/templates-multiple_consistent_shots-nb_pro.md) | Nano Banana Pro | image | API | 2026-01-26 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-multiple_consistent_shots-nb_pro.json) |
+| [LTX-2.3 IC-LoRA: Reference Sheet Control](catalog/characters-avatars/template_ltx2_3_ic_lora_ingredients.md) | LTX-2.3 | video | open source | 2026-07-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_ic_lora_ingredients.json) |
+| [HeyGen Avatar 6: Identity to Video](catalog/characters-avatars/api_heygen_avatar_6_id2v.md) | HeyGen Avatar 6 | video | API | 2026-11-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_id2v.json) |
 | [Step 1: Contact Sheet Workflow](catalog/characters-avatars/template_contact_sheet-step_1.app.md) | Nano Banana Pro | image | API | 2026-03-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_contact_sheet-step_1.app.json) |
+| [Single Image to Multiple Consistent Shots](catalog/characters-avatars/templates-multiple_consistent_shots-nb_pro.md) | Nano Banana Pro | image | API | 2026-01-26 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-multiple_consistent_shots-nb_pro.json) |
+| [1 image input Split Stack - Qwen Multiangle + Wan 2.2](catalog/characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) | Qwen-Image-Edit, Wan2.2 | image | open source | 2026-03-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_rob_split_stack_qwen_multi_wan22.json) |
+| [Portrait Relight](catalog/characters-avatars/templates_rob_portrait_light_migration.app.md) | Qwen-Image-Edit | image | open source | 2026-03-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_portrait_light_migration.app.json) |
+| [HeyGen: Talking Photo](catalog/characters-avatars/api_heygen_talking_photo.md) | HeyGen | video | API | 2026-07-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_talking_photo.json) |
 | [Character Portrait Relighting](catalog/characters-avatars/template_character_portrait_relighting.md) | Nano Banana Pro | image | API | 2026-04-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_character_portrait_relighting.json) |
+| [LivePortrait for Facial Expression](catalog/characters-avatars/templates_liveportrait.app.md) | LivePortrait | image | open source | 2026-03-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_liveportrait.app.json) |
 | [Seedance 2.0: Viral Videos Character Swap](catalog/characters-avatars/template_seedance2_0_viral_videos_character_swap.md) | GPT Image 2, Google Gemini, Seedance 2.0 | image | API | 2026-05-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_seedance2_0_viral_videos_character_swap.json) |
 | [Wan Animate 2.2 Character Replacement Workflow](catalog/characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) | wan2.2 Animate | video | API | 2026-03-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_purz_wan22_animate_auto_full_scene.json) |
-| [LivePortrait for Facial Expression](catalog/characters-avatars/templates_liveportrait.app.md) | LivePortrait | image | open source | 2026-03-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_liveportrait.app.json) |
-| [3x3 Contact Sheet](catalog/characters-avatars/template_3x3_contact_sheet.md) | Nano Banana 2 | image | API | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_3x3_contact_sheet.json) |
-| [Step 2: Contact Sheet Workflow](catalog/characters-avatars/template_contact_sheet-step_2.app.md) | Nano Banana Pro | image | API | 2026-03-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_contact_sheet-step_2.app.json) |
+| [HeyGen Video 1.0: Text to Video](catalog/characters-avatars/api_heygen_video_1_t2v.md) | HeyGen | video | API | 2026-09-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_t2v.json) |
 | [Light Migration for Character Portrait](catalog/characters-avatars/templates-portrait_light_migration.md) | Qwen, Qwen-Image-Edit | image | open source | 2026-01-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-portrait_light_migration.json) |
 | [Character × 4 Scene Explorer](catalog/characters-avatars/templates-split_stack.md) | Google Gemini Image, Nano Banana Pro | image | API | 2026-01-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-split_stack.json) |
+| [HeyGen: Avatar Video](catalog/characters-avatars/api_heygen_avatar_video.md) | HeyGen | video | API | 2026-07-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_video.json) |
 | [Step 3: Contact Sheet Workflow](catalog/characters-avatars/template_contact_sheet-step_3.app.md) | Gemini-3.1-flash-lite, Kling 3.0 | image | API | 2026-03-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_contact_sheet-step_3.app.json) |
+| [Step 2: Contact Sheet Workflow](catalog/characters-avatars/template_contact_sheet-step_2.app.md) | Nano Banana Pro | image | API | 2026-03-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_contact_sheet-step_2.app.json) |
 | [Isometric Miniatures from a Selfie](catalog/characters-avatars/templates-2x2_grid-iso_miniatures.md) | Nano Banana Pro, Gemini3 Pro Image Preview, Google | image | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-2x2_grid-iso_miniatures.json) |
 | [Profile Picture Stylized Variations](catalog/characters-avatars/templates-8x8_grid-pfp.md) | Nano Banana Pro, Google, Gemini3 Pro Image Preview | image | API | 2025-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-8x8_grid-pfp.json) |
-| [MiniMax-H3-Image: Character Swap](catalog/characters-avatars/image_minimax_h3_image_character_swap.md) | MiniMax H3 Image | image | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_character_swap.json) |
-| [HeyGen Avatar 6: Identity to Video](catalog/characters-avatars/api_heygen_avatar_6_id2v.md) | HeyGen Avatar 6 | video | API | 2026-11-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_id2v.json) |
-| [HeyGen Avatar 6: Photo to Video](catalog/characters-avatars/api_heygen_avatar_6_i2v.md) | HeyGen Avatar 6 | video | API | 2026-11-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_i2v.json) |
+| [VEED Fabric H3: Talking Photo](catalog/characters-avatars/api_veed_fabric_h3.md) | VEED | video | API | 2026-12-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_h3.json) |
 | [Creatify Aurora 2.0: Talking Avatar](catalog/characters-avatars/api_creatify_aurora_2_avatar.md) | Creatify Aurora 2.0 | video | API | 2026-11-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_creatify_aurora_2_avatar.json) |
-| [HeyGen: Avatar Video](catalog/characters-avatars/api_heygen_avatar_video.md) | HeyGen | video | API | 2026-07-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_video.json) |
-| [HeyGen: Talking Photo](catalog/characters-avatars/api_heygen_talking_photo.md) | HeyGen | video | API | 2026-07-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_talking_photo.json) |
-| [HeyGen Video 1.0: Text to Video](catalog/characters-avatars/api_heygen_video_1_t2v.md) | HeyGen | video | API | 2026-09-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_t2v.json) |
-| [HeyGen Video 1.0: Reference to Video](catalog/characters-avatars/api_heygen_video_1_r2v.md) | HeyGen | video | API | 2026-09-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_r2v.json) |
-| [HeyGen Video 1.0: Image to Video](catalog/characters-avatars/api_heygen_video_1_i2v.md) | HeyGen | video | API | 2026-09-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_i2v.json) |
+| [Pruna P-Video-2 Pro Avatar: Portrait to Talking Video](catalog/characters-avatars/api_pruna_p_video_2_pro_avatar.md) | P-Video-2 | video | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_2_pro_avatar.json) |
 
 [↑ Top](#categories)
 

@@ -2,10 +2,11 @@
 
 [← Catalog](README.md)
 
-803 templates.
+808 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-12-02 | API |
 | [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) | Video | video | OmniHuman 2.0, ByteDance | API, Image to Video, Lip Sync | 2026-12-02 | API |
 | [Image Upscale: Bria Upscale Exact](image-tools/utility_bria_upscale_exact.md) | Image Tools | image | BRIA | API, Image Upscale | 2026-12-01 | API |
 | [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-01 | API |
@@ -20,6 +21,8 @@
 | [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) | Audio | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
 | [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) | Audio | audio | Seed Audio 1.5 | Text to Audio, API, Audio | 2026-11-30 | API |
 | [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) | Audio | audio | Seed Audio 1.5 | Audio, API, Audio Editing | 2026-11-30 | API |
+| [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) | Vector | image | GPT Image 2.6 | API, Vector | 2026-11-29 | API |
+| [GPT Image 2.6 Flare: Animated GIF Loop](image/api_openai_gpt_image_26_flare_gif.md) | Image | image | GPT Image 2.6 | API, Image | 2026-11-29 | API |
 | [MAGI-2: Text to Video](video/api_magi2_t2v.md) | Video | video | MAGI-2 | API, Text to Video | 2026-11-28 | API |
 | [MAGI-2: Reference to Video](video/api_magi2_r2v.md) | Video | video | MAGI-2 | API, Reference to Video | 2026-11-28 | API |
 | [MAGI-2: Image to Video](video/api_magi2_i2v.md) | Video | video | MAGI-2 | API, Image to Video | 2026-11-28 | API |
@@ -184,6 +187,8 @@
 | [Tripo P2: Image to Model](3d-model/api_tripo_p2_image_to_model.md) | 3D Model | 3d | Tripo P2 | 3D, API, Image to 3D | 2026-09-16 | API |
 | [Pruna P-Video 2: Text to Video](video/api_pruna_p_video_t2v.md) | Video | video | P-Video-2 | API, Text to Video | 2026-09-16 | API |
 | [Pruna P-Video 2: Image to Video](video/api_pruna_p_video_i2v.md) | Video | video | P-Video-2 | API, Image to Video | 2026-09-16 | API |
+| [Pruna P-Video-2 Pro Reference: Put a Subject in Another World](video/api_pruna_p_video_2_pro_reference.md) | Video | video | P-Video-2 | API, Image to Video | 2026-09-16 | API |
+| [Pruna P-Video-2 Pro Avatar: Portrait to Talking Video](characters-avatars/api_pruna_p_video_2_pro_avatar.md) | Characters & Avatars | video | P-Video-2 | API, Image to Video | 2026-09-16 | API |
 | [FastVideo FastH3: Text to Video](video/video_fastvideo_fasth3_t2v.md) | Video | video | MiniMax H3 | Text to Video, Int8 | 2026-09-15 | open source |
 | [FastVideo FastH3: Image to Video](video/video_fastvideo_fasth3_i2v.md) | Video | video | MiniMax H3 | Image to Video, Int8 | 2026-09-15 | open source |
 | [Surface Normal Estimation: Marigold V2](image-tools/image_marigold_v2_surface_normal_estimation.md) | Image Tools | image | Marigold v2 | Normal Estimation, Int8 | 2026-09-14 | open source |

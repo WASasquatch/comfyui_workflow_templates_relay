@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-803 templates.
+808 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -203,10 +203,12 @@
 | [GPT Image 2.5 Flare: Text to Image](image/api_openai_gpt_image_25_flare_t2i.md) | Image | image | GPT Image 2.5 | API, Text to Image | 2026-09-09 | API |
 | [GPT Image 2.5 Sunburst: Image Edit](image/api_openai_gpt_image_25_sunburst_image_edit.md) | Image | image | GPT Image 2.5 | API, Image Edit | 2026-09-09 | API |
 | [GPT Image 2.5 Sunburst: Text to Image](image/api_openai_gpt_image_25_sunburst_t2i.md) | Image | image | GPT Image 2.5 | API, Text to Image | 2026-09-09 | API |
+| [GPT Image 2.6 Flare: Animated GIF Loop](image/api_openai_gpt_image_26_flare_gif.md) | Image | image | GPT Image 2.6 | API, Image | 2026-11-29 | API |
 | [GPT Image 2.6 Flare: Image Edit](image/api_openai_gpt_image_26_flare_image_edit.md) | Image | image | GPT Image 2.6 | API, Image Edit | 2026-11-05 | API |
 | [GPT Image 2.6 Flare: Text to Image](image/api_openai_gpt_image_26_flare_t2i.md) | Image | image | GPT Image 2.6 | API, Text to Image | 2026-11-05 | API |
 | [GPT Image 2.6 Sunburst: Image Edit](image/api_openai_gpt_image_26_sunburst_image_edit.md) | Image | image | GPT Image 2.6 | API, Image Edit | 2026-11-05 | API |
 | [GPT Image 2.6 Sunburst: Text to Image](image/api_openai_gpt_image_26_sunburst_t2i.md) | Image | image | GPT Image 2.6 | API, Text to Image | 2026-11-05 | API |
+| [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) | Vector | image | GPT Image 2.6 | API, Vector | 2026-11-29 | API |
 | [GPT Image 2: Image Edit](image/api_openai_gpt_image_2_image_edit.md) | Image | image | GPT Image 2 | Image Edit, API | 2026-04-22 | API |
 | [GPT Image 2: Text to Image](image/api_openai_gpt_image_2_t2i.md) | Image | image | GPT Image 2 | API, Text to Image | 2026-04-22 | API |
 | [GPT-5.6 Luna](llm/api_openrouter_gpt5_6_luna.md) | LLM | llm | ChatGPT | API, Text Generation | 2026-07-22 | API |
@@ -541,6 +543,8 @@
 | [Prompt Multi Batch Generation](node-basics/templates_purz_batch_generation.md) | Node Basics | image | Z-Image-Turbo | Batch Generation, Image | 2026-03-21 | open source |
 | [Pruna P-Video 2: Image to Video](video/api_pruna_p_video_i2v.md) | Video | video | P-Video-2 | API, Image to Video | 2026-09-16 | API |
 | [Pruna P-Video 2: Text to Video](video/api_pruna_p_video_t2v.md) | Video | video | P-Video-2 | API, Text to Video | 2026-09-16 | API |
+| [Pruna P-Video-2 Pro Avatar: Portrait to Talking Video](characters-avatars/api_pruna_p_video_2_pro_avatar.md) | Characters & Avatars | video | P-Video-2 | API, Image to Video | 2026-09-16 | API |
+| [Pruna P-Video-2 Pro Reference: Put a Subject in Another World](video/api_pruna_p_video_2_pro_reference.md) | Video | video | P-Video-2 | API, Image to Video | 2026-09-16 | API |
 | [Qwen Image 2.1 Turbo: Image edit](image/image_qwen_image_2_1_turbo_image_edit.md) | Image | image | Qwen Image 2.1 | Image Edit | 2026-10-13 | open source |
 | [Qwen Image 2.1 Turbo: Text to Image](image/image_qwen_image_2_1_turbo_t2i.md) | Image | image | Qwen Image 2.1 | Int8, Text to Image, Turbo | 2026-10-13 | open source |
 | [Qwen Image 2.1: Image Edit](image/image_qwen_image_2_1_image_edit.md) | Image | image | Qwen Image 2.1 | Image Edit, Int8 | 2026-09-20 | open source |
@@ -635,6 +639,7 @@
 | [Seedance 2.5 Flash: Image to Video](video/api_bytedance_seedance2_5_flash_i2v.md) | Video | video | Seedance 2.5 | API, Image to Video | 2026-11-15 | API |
 | [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-11-15 | API |
 | [Seedance 2.5 Flash: Text to Video](video/api_bytedance_seedance2_5_flash_t2v.md) | Video | video | Seedance 2.5 | API, Text to Video | 2026-11-15 | API |
+| [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-12-02 | API |
 | [Seedance 2.5: FLF2V](video/api_seedance2_5_flf2v.md) | Video | video | Seedance 2.5 | API, FLF2V | 2026-08-07 | API |
 | [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-08-07 | API |
 | [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) | Video | video | Seedance 2.5 | API, Text to Video | 2026-08-07 | API |

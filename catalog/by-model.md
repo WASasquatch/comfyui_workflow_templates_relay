@@ -20,11 +20,11 @@ Model families as declared in `index.json`.
 | [LTX-2.3](#ltx-2-3) | 15 |
 | [Hunyuan3D](#hunyuan3d) | 14 |
 | [Nano Banana 2](#nano-banana-2) | 14 |
+| [Seedance 2.5](#seedance-2-5) | 14 |
 | [FLUX.1](#flux-1) | 13 |
 | [Kling](#kling) | 13 |
 | [None](#none) | 13 |
 | [Recraft](#recraft) | 13 |
-| [Seedance 2.5](#seedance-2-5) | 13 |
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
 | [ByteDance](#bytedance) | 12 |
 | [Ideogram](#ideogram) | 12 |
@@ -46,6 +46,7 @@ Model families as declared in `index.json`.
 | [Kling 3.0](#kling-3-0) | 8 |
 | [PixVerse](#pixverse) | 8 |
 | [FLUX 3 Image](#flux-3-image) | 7 |
+| [GPT Image 2.6](#gpt-image-2-6) | 7 |
 | [HiDream](#hidream) | 7 |
 | [Kling 4.0](#kling-4-0) | 7 |
 | [Kling O3](#kling-o3) | 7 |
@@ -61,7 +62,6 @@ Model families as declared in `index.json`.
 | [Fish Audio](#fish-audio) | 5 |
 | [Gemini Omni 1.1 Flash](#gemini-omni-1-1-flash) | 5 |
 | [Gemini Omni 1.2 Flash](#gemini-omni-1-2-flash) | 5 |
-| [GPT Image 2.6](#gpt-image-2-6) | 5 |
 | [Kling O1](#kling-o1) | 5 |
 | [Krea 2](#krea-2) | 5 |
 | [Luma](#luma) | 5 |
@@ -84,6 +84,7 @@ Model families as declared in `index.json`.
 | [Mage-Flow](#mage-flow) | 4 |
 | [Mai Image 2.6](#mai-image-2-6) | 4 |
 | [MoGe](#moge) | 4 |
+| [P-Video-2](#p-video-2) | 4 |
 | [Patina](#patina) | 4 |
 | [Quiver](#quiver) | 4 |
 | [Runway](#runway) | 4 |
@@ -141,7 +142,6 @@ Model families as declared in `index.json`.
 | [Muse Image](#muse-image) | 2 |
 | [OpenAI](#openai) | 2 |
 | [P-H3-Image](#p-h3-image) | 2 |
-| [P-Video-2](#p-video-2) | 2 |
 | [Pika](#pika) | 2 |
 | [Pixal3D](#pixal3d) | 2 |
 | [Qwen](#qwen) | 2 |
@@ -603,6 +603,25 @@ Model families as declared in `index.json`.
 - [Product Placement](product-ads/template_product_placement.md) — Product & Ads
 - [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) — Brand & Design
 
+<a id="seedance-2-5"></a>
+
+## Seedance 2.5
+
+- [Seedance 2.5 Flash: Image to Video](video/api_bytedance_seedance2_5_flash_i2v.md) — Video
+- [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) — Video
+- [Seedance 2.5 Flash: Text to Video](video/api_bytedance_seedance2_5_flash_t2v.md) — Video
+- [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) — Video
+- [Seedance 2.5: FLF2V](video/api_seedance2_5_flf2v.md) — Video
+- [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
+- [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) — Video
+- [Seedance2.5 1080P: Image to Video](video/api_seedance2_5_i2v_1080p.md) — Video
+- [Seedance2.5 1080P: Text to Video](video/api_seedance2_5_t2v_1080p.md) — Video
+- [Seedance2.5 Draft: Image to Video](video/api_seedance2_5_draft_i2v.md) — Video
+- [Seedance2.5 Draft: Reference to Video](video/api_seedance2_5_draft_r2v.md) — Video
+- [Seedance2.5 Draft: Text to Video](video/api_seedance2_5_draft_t2v.md) — Video
+- [Seedance2.5: Video Editing](video/api_seedance2_5_video_editing.md) — Video
+- [Video Extend: Seedance 2.5](video-tools/api_seedance2_5_video_extend.md) — Video Tools
+
 <a id="flux-1"></a>
 
 ## FLUX.1
@@ -674,24 +693,6 @@ Model families as declared in `index.json`.
 - [Recraft: Style Control Image Generation](image/api_recraft_image_gen_with_style_control.md) — Image
 - [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
 - [Style Transfer - Recraft Text-to-Image](image/template-recraft_create_style.md) — Image
-
-<a id="seedance-2-5"></a>
-
-## Seedance 2.5
-
-- [Seedance 2.5 Flash: Image to Video](video/api_bytedance_seedance2_5_flash_i2v.md) — Video
-- [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) — Video
-- [Seedance 2.5 Flash: Text to Video](video/api_bytedance_seedance2_5_flash_t2v.md) — Video
-- [Seedance 2.5: FLF2V](video/api_seedance2_5_flf2v.md) — Video
-- [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
-- [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) — Video
-- [Seedance2.5 1080P: Image to Video](video/api_seedance2_5_i2v_1080p.md) — Video
-- [Seedance2.5 1080P: Text to Video](video/api_seedance2_5_t2v_1080p.md) — Video
-- [Seedance2.5 Draft: Image to Video](video/api_seedance2_5_draft_i2v.md) — Video
-- [Seedance2.5 Draft: Reference to Video](video/api_seedance2_5_draft_r2v.md) — Video
-- [Seedance2.5 Draft: Text to Video](video/api_seedance2_5_draft_t2v.md) — Video
-- [Seedance2.5: Video Editing](video/api_seedance2_5_video_editing.md) — Video
-- [Video Extend: Seedance 2.5](video-tools/api_seedance2_5_video_extend.md) — Video Tools
 
 <a id="z-image-turbo"></a>
 
@@ -1008,6 +1009,18 @@ Model families as declared in `index.json`.
 - [FLUX 3 Image: Image Edit](image/api_bfl_flux3_image_edit.md) — Image
 - [FLUX 3 Image: Text to Image](image/api_bfl_flux3_t2i.md) — Image
 
+<a id="gpt-image-2-6"></a>
+
+## GPT Image 2.6
+
+- [Fashion Billboard Generator](image/api_openai_fashion_billboard_generator.md) — Image
+- [GPT Image 2.6 Flare: Animated GIF Loop](image/api_openai_gpt_image_26_flare_gif.md) — Image
+- [GPT Image 2.6 Flare: Image Edit](image/api_openai_gpt_image_26_flare_image_edit.md) — Image
+- [GPT Image 2.6 Flare: Text to Image](image/api_openai_gpt_image_26_flare_t2i.md) — Image
+- [GPT Image 2.6 Sunburst: Image Edit](image/api_openai_gpt_image_26_sunburst_image_edit.md) — Image
+- [GPT Image 2.6 Sunburst: Text to Image](image/api_openai_gpt_image_26_sunburst_t2i.md) — Image
+- [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) — Vector
+
 <a id="hidream"></a>
 
 ## HiDream
@@ -1172,16 +1185,6 @@ Model families as declared in `index.json`.
 - [Gemini Omni 1.2 Flash: Text to Video](video/api_google_gemini_omni_flash_1_2_t2v.md) — Video
 - [Gemini Omni 1.2 Flash: Video Edit](video-tools/api_google_gemini_omni_flash_1_2_edit.md) — Video Tools
 - [Video Extend: Gemini Omni 1.2 Flash](video-tools/api_google_gemini_omni_flash_1_2_extend.md) — Video Tools
-
-<a id="gpt-image-2-6"></a>
-
-## GPT Image 2.6
-
-- [Fashion Billboard Generator](image/api_openai_fashion_billboard_generator.md) — Image
-- [GPT Image 2.6 Flare: Image Edit](image/api_openai_gpt_image_26_flare_image_edit.md) — Image
-- [GPT Image 2.6 Flare: Text to Image](image/api_openai_gpt_image_26_flare_t2i.md) — Image
-- [GPT Image 2.6 Sunburst: Image Edit](image/api_openai_gpt_image_26_sunburst_image_edit.md) — Image
-- [GPT Image 2.6 Sunburst: Text to Image](image/api_openai_gpt_image_26_sunburst_t2i.md) — Image
 
 <a id="kling-o1"></a>
 
@@ -1391,6 +1394,15 @@ Model families as declared in `index.json`.
 - [Geometry Estimation: MoGe 3](image-tools/utility_moge3_geometry_estimation.md) — Image Tools
 - [MoGe: Panorama to Mesh](3d-model/3d_moge_panorama_to_mesh.md) — 3D Model
 - [MoGe: Perspective Geometry Estimation](3d-model/3d_moge_perspective_to_mesh.md) — 3D Model
+
+<a id="p-video-2"></a>
+
+## P-Video-2
+
+- [Pruna P-Video 2: Image to Video](video/api_pruna_p_video_i2v.md) — Video
+- [Pruna P-Video 2: Text to Video](video/api_pruna_p_video_t2v.md) — Video
+- [Pruna P-Video-2 Pro Avatar: Portrait to Talking Video](characters-avatars/api_pruna_p_video_2_pro_avatar.md) — Characters & Avatars
+- [Pruna P-Video-2 Pro Reference: Put a Subject in Another World](video/api_pruna_p_video_2_pro_reference.md) — Video
 
 <a id="patina"></a>
 
@@ -1833,13 +1845,6 @@ Model families as declared in `index.json`.
 
 - [P-H3-Image: Image Edit](image/image_p_h3_image_edit.md) — Image
 - [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) — Image
-
-<a id="p-video-2"></a>
-
-## P-Video-2
-
-- [Pruna P-Video 2: Image to Video](video/api_pruna_p_video_i2v.md) — Video
-- [Pruna P-Video 2: Text to Video](video/api_pruna_p_video_t2v.md) — Video
 
 <a id="pika"></a>
 
