@@ -6,18 +6,18 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 476 |
-| [Video](#video) | 154 |
-| [Image Edit](#image-edit) | 127 |
+| [API](#api) | 483 |
+| [Video](#video) | 156 |
+| [Image Edit](#image-edit) | 129 |
+| [Text to Image](#text-to-image) | 120 |
 | [Image](#image) | 119 |
-| [Text to Image](#text-to-image) | 119 |
 | [Image to Video](#image-to-video) | 94 |
 | [Text to Video](#text-to-video) | 60 |
 | [3D](#3d) | 55 |
 | [Int8](#int8) | 51 |
 | [Audio](#audio) | 36 |
 | [Image to 3D](#image-to-3d) | 35 |
-| [Video Edit](#video-edit) | 31 |
+| [Video Edit](#video-edit) | 32 |
 | [Image Upscale](#image-upscale) | 30 |
 | [FLF2V](#flf2v) | 29 |
 | [Reference to Video](#reference-to-video) | 27 |
@@ -46,10 +46,10 @@ Tags as declared in `index.json`.
 | [LLM](#llm) | 6 |
 | [Music](#music) | 6 |
 | [Style Transfer](#style-transfer) | 6 |
+| [TTS](#tts) | 6 |
 | [Audio to Video](#audio-to-video) | 5 |
 | [Portrait](#portrait) | 5 |
 | [Pose Map](#pose-map) | 5 |
-| [TTS](#tts) | 5 |
 | [Video Extend](#video-extend) | 5 |
 | [Video to Video](#video-to-video) | 5 |
 | [Element Segmentation](#element-segmentation) | 4 |
@@ -59,12 +59,13 @@ Tags as declared in `index.json`.
 | [Frame Interpolation](#frame-interpolation) | 3 |
 | [Game](#game) | 3 |
 | [Layer Decompose](#layer-decompose) | 3 |
+| [Speech to Text](#speech-to-text) | 3 |
 | [Batch Generation](#batch-generation) | 2 |
 | [Depth](#depth) | 2 |
 | [Layout](#layout) | 2 |
 | [Normal Estimation](#normal-estimation) | 2 |
 | [Restoration](#restoration) | 2 |
-| [Speech to Text](#speech-to-text) | 2 |
+| [Upscale](#upscale) | 2 |
 | [2x](#2x) | 1 |
 | [3D Texturing](#3d-texturing) | 1 |
 | [4x](#4x) | 1 |
@@ -75,7 +76,6 @@ Tags as declared in `index.json`.
 | [Fashion](#fashion) | 1 |
 | [Long Image](#long-image) | 1 |
 | [Music Cover](#music-cover) | 1 |
-| [Upscale](#upscale) | 1 |
 | [Upscaling](#upscaling) | 1 |
 | [Web Design](#web-design) | 1 |
 
@@ -128,6 +128,7 @@ Tags as declared in `index.json`.
 - [Claude: Opus 5.5](llm/api_anthropic_claude_opus_5_5.md) — LLM
 - [Claude: Sonnet 5](llm/api_anthropic_claude_sonnet5.md) — LLM
 - [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
+- [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
 - [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) — Characters & Avatars
 - [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
 - [Eleven v4: Text to Dialogue](audio/api_elevenlabs_v4_text_to_dialogue.md) — Audio
@@ -143,6 +144,8 @@ Tags as declared in `index.json`.
 - [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
 - [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) — Audio
 - [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) — Audio
+- [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) — Audio
+- [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) — Audio
 - [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) — Audio
 - [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) — Audio
 - [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) — Audio
@@ -153,7 +156,11 @@ Tags as declared in `index.json`.
 - [FLUX 3 Max: Text to Video](video/api_flux3_max_t2v.md) — Video
 - [FLUX 3 Video: Image to Video](video/api_bfl_flux3_i2v.md) — Video
 - [FLUX 3 Video: Text to Video](video/api_bfl_flux3_t2v.md) — Video
+- [FLUX 3.1 Image: Bounding Box Edit](image/api_bfl_flux3_1_image_bboxes.md) — Image
+- [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) — Image
+- [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) — Image
 - [Flux Video Edit](video/api_flux_video_edit.md) — Video
+- [Flux Video Upscale](video-tools/api_flux_video_upscale.md) — Video Tools
 - [Flux.1 [Pro]: Text to Image](image/api_bfl_flux_pro_t2i.md) — Image
 - [Flux.1 Kontext Max](image/api_bfl_flux_1_kontext_max_image.md) — Image
 - [Flux.1 Kontext Multiple Image Input](image/api_bfl_flux_1_kontext_multiple_images_input.md) — Image
@@ -574,9 +581,11 @@ Tags as declared in `index.json`.
 - [Capybara: Image to Video](video/video_capybara_v0_1_image_to_video.md) — Video
 - [Cast Swap: MiniMax H3 Max](video-tools/api_minimax_h3_max_recast.md) — Video Tools
 - [Change Any Objects](video-tools/templates_shane_change_any_objects.md) — Video Tools
+- [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
 - [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) — Characters & Avatars
 - [Exploded View Animation](product-ads/template_eric_exploded_view.md) — Product & Ads
 - [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) — Video
+- [Flux Video Upscale](video-tools/api_flux_video_upscale.md) — Video Tools
 - [Frame Interpolation: GIMM-VFI](video-tools/utility_gimm_frame_interpolation.md) — Video Tools
 - [Grok: Reference to Video](video/api_grok_reference_to_video.md) — Video
 - [Grok: Video generation](video/api_grok_video.md) — Video
@@ -755,6 +764,8 @@ Tags as declared in `index.json`.
 - [FLUX 3 Image Klein: Image Edit](image/image_flux3_klein_image_edit.md) — Image
 - [FLUX 3 Image: Bounding Box Edit](image/api_bfl_flux3_image_bboxes.md) — Image
 - [FLUX 3 Image: Image Edit](image/api_bfl_flux3_image_edit.md) — Image
+- [FLUX 3.1 Image: Bounding Box Edit](image/api_bfl_flux3_1_image_bboxes.md) — Image
+- [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) — Image
 - [Flux Kontext Dev Image Edit](image/flux_kontext_dev_basic.md) — Image
 - [Flux.1 [Pro]: Text to Image](image/api_bfl_flux_pro_t2i.md) — Image
 - [Flux.1 Kontext Max](image/api_bfl_flux_1_kontext_max_image.md) — Image
@@ -850,6 +861,131 @@ Tags as declared in `index.json`.
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
 - [Virtual Try On with Character - 4 in 1](product-ads/templates_rob_fashion_shoot_vton-4in1.app.md) — Product & Ads
 - [YouTube Thumbnail Generator](brand-design/template_eric_thumbnail_generator.md) — Brand & Design
+
+<a id="text-to-image"></a>
+
+## Text to Image
+
+- [AIrt MAchIne](video/templates_mjm_airt_machIne.md) — Video
+- [Anima Anime Text-to-Image Generation](image/image_anima_preview.md) — Image
+- [Anima Base v1: Text to Image](image/image_anima_base_v1.md) — Image
+- [Boogu Turbo: Text to Image](image/image_boogu_image_0_1_turbo_t2i.md) — Image
+- [Bria: FIBO 2.0 Text to Image](image/api_bria_fibo2_t2i.md) — Image
+- [Capybara: Text to Image](image/Image_capybara_v0_1_text_to_image.md) — Image
+- [Chroma1 Radiance Text to Image](image/image_chroma1_radiance_text_to_image.md) — Image
+- [Chroma: Text to Image](image/image_chroma_text_to_image.md) — Image
+- [Depth Estimation: Lotus](image-tools/image_lotus_depth_v1_1.md) — Image Tools
+- [Ernie Image Turbo: Text To Image](image/image_ernie_image_turbo.md) — Image
+- [Ernie Image: Text to Image](image/image_ernie_image.md) — Image
+- [FLUX 3 Image Klein Distilled: Text to Image](image/image_flux3_klein_distilled_t2i.md) — Image
+- [FLUX 3 Image Klein: Text to Image](image/image_flux3_klein_t2i.md) — Image
+- [FLUX 3 Image: Text to Image](image/api_bfl_flux3_t2i.md) — Image
+- [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) — Image
+- [Flux.1 Dev fp8: Text to Image](image/flux_dev_checkpoint_example.md) — Image
+- [Flux.1 Dev: Text to Image](image/flux_dev_full_text_to_image.md) — Image
+- [Flux.1 Krea Dev](image/flux1_krea_dev.md) — Image
+- [Flux.1 Schnell FP8](image/flux_schnell.md) — Image
+- [Flux.1 Schnell Full: Text to Image](image/flux_schnell_full_text_to_image.md) — Image
+- [FLUX.2 [Klein] 4B: Text to Image](image/image_flux2_klein_text_to_image.md) — Image
+- [FLUX.2 [Klein] 9B Distilled: Image Edit](image/image_flux2_klein_image_edit_9b_distilled.md) — Image
+- [FLUX.2 [Klein] 9B: Image Edit](image/image_flux2_klein_image_edit_9b_base.md) — Image
+- [FLUX.2 [Klein] 9B: Text to Image](image/image_flux2_text_to_image_9b.md) — Image
+- [FLUX.2 Dev](image/image_flux2.md) — Image
+- [FLUX.2 Dev Text to Image](image/image_flux2_text_to_image.md) — Image
+- [FLUX.2 Pro](image/api_flux2.md) — Image
+- [GPT Image 2.5 Flare: Text to Image](image/api_openai_gpt_image_25_flare_t2i.md) — Image
+- [GPT Image 2.5 Sunburst: Text to Image](image/api_openai_gpt_image_25_sunburst_t2i.md) — Image
+- [GPT Image 2.6 Flare: Text to Image](image/api_openai_gpt_image_26_flare_t2i.md) — Image
+- [GPT Image 2.6 Sunburst: Text to Image](image/api_openai_gpt_image_26_sunburst_t2i.md) — Image
+- [GPT Image 2: Text to Image](image/api_openai_gpt_image_2_t2i.md) — Image
+- [Grok Imagine Image 2.0: Text to Image](image/api_grok_imagine_image_2_t2i.md) — Image
+- [Grok Imagine Image Quality: Generation](image/api_grok_imagine_image_quality_image_generation.md) — Image
+- [Grok: Text to Image](image/api_grok_text_to_image.md) — Image
+- [HiDream I1 Dev](image/hidream_i1_dev.md) — Image
+- [HiDream I1 Fast](image/hidream_i1_fast.md) — Image
+- [HiDream I1 Full](image/hidream_i1_full.md) — Image
+- [HiDream O1 Dev](image/image_hidream_o1_dev.md) — Image
+- [HiDream O1 Full: Image generation](image/image_hidream_o1.md) — Image
+- [HY Image 3.5 Preview: Text to Image](image/api_tencent_hy_image_3_5_preview_t2i.md) — Image
+- [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) — Image
+- [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) — Image
+- [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) — Image
+- [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
+- [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) — Image
+- [Ideogram v4: Text to Image (API)](image/api_ideogram_v4_t2i.md) — Image
+- [Image to Video](video/templates_ohneis_i2v.md) — Video
+- [Kandinsky 5.0 Image Lite: Text to Image](image/image_kandinsky5_t2i.md) — Image
+- [Kling 3.0: Text to Image](image/api_kling_v3_t2i.md) — Image
+- [Kling 4.0: Text to Image](image/api_kling4_image_t2i.md) — Image
+- [Kling O1: Image](image/api_kling_omni_image.md) — Image
+- [Kling O3: Image Generation](image/api_kling_o3_image.md) — Image
+- [Krea 3: Text to Image](image/api_krea3_t2i.md) — Image
+- [Krea-2 Int8: Text to Image](image/image_krea2_turbo_t2i_int8.md) — Image
+- [Krea-2: Text to Image](image/image_krea2_turbo_t2i.md) — Image
+- [Krea2: Text to Image](image/api_krea2_t2i.md) — Image
+- [Lens Turbo: Text to Image](image/image_lens_turbo_t2i.md) — Image
+- [Lens: Text to Image](image/image_lens_t2i.md) — Image
+- [LongCat Image: Text to Image](image/image_longcat_text_to_image.md) — Image
+- [Luma Photon: Style Reference](image/api_luma_photon_style_ref.md) — Image
+- [Mage-Flow Turbo: Text to Image](image/image_mage_flow_turbo_t2i_int8.md) — Image
+- [Mage-Flow: Text to Image](image/image_mage_flow_t2i_int8.md) — Image
+- [Mai Image 2.6 Flash: Text to Image](image/api_openrouter_mai_image_26_flash.md) — Image
+- [Mai Image 2.6: Text to Image](image/api_openrouter_mai_image_26_t2i.md) — Image
+- [Ming Image 0.2 Design: Text to Image](image/image_ming_image_01_design_t2i.md) — Image
+- [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) — Image
+- [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) — Image
+- [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) — Image
+- [MOSS-Image Base: Layout-Guided Text to Image](image/image_moss_image_base_t2i_bboxes.md) — Image
+- [MOSS-Image Base: Text to Image](image/image_moss_image_base_t2i.md) — Image
+- [MOSS-Image: Layout-Guided Text to Image](image/image_moss_image_t2i_bboxes.md) — Image
+- [MOSS-Image: Text to Image](image/image_moss_image_t2i.md) — Image
+- [Muse Image 1.0: Text to Image](image/api_meta_muse_image_t2i.md) — Image
+- [Nano Banana](image/api_google_gemini_image.md) — Image
+- [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) — Image
+- [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) — Image
+- [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) — Image
+- [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) — Image
+- [NewBie Exp0.1: Anime Generation](image/image_newbieimage_exp0_1-t2i.md) — Image
+- [OmniGen2: Text to Image](image/image_omnigen2_t2i.md) — Image
+- [Ovis-Image Text to Image](image/image_ovis_text_to_image.md) — Image
+- [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) — Image
+- [PixelDiT: Text to Image](image/image_pixeldit_t2i.md) — Image
+- [Product Mockup(FLUX.2 Dev FP8)](image/image_flux2_fp8.md) — Image
+- [Qwen Image 2.1 Turbo: Text to Image](image/image_qwen_image_2_1_turbo_t2i.md) — Image
+- [Qwen Image 2.1: Text to Image](image/image_qwen_image_2_1_t2i.md) — Image
+- [Qwen Image 2512](image/image_qwen_Image_2512.md) — Image
+- [Qwen Image 2512: 360 Panorama Image](image/template_qwen_Image_2512_360_lora.md) — Image
+- [Qwen Image 3.0 Pro: Text to Image](image/api_qwen3_t2i.md) — Image
+- [Qwen Image: Gummy Animals LoRA](image/template_sugar_coated_gummy_style_qwen.md) — Image
+- [Qwen Image: Illustration LoRA](image/template_qwen_image_illustration_lora.md) — Image
+- [Qwen-Image 2512 Turbo](image/image_qwen_image_2512_with_2steps_lora.md) — Image
+- [Qwen-Image ControlNet Model Patch](image/image_qwen_image_controlnet_patch.md) — Image
+- [Qwen-Image Union Control](image/image_qwen_image_union_control_lora.md) — Image
+- [Qwen-Image: Text to Image](image/image_qwen_image.md) — Image
+- [Realistic 2k Images - Quick Variations](image/template_rob_realistic_2k_images_quick_variations.md) — Image
+- [Recraft 4.1: Text to Image](image/api_recraft_v4_1_t2i.md) — Image
+- [Recraft v4: Text to Image](image/api_recraft_v4_t2i.md) — Image
+- [Recraft: Color Control Image Generation](image/api_recraft_image_gen_with_color_control.md) — Image
+- [Recraft: Style Control Image Generation](image/api_recraft_image_gen_with_style_control.md) — Image
+- [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
+- [Runway: Text to Image](image/api_runway_text_to_image.md) — Image
+- [SD3.5 Simple](image/sd3.5_simple_example.md) — Image
+- [SDXL Refiner Prompt](image/sdxl_refiner_prompt_example.md) — Image
+- [SDXL Revision Text Prompts](image/sdxl_revision_text_prompts.md) — Image
+- [SDXL Simple](image/sdxl_simple_example.md) — Image
+- [SDXL Turbo](image/sdxlturbo_example.md) — Image
+- [SDXL1.0: Text to Image (Simple)](image/image_sdxl_simple.md) — Image
+- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
+- [Seedream 5.0 Flash: Text to Image](image/api_bytedance_seedream_5_0_flash_t2i.md) — Image
+- [Seedream 5.0 Lite: Text to Image](image/api_bytedance_seedream_5_0_lite_t2i.md) — Image
+- [Seedream 5.0 Pro: Text to Image](image/api_bytedance_seedream_5_0_pro_t2i.md) — Image
+- [Seedream 5.5: Text to Image](image/api_bytedance_seedream_5_5_t2i.md) — Image
+- [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) — Image
+- [Wan2.5: Text to Image](image/api_wan_text_to_image.md) — Image
+- [Z-Image Int8: Text to Image](image/image_z_image_int8.md) — Image
+- [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
+- [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
+- [Z-Image: Text to Image](image/image_z_image.md) — Image
 
 <a id="image"></a>
 
@@ -972,130 +1108,6 @@ Tags as declared in `index.json`.
 - [Wan2.5: Text to Image](image/api_wan_text_to_image.md) — Image
 - [YouTube Thumbnail Generator](brand-design/template_eric_thumbnail_generator.md) — Brand & Design
 - [Z-Image-Turbo Fun Union ControlNet](image/image_z_image_turbo_fun_union_controlnet.md) — Image
-- [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
-- [Z-Image: Text to Image](image/image_z_image.md) — Image
-
-<a id="text-to-image"></a>
-
-## Text to Image
-
-- [AIrt MAchIne](video/templates_mjm_airt_machIne.md) — Video
-- [Anima Anime Text-to-Image Generation](image/image_anima_preview.md) — Image
-- [Anima Base v1: Text to Image](image/image_anima_base_v1.md) — Image
-- [Boogu Turbo: Text to Image](image/image_boogu_image_0_1_turbo_t2i.md) — Image
-- [Bria: FIBO 2.0 Text to Image](image/api_bria_fibo2_t2i.md) — Image
-- [Capybara: Text to Image](image/Image_capybara_v0_1_text_to_image.md) — Image
-- [Chroma1 Radiance Text to Image](image/image_chroma1_radiance_text_to_image.md) — Image
-- [Chroma: Text to Image](image/image_chroma_text_to_image.md) — Image
-- [Depth Estimation: Lotus](image-tools/image_lotus_depth_v1_1.md) — Image Tools
-- [Ernie Image Turbo: Text To Image](image/image_ernie_image_turbo.md) — Image
-- [Ernie Image: Text to Image](image/image_ernie_image.md) — Image
-- [FLUX 3 Image Klein Distilled: Text to Image](image/image_flux3_klein_distilled_t2i.md) — Image
-- [FLUX 3 Image Klein: Text to Image](image/image_flux3_klein_t2i.md) — Image
-- [FLUX 3 Image: Text to Image](image/api_bfl_flux3_t2i.md) — Image
-- [Flux.1 Dev fp8: Text to Image](image/flux_dev_checkpoint_example.md) — Image
-- [Flux.1 Dev: Text to Image](image/flux_dev_full_text_to_image.md) — Image
-- [Flux.1 Krea Dev](image/flux1_krea_dev.md) — Image
-- [Flux.1 Schnell FP8](image/flux_schnell.md) — Image
-- [Flux.1 Schnell Full: Text to Image](image/flux_schnell_full_text_to_image.md) — Image
-- [FLUX.2 [Klein] 4B: Text to Image](image/image_flux2_klein_text_to_image.md) — Image
-- [FLUX.2 [Klein] 9B Distilled: Image Edit](image/image_flux2_klein_image_edit_9b_distilled.md) — Image
-- [FLUX.2 [Klein] 9B: Image Edit](image/image_flux2_klein_image_edit_9b_base.md) — Image
-- [FLUX.2 [Klein] 9B: Text to Image](image/image_flux2_text_to_image_9b.md) — Image
-- [FLUX.2 Dev](image/image_flux2.md) — Image
-- [FLUX.2 Dev Text to Image](image/image_flux2_text_to_image.md) — Image
-- [FLUX.2 Pro](image/api_flux2.md) — Image
-- [GPT Image 2.5 Flare: Text to Image](image/api_openai_gpt_image_25_flare_t2i.md) — Image
-- [GPT Image 2.5 Sunburst: Text to Image](image/api_openai_gpt_image_25_sunburst_t2i.md) — Image
-- [GPT Image 2.6 Flare: Text to Image](image/api_openai_gpt_image_26_flare_t2i.md) — Image
-- [GPT Image 2.6 Sunburst: Text to Image](image/api_openai_gpt_image_26_sunburst_t2i.md) — Image
-- [GPT Image 2: Text to Image](image/api_openai_gpt_image_2_t2i.md) — Image
-- [Grok Imagine Image 2.0: Text to Image](image/api_grok_imagine_image_2_t2i.md) — Image
-- [Grok Imagine Image Quality: Generation](image/api_grok_imagine_image_quality_image_generation.md) — Image
-- [Grok: Text to Image](image/api_grok_text_to_image.md) — Image
-- [HiDream I1 Dev](image/hidream_i1_dev.md) — Image
-- [HiDream I1 Fast](image/hidream_i1_fast.md) — Image
-- [HiDream I1 Full](image/hidream_i1_full.md) — Image
-- [HiDream O1 Dev](image/image_hidream_o1_dev.md) — Image
-- [HiDream O1 Full: Image generation](image/image_hidream_o1.md) — Image
-- [HY Image 3.5 Preview: Text to Image](image/api_tencent_hy_image_3_5_preview_t2i.md) — Image
-- [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) — Image
-- [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) — Image
-- [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) — Image
-- [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
-- [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) — Image
-- [Ideogram v4: Text to Image (API)](image/api_ideogram_v4_t2i.md) — Image
-- [Image to Video](video/templates_ohneis_i2v.md) — Video
-- [Kandinsky 5.0 Image Lite: Text to Image](image/image_kandinsky5_t2i.md) — Image
-- [Kling 3.0: Text to Image](image/api_kling_v3_t2i.md) — Image
-- [Kling 4.0: Text to Image](image/api_kling4_image_t2i.md) — Image
-- [Kling O1: Image](image/api_kling_omni_image.md) — Image
-- [Kling O3: Image Generation](image/api_kling_o3_image.md) — Image
-- [Krea 3: Text to Image](image/api_krea3_t2i.md) — Image
-- [Krea-2 Int8: Text to Image](image/image_krea2_turbo_t2i_int8.md) — Image
-- [Krea-2: Text to Image](image/image_krea2_turbo_t2i.md) — Image
-- [Krea2: Text to Image](image/api_krea2_t2i.md) — Image
-- [Lens Turbo: Text to Image](image/image_lens_turbo_t2i.md) — Image
-- [Lens: Text to Image](image/image_lens_t2i.md) — Image
-- [LongCat Image: Text to Image](image/image_longcat_text_to_image.md) — Image
-- [Luma Photon: Style Reference](image/api_luma_photon_style_ref.md) — Image
-- [Mage-Flow Turbo: Text to Image](image/image_mage_flow_turbo_t2i_int8.md) — Image
-- [Mage-Flow: Text to Image](image/image_mage_flow_t2i_int8.md) — Image
-- [Mai Image 2.6 Flash: Text to Image](image/api_openrouter_mai_image_26_flash.md) — Image
-- [Mai Image 2.6: Text to Image](image/api_openrouter_mai_image_26_t2i.md) — Image
-- [Ming Image 0.2 Design: Text to Image](image/image_ming_image_01_design_t2i.md) — Image
-- [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) — Image
-- [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) — Image
-- [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) — Image
-- [MOSS-Image Base: Layout-Guided Text to Image](image/image_moss_image_base_t2i_bboxes.md) — Image
-- [MOSS-Image Base: Text to Image](image/image_moss_image_base_t2i.md) — Image
-- [MOSS-Image: Layout-Guided Text to Image](image/image_moss_image_t2i_bboxes.md) — Image
-- [MOSS-Image: Text to Image](image/image_moss_image_t2i.md) — Image
-- [Muse Image 1.0: Text to Image](image/api_meta_muse_image_t2i.md) — Image
-- [Nano Banana](image/api_google_gemini_image.md) — Image
-- [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) — Image
-- [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) — Image
-- [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) — Image
-- [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) — Image
-- [NewBie Exp0.1: Anime Generation](image/image_newbieimage_exp0_1-t2i.md) — Image
-- [OmniGen2: Text to Image](image/image_omnigen2_t2i.md) — Image
-- [Ovis-Image Text to Image](image/image_ovis_text_to_image.md) — Image
-- [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) — Image
-- [PixelDiT: Text to Image](image/image_pixeldit_t2i.md) — Image
-- [Product Mockup(FLUX.2 Dev FP8)](image/image_flux2_fp8.md) — Image
-- [Qwen Image 2.1 Turbo: Text to Image](image/image_qwen_image_2_1_turbo_t2i.md) — Image
-- [Qwen Image 2.1: Text to Image](image/image_qwen_image_2_1_t2i.md) — Image
-- [Qwen Image 2512](image/image_qwen_Image_2512.md) — Image
-- [Qwen Image 2512: 360 Panorama Image](image/template_qwen_Image_2512_360_lora.md) — Image
-- [Qwen Image 3.0 Pro: Text to Image](image/api_qwen3_t2i.md) — Image
-- [Qwen Image: Gummy Animals LoRA](image/template_sugar_coated_gummy_style_qwen.md) — Image
-- [Qwen Image: Illustration LoRA](image/template_qwen_image_illustration_lora.md) — Image
-- [Qwen-Image 2512 Turbo](image/image_qwen_image_2512_with_2steps_lora.md) — Image
-- [Qwen-Image ControlNet Model Patch](image/image_qwen_image_controlnet_patch.md) — Image
-- [Qwen-Image Union Control](image/image_qwen_image_union_control_lora.md) — Image
-- [Qwen-Image: Text to Image](image/image_qwen_image.md) — Image
-- [Realistic 2k Images - Quick Variations](image/template_rob_realistic_2k_images_quick_variations.md) — Image
-- [Recraft 4.1: Text to Image](image/api_recraft_v4_1_t2i.md) — Image
-- [Recraft v4: Text to Image](image/api_recraft_v4_t2i.md) — Image
-- [Recraft: Color Control Image Generation](image/api_recraft_image_gen_with_color_control.md) — Image
-- [Recraft: Style Control Image Generation](image/api_recraft_image_gen_with_style_control.md) — Image
-- [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
-- [Runway: Text to Image](image/api_runway_text_to_image.md) — Image
-- [SD3.5 Simple](image/sd3.5_simple_example.md) — Image
-- [SDXL Refiner Prompt](image/sdxl_refiner_prompt_example.md) — Image
-- [SDXL Revision Text Prompts](image/sdxl_revision_text_prompts.md) — Image
-- [SDXL Simple](image/sdxl_simple_example.md) — Image
-- [SDXL Turbo](image/sdxlturbo_example.md) — Image
-- [SDXL1.0: Text to Image (Simple)](image/image_sdxl_simple.md) — Image
-- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
-- [Seedream 5.0 Flash: Text to Image](image/api_bytedance_seedream_5_0_flash_t2i.md) — Image
-- [Seedream 5.0 Lite: Text to Image](image/api_bytedance_seedream_5_0_lite_t2i.md) — Image
-- [Seedream 5.0 Pro: Text to Image](image/api_bytedance_seedream_5_0_pro_t2i.md) — Image
-- [Seedream 5.5: Text to Image](image/api_bytedance_seedream_5_5_t2i.md) — Image
-- [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) — Image
-- [Wan2.5: Text to Image](image/api_wan_text_to_image.md) — Image
-- [Z-Image Int8: Text to Image](image/image_z_image_int8.md) — Image
-- [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
 - [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
 - [Z-Image: Text to Image](image/image_z_image.md) — Image
 
@@ -1468,6 +1480,7 @@ Tags as declared in `index.json`.
 - [Bernini-R: Video Edit](video/video_bernini_r_video_editing.md) — Video
 - [Capybara: Video Edit](video/video_capybara_v0_1_video_edit.md) — Video
 - [Cast Swap: MiniMax H3 Max](video-tools/api_minimax_h3_max_recast.md) — Video Tools
+- [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
 - [Flux Video Edit](video/api_flux_video_edit.md) — Video
 - [Gemini Omni 1.1 Flash: Video Edit](video/api_google_gemini_omni_flash_1_1_edit.md) — Video
 - [Gemini Omni 1.2 Flash: Video Edit](video-tools/api_google_gemini_omni_flash_1_2_edit.md) — Video Tools
@@ -2005,6 +2018,17 @@ Tags as declared in `index.json`.
 - [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) — Product & Ads
 - [Style Transfer - Recraft Text-to-Image](image/template-recraft_create_style.md) — Image
 
+<a id="tts"></a>
+
+## TTS
+
+- [Breeze TTS 2: Text to Speech](audio/breeze_tts2_tts.md) — Audio
+- [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) — Audio
+- [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) — Audio
+- [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) — Audio
+- [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) — Audio
+- [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) — Audio
+
 <a id="audio-to-video"></a>
 
 ## Audio to Video
@@ -2034,16 +2058,6 @@ Tags as declared in `index.json`.
 - [Pose Map: DWPose OpenPose](video-tools/utility-openpose-video.md) — Video Tools
 - [Pose Map: SDPose-OOD](image-tools/utility_sdpose_ood_image_to_pose.md) — Image Tools
 - [Pose Map: SDPose-OOD](video-tools/utility_sdpose_ood_video_to_pose_map.md) — Video Tools
-
-<a id="tts"></a>
-
-## TTS
-
-- [Breeze TTS 2: Text to Speech](audio/breeze_tts2_tts.md) — Audio
-- [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) — Audio
-- [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) — Audio
-- [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) — Audio
-- [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) — Audio
 
 <a id="video-extend"></a>
 
@@ -2125,6 +2139,14 @@ Tags as declared in `index.json`.
 - [Layer Decomposition: Qwen-Image-Layered Control](image-tools/image_qwen_image_layered_control.md) — Image Tools
 - [Layer Decomposition: Seedream 5.0 Pro](image-tools/api_bytedance_seedream_5_0_layer_separation.md) — Image Tools
 
+<a id="speech-to-text"></a>
+
+## Speech to Text
+
+- [ElevenLabs: Speech to text](audio/api_elevenLabs_speech_to_text.md) — Audio
+- [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) — Audio
+- [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) — Audio
+
 <a id="batch-generation"></a>
 
 ## Batch Generation
@@ -2160,12 +2182,12 @@ Tags as declared in `index.json`.
 - [Video Upscale: RelayVSR 2x](video-tools/utility_relayvsr_video_x2_upscale.md) — Video Tools
 - [Video Upscale: RelayVSR 4x](video-tools/utility_relayvsr_video_x4_upscale.md) — Video Tools
 
-<a id="speech-to-text"></a>
+<a id="upscale"></a>
 
-## Speech to Text
+## Upscale
 
-- [ElevenLabs: Speech to text](audio/api_elevenLabs_speech_to_text.md) — Audio
-- [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) — Audio
+- [Flux Video Upscale](video-tools/api_flux_video_upscale.md) — Video Tools
+- [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) — Video Tools
 
 <a id="2x"></a>
 
@@ -2226,12 +2248,6 @@ Tags as declared in `index.json`.
 ## Music Cover
 
 - [YuE2: Music Cover](audio/audio_yue2_music_cover.md) — Audio
-
-<a id="upscale"></a>
-
-## Upscale
-
-- [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) — Video Tools
 
 <a id="upscaling"></a>
 

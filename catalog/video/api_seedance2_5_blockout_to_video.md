@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_blockout_to_video-1.webp" width="360" alt="Seedance 2.5: 3D Blockout to Video api_seedance2_5_blockout_to_video-1.webp"> <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_blockout_to_video-2.webp" width="360" alt="Seedance 2.5: 3D Blockout to Video api_seedance2_5_blockout_to_video-2.webp">
 
-> Upload a grey-box 3D blockout and reference images of the cast, props and set. Seedance 2.5 renders the final shot and keeps the blockout's camera move, blocking and timing across 4 to 30 seconds.
+> Upload a grey-box 3D blockout and reference images of the cast, props and set. Seedance 2.5 renders the final shot and keeps the camera move, blocking and timing of the blockout across 4 to 30 seconds.
 
 ## Get the workflow
 

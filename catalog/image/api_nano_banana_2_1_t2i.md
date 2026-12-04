@@ -19,12 +19,12 @@
 | Category | Foundation › Image |
 | Output | image |
 | Models | Nano Banana |
-| Tags | Text to Image, API, Image |
+| Tags | API, Image, Text to Image |
 | Type | API |
 | Date | 2026-10-06 |
 | Author | ComfyUI |
 | Min ComfyUI version | 0.39.1 |
-| Usage | 3093 |
+| Usage | 2703 |
 | Nodes | 2 |
 
 ## Inputs & outputs

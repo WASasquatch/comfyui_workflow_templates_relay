@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-808 templates.
+815 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -98,6 +98,7 @@
 | [Claude: Sonnet 5](llm/api_anthropic_claude_sonnet5.md) | LLM | llm | Claude | API, Text Generation | 2026-07-22 | API |
 | [Color Adjustment Blueprints Showcase](node-basics/basic_image_color_adjustment.md) | Node Basics | image | None | Node Basics | 2026-04-24 | open source |
 | [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) | Product & Ads | image | ByteDance, Seedream | API, Image Edit, Relight | 2025-12-15 | API |
+| [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) | Video Tools | video | LTX-2.5 | API, Video, Video Edit | 2026-12-03 | API |
 | [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) | Characters & Avatars | video | Creatify Aurora 2.0 | API, Lip Sync, Video | 2026-11-20 | API |
 | [Depth Estimation: Depth Anything 3](image-tools/utility_depth_anything3_image_depth_estimation.md) | Image Tools | image | Depth Anything v3 | ControlNet | 2026-06-12 | open source |
 | [Depth Estimation: Lotus](image-tools/image_lotus_depth_v1_1.md) | Image Tools | image | SD1.5, Stability | Image, Text to Image | 2025-05-21 | open source |
@@ -129,6 +130,8 @@
 | [FireRed Image Edit 1.1: Image Edit](image/image_firered_image_edit1_1.md) | Image | image | FireRed Image Edit 1.1 | Image Edit | 2026-03-06 | open source |
 | [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) | Audio | audio | Fish Audio | API, TTS | 2026-10-13 | API |
 | [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) | Audio | audio | Fish Audio | API, TTS | 2026-10-13 | API |
+| [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) | Audio | audio | Fish Audio | API, TTS | 2026-12-03 | API |
+| [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) | Audio | audio | Fish Audio | API, Speech to Text | 2026-12-03 | API |
 | [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) | Audio | audio | Fish Audio | API, Speech to Text | 2026-08-31 | API |
 | [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) | Audio | audio | Fish Audio | API, TTS | 2026-08-31 | API |
 | [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) | Audio | audio | Fish Audio | API, TTS, Voice Cloning | 2026-08-31 | API |
@@ -143,8 +146,12 @@
 | [FLUX 3 Max: Text to Video](video/api_flux3_max_t2v.md) | Video | video | FLUX 3 Video | API, Text to Video | 2026-10-20 | API |
 | [FLUX 3 Video: Image to Video](video/api_bfl_flux3_i2v.md) | Video | video | FLUX 3 Video | API, Image to Video | 2026-08-04 | API |
 | [FLUX 3 Video: Text to Video](video/api_bfl_flux3_t2v.md) | Video | video | FLUX 3 Video | API, Text to Video | 2026-08-04 | API |
+| [FLUX 3.1 Image: Bounding Box Edit](image/api_bfl_flux3_1_image_bboxes.md) | Image | image | FLUX 3.1 Image | API, Image Edit | 2026-12-03 | API |
+| [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) | Image | image | FLUX 3.1 Image | Image Edit, API | 2026-12-03 | API |
+| [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) | Image | image | FLUX 3.1 Image | Text to Image, API | 2026-12-03 | API |
 | [Flux Kontext Dev Image Edit](image/flux_kontext_dev_basic.md) | Image | image | FLUX.1 Kontext, FLUX | Image Edit | 2025-06-26 | open source |
 | [Flux Video Edit](video/api_flux_video_edit.md) | Video | video | FLUX | API, Video Edit | 2026-09-14 | API |
+| [Flux Video Upscale](video-tools/api_flux_video_upscale.md) | Video Tools | video | FLUX | API, Upscale, Video | 2026-12-03 | API |
 | [Flux.1 [Pro]: Text to Image](image/api_bfl_flux_pro_t2i.md) | Image | image | FLUX, FLUX.1 | API, Image, Image Edit | 2025-05-01 | API |
 | [Flux.1 Canny Model](image/flux_canny_model_example.md) | Image | image | FLUX.1, FLUX | ControlNet, Image | 2025-03-01 | open source |
 | [Flux.1 Depth Lora](image/flux_depth_lora_example.md) | Image | image | FLUX, FLUX.1 | ControlNet, Image | 2025-03-01 | open source |
@@ -484,7 +491,7 @@
 | [Nano Banana 2 Lite: Image Edit](image/api_nano_banana_2_lite_image_edit.md) | Image | image | Nano Banana 2 | API, Image Edit | 2026-06-30 | API |
 | [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) | Image | image | Nano Banana 2 | API, Text to Image | 2026-06-30 | API |
 | [Nano Banana 2.1: Image Edit](image/api_nano_banana_2_1_image_edit.md) | Image | image | Nano Banana | Image Edit, Image, API | 2026-10-06 | API |
-| [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) | Image | image | Nano Banana | Text to Image, API, Image | 2026-10-06 | API |
+| [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) | Image | image | Nano Banana | API, Image, Text to Image | 2026-10-06 | API |
 | [Nano Banana 2: Image Edit](image/api_google_nano_banana2_image_edit.md) | Image | image | Google, Nano Banana 2 | API, Image Edit | 2026-02-26 | API |
 | [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) | Image | image | Nano Banana 2 | API, Text to Image | 2026-06-16 | API |
 | [Nano Banana Pro](image/api_nano_banana_pro.md) | Image | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Image, Image Edit | 2025-11-21 | API |

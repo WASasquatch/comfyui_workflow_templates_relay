@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 53.8 GB |
 | Min ComfyUI version | 0.3.31 |
-| Usage | 120 |
+| Usage | 114 |
 | Nodes | 28 |
 
 ## Inputs & outputs

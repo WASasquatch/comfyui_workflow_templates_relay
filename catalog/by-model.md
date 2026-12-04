@@ -8,7 +8,7 @@ Model families as declared in `index.json`.
 |---|---|
 | [Nano Banana Pro](#nano-banana-pro) | 42 |
 | [Wan](#wan) | 36 |
-| [FLUX](#flux) | 33 |
+| [FLUX](#flux) | 34 |
 | [Google](#google) | 30 |
 | [MiniMax H3](#minimax-h3) | 29 |
 | [Wan2.1](#wan2-1) | 20 |
@@ -30,11 +30,11 @@ Model families as declared in `index.json`.
 | [Ideogram](#ideogram) | 12 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
 | [Tripo](#tripo) | 12 |
+| [LTX-2.5](#ltx-2-5) | 11 |
 | [Meshy](#meshy) | 11 |
 | [Stability](#stability) | 11 |
 | [ACE-Step](#ace-step) | 10 |
 | [FLUX.2 Klein](#flux-2-klein) | 10 |
-| [LTX-2.5](#ltx-2-5) | 10 |
 | [Qwen-Image](#qwen-image) | 10 |
 | [Vidu](#vidu) | 10 |
 | [ElevenLabs](#elevenlabs) | 9 |
@@ -45,6 +45,7 @@ Model families as declared in `index.json`.
 | [Topaz](#topaz) | 9 |
 | [Kling 3.0](#kling-3-0) | 8 |
 | [PixVerse](#pixverse) | 8 |
+| [Fish Audio](#fish-audio) | 7 |
 | [FLUX 3 Image](#flux-3-image) | 7 |
 | [GPT Image 2.6](#gpt-image-2-6) | 7 |
 | [HiDream](#hidream) | 7 |
@@ -59,7 +60,6 @@ Model families as declared in `index.json`.
 | [Seedream](#seedream) | 6 |
 | [Anima](#anima) | 5 |
 | [ChatGPT](#chatgpt) | 5 |
-| [Fish Audio](#fish-audio) | 5 |
 | [Gemini Omni 1.1 Flash](#gemini-omni-1-1-flash) | 5 |
 | [Gemini Omni 1.2 Flash](#gemini-omni-1-2-flash) | 5 |
 | [Kling O1](#kling-o1) | 5 |
@@ -95,6 +95,7 @@ Model families as declared in `index.json`.
 | [wan2.2 Animate](#wan2-2-animate) | 4 |
 | [Wan2.7](#wan2-7) | 4 |
 | [Boogu](#boogu) | 3 |
+| [FLUX 3.1 Image](#flux-3-1-image) | 3 |
 | [Gemini Omni](#gemini-omni) | 3 |
 | [GPT Image 2](#gpt-image-2) | 3 |
 | [HappyHorse 1.1](#happyhorse-1-1) | 3 |
@@ -315,6 +316,7 @@ Model families as declared in `index.json`.
 - [Chroma: Text to Image](image/image_chroma_text_to_image.md) — Image
 - [Flux Kontext Dev Image Edit](image/flux_kontext_dev_basic.md) — Image
 - [Flux Video Edit](video/api_flux_video_edit.md) — Video
+- [Flux Video Upscale](video-tools/api_flux_video_upscale.md) — Video Tools
 - [Flux.1 [Pro]: Text to Image](image/api_bfl_flux_pro_t2i.md) — Image
 - [Flux.1 Canny Model](image/flux_canny_model_example.md) — Image
 - [Flux.1 Depth Lora](image/flux_depth_lora_example.md) — Image
@@ -780,6 +782,22 @@ Model families as declared in `index.json`.
 - [Tripo3.0: Image to Model](3d-model/api_tripo3_0_image_to_model.md) — 3D Model
 - [Tripo3.0: Text to Model](3d-model/api_tripo3_0_text_to_model.md) — 3D Model
 
+<a id="ltx-2-5"></a>
+
+## LTX-2.5
+
+- [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
+- [LTX-2.5 (Pro): FLF2V](video/api_ltx2_5_flf2v.md) — Video
+- [LTX-2.5 (Pro): Image to Video](video/api_ltx2_5_i2v.md) — Video
+- [LTX-2.5 (Pro): Text to Video](video/api_ltx2_5_t2v.md) — Video
+- [LTX-2.5 DFR: Image to Video](video/video_ltx2_5_dfr_i2v.md) — Video
+- [LTX-2.5: FLF2V](video/video_ltx2_5_flf2v.md) — Video
+- [LTX-2.5: Image to Video](video/video_ltx2_5_i2v.md) — Video
+- [LTX-2.5: Text to Video](video/video_ltx2_5_t2v.md) — Video
+- [Reframe: LTX VFX](video-tools/api_ltx_video_reframe.md) — Video Tools
+- [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) — Video Tools
+- [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) — Video Tools
+
 <a id="meshy"></a>
 
 ## Meshy
@@ -841,21 +859,6 @@ Model families as declared in `index.json`.
 - [FLUX.2 Klein KV: Image Edit](image/image_flux2_klein_9b_kv_image_edit.md) — Image
 - [Image Outpainting: FLUX.2 Klein 9B](image-tools/templates_doc_workbox_klein_9b_image_extend.md) — Image Tools
 - [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md) — 3D Model
-
-<a id="ltx-2-5"></a>
-
-## LTX-2.5
-
-- [LTX-2.5 (Pro): FLF2V](video/api_ltx2_5_flf2v.md) — Video
-- [LTX-2.5 (Pro): Image to Video](video/api_ltx2_5_i2v.md) — Video
-- [LTX-2.5 (Pro): Text to Video](video/api_ltx2_5_t2v.md) — Video
-- [LTX-2.5 DFR: Image to Video](video/video_ltx2_5_dfr_i2v.md) — Video
-- [LTX-2.5: FLF2V](video/video_ltx2_5_flf2v.md) — Video
-- [LTX-2.5: Image to Video](video/video_ltx2_5_i2v.md) — Video
-- [LTX-2.5: Text to Video](video/video_ltx2_5_t2v.md) — Video
-- [Reframe: LTX VFX](video-tools/api_ltx_video_reframe.md) — Video Tools
-- [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) — Video Tools
-- [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) — Video Tools
 
 <a id="qwen-image"></a>
 
@@ -996,6 +999,18 @@ Model families as declared in `index.json`.
 - [PixVerse V6 Max: Text to Video](video/api_pixverse_v6_max_t2v.md) — Video
 - [PixVerse: Image to Video](video/api_pixverse_i2v.md) — Video
 - [PixVerse: Text to Video](video/api_pixverse_t2v.md) — Video
+
+<a id="fish-audio"></a>
+
+## Fish Audio
+
+- [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) — Audio
+- [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) — Audio
+- [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) — Audio
+- [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) — Audio
+- [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) — Audio
+- [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) — Audio
+- [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) — Audio
 
 <a id="flux-3-image"></a>
 
@@ -1155,16 +1170,6 @@ Model families as declared in `index.json`.
 - [GPT-5.6: Sol](llm/api_openrouter_gpt5_6_sol.md) — LLM
 - [GPT-6 Astra](llm/api_openai_gpt6_astra.md) — LLM
 - [OpenAI: ChatGPT](llm/api_openai_chat.md) — LLM
-
-<a id="fish-audio"></a>
-
-## Fish Audio
-
-- [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) — Audio
-- [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) — Audio
-- [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) — Audio
-- [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) — Audio
-- [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) — Audio
 
 <a id="gemini-omni-1-1-flash"></a>
 
@@ -1492,6 +1497,14 @@ Model families as declared in `index.json`.
 - [Boogu image 0.1 Edit](image/image_boogu_image_0_1_edit.md) — Image
 - [Boogu image 0.1 Edit Int8](image/image_boogu_image_0_1_edit_int8.md) — Image
 - [Boogu Turbo: Text to Image](image/image_boogu_image_0_1_turbo_t2i.md) — Image
+
+<a id="flux-3-1-image"></a>
+
+## FLUX 3.1 Image
+
+- [FLUX 3.1 Image: Bounding Box Edit](image/api_bfl_flux3_1_image_bboxes.md) — Image
+- [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) — Image
+- [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) — Image
 
 <a id="gemini-omni"></a>
 

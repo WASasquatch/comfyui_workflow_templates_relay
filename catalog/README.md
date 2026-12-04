@@ -1,16 +1,16 @@
 # ComfyUI workflow template catalog
 
-Generated from [`Comfy-Org/workflow_templates@9718128`](https://github.com/Comfy-Org/workflow_templates/tree/97181282ce2832175ca70e76b5c355c013e3a9a8/templates) (upstream commit 2026-12-02).
+Generated from [`Comfy-Org/workflow_templates@28534f7`](https://github.com/Comfy-Org/workflow_templates/tree/28534f74305d5a47d3e4872873813413c20ddf48/templates) (upstream commit 2026-12-03).
 
 ## Categories
 
 | Group | Category | Templates | Output |
 |---|---|---|---|
-| Foundation | [Image](image/README.md) | 234 | image |
+| Foundation | [Image](image/README.md) | 237 | image |
 | Foundation | [Image Tools](image-tools/README.md) | 59 | image |
 | Foundation | [Video](video/README.md) | 228 | video |
-| Foundation | [Video Tools](video-tools/README.md) | 59 | video |
-| Foundation | [Audio](audio/README.md) | 56 | audio |
+| Foundation | [Video Tools](video-tools/README.md) | 61 | video |
+| Foundation | [Audio](audio/README.md) | 58 | audio |
 | Foundation | [3D Model](3d-model/README.md) | 59 | 3d |
 | Foundation | [Vector](vector/README.md) | 10 | image |
 | Foundation | [LLM](llm/README.md) | 25 | llm |

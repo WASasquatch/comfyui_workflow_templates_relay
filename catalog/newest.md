@@ -2,10 +2,17 @@
 
 [← Catalog](README.md)
 
-808 templates.
+815 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) | Video Tools | video | LTX-2.5 | API, Video, Video Edit | 2026-12-03 | API |
+| [Flux Video Upscale](video-tools/api_flux_video_upscale.md) | Video Tools | video | FLUX | API, Upscale, Video | 2026-12-03 | API |
+| [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) | Audio | audio | Fish Audio | API, Speech to Text | 2026-12-03 | API |
+| [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) | Audio | audio | Fish Audio | API, TTS | 2026-12-03 | API |
+| [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) | Image | image | FLUX 3.1 Image | Text to Image, API | 2026-12-03 | API |
+| [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) | Image | image | FLUX 3.1 Image | Image Edit, API | 2026-12-03 | API |
+| [FLUX 3.1 Image: Bounding Box Edit](image/api_bfl_flux3_1_image_bboxes.md) | Image | image | FLUX 3.1 Image | API, Image Edit | 2026-12-03 | API |
 | [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-12-02 | API |
 | [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) | Video | video | OmniHuman 2.0, ByteDance | API, Image to Video, Lip Sync | 2026-12-02 | API |
 | [Image Upscale: Bria Upscale Exact](image-tools/utility_bria_upscale_exact.md) | Image Tools | image | BRIA | API, Image Upscale | 2026-12-01 | API |
@@ -149,7 +156,7 @@
 | [Vidu Q4 Preview: Image to Video](video/api_vidu_q4_preview_i2v.md) | Video | video | Vidu Q4 | API, Image to Video | 2026-10-07 | API |
 | [Kling: Virtual Try On](image/api_kling_vto.md) | Image | image | Kling | Virtual Try-On | 2026-10-07 | API |
 | [Clarity AI: Crystal Upscaler](image-tools/api_clarity_ai_crystal_upscale.md) | Image Tools | image | Crystal Upscaler | Image Upscale | 2026-10-07 | API |
-| [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) | Image | image | Nano Banana | Text to Image, API, Image | 2026-10-06 | API |
+| [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) | Image | image | Nano Banana | API, Image, Text to Image | 2026-10-06 | API |
 | [Nano Banana 2.1: Image Edit](image/api_nano_banana_2_1_image_edit.md) | Image | image | Nano Banana | Image Edit, Image, API | 2026-10-06 | API |
 | [Eleven v4: Text to Speech](audio/api_elevenlabs_v4_text_to_speech.md) | Audio | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
 | [Eleven v4: Text to Dialogue](audio/api_elevenlabs_v4_text_to_dialogue.md) | Audio | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
