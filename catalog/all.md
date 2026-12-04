@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-815 templates.
+818 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -17,16 +17,16 @@
 | [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Brand Design, Image Edit | 2026-01-13 | API |
 | [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) | Characters & Avatars | image | Nano Banana 2 | API, Image, Image Edit | 2026-05-21 | API |
 | [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) | Product & Ads | image | Nano Banana Pro, Google | API, Image Edit, Image | 2025-12-06 | API |
-| [ACE Step v1 M2M Editing](audio/audio_ace_step_1_m2m_editing.md) | Audio | audio | ACE-Step | Audio Editing, Audio | 2025-03-01 | open source |
-| [ACE Step v1 Text to Song](audio/audio_ace_step_1_t2a_song.md) | Audio | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
-| [ACE-Step 1.5 AI Lyric Song Generation](audio/audio_ace_step_1_5_split_llm.md) | Audio | audio | ACE-Step, Google Gemini | API, Text to Audio | 2026-02-09 | API |
-| [ACE-Step 1.5 Music Generation (4B LLM )](audio/audio_ace_step_1_5_split_4b.md) | Audio | audio | ACE-Step | Audio, Music, Text to Audio | 2026-02-05 | open source |
-| [ACE-Step 1.5 Music Generation AIO](audio/audio_ace_step_1_5_checkpoint.md) | Audio | audio | ACE-Step | Audio, Music, Text to Audio | 2026-02-03 | open source |
-| [ACE-Step 1.5 Music Generation Workflow](audio/audio_ace_step_1_5_split.md) | Audio | audio | ACE-Step | Audio, Text to Audio, Music | 2026-02-02 | open source |
-| [ACE-Step 1.5XL Base: Text to Music](audio/audio_ace_step1_5_xl_base.md) | Audio | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
-| [ACE-Step 1.5XL SFT: Text to Music](audio/audio_ace_step1_5_xl_sft.md) | Audio | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
-| [ACE-Step 1.5XL Turbo: Text to Music](audio/audio_ace_step1_5_xl_turbo.md) | Audio | audio | ACE-Step | Music, Text to Music | 2026-04-10 | open source |
-| [ACE-Step v1 Text to Instrumentals Music](audio/audio_ace_step_1_t2a_instrumentals.md) | Audio | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
+| [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) | Music & SFX | audio | ACE-Step | Audio Editing, Audio | 2025-03-01 | open source |
+| [ACE Step v1 Text to Song](music-sfx/audio_ace_step_1_t2a_song.md) | Music & SFX | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
+| [ACE-Step 1.5 AI Lyric Song Generation](music-sfx/audio_ace_step_1_5_split_llm.md) | Music & SFX | audio | ACE-Step, Google Gemini | API, Text to Audio | 2026-02-09 | API |
+| [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) | Music & SFX | audio | ACE-Step | Audio, Music, Text to Audio | 2026-02-05 | open source |
+| [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) | Music & SFX | audio | ACE-Step | Audio, Music, Text to Audio | 2026-02-03 | open source |
+| [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) | Music & SFX | audio | ACE-Step | Audio, Text to Audio, Music | 2026-02-02 | open source |
+| [ACE-Step 1.5XL Base: Text to Music](music-sfx/audio_ace_step1_5_xl_base.md) | Music & SFX | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
+| [ACE-Step 1.5XL SFT: Text to Music](music-sfx/audio_ace_step1_5_xl_sft.md) | Music & SFX | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
+| [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) | Music & SFX | audio | ACE-Step | Music, Text to Music | 2026-04-10 | open source |
+| [ACE-Step v1 Text to Instrumentals Music](music-sfx/audio_ace_step_1_t2a_instrumentals.md) | Music & SFX | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
 | [Add Color to Line Art Illustration](image/templates-color_illustration.md) | Image | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Image Edit | 2025-12-20 | API |
 | [Add Product to Character’s Hand, AI UGC](product-ads/templates-subject_holding_product.app.md) | Product & Ads | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Portrait | 2025-12-18 | API |
 | [AIrt MAchIne](video/templates_mjm_airt_machIne.md) | Video | video | Wan2.2, Z-Image-Turbo | FLF2V, Text to Image | 2026-03-03 | open source |
@@ -51,7 +51,7 @@
 | [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-09-23 | API |
 | [Aspect Ratio Extend: Kling O3](video-tools/template_horizontal_vertical_extension.md) | Video Tools | video | Kling O3 | API, Video, Video Edit, Outpainting | 2026-03-30 | API |
 | [Aspect Ratio Reframe: MiniMax H3 Max](video-tools/api_minimax_h3_max_reframe.md) | Video Tools | video | MiniMax H3 | API, Outpainting, Video | 2026-11-03 | API |
-| [Audio Separation](audio/utility-audioseparation.md) | Audio | audio |  | Audio, Audio Editing | 2026-01-12 | open source |
+| [Audio Separation](music-sfx/utility-audioseparation.md) | Music & SFX | audio |  | Audio, Audio Editing | 2026-01-12 | open source |
 | [Audio-Driven Character Lip Sync Video](characters-avatars/templates-wan2_1_infinitetalk_music.md) | Characters & Avatars | video | Wan2.1 InfiniteTalk | Audio to Video, Lip Sync, Video | 2026-02-19 | open source |
 | [Batch Process Text Prompts From List](node-basics/utility_text_lists_select_prompt.md) | Node Basics | image | Z-Image-Turbo | Batch Generation | 2026-03-30 | open source |
 | [Bernini-R: Image Edit](image/video_bernini_r_image_editing.md) | Image | image | Bernini-R | Image Edit | 2026-06-14 | open source |
@@ -59,7 +59,7 @@
 | [Boogu image 0.1 Edit](image/image_boogu_image_0_1_edit.md) | Image | image | Boogu | Image Edit | 2026-06-23 | open source |
 | [Boogu image 0.1 Edit Int8](image/image_boogu_image_0_1_edit_int8.md) | Image | image | Boogu | Image Edit, Int8 | 2026-07-10 | open source |
 | [Boogu Turbo: Text to Image](image/image_boogu_image_0_1_turbo_t2i.md) | Image | image | Boogu | Image, Text to Image | 2026-06-23 | open source |
-| [Breeze TTS 2: Text to Speech](audio/breeze_tts2_tts.md) | Audio | audio | Breeze Blue | API, TTS, Voice Cloning | 2026-11-17 | API |
+| [Breeze TTS 2: Text to Speech](speech-voice/breeze_tts2_tts.md) | Speech & Voice | audio | Breeze Blue | API, TTS, Voice Cloning | 2026-11-17 | API |
 | [Bria: FIBO 2.0 Image Edit](image/api_bria_image_edit.md) | Image | image | BRIA | API, Image Edit | 2026-10-21 | API |
 | [Bria: FIBO 2.0 Text to Image](image/api_bria_fibo2_t2i.md) | Image | image | BRIA | API, Text to Image | 2026-10-21 | API |
 | [Bria: Guided Background Removal](image/api_bria_guided_remove_background.md) | Image | image | BRIA | API, Image, Remove Background | 2026-10-23 | API |
@@ -82,10 +82,10 @@
 | [Character Portrait Relighting](characters-avatars/template_character_portrait_relighting.md) | Characters & Avatars | image | Nano Banana Pro | Relight, Portrait, API | 2026-04-06 | API |
 | [Character Turnaround Sheet Generator](image/api_google_nano_banana_create_turnaround_sheet.md) | Image | image | Nano Banana | API, Image Edit | 2026-09-09 | API |
 | [Character × 4 Scene Explorer](characters-avatars/templates-split_stack.md) | Characters & Avatars | image | Google Gemini Image, Nano Banana Pro | API, Image Edit, Character Reference | 2026-01-13 | API |
-| [Chatter Box: Multi-Speaker Conversation with Cloned Voices](audio/audio-chatterbox_tts_dialog.md) | Audio | audio | Chatter Box | Audio, Text to Speech, Voice Cloning | 2026-01-22 | open source |
-| [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](audio/audio-chatterbox_tts_multilingual.md) | Audio | audio | Chatter Box | Audio, Text to Audio, Voice Cloning | 2026-01-22 | open source |
-| [Chatter Box: Voice Cloning Audio Conversion](audio/audio-chatterbox_vc.md) | Audio | audio | Chatter Box | Audio, Audio Editing, Voice Cloning | 2026-01-22 | open source |
-| [Chatter Box: Voice Cloning with TTS](audio/audio-chatterbox_tts.md) | Audio | audio | Chatter Box | Audio, Voice Cloning | 2026-01-22 | open source |
+| [Chatter Box: Multi-Speaker Conversation with Cloned Voices](speech-voice/audio-chatterbox_tts_dialog.md) | Speech & Voice | audio | Chatter Box | Audio, Text to Speech, Voice Cloning | 2026-01-22 | open source |
+| [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](speech-voice/audio-chatterbox_tts_multilingual.md) | Speech & Voice | audio | Chatter Box | Audio, Text to Audio, Voice Cloning | 2026-01-22 | open source |
+| [Chatter Box: Voice Cloning Audio Conversion](speech-voice/audio-chatterbox_vc.md) | Speech & Voice | audio | Chatter Box | Audio, Audio Editing, Voice Cloning | 2026-01-22 | open source |
+| [Chatter Box: Voice Cloning with TTS](speech-voice/audio-chatterbox_tts.md) | Speech & Voice | audio | Chatter Box | Audio, Voice Cloning | 2026-01-22 | open source |
 | [Chroma1 Radiance Text to Image](image/image_chroma1_radiance_text_to_image.md) | Image | image | Chroma | Image, Text to Image | 2025-09-18 | open source |
 | [Chroma: Text to Image](image/image_chroma_text_to_image.md) | Image | image | Chroma, FLUX | Text to Image, Image | 2025-06-04 | open source |
 | [ChronoEdit 14B: Image Edit](image/image_chrono_edit_14B.md) | Image | image | Wan2.1, ChronoEdit, Nvidia | Image Edit | 2025-11-03 | open source |
@@ -107,14 +107,14 @@
 | [Depth Map: Depth Anything 3](video-tools/utility_depth_anything3_video_depth_estimation.md) | Video Tools | video | Depth Anything v3 | ControlNet | 2026-06-12 | open source |
 | [Depth Map: Depth Anything v2](video-tools/utility-depthAnything-v2-relative-video.md) | Video Tools | video | Depth Anything v2 | ControlNet | 2026-01-12 | open source |
 | [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) | Brand & Design | image | ByteDance, Seedream, Google Gemini, Nano Banana Pro | API, Brand Design, FLF2V | 2025-12-15 | API |
-| [Eleven v4: Text to Dialogue](audio/api_elevenlabs_v4_text_to_dialogue.md) | Audio | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
-| [Eleven v4: Text to Speech](audio/api_elevenlabs_v4_text_to_speech.md) | Audio | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
-| [ElevenLabs: Speech to Speech](audio/api_elevenlabs_speech_to_speech.md) | Audio | audio | ElevenLabs | Voice Cloning, API | 2026-02-23 | API |
-| [ElevenLabs: Speech to text](audio/api_elevenLabs_speech_to_text.md) | Audio | audio | ElevenLabs | API, Speech to Text | 2026-02-23 | API |
-| [ElevenLabs: Text to Dialogue](audio/api_elevenlabs_text_to_dialogue.md) | Audio | audio | ElevenLabs | API, Text to Speech | 2026-02-23 | API |
-| [ElevenLabs: Text to Sound Effects](audio/api_elevenlabs_text_to_sound_effects.md) | Audio | audio | ElevenLabs | Audio, Text to Audio, API | 2026-02-21 | API |
-| [ElevenLabs: Text to Speech](audio/api_elevenlabs_text_to_speech.md) | Audio | audio | ElevenLabs | Text to Speech, Audio, API | 2026-02-23 | API |
-| [ElevenLabs: Voice Isolation](audio/api_elevenlabs_voice_isolation.md) | Audio | audio | ElevenLabs | API, Audio Editing | 2026-02-21 | API |
+| [Eleven v4: Text to Dialogue](speech-voice/api_elevenlabs_v4_text_to_dialogue.md) | Speech & Voice | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
+| [Eleven v4: Text to Speech](speech-voice/api_elevenlabs_v4_text_to_speech.md) | Speech & Voice | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
+| [ElevenLabs: Speech to Speech](speech-voice/api_elevenlabs_speech_to_speech.md) | Speech & Voice | audio | ElevenLabs | Voice Cloning, API | 2026-02-23 | API |
+| [ElevenLabs: Speech to text](speech-voice/api_elevenLabs_speech_to_text.md) | Speech & Voice | audio | ElevenLabs | API, Speech to Text | 2026-02-23 | API |
+| [ElevenLabs: Text to Dialogue](speech-voice/api_elevenlabs_text_to_dialogue.md) | Speech & Voice | audio | ElevenLabs | API, Text to Speech | 2026-02-23 | API |
+| [ElevenLabs: Text to Sound Effects](music-sfx/api_elevenlabs_text_to_sound_effects.md) | Music & SFX | audio | ElevenLabs | Audio, Text to Audio, API | 2026-02-21 | API |
+| [ElevenLabs: Text to Speech](speech-voice/api_elevenlabs_text_to_speech.md) | Speech & Voice | audio | ElevenLabs | Text to Speech, Audio, API | 2026-02-23 | API |
+| [ElevenLabs: Voice Isolation](speech-voice/api_elevenlabs_voice_isolation.md) | Speech & Voice | audio | ElevenLabs | API, Audio Editing | 2026-02-21 | API |
 | [Equirectangular HDR Skybox Generator](brand-design/templates_text_prompt_to_360hdr.app.md) | Brand & Design | image | Qwen-Image, SeedVR2 | Game, LoRA, 3D | 2026-03-06 | open source |
 | [Ernie Image Turbo: Text To Image](image/image_ernie_image_turbo.md) | Image | image | ERNIE-Image | Text to Image, Turbo | 2026-04-14 | open source |
 | [Ernie Image: Text to Image](image/image_ernie_image.md) | Image | image | ERNIE-Image | Text to Image | 2026-04-14 | open source |
@@ -128,13 +128,13 @@
 | [Fibo 2.0 Dev: Image Edit](image/image_fibo2_edit_dev_pe.md) | Image | image | Fibo 2.0 | Image Edit, Int8 | 2026-10-26 | open source |
 | [Fibo 2.0 Turbo: Image Edit](image/image_fibo2_edit_turbo_pe.md) | Image | image | Fibo 2.0 | Image Edit, Int8 | 2026-10-26 | open source |
 | [FireRed Image Edit 1.1: Image Edit](image/image_firered_image_edit1_1.md) | Image | image | FireRed Image Edit 1.1 | Image Edit | 2026-03-06 | open source |
-| [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) | Audio | audio | Fish Audio | API, TTS | 2026-10-13 | API |
-| [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) | Audio | audio | Fish Audio | API, TTS | 2026-10-13 | API |
-| [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) | Audio | audio | Fish Audio | API, TTS | 2026-12-03 | API |
-| [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) | Audio | audio | Fish Audio | API, Speech to Text | 2026-12-03 | API |
-| [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) | Audio | audio | Fish Audio | API, Speech to Text | 2026-08-31 | API |
-| [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) | Audio | audio | Fish Audio | API, TTS | 2026-08-31 | API |
-| [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) | Audio | audio | Fish Audio | API, TTS, Voice Cloning | 2026-08-31 | API |
+| [Fish Audio Drama 3: Directed Performance](speech-voice/api_fishaudio_drama3_directed.md) | Speech & Voice | audio | Fish Audio | API, TTS | 2026-10-13 | API |
+| [Fish Audio Drama 3: Two-Speaker Dialogue](speech-voice/api_fishaudio_drama3_dialogue.md) | Speech & Voice | audio | Fish Audio | API, TTS | 2026-10-13 | API |
+| [Fish Audio S3 Pro: Text to Speech](speech-voice/api_fishaudio_s3_pro_text_to_speech.md) | Speech & Voice | audio | Fish Audio | API, TTS | 2026-12-03 | API |
+| [Fish Audio Transcribe 2 Pro: Speech to Text](speech-voice/api_fishaudio_transcribe_2_pro.md) | Speech & Voice | audio | Fish Audio | API, Speech to Text | 2026-12-03 | API |
+| [Fish Audio: Speech to Text](speech-voice/api_fishaudio_speech_to_text.md) | Speech & Voice | audio | Fish Audio | API, Speech to Text | 2026-08-31 | API |
+| [Fish Audio: Text to Speech](speech-voice/api_fishaudio_text_to_speech.md) | Speech & Voice | audio | Fish Audio | API, TTS | 2026-08-31 | API |
+| [Fish Audio: Voice Clone to Speech](speech-voice/api_fishaudio_voice_clone_tts.md) | Speech & Voice | audio | Fish Audio | API, TTS, Voice Cloning | 2026-08-31 | API |
 | [FLUX 3 Image Klein Distilled: Image Edit](image/image_flux3_klein_distilled_image_edit.md) | Image | image | FLUX 3 Image | Image Edit | 2026-10-15 | open source |
 | [FLUX 3 Image Klein Distilled: Text to Image](image/image_flux3_klein_distilled_t2i.md) | Image | image | FLUX 3 Image | Text to Image | 2026-10-15 | open source |
 | [FLUX 3 Image Klein: Image Edit](image/image_flux3_klein_image_edit.md) | Image | image | FLUX 3 Image | Image Edit | 2026-10-15 | open source |
@@ -183,6 +183,8 @@
 | [Frame Interpolation: FILM or RIFE](video-tools/utility_video_frame_interpolation.md) | Video Tools | video | FILM, RIFE | Frame Interpolation | 2026-04-27 | open source |
 | [Frame Interpolation: GIMM-VFI](video-tools/utility_gimm_frame_interpolation.md) | Video Tools | video | None | Frame Interpolation, Video | 2026-03-30 | open source |
 | [Game Asset Style Transfer Sprite Generator](brand-design/templates_3d_match_game_art_style.app.md) | Brand & Design | image | Nano Banana Pro | API, Game, Style Reference | 2026-03-06 | API |
+| [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
+| [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
 | [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) | LLM | llm | Gemini Decision 1, Google | API, Image, LLM | 2026-11-25 | API |
 | [Gemini Omni 1.1 Flash: Image to Video](video/api_google_gemini_omni_flash_1_1_i2v.md) | Video | video | Gemini Omni 1.1 Flash | API, Image to Video | 2026-08-27 | API |
 | [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) | Video | video | Gemini Omni 1.1 Flash | API, Reference to Video | 2026-08-27 | API |
@@ -251,12 +253,12 @@
 | [HeyGen Video 1.0: Image to Video](characters-avatars/api_heygen_video_1_i2v.md) | Characters & Avatars | video | HeyGen | API, Image to Video | 2026-09-30 | API |
 | [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) | Characters & Avatars | video | HeyGen | API, Reference to Video | 2026-09-30 | API |
 | [HeyGen Video 1.0: Text to Video](characters-avatars/api_heygen_video_1_t2v.md) | Characters & Avatars | video | HeyGen | API, Text to Video | 2026-09-30 | API |
-| [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](audio/api_heygen_voice_1_turbo.md) | Audio | audio | HeyGen | API, Text to Speech, Voice Cloning | 2026-10-22 | API |
-| [HeyGen Voice 1.0: Instant Clone TTS](audio/api_heygen_voice_1_instant_clone.md) | Audio | audio | HeyGen Voice 1.0 | API, Text to Speech, Voice Cloning | 2026-11-24 | API |
-| [HeyGen Voice 1.0: Voice Clone to Speech](audio/api_heygen_voice_1.md) | Audio | audio | HeyGen | API, Text to Speech, Voice Cloning | 2026-10-19 | API |
+| [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](speech-voice/api_heygen_voice_1_turbo.md) | Speech & Voice | audio | HeyGen | API, Text to Speech, Voice Cloning | 2026-10-22 | API |
+| [HeyGen Voice 1.0: Instant Clone TTS](speech-voice/api_heygen_voice_1_instant_clone.md) | Speech & Voice | audio | HeyGen Voice 1.0 | API, Text to Speech, Voice Cloning | 2026-11-24 | API |
+| [HeyGen Voice 1.0: Voice Clone to Speech](speech-voice/api_heygen_voice_1.md) | Speech & Voice | audio | HeyGen | API, Text to Speech, Voice Cloning | 2026-10-19 | API |
 | [HeyGen: Avatar Video](characters-avatars/api_heygen_avatar_video.md) | Characters & Avatars | video | HeyGen | API, Lip Sync, Video | 2026-07-21 | API |
 | [HeyGen: Talking Photo](characters-avatars/api_heygen_talking_photo.md) | Characters & Avatars | video | HeyGen | API, Image to Video, Lip Sync | 2026-07-21 | API |
-| [HeyGen: Text to Speech](audio/api_heygen_text_to_speech.md) | Audio | audio | HeyGen | API, Text to Speech | 2026-07-21 | API |
+| [HeyGen: Text to Speech](speech-voice/api_heygen_text_to_speech.md) | Speech & Voice | audio | HeyGen | API, Text to Speech | 2026-07-21 | API |
 | [HeyGen: Video Translate](video/api_heygen_video_translate.md) | Video | video | HeyGen | API, Lip Sync | 2026-07-21 | API |
 | [HiDream E1 Image Edit](image/hidream_e1_full.md) | Image | image | HiDream | Image Edit, Image | 2025-05-01 | open source |
 | [HiDream E1.1 Image Editing](image/hidream_e1_1.md) | Image | image | HiDream | Image, Image Edit | 2025-07-21 | open source |
@@ -440,7 +442,7 @@
 | [MAI Image 2.6: Image Edit](image/api_openrouter_mai_image_26_image_edit.md) | Image | image | Mai Image 2.6 | API, Image Edit | 2026-09-10 | API |
 | [Mai Image 2.6: Text to Image](image/api_openrouter_mai_image_26_t2i.md) | Image | image | Mai Image 2.6 | API, Text to Image | 2026-09-09 | API |
 | [Mask Operations, Combining & Compositing](node-basics/basic_mask_operations_and_compositing.md) | Node Basics | image | None | Node Basics | 2026-03-24 | open source |
-| [MelBandRoFormer Audio Separation](audio/audio_melbandroformer_audio_separation.md) | Audio | audio | None | Audio, Audio Editing | 2026-03-30 | open source |
+| [MelBandRoFormer Audio Separation](music-sfx/audio_melbandroformer_audio_separation.md) | Music & SFX | audio | None | Audio, Audio Editing | 2026-03-30 | open source |
 | [Meshy 6: Image to Model](3d-model/api_meshy_image_to_model.md) | 3D Model | 3d | Meshy | 3D, Image to 3D, API | 2026-01-19 | API |
 | [Meshy 6: Multi-Image to Model](3d-model/api_meshy_multi_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-01-19 | API |
 | [Meshy 6: Text to Model](3d-model/api_meshy_text_to_model.md) | 3D Model | 3d | Meshy | 3D, Text to 3D, API | 2026-01-19 | API |
@@ -468,14 +470,14 @@
 | [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) | Image | image | MiniMax H3 | Text to Image, Int8 | 2026-10-27 | open source |
 | [MiniMax H3: Text to Video](video/video_minimax_h3_t2v.md) | Video | video | MiniMax H3 | Text to Video, Int8, Video | 2026-08-02 | open source |
 | [MiniMax H3: Text to Video](video/api_minimax_h3_t2v.md) | Video | video | MiniMax H3 | Text to Video, API, Video | 2026-07-30 | API |
-| [MiniMax Music 3: Text to Music](audio/audio_minimax_music_3.md) | Audio | audio | MiniMax Music 3 | Audio, Text to Music | 2026-08-13 | open source |
+| [MiniMax Music 3: Text to Music](music-sfx/audio_minimax_music_3.md) | Music & SFX | audio | MiniMax Music 3 | Audio, Text to Music | 2026-08-13 | open source |
 | [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) | Characters & Avatars | image | MiniMax H3 Image | Character Replacement, Image, Image Edit | 2026-11-10 | open source |
 | [MiniMax-H3-Image: Image Edit](image/image_minimax_h3_image_edit.md) | Image | image | MiniMax H3 Image | Image, Image Edit | 2026-11-10 | open source |
 | [MiniMax-H3-Image: Image Edit (API)](image/api_minimax_h3_image_image_edit.md) | Image | image | MiniMax H3 Image | API, Image, Image Edit | 2026-11-10 | API |
 | [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) | Image | image | MiniMax H3 Image | Text to Image | 2026-11-10 | open source |
 | [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) | Image | image | MiniMax H3 Image | API, Text to Image | 2026-11-10 | API |
-| [Mirelo SFX 2.0: Text to SFX](audio/api_mirelo_text_to_sfx.md) | Audio | audio | Mirelo | Text to Audio, Audio, API | 2026-10-22 | API |
-| [Mirelo SFX 2.0: Video to SFX](audio/api_mirelo_video_to_sfx.md) | Audio | video | Mirelo | Video, Audio, API | 2026-10-22 | API |
+| [Mirelo SFX 2.0: Text to SFX](music-sfx/api_mirelo_text_to_sfx.md) | Music & SFX | audio | Mirelo | Text to Audio, Audio, API | 2026-10-22 | API |
+| [Mirelo SFX 2.0: Video to SFX](music-sfx/api_mirelo_video_to_sfx.md) | Music & SFX | video | Mirelo | Video, Audio, API | 2026-10-22 | API |
 | [MoGe: Panorama to Mesh](3d-model/3d_moge_panorama_to_mesh.md) | 3D Model | 3d | MoGe | 3D, Image to 3D | 2026-05-19 | open source |
 | [MoGe: Perspective Geometry Estimation](3d-model/3d_moge_perspective_to_mesh.md) | 3D Model | 3d | MoGe | 3D, Image to 3D | 2026-05-15 | open source |
 | [MOSS-Image Base: Layout-Guided Text to Image](image/image_moss_image_base_t2i_bboxes.md) | Image | image | MOSS-Image | Text to Image, Layout | 2026-10-17 | open source |
@@ -520,8 +522,8 @@
 | [Pika H3 Flex: Reference to Video](video/video_pika_h3_flex_ref2va.md) | Video | video | MiniMax H3 | Reference to Video, LoRA, Video | 2026-10-28 | open source |
 | [Pika H3 Flex: Text to Video](video/video_pika_h3_flex_t2v.md) | Video | video | MiniMax H3 | Text to Video, Video | 2026-10-28 | open source |
 | [Pika H3 Flex: Text to Video (API)](video-tools/api_pika_h3_flex_t2v.md) | Video Tools | video | Pika H3 Flex, MiniMax H3 | API, Text to Video, Video | 2026-11-04 | API |
-| [Pika Music: Text to Music](audio/api_pika_music.md) | Audio | audio | Pika | API, Audio, Text to Music | 2026-11-09 | API |
-| [Pika: Text to Sound Effects](audio/api_pika_sfx.md) | Audio | audio | Pika | API, Audio, Text to Audio | 2026-11-09 | API |
+| [Pika Music: Text to Music](music-sfx/api_pika_music.md) | Music & SFX | audio | Pika | API, Audio, Text to Music | 2026-11-09 | API |
+| [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) | Music & SFX | audio | Pika | API, Audio, Text to Audio | 2026-11-09 | API |
 | [Pixal3D & TRELLIS.2: Image to Model](3d-model/3d_pixal3d_trellis2_image_to_model.md) | 3D Model | 3d | Pixal3D, TRELLIS.2 | 3D, Image to 3D, Int8 | 2026-08-25 | open source |
 | [Pixal3D: Multi Views to 3D](3d-model/3d_pixal3d_multi_views.md) | 3D Model | 3d | Pixal3D | 3D, Image to 3D, Int8 | 2026-09-09 | open source |
 | [Pixel Sort Glitch Effect Image Transformation](image/templates_purz_pixel_sort_image.md) | Image | image | None | Image, Style Transfer | 2026-03-21 | open source |
@@ -628,14 +630,14 @@
 | [SDXL Simple](image/sdxl_simple_example.md) | Image | image | SDXL, Stability | Text to Image, Image | 2025-03-01 | open source |
 | [SDXL Turbo](image/sdxlturbo_example.md) | Image | image | SDXL, Stability | Text to Image, Image | 2025-03-01 | open source |
 | [SDXL1.0: Text to Image (Simple)](image/image_sdxl_simple.md) | Image | image | SDXL | Image, Text to Image | 2024-02-22 | open source |
-| [Seed Audio 1.0: Text + Audio to Audio](audio/api_bytedance_seed_audio1_0_ta2a.md) | Audio | audio | Seed Audio 1.0 | API, Audio, Audio Editing | 2026-07-06 | API |
-| [Seed Audio 1.0: Text + Image to Audio](audio/api_bytedance_seed_audio1_0_ti2a.md) | Audio | audio | Seed Audio 1.0 | API, Text to Audio | 2026-07-06 | API |
-| [Seed Audio 1.0: Text to Audio](audio/api_bytedance_seed_audio1_0_t2a.md) | Audio | audio | Seed Audio 1.0 | Text to Audio, API, Audio | 2026-07-06 | API |
-| [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) | Audio | audio | Seed Audio 1.5 | Audio, API, Audio Editing | 2026-11-30 | API |
-| [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) | Audio | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
-| [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) | Audio | audio | Seed Audio 1.5 | Text to Audio, API, Audio | 2026-11-30 | API |
-| [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
-| [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
+| [Seed Audio 1.0: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_0_ta2a.md) | Speech & Voice | audio | Seed Audio 1.0 | API, Audio, Audio Editing | 2026-07-06 | API |
+| [Seed Audio 1.0: Text + Image to Audio](speech-voice/api_bytedance_seed_audio1_0_ti2a.md) | Speech & Voice | audio | Seed Audio 1.0 | API, Text to Audio | 2026-07-06 | API |
+| [Seed Audio 1.0: Text to Audio](speech-voice/api_bytedance_seed_audio1_0_t2a.md) | Speech & Voice | audio | Seed Audio 1.0 | Text to Audio, API, Audio | 2026-07-06 | API |
+| [Seed Audio 1.5: Stem Separation](speech-voice/api_bytedance_seed_audio1_5_stem_separation.md) | Speech & Voice | audio | Seed Audio 1.5 | Audio, API, Audio Editing | 2026-11-30 | API |
+| [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) | Speech & Voice | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
+| [Seed Audio 1.5: Text to Audio](speech-voice/api_bytedance_seed_audio1_5_t2a.md) | Speech & Voice | audio | Seed Audio 1.5 | Text to Audio, API, Audio | 2026-11-30 | API |
+| [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
+| [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) | Video | video | Seedance1.0 Pro, ByteDance | API, Image to Video, Video | 2025-10-06 | API |
 | [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) | Video | video | Gemini-3.1-Pro, Seedance 2.0 | API, Reference to Video | 2026-05-10 | API |
 | [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) | Video | video | Seedance 2.0 | API, Image to Video, Reference to Video | 2026-06-25 | API |
@@ -674,18 +676,19 @@
 | [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) | Product & Ads | image | Google Gemini Image, Nano Banana Pro, Google, Gemini3 Pro Image Preview | API, Image Edit | 2025-12-15 | API |
 | [SenseNova U1.6: Image Edit](image/image_sensenova_u16_image_edit.md) | Image | image | SenseNova U1.6 | Image Edit, Int8 | 2026-11-23 | open source |
 | [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) | Image | image | SenseNova U1.6 | Text to Image, Int8 | 2026-11-23 | open source |
+| [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) | Video Tools | video | LTX-2.5 | API, Video, Video Edit | 2026-12-04 | API |
 | [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) | 3D Model | image | Hunyuan3D, Qwen-Image-Edit | API, 3D, Image to 3D | 2026-03-04 | API |
 | [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) | Brand & Design | image | Nano Banana 2 | API, Game | 2026-03-08 | API |
 | [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) | Characters & Avatars | image | Nano Banana Pro | API, Image Edit, Character Reference | 2026-01-26 | API |
 | [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) | Image Tools | image | Z-Image-Turbo, SDXL | Image Upscale | 2026-03-09 | open source |
-| [Sonilo Music 1.5: Lyrics to Song](audio/api_sonilo_music1_5.md) | Audio | audio | Sonilo | API, Audio, Music, Text to Music | 2026-11-03 | API |
-| [Sonilo: Text to Music Generation](audio/api_sonilo_t2m.md) | Audio | audio | Sonilo | API, Audio, Text to Music | 2026-04-12 | API |
-| [Sonilo: Video Soundtrack Generation](audio/api_sonilo_v2m.md) | Audio | audio | Sonilo | API, Audio, Music | 2026-04-12 | API |
+| [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) | Music & SFX | audio | Sonilo | API, Audio, Music, Text to Music | 2026-11-03 | API |
+| [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) | Music & SFX | audio | Sonilo | API, Audio, Text to Music | 2026-04-12 | API |
+| [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) | Music & SFX | audio | Sonilo | API, Audio, Music | 2026-04-12 | API |
 | [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) | Brand & Design | image | Google, Nano Banana Pro | API, Video, Image Edit | 2026-02-05 | API |
 | [Squish Anything with LTX-2 I2V and LoRA](video/video_ltx2_i2v_lora.md) | Video | video | LTX-2 | Image to Video | 2026-02-09 | open source |
-| [Stable Audio 1.0: Text to Audio](audio/audio_stable_audio_example.md) | Audio | audio | Stability, Stable Audio | Audio, Text to Audio | 2025-03-01 | open source |
-| [Stable Audio 3.0 Medium](audio/audio_stable_audio_3_medium.md) | Audio | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
-| [Stable Audio 3.0 Medium Base](audio/audio_stable_audio_3_medium_base.md) | Audio | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
+| [Stable Audio 1.0: Text to Audio](music-sfx/audio_stable_audio_example.md) | Music & SFX | audio | Stability, Stable Audio | Audio, Text to Audio | 2025-03-01 | open source |
+| [Stable Audio 3.0 Medium](music-sfx/audio_stable_audio_3_medium.md) | Music & SFX | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
+| [Stable Audio 3.0 Medium Base](music-sfx/audio_stable_audio_3_medium_base.md) | Music & SFX | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
 | [Step 1: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_1.app.md) | Characters & Avatars | image | Nano Banana Pro | API, Image, Image Edit | 2026-03-30 | API |
 | [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) | Characters & Avatars | image | Nano Banana Pro | API, Video, Image Edit | 2026-03-30 | API |
 | [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) | Characters & Avatars | image | Gemini-3.1-flash-lite, Kling 3.0 | API, FLF2V, Video | 2026-03-30 | API |
@@ -720,7 +723,7 @@
 | [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) | LLM | llm | TypeSafe Jev | API, Image, LLM | 2026-11-24 | API |
 | [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md) | 3D Model | 3d | UltraTex, FLUX.2 Klein | 3D, 3D Texturing | 2026-11-22 | open source |
 | [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) | Video Tools | video | LTX-2.5 | API, Upscale, Video | 2026-11-10 | API |
-| [VEED Clean Audio: Speech Cleanup](audio/api_veed_clean_audio.md) | Audio | audio | VEED | API, Audio, Audio Editing | 2026-10-22 | API |
+| [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) | Speech & Voice | audio | VEED | API, Audio, Audio Editing | 2026-10-22 | API |
 | [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) | Video Tools | video | VEED | API, Audio, Video Edit | 2026-10-22 | API |
 | [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) | Video Tools | video | VEED | API, Video | 2026-10-28 | API |
 | [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) | Video | video | VEED | API, Image to Video, Lip Sync | 2026-10-22 | API |
@@ -814,8 +817,8 @@
 | [Wan3.0: Text to Video](video/api_wan3_0_t2v.md) | Video | video | Wan3.0 | API, Text to Video | 2026-08-24 | API |
 | [WanMove: Daydream Illusion](video/video_wanmove_480p_hallucination.md) | Video | video | Wan2.1, Wan | Image to Video, Motion Control, Video | 2025-12-15 | open source |
 | [YouTube Thumbnail Generator](brand-design/template_eric_thumbnail_generator.md) | Brand & Design | image | Nano Banana Pro | API, Image, Image Edit | 2026-03-21 | API |
-| [YuE2: Music Cover](audio/audio_yue2_music_cover.md) | Audio | audio | YuE2 | Music Cover, Int8 | 2026-09-14 | open source |
-| [YuE2: Text to Music](audio/audio_yue2_text2music.md) | Audio | audio | YuE2 | Text to Music, Int8 | 2026-09-14 | open source |
+| [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) | Music & SFX | audio | YuE2 | Music Cover, Int8 | 2026-09-14 | open source |
+| [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) | Music & SFX | audio | YuE2 | Text to Music, Int8 | 2026-09-14 | open source |
 | [Z-Image Int8: Text to Image](image/image_z_image_int8.md) | Image | image | Z-Image | Text to Image, Int8 | 2026-07-10 | open source |
 | [Z-Image-Turbo Fun Union ControlNet](image/image_z_image_turbo_fun_union_controlnet.md) | Image | image | Z-Image-Turbo | Image, ControlNet | 2025-12-02 | open source |
 | [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) | Image | image | Z-Image-Turbo | Text to Image, Int8 | 2026-07-04 | open source |

@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "28534f74305d5a47d3e4872873813413c20ddf48",
-  "commitDate": "2026-12-03T23:16:59-05:00",
+  "commit": "332f91f2ffd7a22f69fe3fd253d3c9244e905d83",
+  "commitDate": "2026-12-05T03:25:38+08:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -39958,6 +39958,86 @@
    "categoryGroup": "Foundation",
    "categoryType": "video",
    "customNodes": [],
+   "date": "2026-12-04",
+   "description": "Edit one detail of a finished shot with LTX VFX through the partner API. Pick a frame, repaint it in any image editor or image model, then send that frame back with the clip: the model carries the change through the whole shot while keeping the size, frame rate, frame count and audio of the input. One edited frame covers a continuous take, so a garment recolour, a removed prop, a relight or a stylised character all come back as a finished clip instead of a re-render.",
+   "io": {
+    "inputs": [
+     {
+      "file": "masked_woman_desert_golden_hour.mp4",
+      "mediaType": "video",
+      "nodeId": 1,
+      "nodeType": "LoadVideo"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_ltx_video_shot_edit.mp4",
+      "mediaType": "video",
+      "nodeId": 4,
+      "nodeType": "SaveVideo"
+     },
+     {
+      "file": "api_ltx_video_shot_edit_frame.png",
+      "mediaType": "image",
+      "nodeId": 106,
+      "nodeType": "SaveImageAdvanced"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Lightricks"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.2",
+   "modelFiles": [],
+   "models": [
+    "LTX-2.5"
+   ],
+   "name": "api_ltx_video_shot_edit",
+   "nodeTypes": {
+    "ComfyMathExpression": 1,
+    "GeminiImage2Node": 1,
+    "GetVideoComponents": 1,
+    "ImageFromBatch": 1,
+    "LoadVideo": 1,
+    "LtxApiVideoShotEdit": 1,
+    "MarkdownNote": 4,
+    "PreviewImage": 1,
+    "PrimitiveFloat": 1,
+    "SaveImageAdvanced": 1,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/video-tools/api_ltx_video_shot_edit.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Video",
+    "Video Edit"
+   ],
+   "thumbnail": [
+    "thumbnail/api_ltx_video_shot_edit.mp4"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_shot_edit-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_shot_edit-2.webp"
+   ],
+   "title": "Shot Edit: LTX VFX",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_shot_edit.json"
+  },
+  {
+   "category": "Video Tools",
+   "categoryGroup": "Foundation",
+   "categoryType": "video",
+   "customNodes": [],
    "date": "2026-12-03",
    "description": "Upscale a finished clip with FLUX super-resolution: pick 1080p, 2K or 4K, or a 1.5x to 3x factor, and the model rebuilds every frame instead of stretching pixels. creative restores and invents fine detail for generated footage and scenery, precise sharpens real footage, faces and products without changing them. Accepts 1 to 20 second clips and returns them at 24 fps.",
    "io": {
@@ -43615,40 +43695,94 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_sdr2hdr.json"
   },
   {
-   "category": "Audio",
+   "category": "Speech & Voice",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
-   "date": "2026-11-24",
-   "description": "Clone a voice from one recording and read any script in it, in a single node: the request clones, speaks and deletes the clone, so nothing is left behind and no HeyGen setup is needed. Ship the reference recording or record a line in the browser; the same inputs cover the quality engine and the ~4x cheaper Turbo engine.",
+   "date": "2026-08-31",
+   "description": "Generate natural, expressive speech from text with Fish Audio S2 Pro, a text-to-speech model supporting 80+ languages and fine-grained control over emotion, tone, and pacing using inline tags like [whisper] or [excited]. Input your text and receive one high-quality audio output, with optional style tags woven directly into the script. Ideal for voiceover production, multilingual content creation, and character dialogue in games or animations.",
    "io": {
     "inputs": [
      {
-      "file": "casual_voice_reference.wav",
+      "file": "fish_audio_example.mp3",
       "mediaType": "audio",
-      "nodeId": 1,
+      "nodeId": 11,
       "nodeType": "LoadAudio"
-     }
-    ],
-    "outputs": [
-     {
-      "file": "api_heygen_voice_1_instant_clone.mp3",
-      "mediaType": "audio",
-      "nodeId": 3,
-      "nodeType": "SaveAudioAdvanced"
      }
     ]
    },
+   "logos": [
+    {
+     "provider": "Fish Audio"
+    }
+   ],
    "mediaSubtype": "webp",
    "mediaType": "image",
-   "minComfyUIVersion": "0.46.3",
+   "minComfyUIVersion": "0.33.2",
    "modelFiles": [],
    "models": [
-    "HeyGen Voice 1.0"
+    "Fish Audio"
    ],
-   "name": "api_heygen_voice_1_instant_clone",
+   "name": "api_fishaudio_text_to_speech",
    "nodeTypes": {
-    "HeyGenVoiceCloneTextToSpeechNode": 1,
+    "FishAudioInstantVoiceClone": 1,
+    "FishAudioTextToSpeech": 1,
+    "FishAudioVoiceSelector": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_fishaudio_text_to_speech.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "TTS"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech-1.webp"
+   ],
+   "title": "Fish Audio: Text to Speech",
+   "usage": 74,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-08-31",
+   "description": "Clone any voice from a short recording, then use it to speak any script with Fish Audio. Record 2-3 clips of 15-20 seconds, connect them to the Instant Voice Clone node, and the cloned voice feeds straight into text to speech with no training wait. Add emotion tags to control how your cloned voice delivers each line. Great for personalized narration, character voices, and content in your own voice.",
+   "io": {
+    "inputs": [
+     {
+      "file": "api_fishaudio_voice_clone_tts_fish_audio_example.mp3",
+      "mediaType": "audio",
+      "nodeId": 11,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Fish Audio"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.34.0",
+   "modelFiles": [],
+   "models": [
+    "Fish Audio"
+   ],
+   "name": "api_fishaudio_voice_clone_tts",
+   "nodeTypes": {
+    "FishAudioInstantVoiceClone": 1,
+    "FishAudioTextToSpeech": 1,
+    "FishAudioVoiceSelector": 1,
     "LoadAudio": 1,
     "MarkdownNote": 1,
     "RecordAudio": 1,
@@ -43656,27 +43790,24 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_heygen_voice_1_instant_clone.md",
+   "page": "catalog/speech-voice/api_fishaudio_voice_clone_tts.md",
    "searchRank": 0,
-   "size": 0,
+   "size": 107374182,
    "tags": [
     "API",
-    "Text to Speech",
+    "TTS",
     "Voice Cloning"
    ],
-   "thumbnail": [
-    "thumbnail/api_heygen_voice_1_instant_clone.jpg"
-   ],
    "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_instant_clone-1.webp"
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts-1.webp"
    ],
-   "title": "HeyGen Voice 1.0: Instant Clone TTS",
-   "usage": 0,
+   "title": "Fish Audio: Voice Clone to Speech",
+   "usage": 496,
    "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_instant_clone.json"
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts.json"
   },
   {
-   "category": "Audio",
+   "category": "Speech & Voice",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -43717,7 +43848,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_elevenlabs_v4_text_to_speech.md",
+   "page": "catalog/speech-voice/api_elevenlabs_v4_text_to_speech.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -43734,7 +43865,1778 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_speech.json"
   },
   {
-   "category": "Audio",
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-10-02",
+   "description": "Generate a multi-speaker dialogue from text with Eleven v4: give every entry its own line and its own voice, direct the delivery with audio tags such as [quietly] or [laughs], or clone a voice from a sample and let it take a turn. One audio file is output. Ideal for podcasts, game dialogue, and character conversations.\n",
+   "io": {
+    "inputs": [
+     {
+      "file": "long_demo.mp3",
+      "mediaType": "audio",
+      "nodeId": 210,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ElevenLabs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.39.0",
+   "modelFiles": [],
+   "models": [
+    "ElevenLabs"
+   ],
+   "name": "api_elevenlabs_v4_text_to_dialogue",
+   "nodeTypes": {
+    "ElevenLabsInstantVoiceClone": 1,
+    "ElevenLabsTextToDialogue": 1,
+    "ElevenLabsVoiceSelector": 2,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "Note": 1,
+    "RecordAudio": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_elevenlabs_v4_text_to_dialogue.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Text to Speech",
+    "Audio",
+    "API"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue-1.webp"
+   ],
+   "title": "Eleven v4: Text to Dialogue",
+   "usage": 30,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-17",
+   "description": "Turn a script into speech with Breeze TTS 2, Breeze Blue's open-weight voice model: native English and Chinese, plus a 51-language multilingual mode. Clone a voice from a three-second recording, design a new one from a written description, or start from a featured voice, then direct the performance in plain language or with inline audio tags such as (sighs). The workflow ships a sample recording, a saved voice id you can reuse, and optional Remix and Design tools. Ideal for narration, character dialogue and localized voiceover.",
+   "io": {
+    "inputs": [
+     {
+      "file": "breeze_tts2_tts_clone_audio.wav",
+      "mediaType": "audio",
+      "nodeId": 9,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Breeze Blue"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.45.4",
+   "modelFiles": [],
+   "models": [
+    "Breeze Blue"
+   ],
+   "name": "breeze_tts2_tts",
+   "nodeTypes": {
+    "BreezeTextToSpeech": 1,
+    "BreezeVoiceClone": 1,
+    "BreezeVoiceDesign": 1,
+    "BreezeVoiceRemix": 1,
+    "BreezeVoiceSelector": 2,
+    "LoadAudio": 1,
+    "MarkdownNote": 5,
+    "PreviewAny": 1,
+    "RecordAudio": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1,
+    "StringConcatenate": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/breeze_tts2_tts.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "TTS",
+    "Voice Cloning"
+   ],
+   "thumbnail": [
+    "thumbnail/breeze_tts2_tts.jpg"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts-1.webp"
+   ],
+   "title": "Breeze TTS 2: Text to Speech",
+   "usage": 173,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Re-voice a clip without moving the picture: write the new lines and Seed Audio 1.5 keeps the original sound effects and music while the speaker keeps their own voice. Outputs the dubbed video, the audio track and an SRT.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_1_5_dubbing_input.mp4",
+      "mediaType": "video",
+      "nodeId": 2,
+      "nodeType": "LoadVideo"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_bytedance_seed_audio1_5_video_dubbing.mp4",
+      "mediaType": "video",
+      "nodeId": 4,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_video_dubbing",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15VideoToAudio": 1,
+    "LoadVideo": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Video",
+    "Audio",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_video_dubbing-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Video Dubbing",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Translate the speech in a clip into 30 languages while the original sound effects, music and timing stay put. The speaker keeps their own voice; you get the translated video, the audio track and both subtitle tracks.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_1_5_dubbing_input.mp4",
+      "mediaType": "video",
+      "nodeId": 2,
+      "nodeType": "LoadVideo"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_bytedance_seed_audio1_5_video_translation.mp4",
+      "mediaType": "video",
+      "nodeId": 4,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_video_translation",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15VideoTranslation": 1,
+    "LoadVideo": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/speech-voice/api_bytedance_seed_audio1_5_video_translation.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Video",
+    "Audio",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_video_translation-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Video Translation",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-10-19",
+   "description": "Clone a voice from a short recording with HeyGen Voice 1.0, then speak any script in that voice. Connect one audio clip to Instant Clone and the resulting voice_id feeds straight into text to speech, with no training wait. Use the expressiveness control to stay close to the recording or push more emotion into the delivery. Ideal for narration in your own voice, character dialogue, and multilingual voiceover.",
+   "io": {
+    "inputs": [
+     {
+      "file": "long_demo.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "HeyGen"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.3",
+   "modelFiles": [],
+   "models": [
+    "HeyGen"
+   ],
+   "name": "api_heygen_voice_1",
+   "nodeTypes": {
+    "HeyGenVoiceCloneTextToSpeechNode": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_heygen_voice_1.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Text to Speech",
+    "Voice Cloning"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1-1.webp"
+   ],
+   "title": "HeyGen Voice 1.0: Voice Clone to Speech",
+   "usage": 52,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-10-22",
+   "description": "Clone a voice from a short recording with HeyGen Voice 1.0 Turbo, then speak any script in that voice. It is the same instant clone as Voice 1.0, run through the turbo model, which renders faster for quick drafts and iteration. Connect one audio clip to Instant Clone and the resulting voice_id feeds straight into text to speech, while SaveText keeps the ID on disk for the next session. Ideal for narration in your own voice, character dialogue, and multilingual voiceover.",
+   "io": {
+    "inputs": [
+     {
+      "file": "long_demo.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "HeyGen"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.3",
+   "modelFiles": [],
+   "models": [
+    "HeyGen"
+   ],
+   "name": "api_heygen_voice_1_turbo",
+   "nodeTypes": {
+    "HeyGenVoiceCloneTextToSpeechNode": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_heygen_voice_1_turbo.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Text to Speech",
+    "Voice Cloning"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_turbo-1.webp"
+   ],
+   "title": "HeyGen Voice 1.0 Turbo: Voice Clone to Speech",
+   "usage": 79,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_turbo.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-02-23",
+   "description": "Input text to generate speech with ultra-realistic voices, or upload a voice sample to clone it for synthesis.",
+   "io": {
+    "inputs": [
+     {
+      "file": "chatterbox_input_gettysburg.wav",
+      "mediaType": "audio",
+      "nodeId": 210,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ElevenLabs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.25.0",
+   "modelFiles": [],
+   "models": [
+    "ElevenLabs"
+   ],
+   "name": "api_elevenlabs_text_to_speech",
+   "nodeTypes": {
+    "ElevenLabsInstantVoiceClone": 1,
+    "ElevenLabsTextToSpeech": 1,
+    "ElevenLabsVoiceSelector": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "Note": 1,
+    "RecordAudio": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_elevenlabs_text_to_speech.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Text to Speech",
+    "Audio",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/api_elevenlabs_text_to_speech.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech-1.webp"
+   ],
+   "title": "ElevenLabs: Text to Speech",
+   "usage": 98,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-12-03",
+   "description": "Generate speech with Fish Audio S3 Pro, the flagship text-to-speech model, in ComfyUI on day one. This graph clones a voice from a short clip and speaks with it: Load Audio feeds Instant Voice Clone, the Voice Selector in custom mode passes that voice ID to the model, and the script is shaped with plain-language [directions] and <whisper> word tags. Bypass the clone branch to use a preset voice instead. Speed, volume and text normalization are exposed; sampling controls live on the Drama 3 and s2.1-pro options of the same node. This template ships a single speaker — connect one Voice Selector per speaker and mark lines @Voice1 / @Voice2 to stage a scene, as described in the note.",
+   "io": {
+    "inputs": [
+     {
+      "file": "fish_audio_s3_pro_narration.mp3",
+      "mediaType": "audio",
+      "nodeId": 13,
+      "nodeType": "LoadAudio"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_fishaudio_s3_pro_text_to_speech.mp3",
+      "mediaType": "audio",
+      "nodeId": 5,
+      "nodeType": "SaveAudioAdvanced"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Fish Audio"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.2",
+   "modelFiles": [],
+   "models": [
+    "Fish Audio"
+   ],
+   "name": "api_fishaudio_s3_pro_text_to_speech",
+   "nodeTypes": {
+    "FishAudioInstantVoiceClone": 1,
+    "FishAudioTextToSpeech": 1,
+    "FishAudioVoiceSelector": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 2,
+    "PreviewAny": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_fishaudio_s3_pro_text_to_speech.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "TTS"
+   ],
+   "thumbnail": [
+    "thumbnail/api_fishaudio_s3_pro_text_to_speech.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech-1.webp"
+   ],
+   "title": "Fish Audio S3 Pro: Text to Speech",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-12-03",
+   "description": "Transcribe audio to text with Fish Audio Transcribe 2 Pro. Language is detected automatically across 80+ languages, precise timestamps return word-level segments for subtitles, and speaker separation is far more reliable than Transcribe 1 Pro. Switch the model widget to transcribe-1-pro when you need the previous generation. Writes the transcript as text and the timed segments as JSON.",
+   "io": {
+    "inputs": [
+     {
+      "file": "fish_audio_s3_pro_narration.mp3",
+      "mediaType": "audio",
+      "nodeId": 11,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Fish Audio"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.2",
+   "modelFiles": [],
+   "models": [
+    "Fish Audio"
+   ],
+   "name": "api_fishaudio_transcribe_2_pro",
+   "nodeTypes": {
+    "FishAudioSpeechToText": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveText": 2
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_fishaudio_transcribe_2_pro.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Speech to Text"
+   ],
+   "thumbnail": [
+    "thumbnail/api_fishaudio_transcribe_2_pro.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_transcribe_2_pro-1.webp"
+   ],
+   "title": "Fish Audio Transcribe 2 Pro: Speech to Text",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_transcribe_2_pro.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [
+    "comfyui_fill-chatterbox"
+   ],
+   "date": "2026-01-22",
+   "description": "Upload a short voice sample and input your text prompt. Select a target language to generate spoken audio in multiple languages using the cloned reference voice.",
+   "io": {
+    "inputs": [
+     {
+      "file": "chatterbox_input_target_voice.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "mediaSubtype": "mp3",
+   "mediaType": "audio",
+   "minComfyUIVersion": "0.25.0",
+   "modelFiles": [],
+   "models": [
+    "Chatter Box"
+   ],
+   "name": "audio-chatterbox_tts_multilingual",
+   "nodeTypes": {
+    "FL_ChatterboxMultilingualTTS": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": true,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/audio-chatterbox_tts_multilingual.md",
+   "requiresCustomNodes": [
+    "comfyui_fill-chatterbox"
+   ],
+   "tags": [
+    "Audio",
+    "Text to Audio",
+    "Voice Cloning"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual-1.mp3"
+   ],
+   "title": "Chatter Box: Multilingual Text-to-Speech with Voice Cloning",
+   "usage": 45,
+   "username": "PurzBeats",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [
+    "comfyui_fill-chatterbox"
+   ],
+   "date": "2026-01-22",
+   "description": "Upload a short voice clip and input text to generate new speech in the cloned voice.",
+   "io": {
+    "inputs": [
+     {
+      "file": "chatterbox_input_target_voice.mp3",
+      "mediaType": "audio",
+      "nodeId": 6,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "mediaSubtype": "mp3",
+   "mediaType": "audio",
+   "minComfyUIVersion": "0.25.0",
+   "modelFiles": [],
+   "models": [
+    "Chatter Box"
+   ],
+   "name": "audio-chatterbox_tts",
+   "nodeTypes": {
+    "FL_ChatterboxTTS": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": true,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/audio-chatterbox_tts.md",
+   "requiresCustomNodes": [
+    "comfyui_fill-chatterbox"
+   ],
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Audio",
+    "Voice Cloning"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts-1.mp3"
+   ],
+   "title": "Chatter Box: Voice Cloning with TTS",
+   "usage": 77,
+   "username": "PurzBeats",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-02-23",
+   "description": "Input text and select a voice profile to generate a high-quality, emotionally expressive audio dialogue.",
+   "io": {
+    "inputs": [
+     {
+      "file": "long_demo.mp3",
+      "mediaType": "audio",
+      "nodeId": 210,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ElevenLabs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.25.0",
+   "modelFiles": [],
+   "models": [
+    "ElevenLabs"
+   ],
+   "name": "api_elevenlabs_text_to_dialogue",
+   "nodeTypes": {
+    "ElevenLabsInstantVoiceClone": 1,
+    "ElevenLabsTextToDialogue": 1,
+    "ElevenLabsVoiceSelector": 2,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "Note": 1,
+    "RecordAudio": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_elevenlabs_text_to_dialogue.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Text to Speech"
+   ],
+   "thumbnail": [
+    "thumbnail/api_elevenlabs_text_to_dialogue.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue-1.webp"
+   ],
+   "title": "ElevenLabs: Text to Dialogue",
+   "usage": 28,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-02-23",
+   "description": "Upload a source audio file to apply a new voice tone or clone a different voice, generating a modified audio output.",
+   "io": {
+    "inputs": [
+     {
+      "file": "long_demo.mp3",
+      "mediaType": "audio",
+      "nodeId": 210,
+      "nodeType": "LoadAudio"
+     },
+     {
+      "file": "api_elevenlabs_speech_to_speech.mp3",
+      "mediaType": "audio",
+      "nodeId": 221,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ElevenLabs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.25.0",
+   "modelFiles": [],
+   "models": [
+    "ElevenLabs"
+   ],
+   "name": "api_elevenlabs_speech_to_speech",
+   "nodeTypes": {
+    "ElevenLabsInstantVoiceClone": 1,
+    "ElevenLabsSpeechToSpeech": 1,
+    "ElevenLabsVoiceSelector": 1,
+    "LoadAudio": 2,
+    "Note": 1,
+    "RecordAudio": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_elevenlabs_speech_to_speech.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Voice Cloning",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/api_elevenlabs_speech_to_speech.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech-1.webp"
+   ],
+   "title": "ElevenLabs: Speech to Speech",
+   "usage": 52,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-24",
+   "description": "Clone a voice from one recording and read any script in it, in a single node: the request clones, speaks and deletes the clone, so nothing is left behind and no HeyGen setup is needed. Ship the reference recording or record a line in the browser; the same inputs cover the quality engine and the ~4x cheaper Turbo engine.",
+   "io": {
+    "inputs": [
+     {
+      "file": "casual_voice_reference.wav",
+      "mediaType": "audio",
+      "nodeId": 1,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.3",
+   "modelFiles": [],
+   "models": [
+    "HeyGen Voice 1.0"
+   ],
+   "name": "api_heygen_voice_1_instant_clone",
+   "nodeTypes": {
+    "HeyGenVoiceCloneTextToSpeechNode": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "RecordAudio": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_heygen_voice_1_instant_clone.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Text to Speech",
+    "Voice Cloning"
+   ],
+   "thumbnail": [
+    "thumbnail/api_heygen_voice_1_instant_clone.jpg"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_instant_clone-1.webp"
+   ],
+   "title": "HeyGen Voice 1.0: Instant Clone TTS",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_instant_clone.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-02-21",
+   "description": "Upload an audio file containing background noise. Use the ElevenLabs API to isolate and output a clean voice track.",
+   "io": {
+    "inputs": [
+     {
+      "file": "noisy_background.mp3",
+      "mediaType": "audio",
+      "nodeId": 131,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ElevenLabs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.25.0",
+   "modelFiles": [],
+   "models": [
+    "ElevenLabs"
+   ],
+   "name": "api_elevenlabs_voice_isolation",
+   "nodeTypes": {
+    "ElevenLabsAudioIsolation": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_elevenlabs_voice_isolation.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Audio Editing"
+   ],
+   "thumbnail": [
+    "thumbnail/api_elevenlabs_voice_isolation-1.png",
+    "thumbnail/api_elevenlabs_voice_isolation-2.png"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation-2.webp"
+   ],
+   "title": "ElevenLabs: Voice Isolation",
+   "usage": 13,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-10-22",
+   "description": "Remove background noise from a speech recording with VEED Clean Audio: music and effects go with the noise, pauses are cleaned completely, and the voice comes back as 48 kHz mono audio, optionally normalized to a target loudness. Audio up to 1799 seconds.",
+   "io": {
+    "inputs": [
+     {
+      "file": "veed_clean_audio_noisy_input.wav",
+      "mediaType": "audio",
+      "nodeId": 13,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "VEED"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.43.0",
+   "modelFiles": [],
+   "models": [
+    "VEED"
+   ],
+   "name": "api_veed_clean_audio",
+   "nodeTypes": {
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "VeedCleanAudioNode": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_veed_clean_audio.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Audio",
+    "Audio Editing"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio-1.webp"
+   ],
+   "title": "VEED Clean Audio: Speech Cleanup",
+   "usage": 18,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-07-21",
+   "description": "Generate natural-sounding speech from text using HeyGen's advanced TTS engine, supporting a wide range of languages and accents with customizable voices. Input your text and select from numerous preset voices or clone a custom voice from a short audio sample. Ideal for creating voiceovers for videos, generating multilingual narration, and producing personalized audio content.",
+   "logos": [
+    {
+     "provider": "HeyGen"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.28.1",
+   "modelFiles": [],
+   "models": [
+    "HeyGen"
+   ],
+   "name": "api_heygen_text_to_speech",
+   "nodeTypes": {
+    "HeyGenTextToSpeechNode": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_heygen_text_to_speech.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Text to Speech"
+   ],
+   "thumbnail": [
+    "thumbnail/api_heygen_text_to_speech.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_text_to_speech-1.webp"
+   ],
+   "title": "HeyGen: Text to Speech",
+   "usage": 15,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_text_to_speech.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [
+    "comfyui_fill-chatterbox"
+   ],
+   "date": "2026-01-22",
+   "description": "Upload voice samples and enter a multi-speaker dialog script. Generate a conversation audio file with cloned voices for each speaker.",
+   "io": {
+    "inputs": [
+     {
+      "file": "chatterbox_input_target_voice.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     },
+     {
+      "file": "chatterbox_input_gettysburg.wav",
+      "mediaType": "audio",
+      "nodeId": 3,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "mediaSubtype": "mp3",
+   "mediaType": "audio",
+   "minComfyUIVersion": "0.25.0",
+   "modelFiles": [],
+   "models": [
+    "Chatter Box"
+   ],
+   "name": "audio-chatterbox_tts_dialog",
+   "nodeTypes": {
+    "AudioCrop": 1,
+    "FL_ChatterboxDialogTTS": 1,
+    "LoadAudio": 2,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": true,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/audio-chatterbox_tts_dialog.md",
+   "requiresCustomNodes": [
+    "comfyui_fill-chatterbox"
+   ],
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Audio",
+    "Text to Speech",
+    "Voice Cloning"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog-1.mp3"
+   ],
+   "title": "Chatter Box: Multi-Speaker Conversation with Cloned Voices",
+   "usage": 13,
+   "username": "PurzBeats",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [
+    "comfyui_fill-chatterbox"
+   ],
+   "date": "2026-01-22",
+   "description": "Upload an audio clip and a short voice reference to generate a converted audio output that clones the target voice while preserving the original timing and performance.",
+   "io": {
+    "inputs": [
+     {
+      "file": "chatterbox_input_target_voice.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     },
+     {
+      "file": "chatterbox_input_gettysburg.wav",
+      "mediaType": "audio",
+      "nodeId": 3,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "mediaSubtype": "mp3",
+   "mediaType": "audio",
+   "minComfyUIVersion": "0.25.0",
+   "modelFiles": [],
+   "models": [
+    "Chatter Box"
+   ],
+   "name": "audio-chatterbox_vc",
+   "nodeTypes": {
+    "AudioCrop": 1,
+    "FL_ChatterboxVC": 1,
+    "LoadAudio": 2,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": true,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/audio-chatterbox_vc.md",
+   "requiresCustomNodes": [
+    "comfyui_fill-chatterbox"
+   ],
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Audio",
+    "Audio Editing",
+    "Voice Cloning"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc-1.mp3"
+   ],
+   "title": "Chatter Box: Voice Cloning Audio Conversion",
+   "usage": 24,
+   "username": "PurzBeats",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-10-13",
+   "description": "Generate a multi-speaker scene in one pass with Fish Audio Drama 3: connect one Voice Selector per speaker, mark speaker changes with @Voice1 / @Voice2, and direct the delivery with plain-language [directions] and <whisper> word tags.",
+   "io": {
+    "inputs": [
+     {
+      "file": "fish_audio_example.mp3",
+      "mediaType": "audio",
+      "nodeId": 11,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Fish Audio"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.40.0",
+   "modelFiles": [],
+   "models": [
+    "Fish Audio"
+   ],
+   "name": "api_fishaudio_drama3_dialogue",
+   "nodeTypes": {
+    "FishAudioInstantVoiceClone": 1,
+    "FishAudioTextToSpeech": 1,
+    "FishAudioVoiceSelector": 2,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_fishaudio_drama3_dialogue.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "TTS"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_dialogue-1.webp"
+   ],
+   "title": "Fish Audio Drama 3: Two-Speaker Dialogue",
+   "usage": 24,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_dialogue.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-08-31",
+   "description": "Transcribe audio to text with Fish Audio ASR. Language is detected automatically across 80+ languages, with optional word-level timestamps returned as JSON segments. Use it to create subtitles, transcribe recordings, or generate text prompts from audio clips. A sample audio is pre-loaded so you can test it right away.",
+   "io": {
+    "inputs": [
+     {
+      "file": "fish_audio_example.mp3",
+      "mediaType": "audio",
+      "nodeId": 11,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Fish Audio"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.34.0",
+   "modelFiles": [],
+   "models": [
+    "Fish Audio"
+   ],
+   "name": "api_fishaudio_speech_to_text",
+   "nodeTypes": {
+    "FishAudioSpeechToText": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveText": 2
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_fishaudio_speech_to_text.md",
+   "searchRank": 0,
+   "size": 107374182,
+   "tags": [
+    "API",
+    "Speech to Text"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_speech_to_text-1.webp"
+   ],
+   "title": "Fish Audio: Speech to Text",
+   "usage": 9,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_speech_to_text.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-02-23",
+   "description": "Upload an audio or video file to transcribe its speech into accurate, editable text.",
+   "io": {
+    "inputs": [
+     {
+      "file": "long_demo.mp3",
+      "mediaType": "audio",
+      "nodeId": 219,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ElevenLabs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.15.0",
+   "modelFiles": [],
+   "models": [
+    "ElevenLabs"
+   ],
+   "name": "api_elevenLabs_speech_to_text",
+   "nodeTypes": {
+    "ElevenLabsSpeechToText": 1,
+    "LoadAudio": 1,
+    "PreviewAny": 2,
+    "RecordAudio": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_elevenLabs_speech_to_text.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Speech to Text"
+   ],
+   "thumbnail": [
+    "thumbnail/api_elevenLabs_speech_to_text.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenLabs_speech_to_text-1.webp"
+   ],
+   "title": "ElevenLabs: Speech to text",
+   "usage": 18,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenLabs_speech_to_text.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-12-05",
+   "description": "Speak any script with Gemini 3.8 Flash TTS, Google's high-fidelity text-to-speech model. Voices are grouped by native language and accent, delivery goes in a style field, and inline tags such as <laugh> or <short pause> are performed instead of read aloud. One audio file is output. Suits narration, audiobooks and character voiceover.",
+   "io": {
+    "inputs": [],
+    "outputs": [
+     {
+      "file": "api_gemini_38_flash_text_to_speech.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "SaveAudioAdvanced"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.3",
+   "modelFiles": [],
+   "models": [
+    "Google Gemini"
+   ],
+   "name": "api_gemini_38_flash_text_to_speech",
+   "nodeTypes": {
+    "GeminiTextToSpeech": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_gemini_38_flash_text_to_speech.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Text to Speech",
+    "Audio",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/api_gemini_38_flash_text_to_speech.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_speech-1.webp"
+   ],
+   "title": "Gemini 3.8 Flash: Text to Speech",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_speech.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-12-05",
+   "description": "Turn a two-person script into a single dialogue track with Gemini 3.8 Flash TTS. Write one line per turn as Name: text, give each speaker their own language and voice, and add per-line direction in brackets. The turns are spoken in order and mixed into one audio file. Suits interviews, scenes and podcast dialogue.",
+   "io": {
+    "inputs": [],
+    "outputs": [
+     {
+      "file": "api_gemini_38_flash_text_to_dialog.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "SaveAudioAdvanced"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.3",
+   "modelFiles": [],
+   "models": [
+    "Google Gemini"
+   ],
+   "name": "api_gemini_38_flash_text_to_dialog",
+   "nodeTypes": {
+    "GeminiTextToDialog": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_gemini_38_flash_text_to_dialog.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Text to Speech",
+    "Audio",
+    "API"
+   ],
+   "thumbnail": [
+    "thumbnail/api_gemini_38_flash_text_to_dialog.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_dialog-1.webp"
+   ],
+   "title": "Gemini 3.8 Flash: Text to Dialog",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_dialog.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-10-13",
+   "description": "Direct a single Fish Audio Drama 3 performance from the text: shift the delivery mid-line with [plain-language directions] and wrap words with <whisper>...</whisper> tags.",
+   "io": {
+    "inputs": [
+     {
+      "file": "fish_audio_example.mp3",
+      "mediaType": "audio",
+      "nodeId": 11,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Fish Audio"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.40.0",
+   "modelFiles": [],
+   "models": [
+    "Fish Audio"
+   ],
+   "name": "api_fishaudio_drama3_directed",
+   "nodeTypes": {
+    "FishAudioInstantVoiceClone": 1,
+    "FishAudioTextToSpeech": 1,
+    "FishAudioVoiceSelector": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_fishaudio_drama3_directed.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "TTS"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed-1.webp"
+   ],
+   "title": "Fish Audio Drama 3: Directed Performance",
+   "usage": 88,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Clone the voices in the clips you load and write the scene they should play. Seed Audio 1.5 takes up to six voice references, called as @Audio1, @Audio2 in the prompt, and returns speech, ambience and music in one file.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_1_5_voice_ref_woman.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     },
+     {
+      "file": "seed_audio_1_5_voice_ref_man.mp3",
+      "mediaType": "audio",
+      "nodeId": 3,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_ta2a",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15": 1,
+    "LoadAudio": 2,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_bytedance_seed_audio1_5_ta2a.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Audio",
+    "Audio Editing"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_ta2a-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Text + Audio to Audio",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-07-06",
+   "description": "Upload a reference audio clip and write a text prompt to clone the voice into a new scene. Generate dialogue, background music, and sound effects with up to 3 reference voices.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_ref_audio1.mp3",
+      "mediaType": "audio",
+      "nodeId": 8,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.27.1",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.0"
+   ],
+   "name": "api_bytedance_seed_audio1_0_ta2a",
+   "nodeTypes": {
+    "ByteDanceSeedAudio": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_bytedance_seed_audio1_0_ta2a.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Audio",
+    "Audio Editing"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_0_ta2a.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a-1.webp"
+   ],
+   "title": "Seed Audio 1.0: Text + Audio to Audio",
+   "usage": 72,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Turn one written scene into speech, ambience, sound effects and music in a single audio file with Seed Audio 1.5. Pick a preset voice or clone up to six from clips, and generate up to six minutes in 30 languages.",
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_t2a",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_bytedance_seed_audio1_5_t2a.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Text to Audio",
+    "API",
+    "Audio"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_t2a-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Text to Audio",
+   "usage": 24,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-11-30",
+   "description": "Split a finished track into vocals, sound effects and music with Seed Audio 1.5, so dialogue can be re-mixed, re-dubbed or removed without touching the score.",
+   "io": {
+    "inputs": [
+     {
+      "file": "seed_audio_1_5_stem_input.mp3",
+      "mediaType": "audio",
+      "nodeId": 2,
+      "nodeType": "LoadAudio"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.46.5",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.5"
+   ],
+   "name": "api_bytedance_seed_audio1_5_stem_separation",
+   "nodeTypes": {
+    "ByteDanceSeedAudio15StemSeparation": 1,
+    "LoadAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 3
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_bytedance_seed_audio1_5_stem_separation.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Audio",
+    "API",
+    "Audio Editing"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_5_stem_separation-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation-1.webp"
+   ],
+   "title": "Seed Audio 1.5: Stem Separation",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-07-06",
+   "description": "Input a text prompt to generate speech, dialogue, background music, and sound effects in one audio file. Describe voices, emotion, and scene details to create multi-speaker audio up to 2 minutes.",
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.27.1",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.0"
+   ],
+   "name": "api_bytedance_seed_audio1_0_t2a",
+   "nodeTypes": {
+    "ByteDanceSeedAudio": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_bytedance_seed_audio1_0_t2a.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "Text to Audio",
+    "API",
+    "Audio"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_0_t2a.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_t2a-1.webp"
+   ],
+   "title": "Seed Audio 1.0: Text to Audio",
+   "usage": 44,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_t2a.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-07-06",
+   "description": "Upload a character image and write a text prompt to generate audio. The model derives the voice from your image, then produces speech, ambience, background music, and sound effects.",
+   "io": {
+    "inputs": [
+     {
+      "file": "girl_and_fish.png",
+      "mediaType": "image",
+      "nodeId": 6,
+      "nodeType": "LoadImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.27.1",
+   "modelFiles": [],
+   "models": [
+    "Seed Audio 1.0"
+   ],
+   "name": "api_bytedance_seed_audio1_0_ti2a",
+   "nodeTypes": {
+    "ByteDanceSeedAudio": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_bytedance_seed_audio1_0_ti2a.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Text to Audio"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_audio1_0_ti2a.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ti2a-1.webp"
+   ],
+   "title": "Seed Audio 1.0: Text + Image to Audio",
+   "usage": 17,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ti2a.json"
+  },
+  {
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -43781,7 +45683,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_minimax_music_3.md",
+   "page": "catalog/music-sfx/audio_minimax_music_3.md",
    "searchRank": 0,
    "size": 15354508083,
    "tags": [
@@ -43800,129 +45702,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_minimax_music_3.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-11-17",
-   "description": "Turn a script into speech with Breeze TTS 2, Breeze Blue's open-weight voice model: native English and Chinese, plus a 51-language multilingual mode. Clone a voice from a three-second recording, design a new one from a written description, or start from a featured voice, then direct the performance in plain language or with inline audio tags such as (sighs). The workflow ships a sample recording, a saved voice id you can reuse, and optional Remix and Design tools. Ideal for narration, character dialogue and localized voiceover.",
-   "io": {
-    "inputs": [
-     {
-      "file": "breeze_tts2_tts_clone_audio.wav",
-      "mediaType": "audio",
-      "nodeId": 9,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Breeze Blue"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.45.4",
-   "modelFiles": [],
-   "models": [
-    "Breeze Blue"
-   ],
-   "name": "breeze_tts2_tts",
-   "nodeTypes": {
-    "BreezeTextToSpeech": 1,
-    "BreezeVoiceClone": 1,
-    "BreezeVoiceDesign": 1,
-    "BreezeVoiceRemix": 1,
-    "BreezeVoiceSelector": 2,
-    "LoadAudio": 1,
-    "MarkdownNote": 5,
-    "PreviewAny": 1,
-    "RecordAudio": 1,
-    "SaveAudioAdvanced": 1,
-    "SaveText": 1,
-    "StringConcatenate": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/breeze_tts2_tts.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "TTS",
-    "Voice Cloning"
-   ],
-   "thumbnail": [
-    "thumbnail/breeze_tts2_tts.jpg"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts-1.webp"
-   ],
-   "title": "Breeze TTS 2: Text to Speech",
-   "usage": 173,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-08-31",
-   "description": "Clone any voice from a short recording, then use it to speak any script with Fish Audio. Record 2-3 clips of 15-20 seconds, connect them to the Instant Voice Clone node, and the cloned voice feeds straight into text to speech with no training wait. Add emotion tags to control how your cloned voice delivers each line. Great for personalized narration, character voices, and content in your own voice.",
-   "io": {
-    "inputs": [
-     {
-      "file": "api_fishaudio_voice_clone_tts_fish_audio_example.mp3",
-      "mediaType": "audio",
-      "nodeId": 11,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Fish Audio"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.34.0",
-   "modelFiles": [],
-   "models": [
-    "Fish Audio"
-   ],
-   "name": "api_fishaudio_voice_clone_tts",
-   "nodeTypes": {
-    "FishAudioInstantVoiceClone": 1,
-    "FishAudioTextToSpeech": 1,
-    "FishAudioVoiceSelector": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "RecordAudio": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_fishaudio_voice_clone_tts.md",
-   "searchRank": 0,
-   "size": 107374182,
-   "tags": [
-    "API",
-    "TTS",
-    "Voice Cloning"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts-1.webp"
-   ],
-   "title": "Fish Audio: Voice Clone to Speech",
-   "usage": 496,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -43973,7 +45753,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step1_5_xl_sft.md",
+   "page": "catalog/music-sfx/audio_ace_step1_5_xl_sft.md",
    "searchRank": 0,
    "size": 19864223744,
    "tags": [
@@ -43988,62 +45768,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_sft.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-10-13",
-   "description": "Direct a single Fish Audio Drama 3 performance from the text: shift the delivery mid-line with [plain-language directions] and wrap words with <whisper>...</whisper> tags.",
-   "io": {
-    "inputs": [
-     {
-      "file": "fish_audio_example.mp3",
-      "mediaType": "audio",
-      "nodeId": 11,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Fish Audio"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.40.0",
-   "modelFiles": [],
-   "models": [
-    "Fish Audio"
-   ],
-   "name": "api_fishaudio_drama3_directed",
-   "nodeTypes": {
-    "FishAudioInstantVoiceClone": 1,
-    "FishAudioTextToSpeech": 1,
-    "FishAudioVoiceSelector": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_fishaudio_drama3_directed.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "TTS"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed-1.webp"
-   ],
-   "title": "Fish Audio Drama 3: Directed Performance",
-   "usage": 88,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -44094,7 +45819,7 @@
    },
    "openSource": false,
    "outputType": "video",
-   "page": "catalog/audio/api_mirelo_video_to_sfx.md",
+   "page": "catalog/music-sfx/api_mirelo_video_to_sfx.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -44111,7 +45836,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_video_to_sfx.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -44137,7 +45862,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_mirelo_text_to_sfx.md",
+   "page": "catalog/music-sfx/api_mirelo_text_to_sfx.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -44154,7 +45879,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_text_to_sfx.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -44206,7 +45931,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_stable_audio_3_medium.md",
+   "page": "catalog/music-sfx/audio_stable_audio_3_medium.md",
    "searchRank": 0,
    "size": 15676630630,
    "tags": [
@@ -44221,7 +45946,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -44273,7 +45998,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_stable_audio_3_medium_base.md",
+   "page": "catalog/music-sfx/audio_stable_audio_3_medium_base.md",
    "searchRank": 0,
    "size": 15891378995,
    "tags": [
@@ -44288,7 +46013,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium_base.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -44340,7 +46065,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step1_5_xl_turbo.md",
+   "page": "catalog/music-sfx/audio_ace_step1_5_xl_turbo.md",
    "searchRank": 0,
    "size": 19864223744,
    "tags": [
@@ -44356,309 +46081,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_turbo.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-11-30",
-   "description": "Turn one written scene into speech, ambience, sound effects and music in a single audio file with Seed Audio 1.5. Pick a preset voice or clone up to six from clips, and generate up to six minutes in 30 languages.",
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.46.5",
-   "modelFiles": [],
-   "models": [
-    "Seed Audio 1.5"
-   ],
-   "name": "api_bytedance_seed_audio1_5_t2a",
-   "nodeTypes": {
-    "ByteDanceSeedAudio15": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1,
-    "SaveText": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_bytedance_seed_audio1_5_t2a.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Text to Audio",
-    "API",
-    "Audio"
-   ],
-   "thumbnail": [
-    "thumbnail/api_bytedance_seed_audio1_5_t2a-1.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a-1.webp"
-   ],
-   "title": "Seed Audio 1.5: Text to Audio",
-   "usage": 24,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-11-30",
-   "description": "Clone the voices in the clips you load and write the scene they should play. Seed Audio 1.5 takes up to six voice references, called as @Audio1, @Audio2 in the prompt, and returns speech, ambience and music in one file.",
-   "io": {
-    "inputs": [
-     {
-      "file": "seed_audio_1_5_voice_ref_woman.mp3",
-      "mediaType": "audio",
-      "nodeId": 2,
-      "nodeType": "LoadAudio"
-     },
-     {
-      "file": "seed_audio_1_5_voice_ref_man.mp3",
-      "mediaType": "audio",
-      "nodeId": 3,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.46.5",
-   "modelFiles": [],
-   "models": [
-    "Seed Audio 1.5"
-   ],
-   "name": "api_bytedance_seed_audio1_5_ta2a",
-   "nodeTypes": {
-    "ByteDanceSeedAudio15": 1,
-    "LoadAudio": 2,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1,
-    "SaveText": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_bytedance_seed_audio1_5_ta2a.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Audio",
-    "Audio Editing"
-   ],
-   "thumbnail": [
-    "thumbnail/api_bytedance_seed_audio1_5_ta2a-1.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a-1.webp"
-   ],
-   "title": "Seed Audio 1.5: Text + Audio to Audio",
-   "usage": 0,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-11-30",
-   "description": "Re-voice a clip without moving the picture: write the new lines and Seed Audio 1.5 keeps the original sound effects and music while the speaker keeps their own voice. Outputs the dubbed video, the audio track and an SRT.",
-   "io": {
-    "inputs": [
-     {
-      "file": "seed_audio_1_5_dubbing_input.mp4",
-      "mediaType": "video",
-      "nodeId": 2,
-      "nodeType": "LoadVideo"
-     }
-    ],
-    "outputs": [
-     {
-      "file": "api_bytedance_seed_audio1_5_video_dubbing.mp4",
-      "mediaType": "video",
-      "nodeId": 4,
-      "nodeType": "SaveVideo"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.46.5",
-   "modelFiles": [],
-   "models": [
-    "Seed Audio 1.5"
-   ],
-   "name": "api_bytedance_seed_audio1_5_video_dubbing",
-   "nodeTypes": {
-    "ByteDanceSeedAudio15VideoToAudio": 1,
-    "LoadVideo": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1,
-    "SaveText": 1,
-    "SaveVideo": 1
-   },
-   "openSource": false,
-   "outputType": "video",
-   "page": "catalog/audio/api_bytedance_seed_audio1_5_video_dubbing.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Video",
-    "Audio",
-    "API"
-   ],
-   "thumbnail": [
-    "thumbnail/api_bytedance_seed_audio1_5_video_dubbing-1.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing-1.webp"
-   ],
-   "title": "Seed Audio 1.5: Video Dubbing",
-   "usage": 0,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-11-30",
-   "description": "Translate the speech in a clip into 30 languages while the original sound effects, music and timing stay put. The speaker keeps their own voice; you get the translated video, the audio track and both subtitle tracks.",
-   "io": {
-    "inputs": [
-     {
-      "file": "seed_audio_1_5_dubbing_input.mp4",
-      "mediaType": "video",
-      "nodeId": 2,
-      "nodeType": "LoadVideo"
-     }
-    ],
-    "outputs": [
-     {
-      "file": "api_bytedance_seed_audio1_5_video_translation.mp4",
-      "mediaType": "video",
-      "nodeId": 4,
-      "nodeType": "SaveVideo"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.46.5",
-   "modelFiles": [],
-   "models": [
-    "Seed Audio 1.5"
-   ],
-   "name": "api_bytedance_seed_audio1_5_video_translation",
-   "nodeTypes": {
-    "ByteDanceSeedAudio15VideoTranslation": 1,
-    "LoadVideo": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1,
-    "SaveText": 1,
-    "SaveVideo": 1
-   },
-   "openSource": false,
-   "outputType": "video",
-   "page": "catalog/audio/api_bytedance_seed_audio1_5_video_translation.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Video",
-    "Audio",
-    "API"
-   ],
-   "thumbnail": [
-    "thumbnail/api_bytedance_seed_audio1_5_video_translation-1.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation-1.webp"
-   ],
-   "title": "Seed Audio 1.5: Video Translation",
-   "usage": 0,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-11-30",
-   "description": "Split a finished track into vocals, sound effects and music with Seed Audio 1.5, so dialogue can be re-mixed, re-dubbed or removed without touching the score.",
-   "io": {
-    "inputs": [
-     {
-      "file": "seed_audio_1_5_stem_input.mp3",
-      "mediaType": "audio",
-      "nodeId": 2,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.46.5",
-   "modelFiles": [],
-   "models": [
-    "Seed Audio 1.5"
-   ],
-   "name": "api_bytedance_seed_audio1_5_stem_separation",
-   "nodeTypes": {
-    "ByteDanceSeedAudio15StemSeparation": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 3
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_bytedance_seed_audio1_5_stem_separation.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Audio",
-    "API",
-    "Audio Editing"
-   ],
-   "thumbnail": [
-    "thumbnail/api_bytedance_seed_audio1_5_stem_separation-1.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation-1.webp"
-   ],
-   "title": "Seed Audio 1.5: Stem Separation",
-   "usage": 0,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -44692,7 +46115,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step_1_5_checkpoint.md",
+   "page": "catalog/music-sfx/audio_ace_step_1_5_checkpoint.md",
    "searchRank": 0,
    "size": 10737418240,
    "tags": [
@@ -44709,7 +46132,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_checkpoint.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -44760,7 +46183,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step_1_5_split.md",
+   "page": "catalog/music-sfx/audio_ace_step_1_5_split.md",
    "searchRank": 0,
    "size": 10737418240,
    "tags": [
@@ -44777,115 +46200,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-10-19",
-   "description": "Clone a voice from a short recording with HeyGen Voice 1.0, then speak any script in that voice. Connect one audio clip to Instant Clone and the resulting voice_id feeds straight into text to speech, with no training wait. Use the expressiveness control to stay close to the recording or push more emotion into the delivery. Ideal for narration in your own voice, character dialogue, and multilingual voiceover.",
-   "io": {
-    "inputs": [
-     {
-      "file": "long_demo.mp3",
-      "mediaType": "audio",
-      "nodeId": 2,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "HeyGen"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.46.3",
-   "modelFiles": [],
-   "models": [
-    "HeyGen"
-   ],
-   "name": "api_heygen_voice_1",
-   "nodeTypes": {
-    "HeyGenVoiceCloneTextToSpeechNode": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_heygen_voice_1.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Text to Speech",
-    "Voice Cloning"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1-1.webp"
-   ],
-   "title": "HeyGen Voice 1.0: Voice Clone to Speech",
-   "usage": 52,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-10-22",
-   "description": "Clone a voice from a short recording with HeyGen Voice 1.0 Turbo, then speak any script in that voice. It is the same instant clone as Voice 1.0, run through the turbo model, which renders faster for quick drafts and iteration. Connect one audio clip to Instant Clone and the resulting voice_id feeds straight into text to speech, while SaveText keeps the ID on disk for the next session. Ideal for narration in your own voice, character dialogue, and multilingual voiceover.",
-   "io": {
-    "inputs": [
-     {
-      "file": "long_demo.mp3",
-      "mediaType": "audio",
-      "nodeId": 2,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "HeyGen"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.46.3",
-   "modelFiles": [],
-   "models": [
-    "HeyGen"
-   ],
-   "name": "api_heygen_voice_1_turbo",
-   "nodeTypes": {
-    "HeyGenVoiceCloneTextToSpeechNode": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_heygen_voice_1_turbo.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Text to Speech",
-    "Voice Cloning"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_turbo-1.webp"
-   ],
-   "title": "HeyGen Voice 1.0 Turbo: Voice Clone to Speech",
-   "usage": 79,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_turbo.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -44910,7 +46225,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_elevenlabs_text_to_sound_effects.md",
+   "page": "catalog/music-sfx/api_elevenlabs_text_to_sound_effects.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -44930,68 +46245,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_sound_effects.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-02-23",
-   "description": "Input text to generate speech with ultra-realistic voices, or upload a voice sample to clone it for synthesis.",
-   "io": {
-    "inputs": [
-     {
-      "file": "chatterbox_input_gettysburg.wav",
-      "mediaType": "audio",
-      "nodeId": 210,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ElevenLabs"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.25.0",
-   "modelFiles": [],
-   "models": [
-    "ElevenLabs"
-   ],
-   "name": "api_elevenlabs_text_to_speech",
-   "nodeTypes": {
-    "ElevenLabsInstantVoiceClone": 1,
-    "ElevenLabsTextToSpeech": 1,
-    "ElevenLabsVoiceSelector": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "Note": 1,
-    "RecordAudio": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_elevenlabs_text_to_speech.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Text to Speech",
-    "Audio",
-    "API"
-   ],
-   "thumbnail": [
-    "thumbnail/api_elevenlabs_text_to_speech.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech-1.webp"
-   ],
-   "title": "ElevenLabs: Text to Speech",
-   "usage": 98,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -45026,7 +46280,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_pika_music.md",
+   "page": "catalog/music-sfx/api_pika_music.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -45043,7 +46297,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_music.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -45078,7 +46332,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_pika_sfx.md",
+   "page": "catalog/music-sfx/api_pika_sfx.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -45095,185 +46349,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_sfx.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-08-31",
-   "description": "Generate natural, expressive speech from text with Fish Audio S2 Pro, a text-to-speech model supporting 80+ languages and fine-grained control over emotion, tone, and pacing using inline tags like [whisper] or [excited]. Input your text and receive one high-quality audio output, with optional style tags woven directly into the script. Ideal for voiceover production, multilingual content creation, and character dialogue in games or animations.",
-   "io": {
-    "inputs": [
-     {
-      "file": "fish_audio_example.mp3",
-      "mediaType": "audio",
-      "nodeId": 11,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Fish Audio"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.33.2",
-   "modelFiles": [],
-   "models": [
-    "Fish Audio"
-   ],
-   "name": "api_fishaudio_text_to_speech",
-   "nodeTypes": {
-    "FishAudioInstantVoiceClone": 1,
-    "FishAudioTextToSpeech": 1,
-    "FishAudioVoiceSelector": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_fishaudio_text_to_speech.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "TTS"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech-1.webp"
-   ],
-   "title": "Fish Audio: Text to Speech",
-   "usage": 74,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-12-03",
-   "description": "Generate speech with Fish Audio S3 Pro, the flagship text-to-speech model, in ComfyUI on day one. This graph clones a voice from a short clip and speaks with it: Load Audio feeds Instant Voice Clone, the Voice Selector in custom mode passes that voice ID to the model, and the script is shaped with plain-language [directions] and <whisper> word tags. Bypass the clone branch to use a preset voice instead. Speed, volume and text normalization are exposed; sampling controls live on the Drama 3 and s2.1-pro options of the same node. This template ships a single speaker — connect one Voice Selector per speaker and mark lines @Voice1 / @Voice2 to stage a scene, as described in the note.",
-   "io": {
-    "inputs": [
-     {
-      "file": "fish_audio_s3_pro_narration.mp3",
-      "mediaType": "audio",
-      "nodeId": 13,
-      "nodeType": "LoadAudio"
-     }
-    ],
-    "outputs": [
-     {
-      "file": "api_fishaudio_s3_pro_text_to_speech.mp3",
-      "mediaType": "audio",
-      "nodeId": 5,
-      "nodeType": "SaveAudioAdvanced"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Fish Audio"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.47.2",
-   "modelFiles": [],
-   "models": [
-    "Fish Audio"
-   ],
-   "name": "api_fishaudio_s3_pro_text_to_speech",
-   "nodeTypes": {
-    "FishAudioInstantVoiceClone": 1,
-    "FishAudioTextToSpeech": 1,
-    "FishAudioVoiceSelector": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 2,
-    "PreviewAny": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_fishaudio_s3_pro_text_to_speech.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "TTS"
-   ],
-   "thumbnail": [
-    "thumbnail/api_fishaudio_s3_pro_text_to_speech.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech-1.webp"
-   ],
-   "title": "Fish Audio S3 Pro: Text to Speech",
-   "usage": 0,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-12-03",
-   "description": "Transcribe audio to text with Fish Audio Transcribe 2 Pro. Language is detected automatically across 80+ languages, precise timestamps return word-level segments for subtitles, and speaker separation is far more reliable than Transcribe 1 Pro. Switch the model widget to transcribe-1-pro when you need the previous generation. Writes the transcript as text and the timed segments as JSON.",
-   "io": {
-    "inputs": [
-     {
-      "file": "fish_audio_s3_pro_narration.mp3",
-      "mediaType": "audio",
-      "nodeId": 11,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Fish Audio"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.47.2",
-   "modelFiles": [],
-   "models": [
-    "Fish Audio"
-   ],
-   "name": "api_fishaudio_transcribe_2_pro",
-   "nodeTypes": {
-    "FishAudioSpeechToText": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveText": 2
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_fishaudio_transcribe_2_pro.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Speech to Text"
-   ],
-   "thumbnail": [
-    "thumbnail/api_fishaudio_transcribe_2_pro.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_transcribe_2_pro-1.webp"
-   ],
-   "title": "Fish Audio Transcribe 2 Pro: Speech to Text",
-   "usage": 0,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_transcribe_2_pro.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -45299,7 +46375,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_sonilo_music1_5.md",
+   "page": "catalog/music-sfx/api_sonilo_music1_5.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -45321,7 +46397,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_music1_5.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -45346,7 +46422,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_sonilo_t2m.md",
+   "page": "catalog/music-sfx/api_sonilo_t2m.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -45363,7 +46439,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_t2m.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -45405,7 +46481,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/api_sonilo_v2m.md",
+   "page": "catalog/music-sfx/api_sonilo_v2m.md",
    "searchRank": 0,
    "size": 0,
    "tags": [
@@ -45422,215 +46498,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_v2m.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [
-    "comfyui_fill-chatterbox"
-   ],
-   "date": "2026-01-22",
-   "description": "Upload a short voice sample and input your text prompt. Select a target language to generate spoken audio in multiple languages using the cloned reference voice.",
-   "io": {
-    "inputs": [
-     {
-      "file": "chatterbox_input_target_voice.mp3",
-      "mediaType": "audio",
-      "nodeId": 2,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "mediaSubtype": "mp3",
-   "mediaType": "audio",
-   "minComfyUIVersion": "0.25.0",
-   "modelFiles": [],
-   "models": [
-    "Chatter Box"
-   ],
-   "name": "audio-chatterbox_tts_multilingual",
-   "nodeTypes": {
-    "FL_ChatterboxMultilingualTTS": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": true,
-   "outputType": "audio",
-   "page": "catalog/audio/audio-chatterbox_tts_multilingual.md",
-   "requiresCustomNodes": [
-    "comfyui_fill-chatterbox"
-   ],
-   "tags": [
-    "Audio",
-    "Text to Audio",
-    "Voice Cloning"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual-1.mp3"
-   ],
-   "title": "Chatter Box: Multilingual Text-to-Speech with Voice Cloning",
-   "usage": 45,
-   "username": "PurzBeats",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [
-    "comfyui_fill-chatterbox"
-   ],
-   "date": "2026-01-22",
-   "description": "Upload a short voice clip and input text to generate new speech in the cloned voice.",
-   "io": {
-    "inputs": [
-     {
-      "file": "chatterbox_input_target_voice.mp3",
-      "mediaType": "audio",
-      "nodeId": 6,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "mediaSubtype": "mp3",
-   "mediaType": "audio",
-   "minComfyUIVersion": "0.25.0",
-   "modelFiles": [],
-   "models": [
-    "Chatter Box"
-   ],
-   "name": "audio-chatterbox_tts",
-   "nodeTypes": {
-    "FL_ChatterboxTTS": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": true,
-   "outputType": "audio",
-   "page": "catalog/audio/audio-chatterbox_tts.md",
-   "requiresCustomNodes": [
-    "comfyui_fill-chatterbox"
-   ],
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Audio",
-    "Voice Cloning"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts-1.mp3"
-   ],
-   "title": "Chatter Box: Voice Cloning with TTS",
-   "usage": 77,
-   "username": "PurzBeats",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-07-06",
-   "description": "Input a text prompt to generate speech, dialogue, background music, and sound effects in one audio file. Describe voices, emotion, and scene details to create multi-speaker audio up to 2 minutes.",
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.27.1",
-   "modelFiles": [],
-   "models": [
-    "Seed Audio 1.0"
-   ],
-   "name": "api_bytedance_seed_audio1_0_t2a",
-   "nodeTypes": {
-    "ByteDanceSeedAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_bytedance_seed_audio1_0_t2a.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Text to Audio",
-    "API",
-    "Audio"
-   ],
-   "thumbnail": [
-    "thumbnail/api_bytedance_seed_audio1_0_t2a.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_t2a-1.webp"
-   ],
-   "title": "Seed Audio 1.0: Text to Audio",
-   "usage": 44,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_t2a.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-07-06",
-   "description": "Upload a reference audio clip and write a text prompt to clone the voice into a new scene. Generate dialogue, background music, and sound effects with up to 3 reference voices.",
-   "io": {
-    "inputs": [
-     {
-      "file": "seed_audio_ref_audio1.mp3",
-      "mediaType": "audio",
-      "nodeId": 8,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.27.1",
-   "modelFiles": [],
-   "models": [
-    "Seed Audio 1.0"
-   ],
-   "name": "api_bytedance_seed_audio1_0_ta2a",
-   "nodeTypes": {
-    "ByteDanceSeedAudio": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_bytedance_seed_audio1_0_ta2a.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Audio",
-    "Audio Editing"
-   ],
-   "thumbnail": [
-    "thumbnail/api_bytedance_seed_audio1_0_ta2a.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a-1.webp"
-   ],
-   "title": "Seed Audio 1.0: Text + Audio to Audio",
-   "usage": 72,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [
@@ -45665,7 +46533,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_melbandroformer_audio_separation.md",
+   "page": "catalog/music-sfx/audio_melbandroformer_audio_separation.md",
    "requiresCustomNodes": [
     "ComfyUI-MelBandRoFormer"
    ],
@@ -45684,7 +46552,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_melbandroformer_audio_separation.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [
@@ -45716,7 +46584,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/utility-audioseparation.md",
+   "page": "catalog/music-sfx/utility-audioseparation.md",
    "requiresCustomNodes": [
     "comfyui-videohelpersuite",
     "comfyui_controlnet_aux"
@@ -45734,249 +46602,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-audioseparation.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-02-23",
-   "description": "Input text and select a voice profile to generate a high-quality, emotionally expressive audio dialogue.",
-   "io": {
-    "inputs": [
-     {
-      "file": "long_demo.mp3",
-      "mediaType": "audio",
-      "nodeId": 210,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ElevenLabs"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.25.0",
-   "modelFiles": [],
-   "models": [
-    "ElevenLabs"
-   ],
-   "name": "api_elevenlabs_text_to_dialogue",
-   "nodeTypes": {
-    "ElevenLabsInstantVoiceClone": 1,
-    "ElevenLabsTextToDialogue": 1,
-    "ElevenLabsVoiceSelector": 2,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "Note": 1,
-    "RecordAudio": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_elevenlabs_text_to_dialogue.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Text to Speech"
-   ],
-   "thumbnail": [
-    "thumbnail/api_elevenlabs_text_to_dialogue.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue-1.webp"
-   ],
-   "title": "ElevenLabs: Text to Dialogue",
-   "usage": 28,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-10-02",
-   "description": "Generate a multi-speaker dialogue from text with Eleven v4: give every entry its own line and its own voice, direct the delivery with audio tags such as [quietly] or [laughs], or clone a voice from a sample and let it take a turn. One audio file is output. Ideal for podcasts, game dialogue, and character conversations.\n",
-   "io": {
-    "inputs": [
-     {
-      "file": "long_demo.mp3",
-      "mediaType": "audio",
-      "nodeId": 210,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ElevenLabs"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.39.0",
-   "modelFiles": [],
-   "models": [
-    "ElevenLabs"
-   ],
-   "name": "api_elevenlabs_v4_text_to_dialogue",
-   "nodeTypes": {
-    "ElevenLabsInstantVoiceClone": 1,
-    "ElevenLabsTextToDialogue": 1,
-    "ElevenLabsVoiceSelector": 2,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "Note": 1,
-    "RecordAudio": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_elevenlabs_v4_text_to_dialogue.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Text to Speech",
-    "Audio",
-    "API"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue-1.webp"
-   ],
-   "title": "Eleven v4: Text to Dialogue",
-   "usage": 30,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-02-23",
-   "description": "Upload a source audio file to apply a new voice tone or clone a different voice, generating a modified audio output.",
-   "io": {
-    "inputs": [
-     {
-      "file": "long_demo.mp3",
-      "mediaType": "audio",
-      "nodeId": 210,
-      "nodeType": "LoadAudio"
-     },
-     {
-      "file": "api_elevenlabs_speech_to_speech.mp3",
-      "mediaType": "audio",
-      "nodeId": 221,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ElevenLabs"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.25.0",
-   "modelFiles": [],
-   "models": [
-    "ElevenLabs"
-   ],
-   "name": "api_elevenlabs_speech_to_speech",
-   "nodeTypes": {
-    "ElevenLabsInstantVoiceClone": 1,
-    "ElevenLabsSpeechToSpeech": 1,
-    "ElevenLabsVoiceSelector": 1,
-    "LoadAudio": 2,
-    "Note": 1,
-    "RecordAudio": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_elevenlabs_speech_to_speech.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Voice Cloning",
-    "API"
-   ],
-   "thumbnail": [
-    "thumbnail/api_elevenlabs_speech_to_speech.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech-1.webp"
-   ],
-   "title": "ElevenLabs: Speech to Speech",
-   "usage": 52,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-02-21",
-   "description": "Upload an audio file containing background noise. Use the ElevenLabs API to isolate and output a clean voice track.",
-   "io": {
-    "inputs": [
-     {
-      "file": "noisy_background.mp3",
-      "mediaType": "audio",
-      "nodeId": 131,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ElevenLabs"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.25.0",
-   "modelFiles": [],
-   "models": [
-    "ElevenLabs"
-   ],
-   "name": "api_elevenlabs_voice_isolation",
-   "nodeTypes": {
-    "ElevenLabsAudioIsolation": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_elevenlabs_voice_isolation.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Audio Editing"
-   ],
-   "thumbnail": [
-    "thumbnail/api_elevenlabs_voice_isolation-1.png",
-    "thumbnail/api_elevenlabs_voice_isolation-2.png"
-   ],
-   "thumbnailVariant": "compareSlider",
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation-1.webp",
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation-2.webp"
-   ],
-   "title": "ElevenLabs: Voice Isolation",
-   "usage": 13,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46014,7 +46640,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_stable_audio_example.md",
+   "page": "catalog/music-sfx/audio_stable_audio_example.md",
    "searchRank": 0,
    "size": 5690831667,
    "tags": [
@@ -46032,7 +46658,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_example.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46087,7 +46713,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step1_5_xl_base.md",
+   "page": "catalog/music-sfx/audio_ace_step1_5_xl_base.md",
    "searchRank": 0,
    "size": 19864223744,
    "tags": [
@@ -46102,7 +46728,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_base.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46173,7 +46799,7 @@
    },
    "openSource": false,
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step_1_5_split_llm.md",
+   "page": "catalog/music-sfx/audio_ace_step_1_5_split_llm.md",
    "searchRank": 0,
    "size": 9985798963,
    "tags": [
@@ -46189,7 +46815,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_llm.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46240,7 +46866,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step_1_5_split_4b.md",
+   "page": "catalog/music-sfx/audio_ace_step_1_5_split_4b.md",
    "searchRank": 0,
    "size": 14710262989,
    "tags": [
@@ -46257,7 +46883,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_4b.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46312,7 +46938,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_yue2_music_cover.md",
+   "page": "catalog/music-sfx/audio_yue2_music_cover.md",
    "searchRank": 0,
    "size": 5368709120,
    "tags": [
@@ -46331,335 +46957,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_yue2_music_cover.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-10-22",
-   "description": "Remove background noise from a speech recording with VEED Clean Audio: music and effects go with the noise, pauses are cleaned completely, and the voice comes back as 48 kHz mono audio, optionally normalized to a target loudness. Audio up to 1799 seconds.",
-   "io": {
-    "inputs": [
-     {
-      "file": "veed_clean_audio_noisy_input.wav",
-      "mediaType": "audio",
-      "nodeId": 13,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "VEED"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.43.0",
-   "modelFiles": [],
-   "models": [
-    "VEED"
-   ],
-   "name": "api_veed_clean_audio",
-   "nodeTypes": {
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1,
-    "VeedCleanAudioNode": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_veed_clean_audio.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Audio",
-    "Audio Editing"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio-1.webp"
-   ],
-   "title": "VEED Clean Audio: Speech Cleanup",
-   "usage": 18,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-07-21",
-   "description": "Generate natural-sounding speech from text using HeyGen's advanced TTS engine, supporting a wide range of languages and accents with customizable voices. Input your text and select from numerous preset voices or clone a custom voice from a short audio sample. Ideal for creating voiceovers for videos, generating multilingual narration, and producing personalized audio content.",
-   "logos": [
-    {
-     "provider": "HeyGen"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.28.1",
-   "modelFiles": [],
-   "models": [
-    "HeyGen"
-   ],
-   "name": "api_heygen_text_to_speech",
-   "nodeTypes": {
-    "HeyGenTextToSpeechNode": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_heygen_text_to_speech.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Text to Speech"
-   ],
-   "thumbnail": [
-    "thumbnail/api_heygen_text_to_speech.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_text_to_speech-1.webp"
-   ],
-   "title": "HeyGen: Text to Speech",
-   "usage": 15,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_text_to_speech.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [
-    "comfyui_fill-chatterbox"
-   ],
-   "date": "2026-01-22",
-   "description": "Upload voice samples and enter a multi-speaker dialog script. Generate a conversation audio file with cloned voices for each speaker.",
-   "io": {
-    "inputs": [
-     {
-      "file": "chatterbox_input_target_voice.mp3",
-      "mediaType": "audio",
-      "nodeId": 2,
-      "nodeType": "LoadAudio"
-     },
-     {
-      "file": "chatterbox_input_gettysburg.wav",
-      "mediaType": "audio",
-      "nodeId": 3,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "mediaSubtype": "mp3",
-   "mediaType": "audio",
-   "minComfyUIVersion": "0.25.0",
-   "modelFiles": [],
-   "models": [
-    "Chatter Box"
-   ],
-   "name": "audio-chatterbox_tts_dialog",
-   "nodeTypes": {
-    "AudioCrop": 1,
-    "FL_ChatterboxDialogTTS": 1,
-    "LoadAudio": 2,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": true,
-   "outputType": "audio",
-   "page": "catalog/audio/audio-chatterbox_tts_dialog.md",
-   "requiresCustomNodes": [
-    "comfyui_fill-chatterbox"
-   ],
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Audio",
-    "Text to Speech",
-    "Voice Cloning"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog-1.mp3"
-   ],
-   "title": "Chatter Box: Multi-Speaker Conversation with Cloned Voices",
-   "usage": 13,
-   "username": "PurzBeats",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [
-    "comfyui_fill-chatterbox"
-   ],
-   "date": "2026-01-22",
-   "description": "Upload an audio clip and a short voice reference to generate a converted audio output that clones the target voice while preserving the original timing and performance.",
-   "io": {
-    "inputs": [
-     {
-      "file": "chatterbox_input_target_voice.mp3",
-      "mediaType": "audio",
-      "nodeId": 2,
-      "nodeType": "LoadAudio"
-     },
-     {
-      "file": "chatterbox_input_gettysburg.wav",
-      "mediaType": "audio",
-      "nodeId": 3,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "mediaSubtype": "mp3",
-   "mediaType": "audio",
-   "minComfyUIVersion": "0.25.0",
-   "modelFiles": [],
-   "models": [
-    "Chatter Box"
-   ],
-   "name": "audio-chatterbox_vc",
-   "nodeTypes": {
-    "AudioCrop": 1,
-    "FL_ChatterboxVC": 1,
-    "LoadAudio": 2,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": true,
-   "outputType": "audio",
-   "page": "catalog/audio/audio-chatterbox_vc.md",
-   "requiresCustomNodes": [
-    "comfyui_fill-chatterbox"
-   ],
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "Audio",
-    "Audio Editing",
-    "Voice Cloning"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc-1.mp3"
-   ],
-   "title": "Chatter Box: Voice Cloning Audio Conversion",
-   "usage": 24,
-   "username": "PurzBeats",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-10-13",
-   "description": "Generate a multi-speaker scene in one pass with Fish Audio Drama 3: connect one Voice Selector per speaker, mark speaker changes with @Voice1 / @Voice2, and direct the delivery with plain-language [directions] and <whisper> word tags.",
-   "io": {
-    "inputs": [
-     {
-      "file": "fish_audio_example.mp3",
-      "mediaType": "audio",
-      "nodeId": 11,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Fish Audio"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.40.0",
-   "modelFiles": [],
-   "models": [
-    "Fish Audio"
-   ],
-   "name": "api_fishaudio_drama3_dialogue",
-   "nodeTypes": {
-    "FishAudioInstantVoiceClone": 1,
-    "FishAudioTextToSpeech": 1,
-    "FishAudioVoiceSelector": 2,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_fishaudio_drama3_dialogue.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "TTS"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_dialogue-1.webp"
-   ],
-   "title": "Fish Audio Drama 3: Two-Speaker Dialogue",
-   "usage": 24,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_dialogue.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-08-31",
-   "description": "Transcribe audio to text with Fish Audio ASR. Language is detected automatically across 80+ languages, with optional word-level timestamps returned as JSON segments. Use it to create subtitles, transcribe recordings, or generate text prompts from audio clips. A sample audio is pre-loaded so you can test it right away.",
-   "io": {
-    "inputs": [
-     {
-      "file": "fish_audio_example.mp3",
-      "mediaType": "audio",
-      "nodeId": 11,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "Fish Audio"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.34.0",
-   "modelFiles": [],
-   "models": [
-    "Fish Audio"
-   ],
-   "name": "api_fishaudio_speech_to_text",
-   "nodeTypes": {
-    "FishAudioSpeechToText": 1,
-    "LoadAudio": 1,
-    "MarkdownNote": 1,
-    "SaveText": 2
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_fishaudio_speech_to_text.md",
-   "searchRank": 0,
-   "size": 107374182,
-   "tags": [
-    "API",
-    "Speech to Text"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_speech_to_text-1.webp"
-   ],
-   "title": "Fish Audio: Speech to Text",
-   "usage": 9,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_speech_to_text.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46704,7 +47002,7 @@
     "VAEEncodeAudio": 1
    },
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step_1_m2m_editing.md",
+   "page": "catalog/music-sfx/audio_ace_step_1_m2m_editing.md",
    "size": 7698728878,
    "tags": [
     "Audio Editing",
@@ -46720,7 +47018,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_m2m_editing.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46755,7 +47053,7 @@
     "VAEDecodeAudio": 1
    },
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step_1_t2a_instrumentals.md",
+   "page": "catalog/music-sfx/audio_ace_step_1_t2a_instrumentals.md",
    "size": 7698728878,
    "tags": [
     "Text to Audio",
@@ -46771,7 +47069,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_t2a_instrumentals.json"
   },
   {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46805,7 +47103,7 @@
     "VAEDecodeAudio": 1
    },
    "outputType": "audio",
-   "page": "catalog/audio/audio_ace_step_1_t2a_song.md",
+   "page": "catalog/music-sfx/audio_ace_step_1_t2a_song.md",
    "size": 7698728878,
    "tags": [
     "Text to Audio",
@@ -46821,119 +47119,7 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_t2a_song.json"
   },
   {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-07-06",
-   "description": "Upload a character image and write a text prompt to generate audio. The model derives the voice from your image, then produces speech, ambience, background music, and sound effects.",
-   "io": {
-    "inputs": [
-     {
-      "file": "girl_and_fish.png",
-      "mediaType": "image",
-      "nodeId": 6,
-      "nodeType": "LoadImage"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ByteDance"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.27.1",
-   "modelFiles": [],
-   "models": [
-    "Seed Audio 1.0"
-   ],
-   "name": "api_bytedance_seed_audio1_0_ti2a",
-   "nodeTypes": {
-    "ByteDanceSeedAudio": 1,
-    "LoadImage": 1,
-    "MarkdownNote": 1,
-    "SaveAudioAdvanced": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_bytedance_seed_audio1_0_ti2a.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Text to Audio"
-   ],
-   "thumbnail": [
-    "thumbnail/api_bytedance_seed_audio1_0_ti2a.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ti2a-1.webp"
-   ],
-   "title": "Seed Audio 1.0: Text + Image to Audio",
-   "usage": 17,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ti2a.json"
-  },
-  {
-   "category": "Audio",
-   "categoryGroup": "Foundation",
-   "categoryType": "audio",
-   "customNodes": [],
-   "date": "2026-02-23",
-   "description": "Upload an audio or video file to transcribe its speech into accurate, editable text.",
-   "io": {
-    "inputs": [
-     {
-      "file": "long_demo.mp3",
-      "mediaType": "audio",
-      "nodeId": 219,
-      "nodeType": "LoadAudio"
-     }
-    ]
-   },
-   "logos": [
-    {
-     "provider": "ElevenLabs"
-    }
-   ],
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.15.0",
-   "modelFiles": [],
-   "models": [
-    "ElevenLabs"
-   ],
-   "name": "api_elevenLabs_speech_to_text",
-   "nodeTypes": {
-    "ElevenLabsSpeechToText": 1,
-    "LoadAudio": 1,
-    "PreviewAny": 2,
-    "RecordAudio": 1
-   },
-   "openSource": false,
-   "outputType": "audio",
-   "page": "catalog/audio/api_elevenLabs_speech_to_text.md",
-   "searchRank": 0,
-   "size": 0,
-   "tags": [
-    "API",
-    "Speech to Text"
-   ],
-   "thumbnail": [
-    "thumbnail/api_elevenLabs_speech_to_text.png"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenLabs_speech_to_text-1.webp"
-   ],
-   "title": "ElevenLabs: Speech to text",
-   "usage": 18,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenLabs_speech_to_text.json"
-  },
-  {
-   "category": "Audio",
+   "category": "Music & SFX",
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
@@ -46975,7 +47161,7 @@
    },
    "openSource": true,
    "outputType": "audio",
-   "page": "catalog/audio/audio_yue2_text2music.md",
+   "page": "catalog/music-sfx/audio_yue2_text2music.md",
    "searchRank": 0,
    "size": 3972844749,
    "tags": [

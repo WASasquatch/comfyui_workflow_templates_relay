@@ -2,14 +2,17 @@
 
 [← Catalog](README.md)
 
-815 templates.
+818 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
+| [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
+| [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) | Video Tools | video | LTX-2.5 | API, Video, Video Edit | 2026-12-04 | API |
 | [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) | Video Tools | video | LTX-2.5 | API, Video, Video Edit | 2026-12-03 | API |
 | [Flux Video Upscale](video-tools/api_flux_video_upscale.md) | Video Tools | video | FLUX | API, Upscale, Video | 2026-12-03 | API |
-| [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) | Audio | audio | Fish Audio | API, Speech to Text | 2026-12-03 | API |
-| [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) | Audio | audio | Fish Audio | API, TTS | 2026-12-03 | API |
+| [Fish Audio Transcribe 2 Pro: Speech to Text](speech-voice/api_fishaudio_transcribe_2_pro.md) | Speech & Voice | audio | Fish Audio | API, Speech to Text | 2026-12-03 | API |
+| [Fish Audio S3 Pro: Text to Speech](speech-voice/api_fishaudio_s3_pro_text_to_speech.md) | Speech & Voice | audio | Fish Audio | API, TTS | 2026-12-03 | API |
 | [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) | Image | image | FLUX 3.1 Image | Text to Image, API | 2026-12-03 | API |
 | [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) | Image | image | FLUX 3.1 Image | Image Edit, API | 2026-12-03 | API |
 | [FLUX 3.1 Image: Bounding Box Edit](image/api_bfl_flux3_1_image_bboxes.md) | Image | image | FLUX 3.1 Image | API, Image Edit | 2026-12-03 | API |
@@ -23,11 +26,11 @@
 | [Hy3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Text to 3D | 2026-11-30 | API |
 | [Hy3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
 | [Hy3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
-| [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
-| [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) | Audio | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
-| [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) | Audio | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
-| [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) | Audio | audio | Seed Audio 1.5 | Text to Audio, API, Audio | 2026-11-30 | API |
-| [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) | Audio | audio | Seed Audio 1.5 | Audio, API, Audio Editing | 2026-11-30 | API |
+| [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
+| [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
+| [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) | Speech & Voice | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
+| [Seed Audio 1.5: Text to Audio](speech-voice/api_bytedance_seed_audio1_5_t2a.md) | Speech & Voice | audio | Seed Audio 1.5 | Text to Audio, API, Audio | 2026-11-30 | API |
+| [Seed Audio 1.5: Stem Separation](speech-voice/api_bytedance_seed_audio1_5_stem_separation.md) | Speech & Voice | audio | Seed Audio 1.5 | Audio, API, Audio Editing | 2026-11-30 | API |
 | [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) | Vector | image | GPT Image 2.6 | API, Vector | 2026-11-29 | API |
 | [GPT Image 2.6 Flare: Animated GIF Loop](image/api_openai_gpt_image_26_flare_gif.md) | Image | image | GPT Image 2.6 | API, Image | 2026-11-29 | API |
 | [MAGI-2: Text to Video](video/api_magi2_t2v.md) | Video | video | MAGI-2 | API, Text to Video | 2026-11-28 | API |
@@ -38,7 +41,7 @@
 | [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) | LLM | llm | Gemini Decision 1, Google | API, Image, LLM | 2026-11-25 | API |
 | [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) | LLM | llm | TypeSafe Jev | API, Image, LLM | 2026-11-24 | API |
 | [Meshy: Image to Relief](3d-model/api_meshy_image_to_relief.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-11-24 | API |
-| [HeyGen Voice 1.0: Instant Clone TTS](audio/api_heygen_voice_1_instant_clone.md) | Audio | audio | HeyGen Voice 1.0 | API, Text to Speech, Voice Cloning | 2026-11-24 | API |
+| [HeyGen Voice 1.0: Instant Clone TTS](speech-voice/api_heygen_voice_1_instant_clone.md) | Speech & Voice | audio | HeyGen Voice 1.0 | API, Text to Speech, Voice Cloning | 2026-11-24 | API |
 | [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) | Image | image | SenseNova U1.6 | Text to Image, Int8 | 2026-11-23 | open source |
 | [SenseNova U1.6: Image Edit](image/image_sensenova_u16_image_edit.md) | Image | image | SenseNova U1.6 | Image Edit, Int8 | 2026-11-23 | open source |
 | [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md) | 3D Model | 3d | UltraTex, FLUX.2 Klein | 3D, 3D Texturing | 2026-11-22 | open source |
@@ -48,7 +51,7 @@
 | [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) | Image | image | Ideogram | API, Text to Image | 2026-11-19 | API |
 | [Ideogram 4.6 Precise Edit](image/api_ideogram_v4_6_precise_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-11-19 | API |
 | [Ideogram 4.6: Image Edit](image/api_ideogram_v4_6_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-11-19 | API |
-| [Breeze TTS 2: Text to Speech](audio/breeze_tts2_tts.md) | Audio | audio | Breeze Blue | API, TTS, Voice Cloning | 2026-11-17 | API |
+| [Breeze TTS 2: Text to Speech](speech-voice/breeze_tts2_tts.md) | Speech & Voice | audio | Breeze Blue | API, TTS, Voice Cloning | 2026-11-17 | API |
 | [Kling 4.0: Long Image (Webpage)](image/api_kling4_long_image.md) | Image | image | Kling, Kling 4.0 | API, Image, Long Image, Web Design | 2026-11-17 | API |
 | [Kling 4.0: Text to Image](image/api_kling4_image_t2i.md) | Image | image | Kling, Kling 4.0 | API, Image, Text to Image | 2026-11-17 | API |
 | [Kling 4.0: Image Edit](image/api_kling4_image_edit.md) | Image | image | Kling, Kling 4.0 | API, Image, Image Edit | 2026-11-17 | API |
@@ -69,8 +72,8 @@
 | [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) | Video Tools | video | LTX-2.5 | API, Upscale, Video | 2026-11-10 | API |
 | [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) | Video Tools | video | LTX-2.5 | API, Color, Video | 2026-11-10 | API |
 | [Reframe: LTX VFX](video-tools/api_ltx_video_reframe.md) | Video Tools | video | LTX-2.5 | API, Outpainting, Video | 2026-11-10 | API |
-| [Pika: Text to Sound Effects](audio/api_pika_sfx.md) | Audio | audio | Pika | API, Audio, Text to Audio | 2026-11-09 | API |
-| [Pika Music: Text to Music](audio/api_pika_music.md) | Audio | audio | Pika | API, Audio, Text to Music | 2026-11-09 | API |
+| [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) | Music & SFX | audio | Pika | API, Audio, Text to Audio | 2026-11-09 | API |
+| [Pika Music: Text to Music](music-sfx/api_pika_music.md) | Music & SFX | audio | Pika | API, Audio, Text to Music | 2026-11-09 | API |
 | [Seedream 5.5: Text to Image](image/api_bytedance_seedream_5_5_t2i.md) | Image | image | Seedream 5.5 | API, Text to Image | 2026-11-09 | API |
 | [Seedream 5.5: Image Edit](image/api_bytedance_seedream_5_5_image_edit.md) | Image | image | Seedream 5.5 | API, Image Edit | 2026-11-09 | API |
 | [Gemini Omni 1.2 Flash: Text to Video](video/api_google_gemini_omni_flash_1_2_t2v.md) | Video | video | Gemini Omni 1.2 Flash | API, Text to Video | 2026-11-06 | API |
@@ -90,7 +93,7 @@
 | [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) | Image | image | P-H3-Image, MiniMax H3 | Text to Image, Int8 | 2026-11-03 | open source |
 | [P-H3-Image: Image Edit](image/image_p_h3_image_edit.md) | Image | image | P-H3-Image, MiniMax H3 | Image Edit, Int8 | 2026-11-03 | open source |
 | [Image Upscale: Topaz Wonder 4](image-tools/api_topaz_image_enhance_wonder4.md) | Image Tools | image | Topaz | API, Image Upscale | 2026-11-03 | API |
-| [Sonilo Music 1.5: Lyrics to Song](audio/api_sonilo_music1_5.md) | Audio | audio | Sonilo | API, Audio, Music, Text to Music | 2026-11-03 | API |
+| [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) | Music & SFX | audio | Sonilo | API, Audio, Music, Text to Music | 2026-11-03 | API |
 | [Aspect Ratio Reframe: MiniMax H3 Max](video-tools/api_minimax_h3_max_reframe.md) | Video Tools | video | MiniMax H3 | API, Outpainting, Video | 2026-11-03 | API |
 | [Cast Swap: MiniMax H3 Max](video-tools/api_minimax_h3_max_recast.md) | Video Tools | video | MiniMax H3 | API, Video, Video Edit | 2026-11-03 | API |
 | [Idol: Image to Gaussian Splat](3d-model/3d_idol_image_to_gaussian_splat.md) | 3D Model | 3d | Idol, TripoSplat | 3D, Image to 3D | 2026-11-03 | open source |
@@ -122,17 +125,17 @@
 | [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) | Video | video | VEED | API, Lip Sync, Video Edit | 2026-10-22 | API |
 | [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) | Video | video | VEED | API, Image to Video, Lip Sync | 2026-10-22 | API |
 | [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) | Video Tools | video | VEED | API, Audio, Video Edit | 2026-10-22 | API |
-| [VEED Clean Audio: Speech Cleanup](audio/api_veed_clean_audio.md) | Audio | audio | VEED | API, Audio, Audio Editing | 2026-10-22 | API |
-| [Mirelo SFX 2.0: Video to SFX](audio/api_mirelo_video_to_sfx.md) | Audio | video | Mirelo | Video, Audio, API | 2026-10-22 | API |
-| [Mirelo SFX 2.0: Text to SFX](audio/api_mirelo_text_to_sfx.md) | Audio | audio | Mirelo | Text to Audio, Audio, API | 2026-10-22 | API |
+| [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) | Speech & Voice | audio | VEED | API, Audio, Audio Editing | 2026-10-22 | API |
+| [Mirelo SFX 2.0: Video to SFX](music-sfx/api_mirelo_video_to_sfx.md) | Music & SFX | video | Mirelo | Video, Audio, API | 2026-10-22 | API |
+| [Mirelo SFX 2.0: Text to SFX](music-sfx/api_mirelo_text_to_sfx.md) | Music & SFX | audio | Mirelo | Text to Audio, Audio, API | 2026-10-22 | API |
 | [Ideogram Vector 1: Text to SVG](vector/api_ideogram_vector_1_text_to_svg.md) | Vector | image | Ideogram | API, Vector | 2026-10-22 | API |
 | [Ideogram Vector 1: Image to SVG](vector/api_ideogram_vector_1_image_to_svg.md) | Vector | image | Ideogram | API, Vector | 2026-10-22 | API |
-| [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](audio/api_heygen_voice_1_turbo.md) | Audio | audio | HeyGen | API, Text to Speech, Voice Cloning | 2026-10-22 | API |
+| [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](speech-voice/api_heygen_voice_1_turbo.md) | Speech & Voice | audio | HeyGen | API, Text to Speech, Voice Cloning | 2026-10-22 | API |
 | [Bria: FIBO 2.0 Image Edit](image/api_bria_image_edit.md) | Image | image | BRIA | API, Image Edit | 2026-10-21 | API |
 | [Bria: FIBO 2.0 Text to Image](image/api_bria_fibo2_t2i.md) | Image | image | BRIA | API, Text to Image | 2026-10-21 | API |
 | [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) | Video | video | MiniMax H3 | Reference to Video, Video | 2026-10-20 | open source |
 | [FLUX 3 Max: Text to Video](video/api_flux3_max_t2v.md) | Video | video | FLUX 3 Video | API, Text to Video | 2026-10-20 | API |
-| [HeyGen Voice 1.0: Voice Clone to Speech](audio/api_heygen_voice_1.md) | Audio | audio | HeyGen | API, Text to Speech, Voice Cloning | 2026-10-19 | API |
+| [HeyGen Voice 1.0: Voice Clone to Speech](speech-voice/api_heygen_voice_1.md) | Speech & Voice | audio | HeyGen | API, Text to Speech, Voice Cloning | 2026-10-19 | API |
 | [FLUX 3 Max: Image to Video](video/api_flux3_max_i2v.md) | Video | video | FLUX 3 Video | Image to Video, API | 2026-10-19 | API |
 | [Clarity AI: Crystal Video Upscaler](video-tools/api_clarity_ai_crystal_video_upscale.md) | Video Tools | video | Crystal Upscaler | API, Video Upscale | 2026-10-19 | API |
 | [MOSS-Image: Layout-Guided Text to Image](image/image_moss_image_t2i_bboxes.md) | Image | image | MOSS-Image | Layout, Text to Image | 2026-10-17 | open source |
@@ -149,8 +152,8 @@
 | [Generate Multiple Angles with 3D Camera Node](image-tools/template_qwen_multiangle.app.md) | Image Tools | image | Qwen-Image-Edit | Image Edit | 2026-10-13 | open source |
 | [Qwen Image 2.1 Turbo: Text to Image](image/image_qwen_image_2_1_turbo_t2i.md) | Image | image | Qwen Image 2.1 | Int8, Text to Image, Turbo | 2026-10-13 | open source |
 | [Qwen Image 2.1 Turbo: Image edit](image/image_qwen_image_2_1_turbo_image_edit.md) | Image | image | Qwen Image 2.1 | Image Edit | 2026-10-13 | open source |
-| [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) | Audio | audio | Fish Audio | API, TTS | 2026-10-13 | API |
-| [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) | Audio | audio | Fish Audio | API, TTS | 2026-10-13 | API |
+| [Fish Audio Drama 3: Directed Performance](speech-voice/api_fishaudio_drama3_directed.md) | Speech & Voice | audio | Fish Audio | API, TTS | 2026-10-13 | API |
+| [Fish Audio Drama 3: Two-Speaker Dialogue](speech-voice/api_fishaudio_drama3_dialogue.md) | Speech & Voice | audio | Fish Audio | API, TTS | 2026-10-13 | API |
 | [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) | Video | video | Genjutsu 1.0 | Character Replacement, Motion Control, Video, Video Edit | 2026-10-12 | API |
 | [Vidu Q4 Preview: Reference to Video](video/api_vidu_q4_preview_r2v.md) | Video | video | Vidu Q4 | API, Reference to Video | 2026-10-07 | API |
 | [Vidu Q4 Preview: Image to Video](video/api_vidu_q4_preview_i2v.md) | Video | video | Vidu Q4 | API, Image to Video | 2026-10-07 | API |
@@ -158,8 +161,8 @@
 | [Clarity AI: Crystal Upscaler](image-tools/api_clarity_ai_crystal_upscale.md) | Image Tools | image | Crystal Upscaler | Image Upscale | 2026-10-07 | API |
 | [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) | Image | image | Nano Banana | API, Image, Text to Image | 2026-10-06 | API |
 | [Nano Banana 2.1: Image Edit](image/api_nano_banana_2_1_image_edit.md) | Image | image | Nano Banana | Image Edit, Image, API | 2026-10-06 | API |
-| [Eleven v4: Text to Speech](audio/api_elevenlabs_v4_text_to_speech.md) | Audio | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
-| [Eleven v4: Text to Dialogue](audio/api_elevenlabs_v4_text_to_dialogue.md) | Audio | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
+| [Eleven v4: Text to Speech](speech-voice/api_elevenlabs_v4_text_to_speech.md) | Speech & Voice | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
+| [Eleven v4: Text to Dialogue](speech-voice/api_elevenlabs_v4_text_to_dialogue.md) | Speech & Voice | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
 | [Grok Imagine Video 1.5 Lite: Text to Video](video/api_grok_imagine_video_1_5_lite_t2v.md) | Video | video | Grok Imagine Video | Text to Video, API | 2026-10-01 | API |
 | [Grok Imagine Video 1.5 Lite: Image to Video](video/api_grok_imagine_video_1_5_lite_i2v.md) | Video | video | Grok Imagine Video | Image to Video, API | 2026-10-01 | API |
 | [FLUX 3 Image: Text to Image](image/api_bfl_flux3_t2i.md) | Image | image | FLUX 3 Image | Text to Image, API | 2026-10-01 | API |
@@ -201,8 +204,8 @@
 | [Surface Normal Estimation: Marigold V2](image-tools/image_marigold_v2_surface_normal_estimation.md) | Image Tools | image | Marigold v2 | Normal Estimation, Int8 | 2026-09-14 | open source |
 | [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) | Image Tools | image | Marigold v2 | Depth, Int8 | 2026-09-14 | open source |
 | [Albedo Estimation: Marigold V2](image-tools/image_marigold_v2_albedo_estimation.md) | Image Tools | image | Marigold v2 | Albedo Estimation, Int8 | 2026-09-14 | open source |
-| [YuE2: Text to Music](audio/audio_yue2_text2music.md) | Audio | audio | YuE2 | Text to Music, Int8 | 2026-09-14 | open source |
-| [YuE2: Music Cover](audio/audio_yue2_music_cover.md) | Audio | audio | YuE2 | Music Cover, Int8 | 2026-09-14 | open source |
+| [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) | Music & SFX | audio | YuE2 | Text to Music, Int8 | 2026-09-14 | open source |
+| [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) | Music & SFX | audio | YuE2 | Music Cover, Int8 | 2026-09-14 | open source |
 | [Flux Video Edit](video/api_flux_video_edit.md) | Video | video | FLUX | API, Video Edit | 2026-09-14 | API |
 | [MAI Image 2.6: Image Edit](image/api_openrouter_mai_image_26_image_edit.md) | Image | image | Mai Image 2.6 | API, Image Edit | 2026-09-10 | API |
 | [MAI Image 2.6 Flash: Image Edit](image/api_openrouter_mai_image_26_flash_image_edit.md) | Image | image | Mai Image 2.6 | API, Image Edit | 2026-09-10 | API |
@@ -228,9 +231,9 @@
 | [MiniMax H3 Max: Text to Video](video/api_minimax_h3_max_t2v.md) | Video | video | MiniMax H3 | API, Text to Video | 2026-09-01 | API |
 | [MiniMax H3 Max: Image to Video](video/api_minimax_h3_max_i2v.md) | Video | video | MiniMax H3 | API, Image to Video | 2026-09-01 | API |
 | [MiniMax H3 Max: FLF2V](video/api_minimax_h3_max_flf2v.md) | Video | video | MiniMax H3 | API, FLF2V | 2026-09-01 | API |
-| [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) | Audio | audio | Fish Audio | API, TTS, Voice Cloning | 2026-08-31 | API |
-| [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) | Audio | audio | Fish Audio | API, TTS | 2026-08-31 | API |
-| [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) | Audio | audio | Fish Audio | API, Speech to Text | 2026-08-31 | API |
+| [Fish Audio: Voice Clone to Speech](speech-voice/api_fishaudio_voice_clone_tts.md) | Speech & Voice | audio | Fish Audio | API, TTS, Voice Cloning | 2026-08-31 | API |
+| [Fish Audio: Text to Speech](speech-voice/api_fishaudio_text_to_speech.md) | Speech & Voice | audio | Fish Audio | API, TTS | 2026-08-31 | API |
+| [Fish Audio: Speech to Text](speech-voice/api_fishaudio_speech_to_text.md) | Speech & Voice | audio | Fish Audio | API, Speech to Text | 2026-08-31 | API |
 | [PixVerse 6.0: Text to Video](video/api_pixverse6_t2v.md) | Video | video | PixVerse | API, Text to Video | 2026-08-30 | API |
 | [PixVerse 6.0: Image to Video](video/api_pixverse6_i2v.md) | Video | video | PixVerse | API, Image to Video | 2026-08-30 | API |
 | [Gemini Omni 1.1 Flash: Text to Video](video/api_google_gemini_omni_flash_1_1_t2v.md) | Video | video | Gemini Omni 1.1 Flash | API, Text to Video | 2026-08-27 | API |
@@ -254,7 +257,7 @@
 | [Inpainting: Bria Generative Fill](image-tools/api_bria_genfill.md) | Image Tools | image | BRIA | API, Inpainting | 2026-08-16 | API |
 | [Image Outpainting: Bria](image-tools/api_bria_expand_image.md) | Image Tools | image | BRIA | API, Outpainting | 2026-08-16 | API |
 | [Object Removal: Bria Eraser](image-tools/api_bria_eraser.md) | Image Tools | image | BRIA | API, Inpainting | 2026-08-16 | API |
-| [MiniMax Music 3: Text to Music](audio/audio_minimax_music_3.md) | Audio | audio | MiniMax Music 3 | Audio, Text to Music | 2026-08-13 | open source |
+| [MiniMax Music 3: Text to Music](music-sfx/audio_minimax_music_3.md) | Music & SFX | audio | MiniMax Music 3 | Audio, Text to Music | 2026-08-13 | open source |
 | [Grok Imagine Image 2.0: Text to Image](image/api_grok_imagine_image_2_t2i.md) | Image | image | Grok Imagine Image 2.0 | API, Text to Image | 2026-08-13 | API |
 | [Grok Imagine Image 2.0: Image Edit](image/api_grok_imagine_image_2_image_edit.md) | Image | image | Grok Imagine Image 2.0 | API, Image Edit | 2026-08-13 | API |
 | [LTX-2.5: Text to Video](video/video_ltx2_5_t2v.md) | Video | video | LTX-2.5 | Video, Text to Video, Int8 | 2026-08-11 | open source |
@@ -301,7 +304,7 @@
 | [Anima Lllite: Image Inpainting](image/image_anima_lllite_image_inpainting.md) | Image | image | Anima | Anime, Inpainting | 2026-07-21 | open source |
 | [Anima Lllite: Depth Control to Image](image/image_anima_lllite_depth_control_to_image.md) | Image | image | Anima | Anime | 2026-07-21 | open source |
 | [HeyGen: Video Translate](video/api_heygen_video_translate.md) | Video | video | HeyGen | API, Lip Sync | 2026-07-21 | API |
-| [HeyGen: Text to Speech](audio/api_heygen_text_to_speech.md) | Audio | audio | HeyGen | API, Text to Speech | 2026-07-21 | API |
+| [HeyGen: Text to Speech](speech-voice/api_heygen_text_to_speech.md) | Speech & Voice | audio | HeyGen | API, Text to Speech | 2026-07-21 | API |
 | [HeyGen: Talking Photo](characters-avatars/api_heygen_talking_photo.md) | Characters & Avatars | video | HeyGen | API, Image to Video, Lip Sync | 2026-07-21 | API |
 | [HeyGen: Avatar Video](characters-avatars/api_heygen_avatar_video.md) | Characters & Avatars | video | HeyGen | API, Lip Sync, Video | 2026-07-21 | API |
 | [Krea-2 Int8: Image Style Reference](image/image_krea2_turbo_int8_image_style_reference.md) | Image | image | Krea 2 | Style Reference, Image, Int8 | 2026-07-20 | open source |
@@ -322,9 +325,9 @@
 | [Krea-2 Int8: Text to Image](image/image_krea2_turbo_t2i_int8.md) | Image | image | Krea 2 | Text to Image, Int8 | 2026-07-08 | open source |
 | [Seedream 5.0 Pro: Text to Image](image/api_bytedance_seedream_5_0_pro_t2i.md) | Image | image | Seedream 5.0 Pro | API, Text to Image | 2026-07-08 | API |
 | [Seedream 5.0 Pro: Image Edit](image/api_bytedance_seedream_5_0_pro_image_edit.md) | Image | image | Seedream 5.0 Pro | API, Image Edit | 2026-07-08 | API |
-| [Seed Audio 1.0: Text + Image to Audio](audio/api_bytedance_seed_audio1_0_ti2a.md) | Audio | audio | Seed Audio 1.0 | API, Text to Audio | 2026-07-06 | API |
-| [Seed Audio 1.0: Text + Audio to Audio](audio/api_bytedance_seed_audio1_0_ta2a.md) | Audio | audio | Seed Audio 1.0 | API, Audio, Audio Editing | 2026-07-06 | API |
-| [Seed Audio 1.0: Text to Audio](audio/api_bytedance_seed_audio1_0_t2a.md) | Audio | audio | Seed Audio 1.0 | Text to Audio, API, Audio | 2026-07-06 | API |
+| [Seed Audio 1.0: Text + Image to Audio](speech-voice/api_bytedance_seed_audio1_0_ti2a.md) | Speech & Voice | audio | Seed Audio 1.0 | API, Text to Audio | 2026-07-06 | API |
+| [Seed Audio 1.0: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_0_ta2a.md) | Speech & Voice | audio | Seed Audio 1.0 | API, Audio, Audio Editing | 2026-07-06 | API |
+| [Seed Audio 1.0: Text to Audio](speech-voice/api_bytedance_seed_audio1_0_t2a.md) | Speech & Voice | audio | Seed Audio 1.0 | Text to Audio, API, Audio | 2026-07-06 | API |
 | [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) | Image | image | Z-Image-Turbo | Text to Image, Int8 | 2026-07-04 | open source |
 | [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) | Video | video | Seedance 2.0 | API, Image to Video, Reference to Video | 2026-06-30 | API |
 | [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) | Image | image | Nano Banana 2 | API, Text to Image | 2026-06-30 | API |
@@ -386,8 +389,8 @@
 | [OpenRouter LLM](llm/api_openrouter_llm.md) | LLM | llm | OpenRouter | Text Generation, API | 2026-05-21 | API |
 | [Hy3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-05-21 | API |
 | [Depth Estimation: MoGe](image-tools/utility_moge_depth_estimation.md) | Image Tools | image | MoGe | ControlNet | 2026-05-20 | open source |
-| [Stable Audio 3.0 Medium Base](audio/audio_stable_audio_3_medium_base.md) | Audio | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
-| [Stable Audio 3.0 Medium](audio/audio_stable_audio_3_medium.md) | Audio | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
+| [Stable Audio 3.0 Medium Base](music-sfx/audio_stable_audio_3_medium_base.md) | Music & SFX | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
+| [Stable Audio 3.0 Medium](music-sfx/audio_stable_audio_3_medium.md) | Music & SFX | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
 | [Image Upscale: PiD Latent Decode](image-tools/utility_pid_latent_upscale_dit.md) | Image Tools | image | PiD | Image Upscale | 2026-05-19 | open source |
 | [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) | Characters & Avatars | image | GPT Image 2, Google Gemini, Seedance 2.0 | API, Character Replacement, Image to Video | 2026-05-19 | API |
 | [Qwen Image 2512: 360 Panorama Image](image/template_qwen_Image_2512_360_lora.md) | Image | image | Qwen-Image 2512 | Text to Image, LoRA | 2026-05-19 | open source |
@@ -430,11 +433,11 @@
 | [Ernie Image Turbo: Text To Image](image/image_ernie_image_turbo.md) | Image | image | ERNIE-Image | Text to Image, Turbo | 2026-04-14 | open source |
 | [Ernie Image: Text to Image](image/image_ernie_image.md) | Image | image | ERNIE-Image | Text to Image | 2026-04-14 | open source |
 | [Seedance2.0: First-Last-Frame to Video](video/api_seedance2_0_flf2v.md) | Video | video | Seedance 2.0 | API, FLF2V, Video | 2026-04-13 | API |
-| [Sonilo: Video Soundtrack Generation](audio/api_sonilo_v2m.md) | Audio | audio | Sonilo | API, Audio, Music | 2026-04-12 | API |
-| [Sonilo: Text to Music Generation](audio/api_sonilo_t2m.md) | Audio | audio | Sonilo | API, Audio, Text to Music | 2026-04-12 | API |
-| [ACE-Step 1.5XL Turbo: Text to Music](audio/audio_ace_step1_5_xl_turbo.md) | Audio | audio | ACE-Step | Music, Text to Music | 2026-04-10 | open source |
-| [ACE-Step 1.5XL SFT: Text to Music](audio/audio_ace_step1_5_xl_sft.md) | Audio | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
-| [ACE-Step 1.5XL Base: Text to Music](audio/audio_ace_step1_5_xl_base.md) | Audio | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
+| [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) | Music & SFX | audio | Sonilo | API, Audio, Music | 2026-04-12 | API |
+| [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) | Music & SFX | audio | Sonilo | API, Audio, Text to Music | 2026-04-12 | API |
+| [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) | Music & SFX | audio | ACE-Step | Music, Text to Music | 2026-04-10 | open source |
+| [ACE-Step 1.5XL SFT: Text to Music](music-sfx/audio_ace_step1_5_xl_sft.md) | Music & SFX | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
+| [ACE-Step 1.5XL Base: Text to Music](music-sfx/audio_ace_step1_5_xl_base.md) | Music & SFX | audio | ACE-Step | Text to Music | 2026-04-10 | open source |
 | [Generate UGC Video With Voice Clone](product-ads/template_image_speech_to_video.md) | Product & Ads | video | ElevenLabs, LTX-2.3 | API, Lip Sync | 2026-04-06 | API |
 | [Character Portrait Relighting](characters-avatars/template_character_portrait_relighting.md) | Characters & Avatars | image | Nano Banana Pro | Relight, Portrait, API | 2026-04-06 | API |
 | [Wan2.7: Video Edit](video/api_wan2_7_video_edit.md) | Video | video | Wan2.7 | API, Video, Video Edit | 2026-04-02 | API |
@@ -458,7 +461,7 @@
 | [Step 1: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_1.app.md) | Characters & Avatars | image | Nano Banana Pro | API, Image, Image Edit | 2026-03-30 | API |
 | [Animate Diff High Res Loops](video/template_animate_diff_loops.md) | Video | video | IP Adapter | Image to Video | 2026-03-30 | open source |
 | [Switch Node](node-basics/basic_switch_node.md) | Node Basics | image | Z-Image-Turbo | Node Basics | 2026-03-30 | open source |
-| [MelBandRoFormer Audio Separation](audio/audio_melbandroformer_audio_separation.md) | Audio | audio | None | Audio, Audio Editing | 2026-03-30 | open source |
+| [MelBandRoFormer Audio Separation](music-sfx/audio_melbandroformer_audio_separation.md) | Music & SFX | audio | None | Audio, Audio Editing | 2026-03-30 | open source |
 | [LTX-2.3: ID LoRA](video/video_ltx2_3_id_lora.md) | Video | video | LTX-2.3 | Lip Sync, Video, Voice Cloning | 2026-03-27 | open source |
 | [Qwen3.5: Text Generation](llm/llm_qwen3_5_text_gen.md) | LLM | llm | Qwen3.5 | Text Generation | 2026-03-27 | open source |
 | [Video Upscale: Topaz Starlight Precise 2.5](video-tools/api_topaz_starlight_precise25.md) | Video Tools | video | Topaz | Video Upscale, API | 2026-03-26 | API |
@@ -530,14 +533,14 @@
 | [Capybara: Video Edit](video/video_capybara_v0_1_video_edit.md) | Video | video | Capybara | Video Edit | 2026-02-23 | open source |
 | [Capybara: Image to Video](video/video_capybara_v0_1_image_to_video.md) | Video | video | Capybara | Image to Video, Video | 2026-02-23 | open source |
 | [Qwen3.0: Text Generation](llm/llm_qwen3_text_gen.md) | LLM | llm | Qwen 3.0 | Text Generation | 2026-02-23 | open source |
-| [ElevenLabs: Text to Speech](audio/api_elevenlabs_text_to_speech.md) | Audio | audio | ElevenLabs | Text to Speech, Audio, API | 2026-02-23 | API |
-| [ElevenLabs: Text to Dialogue](audio/api_elevenlabs_text_to_dialogue.md) | Audio | audio | ElevenLabs | API, Text to Speech | 2026-02-23 | API |
-| [ElevenLabs: Speech to Speech](audio/api_elevenlabs_speech_to_speech.md) | Audio | audio | ElevenLabs | Voice Cloning, API | 2026-02-23 | API |
-| [ElevenLabs: Speech to text](audio/api_elevenLabs_speech_to_text.md) | Audio | audio | ElevenLabs | API, Speech to Text | 2026-02-23 | API |
+| [ElevenLabs: Text to Speech](speech-voice/api_elevenlabs_text_to_speech.md) | Speech & Voice | audio | ElevenLabs | Text to Speech, Audio, API | 2026-02-23 | API |
+| [ElevenLabs: Text to Dialogue](speech-voice/api_elevenlabs_text_to_dialogue.md) | Speech & Voice | audio | ElevenLabs | API, Text to Speech | 2026-02-23 | API |
+| [ElevenLabs: Speech to Speech](speech-voice/api_elevenlabs_speech_to_speech.md) | Speech & Voice | audio | ElevenLabs | Voice Cloning, API | 2026-02-23 | API |
+| [ElevenLabs: Speech to text](speech-voice/api_elevenLabs_speech_to_text.md) | Speech & Voice | audio | ElevenLabs | API, Speech to Text | 2026-02-23 | API |
 | [Capybara: Text to Image](image/Image_capybara_v0_1_text_to_image.md) | Image | image | Capybara | Text to Image, Image | 2026-02-23 | open source |
 | [Capybara: Image Edit](image/Image_capybara_v0_1_image_edit.md) | Image | image | Capybara | Image Edit | 2026-02-23 | open source |
-| [ElevenLabs: Voice Isolation](audio/api_elevenlabs_voice_isolation.md) | Audio | audio | ElevenLabs | API, Audio Editing | 2026-02-21 | API |
-| [ElevenLabs: Text to Sound Effects](audio/api_elevenlabs_text_to_sound_effects.md) | Audio | audio | ElevenLabs | Audio, Text to Audio, API | 2026-02-21 | API |
+| [ElevenLabs: Voice Isolation](speech-voice/api_elevenlabs_voice_isolation.md) | Speech & Voice | audio | ElevenLabs | API, Audio Editing | 2026-02-21 | API |
+| [ElevenLabs: Text to Sound Effects](music-sfx/api_elevenlabs_text_to_sound_effects.md) | Music & SFX | audio | ElevenLabs | Audio, Text to Audio, API | 2026-02-21 | API |
 | [Image Upscale: Z-Image-Turbo 2K](image-tools/utility_z_image_turbo_2k_upscaler.app.md) | Image Tools | image | Z-Image-Turbo | Image Upscale | 2026-02-19 | open source |
 | [Audio-Driven Character Lip Sync Video](characters-avatars/templates-wan2_1_infinitetalk_music.md) | Characters & Avatars | video | Wan2.1 InfiniteTalk | Audio to Video, Lip Sync, Video | 2026-02-19 | open source |
 | [1 input multiple styles from prompt](image/templates-1_input-multiple_styles_prompt.app.md) | Image | image | Grok | API, Image Edit | 2026-02-19 | API |
@@ -562,15 +565,15 @@
 | [Kling O3: Reference to Video](video/api_kling_o3_i2v.md) | Video | video | Kling O3 | API, Character Reference, Image to Video | 2026-02-10 | API |
 | [Kling O3: FLF2V](video/api_kling_o3_flf2v.md) | Video | video | Kling O3 | API, FLF2V | 2026-02-10 | API |
 | [Squish Anything with LTX-2 I2V and LoRA](video/video_ltx2_i2v_lora.md) | Video | video | LTX-2 | Image to Video | 2026-02-09 | open source |
-| [ACE-Step 1.5 AI Lyric Song Generation](audio/audio_ace_step_1_5_split_llm.md) | Audio | audio | ACE-Step, Google Gemini | API, Text to Audio | 2026-02-09 | API |
+| [ACE-Step 1.5 AI Lyric Song Generation](music-sfx/audio_ace_step_1_5_split_llm.md) | Music & SFX | audio | ACE-Step, Google Gemini | API, Text to Audio | 2026-02-09 | API |
 | [Image Outpainting: Flux.1](image-tools/api_bfl_flux1_expand_image.md) | Image Tools | image | FLUX, FLUX.1 | API, Outpainting | 2026-02-09 | API |
 | [Video Upscale: SeedVR2](video-tools/utility_seedvr2_video_upscale.md) | Video Tools | video | SeedVR2 | Video Upscale | 2026-02-06 | open source |
 | [Image Upscale: SeedVR2](image-tools/utility_seedvr2_image_upscale.md) | Image Tools | image | SeedVR2 | Image Upscale | 2026-02-06 | open source |
 | [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) | Brand & Design | image | Google, Nano Banana Pro | API, Video, Image Edit | 2026-02-05 | API |
-| [ACE-Step 1.5 Music Generation (4B LLM )](audio/audio_ace_step_1_5_split_4b.md) | Audio | audio | ACE-Step | Audio, Music, Text to Audio | 2026-02-05 | open source |
+| [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) | Music & SFX | audio | ACE-Step | Audio, Music, Text to Audio | 2026-02-05 | open source |
 | [Recraft Style Reference Generation](image/api_recraft_style_reference.md) | Image | image | Recraft | API, Image, Style Reference | 2026-02-05 | API |
 | [Kandinsky 5.0 Image Lite: Text to Image](image/image_kandinsky5_t2i.md) | Image | image | Kandinsky | Image, Text to Image | 2026-02-03 | open source |
-| [ACE-Step 1.5 Music Generation AIO](audio/audio_ace_step_1_5_checkpoint.md) | Audio | audio | ACE-Step | Audio, Music, Text to Audio | 2026-02-03 | open source |
+| [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) | Music & SFX | audio | ACE-Step | Audio, Music, Text to Audio | 2026-02-03 | open source |
 | [Image Upscale: Topaz Illustration](image-tools/utility_topaz_illustration_upscale.md) | Image Tools | image | Topaz | API, Image Upscale | 2026-02-02 | API |
 | [Image Upscale: Recraft Crisp](image-tools/utility_recraft_crisp_image_upscale.md) | Image Tools | image | Recraft | API, Image Upscale | 2026-02-02 | API |
 | [Image Upscale: Recraft Creative](image-tools/utility_recraft_creative_image_upscale.md) | Image Tools | image | Recraft | API, Image Upscale | 2026-02-02 | API |
@@ -580,7 +583,7 @@
 | [Video Upscale: HitPaw](video-tools/utility_hitpaw_video_enhance.md) | Video Tools | video | HitPaw | Video Upscale, API | 2026-02-02 | API |
 | [Image Upscale: HitPaw Portrait](image-tools/utility_hitpaw_general_image_enhance.md) | Image Tools | image | HitPaw | API, Image Upscale | 2026-02-02 | API |
 | [Image Upscale: Topaz Reimagine Landscape](image-tools/utility-topaz_landscape_upscaler.md) | Image Tools | image | Topaz | API, Image Upscale | 2026-02-02 | API |
-| [ACE-Step 1.5 Music Generation Workflow](audio/audio_ace_step_1_5_split.md) | Audio | audio | ACE-Step | Audio, Text to Audio, Music | 2026-02-02 | open source |
+| [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) | Music & SFX | audio | ACE-Step | Audio, Text to Audio, Music | 2026-02-02 | open source |
 | [Image Upscale: WaveSpeed SeedVR2](image-tools/api_wavespeed_seedvr2_ai_image_fix.md) | Image Tools | image | SeedVR2, WaveSpeed | API, Image Upscale | 2026-02-02 | API |
 | [Vidu Q3 Audio-Visual Video Generation](video/api_vidu_q3_text_to_video.md) | Video | video | Vidu, Vidu Q3 | API, Text to Video, Video | 2026-02-02 | API |
 | [Vidu Q3 Image-to-Video with Audio](video/api_vidu_q3_image_to_video.md) | Video | video | Vidu, Vidu Q3 | API, Image to Video, Video | 2026-02-02 | API |
@@ -603,10 +606,10 @@
 | [Image Upscale: WaveSpeed](image-tools/api_wavespeed_image_upscale.md) | Image Tools | image | WaveSpeed | API, Image Upscale | 2026-01-23 | API |
 | [Video Upscale: WaveSpeed FlashVSR](video-tools/api_wavespeed_flshvsr_video_upscale.md) | Video Tools | video | FlashVSR, WaveSpeed | API, Video Upscale | 2026-01-23 | API |
 | [Video Upscale: Wan 2.2 Creative](video-tools/utility_video_upscale.md) | Video Tools | video | Wan2.2 | Video Upscale | 2026-01-22 | open source |
-| [Chatter Box: Voice Cloning Audio Conversion](audio/audio-chatterbox_vc.md) | Audio | audio | Chatter Box | Audio, Audio Editing, Voice Cloning | 2026-01-22 | open source |
-| [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](audio/audio-chatterbox_tts_multilingual.md) | Audio | audio | Chatter Box | Audio, Text to Audio, Voice Cloning | 2026-01-22 | open source |
-| [Chatter Box: Multi-Speaker Conversation with Cloned Voices](audio/audio-chatterbox_tts_dialog.md) | Audio | audio | Chatter Box | Audio, Text to Speech, Voice Cloning | 2026-01-22 | open source |
-| [Chatter Box: Voice Cloning with TTS](audio/audio-chatterbox_tts.md) | Audio | audio | Chatter Box | Audio, Voice Cloning | 2026-01-22 | open source |
+| [Chatter Box: Voice Cloning Audio Conversion](speech-voice/audio-chatterbox_vc.md) | Speech & Voice | audio | Chatter Box | Audio, Audio Editing, Voice Cloning | 2026-01-22 | open source |
+| [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](speech-voice/audio-chatterbox_tts_multilingual.md) | Speech & Voice | audio | Chatter Box | Audio, Text to Audio, Voice Cloning | 2026-01-22 | open source |
+| [Chatter Box: Multi-Speaker Conversation with Cloned Voices](speech-voice/audio-chatterbox_tts_dialog.md) | Speech & Voice | audio | Chatter Box | Audio, Text to Speech, Voice Cloning | 2026-01-22 | open source |
+| [Chatter Box: Voice Cloning with TTS](speech-voice/audio-chatterbox_tts.md) | Speech & Voice | audio | Chatter Box | Audio, Voice Cloning | 2026-01-22 | open source |
 | [Bria: Image Outpainting](image/api_bria_image_outpainting.md) | Image | image | BRIA | API, Outpainting | 2026-01-20 | API |
 | [Wan2.1 SCAIL](video/video-wan21_scail.md) | Video | video | Wan2.1 SCAIL | Motion Control, Video | 2026-01-19 | open source |
 | [LED Billboard Message](brand-design/templates-led_billboard.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Kling, Nano Banana Pro | API, Brand Design | 2026-01-19 | API |
@@ -631,7 +634,7 @@
 | [Lineart Map: LineArt Preprocessor](video-tools/utility-lineart-video.md) | Video Tools | video | None | ControlNet | 2026-01-12 | open source |
 | [Frame Interpolation: FILM](video-tools/utility-frame_interpolation-film.md) | Video Tools | video | None | Frame Interpolation | 2026-01-12 | open source |
 | [Depth Map: Depth Anything v2](video-tools/utility-depthAnything-v2-relative-video.md) | Video Tools | video | Depth Anything v2 | ControlNet | 2026-01-12 | open source |
-| [Audio Separation](audio/utility-audioseparation.md) | Audio | audio |  | Audio, Audio Editing | 2026-01-12 | open source |
+| [Audio Separation](music-sfx/utility-audioseparation.md) | Music & SFX | audio |  | Audio, Audio Editing | 2026-01-12 | open source |
 | [Vidu Q2: Text to Video](video/api_vidu_q2_t2v.md) | Video | video | Vidu Q2, Vidu | API, Text to Video, Video | 2026-01-12 | API |
 | [Vidu Q2: Reference to Video](video/api_vidu_q2_r2v.md) | Video | video | Vidu Q2, Vidu | Character Reference, Image to Video, API | 2026-01-12 | API |
 | [Vidu Q2: Image to Video](video/api_vidu_q2_i2v.md) | Video | video | Vidu Q2, Vidu | Image to Video, API | 2026-01-12 | API |
@@ -794,10 +797,10 @@
 | [Flux.1 Dev fp8: Text to Image](image/flux_dev_checkpoint_example.md) | Image | image | FLUX.1, FLUX | Text to Image, Image | 2025-03-01 | open source |
 | [Flux.1 Depth Lora](image/flux_depth_lora_example.md) | Image | image | FLUX, FLUX.1 | ControlNet, Image | 2025-03-01 | open source |
 | [Flux.1 Canny Model](image/flux_canny_model_example.md) | Image | image | FLUX.1, FLUX | ControlNet, Image | 2025-03-01 | open source |
-| [Stable Audio 1.0: Text to Audio](audio/audio_stable_audio_example.md) | Audio | audio | Stability, Stable Audio | Audio, Text to Audio | 2025-03-01 | open source |
-| [ACE Step v1 Text to Song](audio/audio_ace_step_1_t2a_song.md) | Audio | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
-| [ACE-Step v1 Text to Instrumentals Music](audio/audio_ace_step_1_t2a_instrumentals.md) | Audio | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
-| [ACE Step v1 M2M Editing](audio/audio_ace_step_1_m2m_editing.md) | Audio | audio | ACE-Step | Audio Editing, Audio | 2025-03-01 | open source |
+| [Stable Audio 1.0: Text to Audio](music-sfx/audio_stable_audio_example.md) | Music & SFX | audio | Stability, Stable Audio | Audio, Text to Audio | 2025-03-01 | open source |
+| [ACE Step v1 Text to Song](music-sfx/audio_ace_step_1_t2a_song.md) | Music & SFX | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
+| [ACE-Step v1 Text to Instrumentals Music](music-sfx/audio_ace_step_1_t2a_instrumentals.md) | Music & SFX | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
+| [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) | Music & SFX | audio | ACE-Step | Audio Editing, Audio | 2025-03-01 | open source |
 | [Tripo 2.5: Text to Model](3d-model/api_tripo_text_to_model.md) | 3D Model | 3d | Tripo | Text to 3D, 3D, API | 2025-03-01 | API |
 | [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) | 3D Model | 3d | Tripo | Image to 3D, 3D, API | 2025-03-01 | API |
 | [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) | 3D Model | 3d | Tripo | 3D, Image to 3D, API | 2025-03-01 | API |

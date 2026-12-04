@@ -6,8 +6,8 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 483 |
-| [Video](#video) | 156 |
+| [API](#api) | 486 |
+| [Video](#video) | 157 |
 | [Image Edit](#image-edit) | 129 |
 | [Text to Image](#text-to-image) | 120 |
 | [Image](#image) | 119 |
@@ -15,9 +15,9 @@ Tags as declared in `index.json`.
 | [Text to Video](#text-to-video) | 60 |
 | [3D](#3d) | 55 |
 | [Int8](#int8) | 51 |
-| [Audio](#audio) | 36 |
+| [Audio](#audio) | 38 |
 | [Image to 3D](#image-to-3d) | 35 |
-| [Video Edit](#video-edit) | 32 |
+| [Video Edit](#video-edit) | 33 |
 | [Image Upscale](#image-upscale) | 30 |
 | [FLF2V](#flf2v) | 29 |
 | [Reference to Video](#reference-to-video) | 27 |
@@ -31,13 +31,13 @@ Tags as declared in `index.json`.
 | [Remove Background](#remove-background) | 12 |
 | [Text to 3D](#text-to-3d) | 12 |
 | [Inpainting](#inpainting) | 11 |
+| [Text to Speech](#text-to-speech) | 11 |
 | [Voice Cloning](#voice-cloning) | 11 |
 | [Character Reference](#character-reference) | 10 |
 | [Motion Control](#motion-control) | 10 |
 | [Style Reference](#style-reference) | 10 |
 | [Vector](#vector) | 10 |
 | [Audio Editing](#audio-editing) | 9 |
-| [Text to Speech](#text-to-speech) | 9 |
 | [Relight](#relight) | 8 |
 | [Text to Music](#text-to-music) | 8 |
 | [Anime](#anime) | 7 |
@@ -91,7 +91,7 @@ Tags as declared in `index.json`.
 - [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) — Brand & Design
 - [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) — Characters & Avatars
 - [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) — Product & Ads
-- [ACE-Step 1.5 AI Lyric Song Generation](audio/audio_ace_step_1_5_split_llm.md) — Audio
+- [ACE-Step 1.5 AI Lyric Song Generation](music-sfx/audio_ace_step_1_5_split_llm.md) — Music & SFX
 - [Add Color to Line Art Illustration](image/templates-color_illustration.md) — Image
 - [Add Product to Character’s Hand, AI UGC](product-ads/templates-subject_holding_product.app.md) — Product & Ads
 - [AIrt MAchIne (API version)](video/templates_mjm_airt_machine_api.md) — Video
@@ -105,7 +105,7 @@ Tags as declared in `index.json`.
 - [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) — Vector
 - [Aspect Ratio Extend: Kling O3](video-tools/template_horizontal_vertical_extension.md) — Video Tools
 - [Aspect Ratio Reframe: MiniMax H3 Max](video-tools/api_minimax_h3_max_reframe.md) — Video Tools
-- [Breeze TTS 2: Text to Speech](audio/breeze_tts2_tts.md) — Audio
+- [Breeze TTS 2: Text to Speech](speech-voice/breeze_tts2_tts.md) — Speech & Voice
 - [Bria: FIBO 2.0 Image Edit](image/api_bria_image_edit.md) — Image
 - [Bria: FIBO 2.0 Text to Image](image/api_bria_fibo2_t2i.md) — Image
 - [Bria: Guided Background Removal](image/api_bria_guided_remove_background.md) — Image
@@ -131,24 +131,24 @@ Tags as declared in `index.json`.
 - [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
 - [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) — Characters & Avatars
 - [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
-- [Eleven v4: Text to Dialogue](audio/api_elevenlabs_v4_text_to_dialogue.md) — Audio
-- [Eleven v4: Text to Speech](audio/api_elevenlabs_v4_text_to_speech.md) — Audio
-- [ElevenLabs: Speech to Speech](audio/api_elevenlabs_speech_to_speech.md) — Audio
-- [ElevenLabs: Speech to text](audio/api_elevenLabs_speech_to_text.md) — Audio
-- [ElevenLabs: Text to Dialogue](audio/api_elevenlabs_text_to_dialogue.md) — Audio
-- [ElevenLabs: Text to Sound Effects](audio/api_elevenlabs_text_to_sound_effects.md) — Audio
-- [ElevenLabs: Text to Speech](audio/api_elevenlabs_text_to_speech.md) — Audio
-- [ElevenLabs: Voice Isolation](audio/api_elevenlabs_voice_isolation.md) — Audio
+- [Eleven v4: Text to Dialogue](speech-voice/api_elevenlabs_v4_text_to_dialogue.md) — Speech & Voice
+- [Eleven v4: Text to Speech](speech-voice/api_elevenlabs_v4_text_to_speech.md) — Speech & Voice
+- [ElevenLabs: Speech to Speech](speech-voice/api_elevenlabs_speech_to_speech.md) — Speech & Voice
+- [ElevenLabs: Speech to text](speech-voice/api_elevenLabs_speech_to_text.md) — Speech & Voice
+- [ElevenLabs: Text to Dialogue](speech-voice/api_elevenlabs_text_to_dialogue.md) — Speech & Voice
+- [ElevenLabs: Text to Sound Effects](music-sfx/api_elevenlabs_text_to_sound_effects.md) — Music & SFX
+- [ElevenLabs: Text to Speech](speech-voice/api_elevenlabs_text_to_speech.md) — Speech & Voice
+- [ElevenLabs: Voice Isolation](speech-voice/api_elevenlabs_voice_isolation.md) — Speech & Voice
 - [Exploded View Animation](product-ads/template_eric_exploded_view.md) — Product & Ads
 - [Fashion Billboard Generator](image/api_openai_fashion_billboard_generator.md) — Image
 - [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
-- [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) — Audio
-- [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) — Audio
-- [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) — Audio
-- [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) — Audio
-- [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) — Audio
-- [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) — Audio
-- [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) — Audio
+- [Fish Audio Drama 3: Directed Performance](speech-voice/api_fishaudio_drama3_directed.md) — Speech & Voice
+- [Fish Audio Drama 3: Two-Speaker Dialogue](speech-voice/api_fishaudio_drama3_dialogue.md) — Speech & Voice
+- [Fish Audio S3 Pro: Text to Speech](speech-voice/api_fishaudio_s3_pro_text_to_speech.md) — Speech & Voice
+- [Fish Audio Transcribe 2 Pro: Speech to Text](speech-voice/api_fishaudio_transcribe_2_pro.md) — Speech & Voice
+- [Fish Audio: Speech to Text](speech-voice/api_fishaudio_speech_to_text.md) — Speech & Voice
+- [Fish Audio: Text to Speech](speech-voice/api_fishaudio_text_to_speech.md) — Speech & Voice
+- [Fish Audio: Voice Clone to Speech](speech-voice/api_fishaudio_voice_clone_tts.md) — Speech & Voice
 - [FLUX 3 Image: Bounding Box Edit](image/api_bfl_flux3_image_bboxes.md) — Image
 - [FLUX 3 Image: Image Edit](image/api_bfl_flux3_image_edit.md) — Image
 - [FLUX 3 Image: Text to Image](image/api_bfl_flux3_t2i.md) — Image
@@ -168,6 +168,8 @@ Tags as declared in `index.json`.
 - [FLUX.2 [max]: Object Swap](image/api_bfl_flux2_max_sofa_swap.md) — Image
 - [FLUX.2 Pro](image/api_flux2.md) — Image
 - [Game Asset Style Transfer Sprite Generator](brand-design/templates_3d_match_game_art_style.app.md) — Brand & Design
+- [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) — Speech & Voice
+- [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) — Speech & Voice
 - [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
 - [Gemini Omni 1.1 Flash: Image to Video](video/api_google_gemini_omni_flash_1_1_i2v.md) — Video
 - [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) — Video
@@ -232,12 +234,12 @@ Tags as declared in `index.json`.
 - [HeyGen Video 1.0: Image to Video](characters-avatars/api_heygen_video_1_i2v.md) — Characters & Avatars
 - [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) — Characters & Avatars
 - [HeyGen Video 1.0: Text to Video](characters-avatars/api_heygen_video_1_t2v.md) — Characters & Avatars
-- [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](audio/api_heygen_voice_1_turbo.md) — Audio
-- [HeyGen Voice 1.0: Instant Clone TTS](audio/api_heygen_voice_1_instant_clone.md) — Audio
-- [HeyGen Voice 1.0: Voice Clone to Speech](audio/api_heygen_voice_1.md) — Audio
+- [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](speech-voice/api_heygen_voice_1_turbo.md) — Speech & Voice
+- [HeyGen Voice 1.0: Instant Clone TTS](speech-voice/api_heygen_voice_1_instant_clone.md) — Speech & Voice
+- [HeyGen Voice 1.0: Voice Clone to Speech](speech-voice/api_heygen_voice_1.md) — Speech & Voice
 - [HeyGen: Avatar Video](characters-avatars/api_heygen_avatar_video.md) — Characters & Avatars
 - [HeyGen: Talking Photo](characters-avatars/api_heygen_talking_photo.md) — Characters & Avatars
-- [HeyGen: Text to Speech](audio/api_heygen_text_to_speech.md) — Audio
+- [HeyGen: Text to Speech](speech-voice/api_heygen_text_to_speech.md) — Speech & Voice
 - [HeyGen: Video Translate](video/api_heygen_video_translate.md) — Video
 - [HY Image 3.5 Preview: Image Edit](image/api_tencent_hy_image_3_5_preview_image_edit.md) — Image
 - [HY Image 3.5 Preview: Text to Image](image/api_tencent_hy_image_3_5_preview_t2i.md) — Image
@@ -360,8 +362,8 @@ Tags as declared in `index.json`.
 - [MiniMax H3: Text to Video](video/api_minimax_h3_t2v.md) — Video
 - [MiniMax-H3-Image: Image Edit (API)](image/api_minimax_h3_image_image_edit.md) — Image
 - [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) — Image
-- [Mirelo SFX 2.0: Text to SFX](audio/api_mirelo_text_to_sfx.md) — Audio
-- [Mirelo SFX 2.0: Video to SFX](audio/api_mirelo_video_to_sfx.md) — Audio
+- [Mirelo SFX 2.0: Text to SFX](music-sfx/api_mirelo_text_to_sfx.md) — Music & SFX
+- [Mirelo SFX 2.0: Video to SFX](music-sfx/api_mirelo_video_to_sfx.md) — Music & SFX
 - [Muse Image 1.0: Image Edit](image/api_meta_muse_image_image_edit.md) — Image
 - [Muse Image 1.0: Text to Image](image/api_meta_muse_image_t2i.md) — Image
 - [Nano Banana](image/api_google_gemini_image.md) — Image
@@ -385,8 +387,8 @@ Tags as declared in `index.json`.
 - [Phone Image to Product Video: Shoe](product-ads/templates-photo_to_product_vid.md) — Product & Ads
 - [Photo to Blueprint to Model](image/api_from_photo_2_miniature.md) — Image
 - [Pika H3 Flex: Text to Video (API)](video-tools/api_pika_h3_flex_t2v.md) — Video Tools
-- [Pika Music: Text to Music](audio/api_pika_music.md) — Audio
-- [Pika: Text to Sound Effects](audio/api_pika_sfx.md) — Audio
+- [Pika Music: Text to Music](music-sfx/api_pika_music.md) — Music & SFX
+- [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) — Music & SFX
 - [PixVerse 6.0: Image to Video](video/api_pixverse6_i2v.md) — Video
 - [PixVerse 6.0: Reference to Video](video/api_pixverse6_r2v.md) — Video
 - [PixVerse 6.0: Text to Video](video/api_pixverse6_t2v.md) — Video
@@ -437,14 +439,14 @@ Tags as declared in `index.json`.
 - [Runway: Reference to Image](image/api_runway_reference_to_image.md) — Image
 - [Runway: Text to Image](image/api_runway_text_to_image.md) — Image
 - [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) — Video Tools
-- [Seed Audio 1.0: Text + Audio to Audio](audio/api_bytedance_seed_audio1_0_ta2a.md) — Audio
-- [Seed Audio 1.0: Text + Image to Audio](audio/api_bytedance_seed_audio1_0_ti2a.md) — Audio
-- [Seed Audio 1.0: Text to Audio](audio/api_bytedance_seed_audio1_0_t2a.md) — Audio
-- [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) — Audio
-- [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) — Audio
-- [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) — Audio
-- [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) — Audio
-- [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) — Audio
+- [Seed Audio 1.0: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_0_ta2a.md) — Speech & Voice
+- [Seed Audio 1.0: Text + Image to Audio](speech-voice/api_bytedance_seed_audio1_0_ti2a.md) — Speech & Voice
+- [Seed Audio 1.0: Text to Audio](speech-voice/api_bytedance_seed_audio1_0_t2a.md) — Speech & Voice
+- [Seed Audio 1.5: Stem Separation](speech-voice/api_bytedance_seed_audio1_5_stem_separation.md) — Speech & Voice
+- [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) — Speech & Voice
+- [Seed Audio 1.5: Text to Audio](speech-voice/api_bytedance_seed_audio1_5_t2a.md) — Speech & Voice
+- [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) — Speech & Voice
+- [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) — Speech & Voice
 - [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
 - [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) — Video
 - [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) — Video
@@ -481,12 +483,13 @@ Tags as declared in `index.json`.
 - [Seedream 5.5: Image Edit](image/api_bytedance_seedream_5_5_image_edit.md) — Image
 - [Seedream 5.5: Text to Image](image/api_bytedance_seedream_5_5_t2i.md) — Image
 - [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
+- [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
 - [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 - [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) — Brand & Design
 - [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
-- [Sonilo Music 1.5: Lyrics to Song](audio/api_sonilo_music1_5.md) — Audio
-- [Sonilo: Text to Music Generation](audio/api_sonilo_t2m.md) — Audio
-- [Sonilo: Video Soundtrack Generation](audio/api_sonilo_v2m.md) — Audio
+- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
+- [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) — Music & SFX
+- [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
 - [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
 - [Step 1: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_1.app.md) — Characters & Avatars
 - [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
@@ -517,7 +520,7 @@ Tags as declared in `index.json`.
 - [Tripo3.0: Text to Model](3d-model/api_tripo3_0_text_to_model.md) — 3D Model
 - [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) — LLM
 - [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) — Video Tools
-- [VEED Clean Audio: Speech Cleanup](audio/api_veed_clean_audio.md) — Audio
+- [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
 - [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) — Video Tools
 - [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
@@ -642,7 +645,7 @@ Tags as declared in `index.json`.
 - [MiniMax H3: Reference to Video](video/video_minimax_h3_r2v.md) — Video
 - [MiniMax H3: Text to Video](video/api_minimax_h3_t2v.md) — Video
 - [MiniMax H3: Text to Video](video/video_minimax_h3_t2v.md) — Video
-- [Mirelo SFX 2.0: Video to SFX](audio/api_mirelo_video_to_sfx.md) — Audio
+- [Mirelo SFX 2.0: Video to SFX](music-sfx/api_mirelo_video_to_sfx.md) — Music & SFX
 - [Noise Injected VideoGen](video/templates_mjm_Injected.md) — Video
 - [Pika H3 Flex: FL2VA](video/video_pika_h3_flex_fl2va.md) — Video
 - [Pika H3 Flex: Reference to Video](video/video_pika_h3_flex_ref2va.md) — Video
@@ -657,8 +660,8 @@ Tags as declared in `index.json`.
 - [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) — Video Tools
 - [Runway: Gen4 Turbo Image to Video](video/api_runway_gen4_turbo_image_to_video.md) — Video
 - [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) — Video Tools
-- [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) — Audio
-- [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) — Audio
+- [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) — Speech & Voice
+- [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) — Speech & Voice
 - [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
 - [Seedance 2.0: Reference to Video](video/api_seedance2_0_r2v.md) — Video
 - [Seedance 2.0: Text to Video](video/api_seedance2_0_t2v.md) — Video
@@ -667,6 +670,7 @@ Tags as declared in `index.json`.
 - [Seedance2.0 Real Human: FLF2V](video/api_seedance2_0_flf2v_real_human.md) — Video
 - [Seedance2.0 Real Human: Reference to Video](video/api_seedance2_0_r2v_real_human.md) — Video
 - [Seedance2.0: First-Last-Frame to Video](video/api_seedance2_0_flf2v.md) — Video
+- [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
 - [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
 - [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
 - [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) — Characters & Avatars
@@ -1386,8 +1390,8 @@ Tags as declared in `index.json`.
 - [Video Upscale: SeedVR2 3B Int8](video-tools/utility_seedvr2_3b_int8_upscale_video.md) — Video Tools
 - [Wan Animate 2 Distilled: Motion Transfer](video/video_wan_animate2_distilled.md) — Video
 - [Wan Animate 2: Motion Transfer](video/video_wan_animate2.md) — Video
-- [YuE2: Music Cover](audio/audio_yue2_music_cover.md) — Audio
-- [YuE2: Text to Music](audio/audio_yue2_text2music.md) — Audio
+- [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) — Music & SFX
+- [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) — Music & SFX
 - [Z-Image Int8: Text to Image](image/image_z_image_int8.md) — Image
 - [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
 
@@ -1395,41 +1399,43 @@ Tags as declared in `index.json`.
 
 ## Audio
 
-- [ACE Step v1 M2M Editing](audio/audio_ace_step_1_m2m_editing.md) — Audio
-- [ACE Step v1 Text to Song](audio/audio_ace_step_1_t2a_song.md) — Audio
-- [ACE-Step 1.5 Music Generation (4B LLM )](audio/audio_ace_step_1_5_split_4b.md) — Audio
-- [ACE-Step 1.5 Music Generation AIO](audio/audio_ace_step_1_5_checkpoint.md) — Audio
-- [ACE-Step 1.5 Music Generation Workflow](audio/audio_ace_step_1_5_split.md) — Audio
-- [ACE-Step v1 Text to Instrumentals Music](audio/audio_ace_step_1_t2a_instrumentals.md) — Audio
-- [Audio Separation](audio/utility-audioseparation.md) — Audio
-- [Chatter Box: Multi-Speaker Conversation with Cloned Voices](audio/audio-chatterbox_tts_dialog.md) — Audio
-- [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](audio/audio-chatterbox_tts_multilingual.md) — Audio
-- [Chatter Box: Voice Cloning Audio Conversion](audio/audio-chatterbox_vc.md) — Audio
-- [Chatter Box: Voice Cloning with TTS](audio/audio-chatterbox_tts.md) — Audio
-- [Eleven v4: Text to Dialogue](audio/api_elevenlabs_v4_text_to_dialogue.md) — Audio
-- [Eleven v4: Text to Speech](audio/api_elevenlabs_v4_text_to_speech.md) — Audio
-- [ElevenLabs: Text to Sound Effects](audio/api_elevenlabs_text_to_sound_effects.md) — Audio
-- [ElevenLabs: Text to Speech](audio/api_elevenlabs_text_to_speech.md) — Audio
+- [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) — Music & SFX
+- [ACE Step v1 Text to Song](music-sfx/audio_ace_step_1_t2a_song.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) — Music & SFX
+- [ACE-Step v1 Text to Instrumentals Music](music-sfx/audio_ace_step_1_t2a_instrumentals.md) — Music & SFX
+- [Audio Separation](music-sfx/utility-audioseparation.md) — Music & SFX
+- [Chatter Box: Multi-Speaker Conversation with Cloned Voices](speech-voice/audio-chatterbox_tts_dialog.md) — Speech & Voice
+- [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](speech-voice/audio-chatterbox_tts_multilingual.md) — Speech & Voice
+- [Chatter Box: Voice Cloning Audio Conversion](speech-voice/audio-chatterbox_vc.md) — Speech & Voice
+- [Chatter Box: Voice Cloning with TTS](speech-voice/audio-chatterbox_tts.md) — Speech & Voice
+- [Eleven v4: Text to Dialogue](speech-voice/api_elevenlabs_v4_text_to_dialogue.md) — Speech & Voice
+- [Eleven v4: Text to Speech](speech-voice/api_elevenlabs_v4_text_to_speech.md) — Speech & Voice
+- [ElevenLabs: Text to Sound Effects](music-sfx/api_elevenlabs_text_to_sound_effects.md) — Music & SFX
+- [ElevenLabs: Text to Speech](speech-voice/api_elevenlabs_text_to_speech.md) — Speech & Voice
+- [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) — Speech & Voice
+- [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) — Speech & Voice
 - [Kling2.6: Animate Images with Audio](video/api_kling2_6_i2v.md) — Video
 - [Kling2.6: Storytelling Videos with Audio](video/api_kling2_6_t2v.md) — Video
-- [MelBandRoFormer Audio Separation](audio/audio_melbandroformer_audio_separation.md) — Audio
-- [MiniMax Music 3: Text to Music](audio/audio_minimax_music_3.md) — Audio
-- [Mirelo SFX 2.0: Text to SFX](audio/api_mirelo_text_to_sfx.md) — Audio
-- [Mirelo SFX 2.0: Video to SFX](audio/api_mirelo_video_to_sfx.md) — Audio
-- [Pika Music: Text to Music](audio/api_pika_music.md) — Audio
-- [Pika: Text to Sound Effects](audio/api_pika_sfx.md) — Audio
-- [Seed Audio 1.0: Text + Audio to Audio](audio/api_bytedance_seed_audio1_0_ta2a.md) — Audio
-- [Seed Audio 1.0: Text to Audio](audio/api_bytedance_seed_audio1_0_t2a.md) — Audio
-- [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) — Audio
-- [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) — Audio
-- [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) — Audio
-- [Seed Audio 1.5: Video Dubbing](audio/api_bytedance_seed_audio1_5_video_dubbing.md) — Audio
-- [Seed Audio 1.5: Video Translation](audio/api_bytedance_seed_audio1_5_video_translation.md) — Audio
-- [Sonilo Music 1.5: Lyrics to Song](audio/api_sonilo_music1_5.md) — Audio
-- [Sonilo: Text to Music Generation](audio/api_sonilo_t2m.md) — Audio
-- [Sonilo: Video Soundtrack Generation](audio/api_sonilo_v2m.md) — Audio
-- [Stable Audio 1.0: Text to Audio](audio/audio_stable_audio_example.md) — Audio
-- [VEED Clean Audio: Speech Cleanup](audio/api_veed_clean_audio.md) — Audio
+- [MelBandRoFormer Audio Separation](music-sfx/audio_melbandroformer_audio_separation.md) — Music & SFX
+- [MiniMax Music 3: Text to Music](music-sfx/audio_minimax_music_3.md) — Music & SFX
+- [Mirelo SFX 2.0: Text to SFX](music-sfx/api_mirelo_text_to_sfx.md) — Music & SFX
+- [Mirelo SFX 2.0: Video to SFX](music-sfx/api_mirelo_video_to_sfx.md) — Music & SFX
+- [Pika Music: Text to Music](music-sfx/api_pika_music.md) — Music & SFX
+- [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) — Music & SFX
+- [Seed Audio 1.0: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_0_ta2a.md) — Speech & Voice
+- [Seed Audio 1.0: Text to Audio](speech-voice/api_bytedance_seed_audio1_0_t2a.md) — Speech & Voice
+- [Seed Audio 1.5: Stem Separation](speech-voice/api_bytedance_seed_audio1_5_stem_separation.md) — Speech & Voice
+- [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) — Speech & Voice
+- [Seed Audio 1.5: Text to Audio](speech-voice/api_bytedance_seed_audio1_5_t2a.md) — Speech & Voice
+- [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) — Speech & Voice
+- [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) — Speech & Voice
+- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
+- [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) — Music & SFX
+- [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
+- [Stable Audio 1.0: Text to Audio](music-sfx/audio_stable_audio_example.md) — Music & SFX
+- [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
 
 <a id="image-to-3d"></a>
@@ -1500,6 +1506,7 @@ Tags as declared in `index.json`.
 - [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
 - [Runway Aleph2: Video Edit](video/api_runway_aleph2_video_edit.md) — Video
 - [Seedance2.5: Video Editing](video/api_seedance2_5_video_editing.md) — Video
+- [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
 - [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
 - [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) — Video Tools
@@ -1715,22 +1722,22 @@ Tags as declared in `index.json`.
 
 ## Text to Audio
 
-- [ACE Step v1 Text to Song](audio/audio_ace_step_1_t2a_song.md) — Audio
-- [ACE-Step 1.5 AI Lyric Song Generation](audio/audio_ace_step_1_5_split_llm.md) — Audio
-- [ACE-Step 1.5 Music Generation (4B LLM )](audio/audio_ace_step_1_5_split_4b.md) — Audio
-- [ACE-Step 1.5 Music Generation AIO](audio/audio_ace_step_1_5_checkpoint.md) — Audio
-- [ACE-Step 1.5 Music Generation Workflow](audio/audio_ace_step_1_5_split.md) — Audio
-- [ACE-Step v1 Text to Instrumentals Music](audio/audio_ace_step_1_t2a_instrumentals.md) — Audio
-- [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](audio/audio-chatterbox_tts_multilingual.md) — Audio
-- [ElevenLabs: Text to Sound Effects](audio/api_elevenlabs_text_to_sound_effects.md) — Audio
-- [Mirelo SFX 2.0: Text to SFX](audio/api_mirelo_text_to_sfx.md) — Audio
-- [Pika: Text to Sound Effects](audio/api_pika_sfx.md) — Audio
-- [Seed Audio 1.0: Text + Image to Audio](audio/api_bytedance_seed_audio1_0_ti2a.md) — Audio
-- [Seed Audio 1.0: Text to Audio](audio/api_bytedance_seed_audio1_0_t2a.md) — Audio
-- [Seed Audio 1.5: Text to Audio](audio/api_bytedance_seed_audio1_5_t2a.md) — Audio
-- [Stable Audio 1.0: Text to Audio](audio/audio_stable_audio_example.md) — Audio
-- [Stable Audio 3.0 Medium](audio/audio_stable_audio_3_medium.md) — Audio
-- [Stable Audio 3.0 Medium Base](audio/audio_stable_audio_3_medium_base.md) — Audio
+- [ACE Step v1 Text to Song](music-sfx/audio_ace_step_1_t2a_song.md) — Music & SFX
+- [ACE-Step 1.5 AI Lyric Song Generation](music-sfx/audio_ace_step_1_5_split_llm.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) — Music & SFX
+- [ACE-Step v1 Text to Instrumentals Music](music-sfx/audio_ace_step_1_t2a_instrumentals.md) — Music & SFX
+- [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](speech-voice/audio-chatterbox_tts_multilingual.md) — Speech & Voice
+- [ElevenLabs: Text to Sound Effects](music-sfx/api_elevenlabs_text_to_sound_effects.md) — Music & SFX
+- [Mirelo SFX 2.0: Text to SFX](music-sfx/api_mirelo_text_to_sfx.md) — Music & SFX
+- [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) — Music & SFX
+- [Seed Audio 1.0: Text + Image to Audio](speech-voice/api_bytedance_seed_audio1_0_ti2a.md) — Speech & Voice
+- [Seed Audio 1.0: Text to Audio](speech-voice/api_bytedance_seed_audio1_0_t2a.md) — Speech & Voice
+- [Seed Audio 1.5: Text to Audio](speech-voice/api_bytedance_seed_audio1_5_t2a.md) — Speech & Voice
+- [Stable Audio 1.0: Text to Audio](music-sfx/audio_stable_audio_example.md) — Music & SFX
+- [Stable Audio 3.0 Medium](music-sfx/audio_stable_audio_3_medium.md) — Music & SFX
+- [Stable Audio 3.0 Medium Base](music-sfx/audio_stable_audio_3_medium_base.md) — Music & SFX
 
 <a id="video-upscale"></a>
 
@@ -1819,20 +1826,36 @@ Tags as declared in `index.json`.
 - [Wan 2.1 Inpainting](video/wan2.1_fun_inp.md) — Video
 - [Wan2.1 VACE Inpainting](video/video_wan_vace_inpainting.md) — Video
 
+<a id="text-to-speech"></a>
+
+## Text to Speech
+
+- [Chatter Box: Multi-Speaker Conversation with Cloned Voices](speech-voice/audio-chatterbox_tts_dialog.md) — Speech & Voice
+- [Eleven v4: Text to Dialogue](speech-voice/api_elevenlabs_v4_text_to_dialogue.md) — Speech & Voice
+- [Eleven v4: Text to Speech](speech-voice/api_elevenlabs_v4_text_to_speech.md) — Speech & Voice
+- [ElevenLabs: Text to Dialogue](speech-voice/api_elevenlabs_text_to_dialogue.md) — Speech & Voice
+- [ElevenLabs: Text to Speech](speech-voice/api_elevenlabs_text_to_speech.md) — Speech & Voice
+- [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) — Speech & Voice
+- [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) — Speech & Voice
+- [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](speech-voice/api_heygen_voice_1_turbo.md) — Speech & Voice
+- [HeyGen Voice 1.0: Instant Clone TTS](speech-voice/api_heygen_voice_1_instant_clone.md) — Speech & Voice
+- [HeyGen Voice 1.0: Voice Clone to Speech](speech-voice/api_heygen_voice_1.md) — Speech & Voice
+- [HeyGen: Text to Speech](speech-voice/api_heygen_text_to_speech.md) — Speech & Voice
+
 <a id="voice-cloning"></a>
 
 ## Voice Cloning
 
-- [Breeze TTS 2: Text to Speech](audio/breeze_tts2_tts.md) — Audio
-- [Chatter Box: Multi-Speaker Conversation with Cloned Voices](audio/audio-chatterbox_tts_dialog.md) — Audio
-- [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](audio/audio-chatterbox_tts_multilingual.md) — Audio
-- [Chatter Box: Voice Cloning Audio Conversion](audio/audio-chatterbox_vc.md) — Audio
-- [Chatter Box: Voice Cloning with TTS](audio/audio-chatterbox_tts.md) — Audio
-- [ElevenLabs: Speech to Speech](audio/api_elevenlabs_speech_to_speech.md) — Audio
-- [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) — Audio
-- [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](audio/api_heygen_voice_1_turbo.md) — Audio
-- [HeyGen Voice 1.0: Instant Clone TTS](audio/api_heygen_voice_1_instant_clone.md) — Audio
-- [HeyGen Voice 1.0: Voice Clone to Speech](audio/api_heygen_voice_1.md) — Audio
+- [Breeze TTS 2: Text to Speech](speech-voice/breeze_tts2_tts.md) — Speech & Voice
+- [Chatter Box: Multi-Speaker Conversation with Cloned Voices](speech-voice/audio-chatterbox_tts_dialog.md) — Speech & Voice
+- [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](speech-voice/audio-chatterbox_tts_multilingual.md) — Speech & Voice
+- [Chatter Box: Voice Cloning Audio Conversion](speech-voice/audio-chatterbox_vc.md) — Speech & Voice
+- [Chatter Box: Voice Cloning with TTS](speech-voice/audio-chatterbox_tts.md) — Speech & Voice
+- [ElevenLabs: Speech to Speech](speech-voice/api_elevenlabs_speech_to_speech.md) — Speech & Voice
+- [Fish Audio: Voice Clone to Speech](speech-voice/api_fishaudio_voice_clone_tts.md) — Speech & Voice
+- [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](speech-voice/api_heygen_voice_1_turbo.md) — Speech & Voice
+- [HeyGen Voice 1.0: Instant Clone TTS](speech-voice/api_heygen_voice_1_instant_clone.md) — Speech & Voice
+- [HeyGen Voice 1.0: Voice Clone to Speech](speech-voice/api_heygen_voice_1.md) — Speech & Voice
 - [LTX-2.3: ID LoRA](video/video_ltx2_3_id_lora.md) — Video
 
 <a id="character-reference"></a>
@@ -1899,29 +1922,15 @@ Tags as declared in `index.json`.
 
 ## Audio Editing
 
-- [ACE Step v1 M2M Editing](audio/audio_ace_step_1_m2m_editing.md) — Audio
-- [Audio Separation](audio/utility-audioseparation.md) — Audio
-- [Chatter Box: Voice Cloning Audio Conversion](audio/audio-chatterbox_vc.md) — Audio
-- [ElevenLabs: Voice Isolation](audio/api_elevenlabs_voice_isolation.md) — Audio
-- [MelBandRoFormer Audio Separation](audio/audio_melbandroformer_audio_separation.md) — Audio
-- [Seed Audio 1.0: Text + Audio to Audio](audio/api_bytedance_seed_audio1_0_ta2a.md) — Audio
-- [Seed Audio 1.5: Stem Separation](audio/api_bytedance_seed_audio1_5_stem_separation.md) — Audio
-- [Seed Audio 1.5: Text + Audio to Audio](audio/api_bytedance_seed_audio1_5_ta2a.md) — Audio
-- [VEED Clean Audio: Speech Cleanup](audio/api_veed_clean_audio.md) — Audio
-
-<a id="text-to-speech"></a>
-
-## Text to Speech
-
-- [Chatter Box: Multi-Speaker Conversation with Cloned Voices](audio/audio-chatterbox_tts_dialog.md) — Audio
-- [Eleven v4: Text to Dialogue](audio/api_elevenlabs_v4_text_to_dialogue.md) — Audio
-- [Eleven v4: Text to Speech](audio/api_elevenlabs_v4_text_to_speech.md) — Audio
-- [ElevenLabs: Text to Dialogue](audio/api_elevenlabs_text_to_dialogue.md) — Audio
-- [ElevenLabs: Text to Speech](audio/api_elevenlabs_text_to_speech.md) — Audio
-- [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](audio/api_heygen_voice_1_turbo.md) — Audio
-- [HeyGen Voice 1.0: Instant Clone TTS](audio/api_heygen_voice_1_instant_clone.md) — Audio
-- [HeyGen Voice 1.0: Voice Clone to Speech](audio/api_heygen_voice_1.md) — Audio
-- [HeyGen: Text to Speech](audio/api_heygen_text_to_speech.md) — Audio
+- [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) — Music & SFX
+- [Audio Separation](music-sfx/utility-audioseparation.md) — Music & SFX
+- [Chatter Box: Voice Cloning Audio Conversion](speech-voice/audio-chatterbox_vc.md) — Speech & Voice
+- [ElevenLabs: Voice Isolation](speech-voice/api_elevenlabs_voice_isolation.md) — Speech & Voice
+- [MelBandRoFormer Audio Separation](music-sfx/audio_melbandroformer_audio_separation.md) — Music & SFX
+- [Seed Audio 1.0: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_0_ta2a.md) — Speech & Voice
+- [Seed Audio 1.5: Stem Separation](speech-voice/api_bytedance_seed_audio1_5_stem_separation.md) — Speech & Voice
+- [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) — Speech & Voice
+- [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
 
 <a id="relight"></a>
 
@@ -1940,14 +1949,14 @@ Tags as declared in `index.json`.
 
 ## Text to Music
 
-- [ACE-Step 1.5XL Base: Text to Music](audio/audio_ace_step1_5_xl_base.md) — Audio
-- [ACE-Step 1.5XL SFT: Text to Music](audio/audio_ace_step1_5_xl_sft.md) — Audio
-- [ACE-Step 1.5XL Turbo: Text to Music](audio/audio_ace_step1_5_xl_turbo.md) — Audio
-- [MiniMax Music 3: Text to Music](audio/audio_minimax_music_3.md) — Audio
-- [Pika Music: Text to Music](audio/api_pika_music.md) — Audio
-- [Sonilo Music 1.5: Lyrics to Song](audio/api_sonilo_music1_5.md) — Audio
-- [Sonilo: Text to Music Generation](audio/api_sonilo_t2m.md) — Audio
-- [YuE2: Text to Music](audio/audio_yue2_text2music.md) — Audio
+- [ACE-Step 1.5XL Base: Text to Music](music-sfx/audio_ace_step1_5_xl_base.md) — Music & SFX
+- [ACE-Step 1.5XL SFT: Text to Music](music-sfx/audio_ace_step1_5_xl_sft.md) — Music & SFX
+- [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
+- [MiniMax Music 3: Text to Music](music-sfx/audio_minimax_music_3.md) — Music & SFX
+- [Pika Music: Text to Music](music-sfx/api_pika_music.md) — Music & SFX
+- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
+- [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) — Music & SFX
+- [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) — Music & SFX
 
 <a id="anime"></a>
 
@@ -2000,12 +2009,12 @@ Tags as declared in `index.json`.
 
 ## Music
 
-- [ACE-Step 1.5 Music Generation (4B LLM )](audio/audio_ace_step_1_5_split_4b.md) — Audio
-- [ACE-Step 1.5 Music Generation AIO](audio/audio_ace_step_1_5_checkpoint.md) — Audio
-- [ACE-Step 1.5 Music Generation Workflow](audio/audio_ace_step_1_5_split.md) — Audio
-- [ACE-Step 1.5XL Turbo: Text to Music](audio/audio_ace_step1_5_xl_turbo.md) — Audio
-- [Sonilo Music 1.5: Lyrics to Song](audio/api_sonilo_music1_5.md) — Audio
-- [Sonilo: Video Soundtrack Generation](audio/api_sonilo_v2m.md) — Audio
+- [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) — Music & SFX
+- [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
+- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
+- [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
 
 <a id="style-transfer"></a>
 
@@ -2022,12 +2031,12 @@ Tags as declared in `index.json`.
 
 ## TTS
 
-- [Breeze TTS 2: Text to Speech](audio/breeze_tts2_tts.md) — Audio
-- [Fish Audio Drama 3: Directed Performance](audio/api_fishaudio_drama3_directed.md) — Audio
-- [Fish Audio Drama 3: Two-Speaker Dialogue](audio/api_fishaudio_drama3_dialogue.md) — Audio
-- [Fish Audio S3 Pro: Text to Speech](audio/api_fishaudio_s3_pro_text_to_speech.md) — Audio
-- [Fish Audio: Text to Speech](audio/api_fishaudio_text_to_speech.md) — Audio
-- [Fish Audio: Voice Clone to Speech](audio/api_fishaudio_voice_clone_tts.md) — Audio
+- [Breeze TTS 2: Text to Speech](speech-voice/breeze_tts2_tts.md) — Speech & Voice
+- [Fish Audio Drama 3: Directed Performance](speech-voice/api_fishaudio_drama3_directed.md) — Speech & Voice
+- [Fish Audio Drama 3: Two-Speaker Dialogue](speech-voice/api_fishaudio_drama3_dialogue.md) — Speech & Voice
+- [Fish Audio S3 Pro: Text to Speech](speech-voice/api_fishaudio_s3_pro_text_to_speech.md) — Speech & Voice
+- [Fish Audio: Text to Speech](speech-voice/api_fishaudio_text_to_speech.md) — Speech & Voice
+- [Fish Audio: Voice Clone to Speech](speech-voice/api_fishaudio_voice_clone_tts.md) — Speech & Voice
 
 <a id="audio-to-video"></a>
 
@@ -2143,9 +2152,9 @@ Tags as declared in `index.json`.
 
 ## Speech to Text
 
-- [ElevenLabs: Speech to text](audio/api_elevenLabs_speech_to_text.md) — Audio
-- [Fish Audio Transcribe 2 Pro: Speech to Text](audio/api_fishaudio_transcribe_2_pro.md) — Audio
-- [Fish Audio: Speech to Text](audio/api_fishaudio_speech_to_text.md) — Audio
+- [ElevenLabs: Speech to text](speech-voice/api_elevenLabs_speech_to_text.md) — Speech & Voice
+- [Fish Audio Transcribe 2 Pro: Speech to Text](speech-voice/api_fishaudio_transcribe_2_pro.md) — Speech & Voice
+- [Fish Audio: Speech to Text](speech-voice/api_fishaudio_speech_to_text.md) — Speech & Voice
 
 <a id="batch-generation"></a>
 
@@ -2247,7 +2256,7 @@ Tags as declared in `index.json`.
 
 ## Music Cover
 
-- [YuE2: Music Cover](audio/audio_yue2_music_cover.md) — Audio
+- [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) — Music & SFX
 
 <a id="upscaling"></a>
 

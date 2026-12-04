@@ -134,7 +134,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 - [AIrt MAchIne](video/templates_mjm_airt_machIne.md) — Video
 - [Animate Diff High Res Loops](video/template_animate_diff_loops.md) — Video
 - [AnimateDiff - IPAdapters Looping Animation](video/templates_purz_animatediff_simple_weighted_ipadapters_looping_animation.md) — Video
-- [Audio Separation](audio/utility-audioseparation.md) — Audio
+- [Audio Separation](music-sfx/utility-audioseparation.md) — Music & SFX
 - [Change Any Objects](video-tools/templates_shane_change_any_objects.md) — Video Tools
 - [Depth Map: Depth Anything v2](video-tools/utility-depthAnything-v2-relative-video.md) — Video Tools
 - [Frame Interpolation: FILM](video-tools/utility-frame_interpolation-film.md) — Video Tools
@@ -160,7 +160,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 
 ## [comfyui_controlnet_aux](https://registry.comfy.org/nodes/comfyui_controlnet_aux)
 
-- [Audio Separation](audio/utility-audioseparation.md) — Audio
+- [Audio Separation](music-sfx/utility-audioseparation.md) — Music & SFX
 - [Depth Map: Depth Anything v2](video-tools/utility-depthAnything-v2-relative-video.md) — Video Tools
 - [Frame Interpolation: FILM](video-tools/utility-frame_interpolation-film.md) — Video Tools
 - [Lineart Map: LineArt Preprocessor](video-tools/utility-lineart-video.md) — Video Tools
@@ -230,10 +230,10 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 
 ## [comfyui_fill-chatterbox](https://registry.comfy.org/nodes/comfyui_fill-chatterbox)
 
-- [Chatter Box: Multi-Speaker Conversation with Cloned Voices](audio/audio-chatterbox_tts_dialog.md) — Audio
-- [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](audio/audio-chatterbox_tts_multilingual.md) — Audio
-- [Chatter Box: Voice Cloning Audio Conversion](audio/audio-chatterbox_vc.md) — Audio
-- [Chatter Box: Voice Cloning with TTS](audio/audio-chatterbox_tts.md) — Audio
+- [Chatter Box: Multi-Speaker Conversation with Cloned Voices](speech-voice/audio-chatterbox_tts_dialog.md) — Speech & Voice
+- [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](speech-voice/audio-chatterbox_tts_multilingual.md) — Speech & Voice
+- [Chatter Box: Voice Cloning Audio Conversion](speech-voice/audio-chatterbox_vc.md) — Speech & Voice
+- [Chatter Box: Voice Cloning with TTS](speech-voice/audio-chatterbox_tts.md) — Speech & Voice
 
 <a id="seedvr2-videoupscaler"></a>
 
@@ -357,7 +357,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 
 ## [ComfyUI-MelBandRoFormer](https://registry.comfy.org/nodes/ComfyUI-MelBandRoFormer)
 
-- [MelBandRoFormer Audio Separation](audio/audio_melbandroformer_audio_separation.md) — Audio
+- [MelBandRoFormer Audio Separation](music-sfx/audio_melbandroformer_audio_separation.md) — Music & SFX
 
 <a id="comfyui-rmbg"></a>
 

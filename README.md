@@ -2,15 +2,15 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@28534f7`](https://github.com/Comfy-Org/workflow_templates/tree/28534f74305d5a47d3e4872873813413c20ddf48/templates) (upstream commit 2026-12-03).
+Generated from [`Comfy-Org/workflow_templates@332f91f`](https://github.com/Comfy-Org/workflow_templates/tree/332f91f2ffd7a22f69fe3fd253d3c9244e905d83/templates) (upstream commit 2026-12-05).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**815 templates** in 12 categories (328 open source, 487 API).
+**818 templates** in 13 categories (328 open source, 490 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1875 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 815 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 1882 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 818 workflow JSONs in that folder.
 
 ## Categories
 
@@ -19,8 +19,9 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | Foundation | [Image](#dir-image) | 237 | image | [thumbnails](catalog/image/README.md) |
 | Foundation | [Image Tools](#dir-image-tools) | 59 | image | [thumbnails](catalog/image-tools/README.md) |
 | Foundation | [Video](#dir-video) | 228 | video | [thumbnails](catalog/video/README.md) |
-| Foundation | [Video Tools](#dir-video-tools) | 61 | video | [thumbnails](catalog/video-tools/README.md) |
-| Foundation | [Audio](#dir-audio) | 58 | audio | [thumbnails](catalog/audio/README.md) |
+| Foundation | [Video Tools](#dir-video-tools) | 62 | video | [thumbnails](catalog/video-tools/README.md) |
+| Foundation | [Speech & Voice](#dir-speech-voice) | 34 | audio | [thumbnails](catalog/speech-voice/README.md) |
+| Foundation | [Music & SFX](#dir-music-sfx) | 26 | audio | [thumbnails](catalog/music-sfx/README.md) |
 | Foundation | [3D Model](#dir-3d-model) | 59 | 3d | [thumbnails](catalog/3d-model/README.md) |
 | Foundation | [Vector](#dir-vector) | 10 | image | [thumbnails](catalog/vector/README.md) |
 | Foundation | [LLM](#dir-llm) | 25 | llm | [thumbnails](catalog/llm/README.md) |
@@ -600,7 +601,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-video-tools"></a>
 
-### Video Tools (61)
+### Video Tools (62)
 
 [Gallery with thumbnails](catalog/video-tools/README.md)
 
@@ -615,6 +616,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Depth Map: Depth Anything 3](catalog/video-tools/utility_depth_anything3_video_depth_estimation.md) | Depth Anything v3 | video | open source | 2026-06-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_depth_anything3_video_depth_estimation.json) |
 | [Upscale: LTX VFX](catalog/video-tools/api_ltx_video_upscale.md) | LTX-2.5 | video | API | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_upscale.json) |
 | [Compositing: LTX VFX](catalog/video-tools/api_ltx_video_compositing.md) | LTX-2.5 | video | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_compositing.json) |
+| [Shot Edit: LTX VFX](catalog/video-tools/api_ltx_video_shot_edit.md) | LTX-2.5 | video | API | 2026-12-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_shot_edit.json) |
 | [Flux Video Upscale](catalog/video-tools/api_flux_video_upscale.md) | FLUX | video | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_video_upscale.json) |
 | [Lip Sync: MiniMax H3 Max](catalog/video-tools/api_minimax_h3_max_lipsync.md) | MiniMax H3 | video | API | 2026-11-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_lipsync.json) |
 | [Video Upscale: RelayVSR 2x](catalog/video-tools/utility_relayvsr_video_x2_upscale.md) | RelayVSR | video | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x2_upscale.json) |
@@ -670,72 +672,85 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 [↑ Top](#categories)
 
-<a id="dir-audio"></a>
+<a id="dir-speech-voice"></a>
 
-### Audio (58)
+### Speech & Voice (34)
 
-[Gallery with thumbnails](catalog/audio/README.md)
+[Gallery with thumbnails](catalog/speech-voice/README.md)
 
 | Template | Models | Output | Type | Date | JSON |
 |---|---|---|---|---|---|
-| [HeyGen Voice 1.0: Instant Clone TTS](catalog/audio/api_heygen_voice_1_instant_clone.md) | HeyGen Voice 1.0 | audio | API | 2026-11-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_instant_clone.json) |
-| [Eleven v4: Text to Speech](catalog/audio/api_elevenlabs_v4_text_to_speech.md) | ElevenLabs | audio | API | 2026-10-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_speech.json) |
-| [MiniMax Music 3: Text to Music](catalog/audio/audio_minimax_music_3.md) | MiniMax Music 3 | audio | open source | 2026-08-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_minimax_music_3.json) |
-| [Breeze TTS 2: Text to Speech](catalog/audio/breeze_tts2_tts.md) | Breeze Blue | audio | API | 2026-11-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts.json) |
-| [Fish Audio: Voice Clone to Speech](catalog/audio/api_fishaudio_voice_clone_tts.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts.json) |
-| [ACE-Step 1.5XL SFT: Text to Music](catalog/audio/audio_ace_step1_5_xl_sft.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_sft.json) |
-| [Fish Audio Drama 3: Directed Performance](catalog/audio/api_fishaudio_drama3_directed.md) | Fish Audio | audio | API | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed.json) |
-| [Mirelo SFX 2.0: Video to SFX](catalog/audio/api_mirelo_video_to_sfx.md) | Mirelo | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_video_to_sfx.json) |
-| [Mirelo SFX 2.0: Text to SFX](catalog/audio/api_mirelo_text_to_sfx.md) | Mirelo | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_text_to_sfx.json) |
-| [Stable Audio 3.0 Medium](catalog/audio/audio_stable_audio_3_medium.md) | Stable Audio | audio | open source | 2026-05-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium.json) |
-| [Stable Audio 3.0 Medium Base](catalog/audio/audio_stable_audio_3_medium_base.md) | Stable Audio | audio | open source | 2026-05-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium_base.json) |
-| [ACE-Step 1.5XL Turbo: Text to Music](catalog/audio/audio_ace_step1_5_xl_turbo.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_turbo.json) |
-| [Seed Audio 1.5: Text to Audio](catalog/audio/api_bytedance_seed_audio1_5_t2a.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a.json) |
-| [Seed Audio 1.5: Text + Audio to Audio](catalog/audio/api_bytedance_seed_audio1_5_ta2a.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a.json) |
-| [Seed Audio 1.5: Video Dubbing](catalog/audio/api_bytedance_seed_audio1_5_video_dubbing.md) | Seed Audio 1.5 | video | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing.json) |
-| [Seed Audio 1.5: Video Translation](catalog/audio/api_bytedance_seed_audio1_5_video_translation.md) | Seed Audio 1.5 | video | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation.json) |
-| [Seed Audio 1.5: Stem Separation](catalog/audio/api_bytedance_seed_audio1_5_stem_separation.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation.json) |
-| [ACE-Step 1.5 Music Generation AIO](catalog/audio/audio_ace_step_1_5_checkpoint.md) | ACE-Step | audio | open source | 2026-02-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_checkpoint.json) |
-| [ACE-Step 1.5 Music Generation Workflow](catalog/audio/audio_ace_step_1_5_split.md) | ACE-Step | audio | open source | 2026-02-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split.json) |
-| [HeyGen Voice 1.0: Voice Clone to Speech](catalog/audio/api_heygen_voice_1.md) | HeyGen | audio | API | 2026-10-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1.json) |
-| [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](catalog/audio/api_heygen_voice_1_turbo.md) | HeyGen | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_turbo.json) |
-| [ElevenLabs: Text to Sound Effects](catalog/audio/api_elevenlabs_text_to_sound_effects.md) | ElevenLabs | audio | API | 2026-02-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_sound_effects.json) |
-| [ElevenLabs: Text to Speech](catalog/audio/api_elevenlabs_text_to_speech.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech.json) |
-| [Pika Music: Text to Music](catalog/audio/api_pika_music.md) | Pika | audio | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_music.json) |
-| [Pika: Text to Sound Effects](catalog/audio/api_pika_sfx.md) | Pika | audio | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_sfx.json) |
-| [Fish Audio: Text to Speech](catalog/audio/api_fishaudio_text_to_speech.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech.json) |
-| [Fish Audio S3 Pro: Text to Speech](catalog/audio/api_fishaudio_s3_pro_text_to_speech.md) | Fish Audio | audio | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech.json) |
-| [Fish Audio Transcribe 2 Pro: Speech to Text](catalog/audio/api_fishaudio_transcribe_2_pro.md) | Fish Audio | audio | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_transcribe_2_pro.json) |
-| [Sonilo Music 1.5: Lyrics to Song](catalog/audio/api_sonilo_music1_5.md) | Sonilo | audio | API | 2026-11-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_music1_5.json) |
-| [Sonilo: Text to Music Generation](catalog/audio/api_sonilo_t2m.md) | Sonilo | audio | API | 2026-04-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_t2m.json) |
-| [Sonilo: Video Soundtrack Generation](catalog/audio/api_sonilo_v2m.md) | Sonilo | audio | API | 2026-04-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_v2m.json) |
-| [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](catalog/audio/audio-chatterbox_tts_multilingual.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual.json) |
-| [Chatter Box: Voice Cloning with TTS](catalog/audio/audio-chatterbox_tts.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts.json) |
-| [Seed Audio 1.0: Text to Audio](catalog/audio/api_bytedance_seed_audio1_0_t2a.md) | Seed Audio 1.0 | audio | API | 2026-07-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_t2a.json) |
-| [Seed Audio 1.0: Text + Audio to Audio](catalog/audio/api_bytedance_seed_audio1_0_ta2a.md) | Seed Audio 1.0 | audio | API | 2026-07-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a.json) |
-| [MelBandRoFormer Audio Separation](catalog/audio/audio_melbandroformer_audio_separation.md) | None | audio | open source | 2026-03-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_melbandroformer_audio_separation.json) |
-| [Audio Separation](catalog/audio/utility-audioseparation.md) |  | audio | open source | 2026-01-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-audioseparation.json) |
-| [ElevenLabs: Text to Dialogue](catalog/audio/api_elevenlabs_text_to_dialogue.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue.json) |
-| [Eleven v4: Text to Dialogue](catalog/audio/api_elevenlabs_v4_text_to_dialogue.md) | ElevenLabs | audio | API | 2026-10-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue.json) |
-| [ElevenLabs: Speech to Speech](catalog/audio/api_elevenlabs_speech_to_speech.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech.json) |
-| [ElevenLabs: Voice Isolation](catalog/audio/api_elevenlabs_voice_isolation.md) | ElevenLabs | audio | API | 2026-02-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation.json) |
-| [Stable Audio 1.0: Text to Audio](catalog/audio/audio_stable_audio_example.md) | Stability, Stable Audio | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_example.json) |
-| [ACE-Step 1.5XL Base: Text to Music](catalog/audio/audio_ace_step1_5_xl_base.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_base.json) |
-| [ACE-Step 1.5 AI Lyric Song Generation](catalog/audio/audio_ace_step_1_5_split_llm.md) | ACE-Step, Google Gemini | audio | API | 2026-02-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_llm.json) |
-| [ACE-Step 1.5 Music Generation (4B LLM )](catalog/audio/audio_ace_step_1_5_split_4b.md) | ACE-Step | audio | open source | 2026-02-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_4b.json) |
-| [YuE2: Music Cover](catalog/audio/audio_yue2_music_cover.md) | YuE2 | audio | open source | 2026-09-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_yue2_music_cover.json) |
-| [VEED Clean Audio: Speech Cleanup](catalog/audio/api_veed_clean_audio.md) | VEED | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio.json) |
-| [HeyGen: Text to Speech](catalog/audio/api_heygen_text_to_speech.md) | HeyGen | audio | API | 2026-07-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_text_to_speech.json) |
-| [Chatter Box: Multi-Speaker Conversation with Cloned Voices](catalog/audio/audio-chatterbox_tts_dialog.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog.json) |
-| [Chatter Box: Voice Cloning Audio Conversion](catalog/audio/audio-chatterbox_vc.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc.json) |
-| [Fish Audio Drama 3: Two-Speaker Dialogue](catalog/audio/api_fishaudio_drama3_dialogue.md) | Fish Audio | audio | API | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_dialogue.json) |
-| [Fish Audio: Speech to Text](catalog/audio/api_fishaudio_speech_to_text.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_speech_to_text.json) |
-| [ACE Step v1 M2M Editing](catalog/audio/audio_ace_step_1_m2m_editing.md) | ACE-Step | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_m2m_editing.json) |
-| [ACE-Step v1 Text to Instrumentals Music](catalog/audio/audio_ace_step_1_t2a_instrumentals.md) | ACE-Step | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_t2a_instrumentals.json) |
-| [ACE Step v1 Text to Song](catalog/audio/audio_ace_step_1_t2a_song.md) | ACE-Step | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_t2a_song.json) |
-| [Seed Audio 1.0: Text + Image to Audio](catalog/audio/api_bytedance_seed_audio1_0_ti2a.md) | Seed Audio 1.0 | audio | API | 2026-07-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ti2a.json) |
-| [ElevenLabs: Speech to text](catalog/audio/api_elevenLabs_speech_to_text.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenLabs_speech_to_text.json) |
-| [YuE2: Text to Music](catalog/audio/audio_yue2_text2music.md) | YuE2 | audio | open source | 2026-09-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_yue2_text2music.json) |
+| [Fish Audio: Text to Speech](catalog/speech-voice/api_fishaudio_text_to_speech.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech.json) |
+| [Fish Audio: Voice Clone to Speech](catalog/speech-voice/api_fishaudio_voice_clone_tts.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts.json) |
+| [Eleven v4: Text to Speech](catalog/speech-voice/api_elevenlabs_v4_text_to_speech.md) | ElevenLabs | audio | API | 2026-10-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_speech.json) |
+| [Eleven v4: Text to Dialogue](catalog/speech-voice/api_elevenlabs_v4_text_to_dialogue.md) | ElevenLabs | audio | API | 2026-10-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue.json) |
+| [Breeze TTS 2: Text to Speech](catalog/speech-voice/breeze_tts2_tts.md) | Breeze Blue | audio | API | 2026-11-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts.json) |
+| [Seed Audio 1.5: Video Dubbing](catalog/speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) | Seed Audio 1.5 | video | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_dubbing.json) |
+| [Seed Audio 1.5: Video Translation](catalog/speech-voice/api_bytedance_seed_audio1_5_video_translation.md) | Seed Audio 1.5 | video | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_video_translation.json) |
+| [HeyGen Voice 1.0: Voice Clone to Speech](catalog/speech-voice/api_heygen_voice_1.md) | HeyGen | audio | API | 2026-10-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1.json) |
+| [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](catalog/speech-voice/api_heygen_voice_1_turbo.md) | HeyGen | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_turbo.json) |
+| [ElevenLabs: Text to Speech](catalog/speech-voice/api_elevenlabs_text_to_speech.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech.json) |
+| [Fish Audio S3 Pro: Text to Speech](catalog/speech-voice/api_fishaudio_s3_pro_text_to_speech.md) | Fish Audio | audio | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech.json) |
+| [Fish Audio Transcribe 2 Pro: Speech to Text](catalog/speech-voice/api_fishaudio_transcribe_2_pro.md) | Fish Audio | audio | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_transcribe_2_pro.json) |
+| [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](catalog/speech-voice/audio-chatterbox_tts_multilingual.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual.json) |
+| [Chatter Box: Voice Cloning with TTS](catalog/speech-voice/audio-chatterbox_tts.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts.json) |
+| [ElevenLabs: Text to Dialogue](catalog/speech-voice/api_elevenlabs_text_to_dialogue.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue.json) |
+| [ElevenLabs: Speech to Speech](catalog/speech-voice/api_elevenlabs_speech_to_speech.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech.json) |
+| [HeyGen Voice 1.0: Instant Clone TTS](catalog/speech-voice/api_heygen_voice_1_instant_clone.md) | HeyGen Voice 1.0 | audio | API | 2026-11-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_instant_clone.json) |
+| [ElevenLabs: Voice Isolation](catalog/speech-voice/api_elevenlabs_voice_isolation.md) | ElevenLabs | audio | API | 2026-02-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation.json) |
+| [VEED Clean Audio: Speech Cleanup](catalog/speech-voice/api_veed_clean_audio.md) | VEED | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio.json) |
+| [HeyGen: Text to Speech](catalog/speech-voice/api_heygen_text_to_speech.md) | HeyGen | audio | API | 2026-07-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_text_to_speech.json) |
+| [Chatter Box: Multi-Speaker Conversation with Cloned Voices](catalog/speech-voice/audio-chatterbox_tts_dialog.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog.json) |
+| [Chatter Box: Voice Cloning Audio Conversion](catalog/speech-voice/audio-chatterbox_vc.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc.json) |
+| [Fish Audio Drama 3: Two-Speaker Dialogue](catalog/speech-voice/api_fishaudio_drama3_dialogue.md) | Fish Audio | audio | API | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_dialogue.json) |
+| [Fish Audio: Speech to Text](catalog/speech-voice/api_fishaudio_speech_to_text.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_speech_to_text.json) |
+| [ElevenLabs: Speech to text](catalog/speech-voice/api_elevenLabs_speech_to_text.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenLabs_speech_to_text.json) |
+| [Gemini 3.8 Flash: Text to Speech](catalog/speech-voice/api_gemini_38_flash_text_to_speech.md) | Google Gemini | audio | API | 2026-12-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_speech.json) |
+| [Gemini 3.8 Flash: Text to Dialog](catalog/speech-voice/api_gemini_38_flash_text_to_dialog.md) | Google Gemini | audio | API | 2026-12-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_dialog.json) |
+| [Fish Audio Drama 3: Directed Performance](catalog/speech-voice/api_fishaudio_drama3_directed.md) | Fish Audio | audio | API | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed.json) |
+| [Seed Audio 1.5: Text + Audio to Audio](catalog/speech-voice/api_bytedance_seed_audio1_5_ta2a.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a.json) |
+| [Seed Audio 1.0: Text + Audio to Audio](catalog/speech-voice/api_bytedance_seed_audio1_0_ta2a.md) | Seed Audio 1.0 | audio | API | 2026-07-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a.json) |
+| [Seed Audio 1.5: Text to Audio](catalog/speech-voice/api_bytedance_seed_audio1_5_t2a.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a.json) |
+| [Seed Audio 1.5: Stem Separation](catalog/speech-voice/api_bytedance_seed_audio1_5_stem_separation.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation.json) |
+| [Seed Audio 1.0: Text to Audio](catalog/speech-voice/api_bytedance_seed_audio1_0_t2a.md) | Seed Audio 1.0 | audio | API | 2026-07-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_t2a.json) |
+| [Seed Audio 1.0: Text + Image to Audio](catalog/speech-voice/api_bytedance_seed_audio1_0_ti2a.md) | Seed Audio 1.0 | audio | API | 2026-07-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ti2a.json) |
+
+[↑ Top](#categories)
+
+<a id="dir-music-sfx"></a>
+
+### Music & SFX (26)
+
+[Gallery with thumbnails](catalog/music-sfx/README.md)
+
+| Template | Models | Output | Type | Date | JSON |
+|---|---|---|---|---|---|
+| [MiniMax Music 3: Text to Music](catalog/music-sfx/audio_minimax_music_3.md) | MiniMax Music 3 | audio | open source | 2026-08-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_minimax_music_3.json) |
+| [ACE-Step 1.5XL SFT: Text to Music](catalog/music-sfx/audio_ace_step1_5_xl_sft.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_sft.json) |
+| [Mirelo SFX 2.0: Video to SFX](catalog/music-sfx/api_mirelo_video_to_sfx.md) | Mirelo | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_video_to_sfx.json) |
+| [Mirelo SFX 2.0: Text to SFX](catalog/music-sfx/api_mirelo_text_to_sfx.md) | Mirelo | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_text_to_sfx.json) |
+| [Stable Audio 3.0 Medium](catalog/music-sfx/audio_stable_audio_3_medium.md) | Stable Audio | audio | open source | 2026-05-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium.json) |
+| [Stable Audio 3.0 Medium Base](catalog/music-sfx/audio_stable_audio_3_medium_base.md) | Stable Audio | audio | open source | 2026-05-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium_base.json) |
+| [ACE-Step 1.5XL Turbo: Text to Music](catalog/music-sfx/audio_ace_step1_5_xl_turbo.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_turbo.json) |
+| [ACE-Step 1.5 Music Generation AIO](catalog/music-sfx/audio_ace_step_1_5_checkpoint.md) | ACE-Step | audio | open source | 2026-02-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_checkpoint.json) |
+| [ACE-Step 1.5 Music Generation Workflow](catalog/music-sfx/audio_ace_step_1_5_split.md) | ACE-Step | audio | open source | 2026-02-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split.json) |
+| [ElevenLabs: Text to Sound Effects](catalog/music-sfx/api_elevenlabs_text_to_sound_effects.md) | ElevenLabs | audio | API | 2026-02-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_sound_effects.json) |
+| [Pika Music: Text to Music](catalog/music-sfx/api_pika_music.md) | Pika | audio | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_music.json) |
+| [Pika: Text to Sound Effects](catalog/music-sfx/api_pika_sfx.md) | Pika | audio | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_sfx.json) |
+| [Sonilo Music 1.5: Lyrics to Song](catalog/music-sfx/api_sonilo_music1_5.md) | Sonilo | audio | API | 2026-11-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_music1_5.json) |
+| [Sonilo: Text to Music Generation](catalog/music-sfx/api_sonilo_t2m.md) | Sonilo | audio | API | 2026-04-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_t2m.json) |
+| [Sonilo: Video Soundtrack Generation](catalog/music-sfx/api_sonilo_v2m.md) | Sonilo | audio | API | 2026-04-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_v2m.json) |
+| [MelBandRoFormer Audio Separation](catalog/music-sfx/audio_melbandroformer_audio_separation.md) | None | audio | open source | 2026-03-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_melbandroformer_audio_separation.json) |
+| [Audio Separation](catalog/music-sfx/utility-audioseparation.md) |  | audio | open source | 2026-01-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-audioseparation.json) |
+| [Stable Audio 1.0: Text to Audio](catalog/music-sfx/audio_stable_audio_example.md) | Stability, Stable Audio | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_example.json) |
+| [ACE-Step 1.5XL Base: Text to Music](catalog/music-sfx/audio_ace_step1_5_xl_base.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_base.json) |
+| [ACE-Step 1.5 AI Lyric Song Generation](catalog/music-sfx/audio_ace_step_1_5_split_llm.md) | ACE-Step, Google Gemini | audio | API | 2026-02-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_llm.json) |
+| [ACE-Step 1.5 Music Generation (4B LLM )](catalog/music-sfx/audio_ace_step_1_5_split_4b.md) | ACE-Step | audio | open source | 2026-02-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_4b.json) |
+| [YuE2: Music Cover](catalog/music-sfx/audio_yue2_music_cover.md) | YuE2 | audio | open source | 2026-09-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_yue2_music_cover.json) |
+| [ACE Step v1 M2M Editing](catalog/music-sfx/audio_ace_step_1_m2m_editing.md) | ACE-Step | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_m2m_editing.json) |
+| [ACE-Step v1 Text to Instrumentals Music](catalog/music-sfx/audio_ace_step_1_t2a_instrumentals.md) | ACE-Step | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_t2a_instrumentals.json) |
+| [ACE Step v1 Text to Song](catalog/music-sfx/audio_ace_step_1_t2a_song.md) | ACE-Step | audio | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_t2a_song.json) |
+| [YuE2: Text to Music](catalog/music-sfx/audio_yue2_text2music.md) | YuE2 | audio | open source | 2026-09-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_yue2_text2music.json) |
 
 [↑ Top](#categories)
 
