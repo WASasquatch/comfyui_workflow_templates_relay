@@ -6,21 +6,21 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 486 |
+| [API](#api) | 491 |
 | [Video](#video) | 157 |
 | [Image Edit](#image-edit) | 129 |
 | [Text to Image](#text-to-image) | 120 |
 | [Image](#image) | 119 |
-| [Image to Video](#image-to-video) | 94 |
-| [Text to Video](#text-to-video) | 60 |
+| [Image to Video](#image-to-video) | 95 |
+| [Text to Video](#text-to-video) | 61 |
 | [3D](#3d) | 55 |
 | [Int8](#int8) | 51 |
 | [Audio](#audio) | 38 |
 | [Image to 3D](#image-to-3d) | 35 |
-| [Video Edit](#video-edit) | 33 |
+| [Video Edit](#video-edit) | 34 |
 | [Image Upscale](#image-upscale) | 30 |
 | [FLF2V](#flf2v) | 29 |
-| [Reference to Video](#reference-to-video) | 27 |
+| [Reference to Video](#reference-to-video) | 28 |
 | [ControlNet](#controlnet) | 26 |
 | [Lip Sync](#lip-sync) | 19 |
 | [Text Generation](#text-generation) | 19 |
@@ -77,6 +77,7 @@ Tags as declared in `index.json`.
 | [Long Image](#long-image) | 1 |
 | [Music Cover](#music-cover) | 1 |
 | [Upscaling](#upscaling) | 1 |
+| [Video Extension](#video-extension) | 1 |
 | [Web Design](#web-design) | 1 |
 
 <a id="api"></a>
@@ -228,6 +229,11 @@ Tags as declared in `index.json`.
 - [HappyHorse: Reference to Video](video/api_happyhorse1_0_r2v.md) — Video
 - [HappyHorse: Text to Video](video/api_happyhorse1_0_t2v.md) — Video
 - [HappyHorse: Video Edit](video/api_happyhorse1_0_video_edit.md) — Video
+- [HappyWan: Image to Video](video/api_happywan_i2v.md) — Video
+- [HappyWan: Reference to Video](video/api_happywan_r2v.md) — Video
+- [HappyWan: Text to Video](video/api_happywan_t2v.md) — Video
+- [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) — Video Tools
+- [HappyWan: Video Extension](video-tools/api_happywan_video_extend.md) — Video Tools
 - [HeyGen Avatar 6: Identity to Video](characters-avatars/api_heygen_avatar_6_id2v.md) — Characters & Avatars
 - [HeyGen Avatar 6: Photo to Video](characters-avatars/api_heygen_avatar_6_i2v.md) — Characters & Avatars
 - [HeyGen Decision 1: Gate and Pick](llm/api_heygen_decision_1.md) — LLM
@@ -1141,6 +1147,7 @@ Tags as declared in `index.json`.
 - [Grok: Video generation](video/api_grok_video.md) — Video
 - [HappyHorse 1.1: Image to Video](video/api_happyhorse1_1_i2v.md) — Video
 - [HappyHorse: Image to Video](video/api_happyhorse1_0_i2v.md) — Video
+- [HappyWan: Image to Video](video/api_happywan_i2v.md) — Video
 - [HeyGen Avatar 6: Photo to Video](characters-avatars/api_heygen_avatar_6_i2v.md) — Characters & Avatars
 - [HeyGen Video 1.0: Image to Video](characters-avatars/api_heygen_video_1_i2v.md) — Characters & Avatars
 - [HeyGen: Talking Photo](characters-avatars/api_heygen_talking_photo.md) — Characters & Avatars
@@ -1228,6 +1235,7 @@ Tags as declared in `index.json`.
 - [Grok: Video generation](video/api_grok_video.md) — Video
 - [HappyHorse 1.1: Text to Video](video/api_happyhorse1_1_t2v.md) — Video
 - [HappyHorse: Text to Video](video/api_happyhorse1_0_t2v.md) — Video
+- [HappyWan: Text to Video](video/api_happywan_t2v.md) — Video
 - [HeyGen Avatar 6: Identity to Video](characters-avatars/api_heygen_avatar_6_id2v.md) — Characters & Avatars
 - [HeyGen Video 1.0: Text to Video](characters-avatars/api_heygen_video_1_t2v.md) — Characters & Avatars
 - [HuMo Video Generation](video/video_humo.md) — Video
@@ -1494,6 +1502,7 @@ Tags as declared in `index.json`.
 - [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) — Video
 - [Grok: Video Edit](video/api_grok_video_edit.md) — Video
 - [HappyHorse: Video Edit](video/api_happyhorse1_0_video_edit.md) — Video
+- [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) — Video Tools
 - [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
 - [Kling 4.0: Video Edit](video/api_kling4_video_edit.md) — Video
 - [Kling O1: Video Edit](video/api_kling_omni_edit_video.md) — Video
@@ -1594,6 +1603,7 @@ Tags as declared in `index.json`.
 - [Gemini Omni 1.2 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_2_r2v.md) — Video
 - [HappyHorse 1.1: Reference to Video](video/api_happyhorse1_1_r2v.md) — Video
 - [HappyHorse: Reference to Video](video/api_happyhorse1_0_r2v.md) — Video
+- [HappyWan: Reference to Video](video/api_happywan_r2v.md) — Video
 - [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) — Characters & Avatars
 - [Kling 4.0: Reference to Video](video/api_kling4_r2v.md) — Video
 - [LTX-2.3 IC-LoRA: Reference Sheet Control](characters-avatars/template_ltx2_3_ic_lora_ingredients.md) — Characters & Avatars
@@ -2263,6 +2273,12 @@ Tags as declared in `index.json`.
 ## Upscaling
 
 - [Video Upscale: Pruna P-Video](video-tools/api_pruna_p_video_upscale.md) — Video Tools
+
+<a id="video-extension"></a>
+
+## Video Extension
+
+- [HappyWan: Video Extension](video-tools/api_happywan_video_extend.md) — Video Tools
 
 <a id="web-design"></a>
 

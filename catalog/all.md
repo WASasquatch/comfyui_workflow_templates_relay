@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-818 templates.
+823 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -247,6 +247,11 @@
 | [HappyHorse: Reference to Video](video/api_happyhorse1_0_r2v.md) | Video | video | HappyHorse 1.0 | Reference to Video, API | 2026-04-27 | API |
 | [HappyHorse: Text to Video](video/api_happyhorse1_0_t2v.md) | Video | video | HappyHorse 1.0 | API, Text to Video | 2026-04-27 | API |
 | [HappyHorse: Video Edit](video/api_happyhorse1_0_video_edit.md) | Video | video | HappyHorse 1.0 | Video Edit, API | 2026-04-27 | API |
+| [HappyWan: Image to Video](video/api_happywan_i2v.md) | Video | video | HappyWan | API, Image to Video | 2026-12-07 | API |
+| [HappyWan: Reference to Video](video/api_happywan_r2v.md) | Video | video | HappyWan | API, Reference to Video | 2026-12-07 | API |
+| [HappyWan: Text to Video](video/api_happywan_t2v.md) | Video | video | HappyWan | API, Text to Video | 2026-12-07 | API |
+| [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) | Video Tools | video | HappyWan | API, Video Edit | 2026-12-07 | API |
+| [HappyWan: Video Extension](video-tools/api_happywan_video_extend.md) | Video Tools | video | HappyWan | API, Video Extension | 2026-12-08 | API |
 | [HeyGen Avatar 6: Identity to Video](characters-avatars/api_heygen_avatar_6_id2v.md) | Characters & Avatars | video | HeyGen Avatar 6 | API, Lip Sync, Text to Video | 2026-11-17 | API |
 | [HeyGen Avatar 6: Photo to Video](characters-avatars/api_heygen_avatar_6_i2v.md) | Characters & Avatars | video | HeyGen Avatar 6 | API, Image to Video | 2026-11-17 | API |
 | [HeyGen Decision 1: Gate and Pick](llm/api_heygen_decision_1.md) | LLM | llm | HeyGen Decision 1 | API, Image, LLM | 2026-11-21 | API |

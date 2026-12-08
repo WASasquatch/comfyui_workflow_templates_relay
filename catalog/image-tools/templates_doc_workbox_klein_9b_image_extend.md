@@ -26,7 +26,7 @@
 | Author | Doc_workBox |
 | Download size | 15.6 GB |
 | Min ComfyUI version | 0.9.2 |
-| Usage | 153 |
+| Usage | 155 |
 | Nodes | 24 |
 
 ## Inputs & outputs

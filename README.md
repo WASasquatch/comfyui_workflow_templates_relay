@@ -2,15 +2,15 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@be42bbe`](https://github.com/Comfy-Org/workflow_templates/tree/be42bbea934d80421cbb5b3c3959850af54f46bd/templates) (upstream commit 2026-12-05).
+Generated from [`Comfy-Org/workflow_templates@16779bd`](https://github.com/Comfy-Org/workflow_templates/tree/16779bd76e7247f0875feb9776d079aef3d3e598/templates) (upstream commit 2026-12-08).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**818 templates** in 13 categories (328 open source, 490 API).
+**823 templates** in 13 categories (328 open source, 495 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1882 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 818 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 1893 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 823 workflow JSONs in that folder.
 
 ## Categories
 
@@ -18,8 +18,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 |---|---|---|---|---|
 | Foundation | [Image](#dir-image) | 237 | image | [thumbnails](catalog/image/README.md) |
 | Foundation | [Image Tools](#dir-image-tools) | 59 | image | [thumbnails](catalog/image-tools/README.md) |
-| Foundation | [Video](#dir-video) | 228 | video | [thumbnails](catalog/video/README.md) |
-| Foundation | [Video Tools](#dir-video-tools) | 62 | video | [thumbnails](catalog/video-tools/README.md) |
+| Foundation | [Video](#dir-video) | 231 | video | [thumbnails](catalog/video/README.md) |
+| Foundation | [Video Tools](#dir-video-tools) | 64 | video | [thumbnails](catalog/video-tools/README.md) |
 | Foundation | [Speech & Voice](#dir-speech-voice) | 34 | audio | [thumbnails](catalog/speech-voice/README.md) |
 | Foundation | [Music & SFX](#dir-music-sfx) | 26 | audio | [thumbnails](catalog/music-sfx/README.md) |
 | Foundation | [3D Model](#dir-3d-model) | 59 | 3d | [thumbnails](catalog/3d-model/README.md) |
@@ -362,7 +362,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-video"></a>
 
-### Video (228)
+### Video (231)
 
 [Gallery with thumbnails](catalog/video/README.md)
 
@@ -372,6 +372,9 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [LTX-2.3: Image to Video](catalog/video/video_ltx2_3_i2v.md) | LTX-2.3, Lightricks | video | open source | 2026-03-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_i2v.json) |
 | [MAGI-2: Image to Video](catalog/video/api_magi2_i2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_i2v.json) |
 | [MAGI-2: Text to Video](catalog/video/api_magi2_t2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_t2v.json) |
+| [HappyWan: Image to Video](catalog/video/api_happywan_i2v.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_i2v.json) |
+| [HappyWan: Text to Video](catalog/video/api_happywan_t2v.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_t2v.json) |
+| [HappyWan: Reference to Video](catalog/video/api_happywan_r2v.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_r2v.json) |
 | [MAGI-2: Reference to Video](catalog/video/api_magi2_r2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_r2v.json) |
 | [Wan 2.2 14B Image to Video](catalog/video/video_wan2_2_14B_i2v.md) | Wan, Wan2.2 | video | open source | 2025-07-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v.json) |
 | [MiniMax H3: Reference to Video](catalog/video/video_minimax_h3_r2v.md) | MiniMax H3 | video | open source | 2026-08-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_r2v.json) |
@@ -601,7 +604,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-video-tools"></a>
 
-### Video Tools (62)
+### Video Tools (64)
 
 [Gallery with thumbnails](catalog/video-tools/README.md)
 
@@ -621,6 +624,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Lip Sync: MiniMax H3 Max](catalog/video-tools/api_minimax_h3_max_lipsync.md) | MiniMax H3 | video | API | 2026-11-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_lipsync.json) |
 | [Video Upscale: RelayVSR 2x](catalog/video-tools/utility_relayvsr_video_x2_upscale.md) | RelayVSR | video | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x2_upscale.json) |
 | [Video Upscale: RelayVSR 4x](catalog/video-tools/utility_relayvsr_video_x4_upscale.md) | RelayVSR | video | open source | 2026-11-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x4_upscale.json) |
+| [HappyWan: Video Extension](catalog/video-tools/api_happywan_video_extend.md) | HappyWan | video | API | 2026-12-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_video_extend.json) |
+| [HappyWan: Video Edit](catalog/video-tools/api_happywan_video_edit.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_video_edit.json) |
 | [Video Upscale: Wan 2.2 Creative](catalog/video-tools/utility_video_upscale.md) | Wan2.2 | video | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_video_upscale.json) |
 | [Video Inpainting: VOID](catalog/video-tools/utility_void_video_inpainting.md) | VOID | video | open source | 2026-05-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_void_video_inpainting.json) |
 | [Video Segmentation: SAM3](catalog/video-tools/utility_video_segment_sam3.md) | SAM3 | video | open source | 2026-04-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_video_segment_sam3.json) |
@@ -628,8 +633,6 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Video Extend: Gemini Omni 1.2 Flash](catalog/video-tools/api_google_gemini_omni_flash_1_2_extend.md) | Gemini Omni 1.2 Flash | video | API | 2026-11-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_extend.json) |
 | [Video Upscale: Pruna P-Video](catalog/video-tools/api_pruna_p_video_upscale.md) | Pruna P-Video | video | API | 2026-11-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_upscale.json) |
 | [Remove Object from Video - LTX 2.3 Obscura Remova LoRA](catalog/video-tools/template_ltx2_3_obscura_remova_lora_remove_object_from_video.md) | LTX-2.3 | video | open source | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_obscura_remova_lora_remove_object_from_video.json) |
-| [Remove Subtitles from Video - LTX 2.3 LoRA](catalog/video-tools/template_ltx2_3_lora_remove_subtitles_from_video.md) | LTX-2.3 | video | open source | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_lora_remove_subtitles_from_video.json) |
-| [Remove Watermark from Video - LTX 2.3 LoRA](catalog/video-tools/template_ltx2_3_remove_watermark_from_video.md) | LTX-2.3 | video | open source | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_remove_watermark_from_video.json) |
 | [Camera Control: MiniMax H3 Max](catalog/video-tools/api_minimax_h3_max_camera_control.md) | MiniMax H3 | video | API | 2026-11-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_camera_control.json) |
 | [Video Extend: Seedance 2.5](catalog/video-tools/api_seedance2_5_video_extend.md) | Seedance 2.5 | video | API | 2026-08-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_video_extend.json) |
 | [Aspect Ratio Extend: Kling O3](catalog/video-tools/template_horizontal_vertical_extension.md) | Kling O3 | video | API | 2026-03-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_horizontal_vertical_extension.json) |
@@ -669,6 +672,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [VEED Clean Audio: Video Speech Cleanup](catalog/video-tools/api_veed_clean_audio_video.md) | VEED | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio_video.json) |
 | [Reframe: LTX VFX](catalog/video-tools/api_ltx_video_reframe.md) | LTX-2.5 | video | API | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_reframe.json) |
 | [SDR to HDR: LTX VFX](catalog/video-tools/api_ltx_video_sdr2hdr.md) | LTX-2.5 | video | API | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_sdr2hdr.json) |
+| [Remove Subtitles from Video - LTX 2.3 LoRA](catalog/video-tools/template_ltx2_3_lora_remove_subtitles_from_video.md) | LTX-2.3 | video | open source | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_lora_remove_subtitles_from_video.json) |
+| [Remove Watermark from Video - LTX 2.3 LoRA](catalog/video-tools/template_ltx2_3_remove_watermark_from_video.md) | LTX-2.3 | video | open source | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_remove_watermark_from_video.json) |
 
 [↑ Top](#categories)
 

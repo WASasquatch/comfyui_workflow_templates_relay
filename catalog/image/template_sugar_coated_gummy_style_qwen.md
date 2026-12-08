@@ -25,7 +25,7 @@
 | Author | enigmatic_e |
 | Download size | 28.6 GB |
 | Min ComfyUI version | 0.3.49 |
-| Usage | 12 |
+| Usage | 14 |
 | Nodes | 15 |
 
 ## Inputs & outputs

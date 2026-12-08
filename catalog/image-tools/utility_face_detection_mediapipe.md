@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Min ComfyUI version | 0.23.0 |
 | Distributions | cloud |
-| Usage | 16 |
+| Usage | 19 |
 | Nodes | 11 |
 
 ## Inputs & outputs

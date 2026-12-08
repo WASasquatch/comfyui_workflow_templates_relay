@@ -2,10 +2,15 @@
 
 [← Catalog](README.md)
 
-818 templates.
+823 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [HappyWan: Video Extension](video-tools/api_happywan_video_extend.md) | Video Tools | video | HappyWan | API, Video Extension | 2026-12-08 | API |
+| [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) | Video Tools | video | HappyWan | API, Video Edit | 2026-12-07 | API |
+| [HappyWan: Text to Video](video/api_happywan_t2v.md) | Video | video | HappyWan | API, Text to Video | 2026-12-07 | API |
+| [HappyWan: Reference to Video](video/api_happywan_r2v.md) | Video | video | HappyWan | API, Reference to Video | 2026-12-07 | API |
+| [HappyWan: Image to Video](video/api_happywan_i2v.md) | Video | video | HappyWan | API, Image to Video | 2026-12-07 | API |
 | [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
 | [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
 | [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) | Video Tools | video | LTX-2.5 | API, Video, Video Edit | 2026-12-04 | API |

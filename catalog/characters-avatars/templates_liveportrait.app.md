@@ -25,7 +25,7 @@
 | Author | shane |
 | Download size | 20.0 GB |
 | Min ComfyUI version | 0.0.1 |
-| Usage | 15 |
+| Usage | 16 |
 | Nodes | 11 |
 
 ## Inputs & outputs

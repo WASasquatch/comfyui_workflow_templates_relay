@@ -62,6 +62,7 @@ Model families as declared in `index.json`.
 | [ChatGPT](#chatgpt) | 5 |
 | [Gemini Omni 1.1 Flash](#gemini-omni-1-1-flash) | 5 |
 | [Gemini Omni 1.2 Flash](#gemini-omni-1-2-flash) | 5 |
+| [HappyWan](#happywan) | 5 |
 | [Kling O1](#kling-o1) | 5 |
 | [Krea 2](#krea-2) | 5 |
 | [Luma](#luma) | 5 |
@@ -1193,6 +1194,16 @@ Model families as declared in `index.json`.
 - [Gemini Omni 1.2 Flash: Text to Video](video/api_google_gemini_omni_flash_1_2_t2v.md) — Video
 - [Gemini Omni 1.2 Flash: Video Edit](video-tools/api_google_gemini_omni_flash_1_2_edit.md) — Video Tools
 - [Video Extend: Gemini Omni 1.2 Flash](video-tools/api_google_gemini_omni_flash_1_2_extend.md) — Video Tools
+
+<a id="happywan"></a>
+
+## HappyWan
+
+- [HappyWan: Image to Video](video/api_happywan_i2v.md) — Video
+- [HappyWan: Reference to Video](video/api_happywan_r2v.md) — Video
+- [HappyWan: Text to Video](video/api_happywan_t2v.md) — Video
+- [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) — Video Tools
+- [HappyWan: Video Extension](video-tools/api_happywan_video_extend.md) — Video Tools
 
 <a id="kling-o1"></a>
 
