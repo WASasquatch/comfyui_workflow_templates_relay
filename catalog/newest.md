@@ -2,10 +2,13 @@
 
 [← Catalog](README.md)
 
-823 templates.
+826 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [Nano Banana Pro 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) | Image | image | Nano Banana Pro 3 | API, Image, Text to Image | 2026-12-08 | API |
+| [Layer Decomposition: Nano Banana Pro 3](image-tools/api_nano_banana_pro_3_layer_split.md) | Image Tools | image | Nano Banana Pro 3 | API, Layer Decompose | 2026-12-08 | API |
+| [Nano Banana Pro 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana Pro 3 | API, Image, Image Edit | 2026-12-08 | API |
 | [HappyWan: Video Extension](video-tools/api_happywan_video_extend.md) | Video Tools | video | HappyWan | API, Video Extension | 2026-12-08 | API |
 | [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) | Video Tools | video | HappyWan | API, Video Edit | 2026-12-07 | API |
 | [HappyWan: Text to Video](video/api_happywan_t2v.md) | Video | video | HappyWan | API, Text to Video | 2026-12-07 | API |

@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "16779bd76e7247f0875feb9776d079aef3d3e598",
-  "commitDate": "2026-12-08T00:51:35+08:00",
+  "commit": "6c27c3440b9a553b6eac75a6f1cbccf31fcb955a",
+  "commitDate": "2026-12-09T01:29:58+08:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -77,7 +77,7 @@
    ],
    "title": "Z-Image-Turbo: Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/z-image/z-image-turbo",
-   "usage": 10235,
+   "usage": 10107,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_z_image_turbo.json"
   },
@@ -171,7 +171,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_image_edit-2.webp"
    ],
    "title": "Qwen Image 2.1: Image Edit",
-   "usage": 10273,
+   "usage": 10251,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_image_edit.json"
   },
@@ -246,7 +246,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_t2i-1.webp"
    ],
    "title": "Krea-2: Text to Image",
-   "usage": 7617,
+   "usage": 7631,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_t2i.json"
   },
@@ -339,7 +339,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_edit-1.webp"
    ],
    "title": "MiniMax-H3-Image: Image Edit",
-   "usage": 5400,
+   "usage": 5359,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_edit.json"
   },
@@ -415,7 +415,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_t2i-1.webp"
    ],
    "title": "MOSS-Image: Text to Image",
-   "usage": 4431,
+   "usage": 4240,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_t2i.json"
   },
@@ -470,7 +470,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_image_edit-1.webp"
    ],
    "title": "Seedream 5.5: Image Edit",
-   "usage": 4135,
+   "usage": 4443,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_image_edit.json"
   },
@@ -553,7 +553,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_t2i-1.webp"
    ],
    "title": "MiniMax-H3-Image: Text to Image",
-   "usage": 2019,
+   "usage": 1958,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_t2i.json"
   },
@@ -614,7 +614,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_pro_image_edit-2.webp"
    ],
    "title": "Seedream 5.0 Pro: Image Edit",
-   "usage": 2446,
+   "usage": 2286,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_pro_image_edit.json"
   },
@@ -669,7 +669,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_2_1_t2i-1.webp"
    ],
    "title": "Nano Banana 2.1: Text to Image",
-   "usage": 3081,
+   "usage": 3048,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_2_1_t2i.json"
   },
@@ -756,7 +756,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_turbo_image_edit-2.webp"
    ],
    "title": "Qwen Image 2.1 Turbo: Image edit",
-   "usage": 1745,
+   "usage": 1713,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_turbo_image_edit.json"
   },
@@ -831,7 +831,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro-2.webp"
    ],
    "title": "Nano Banana Pro",
-   "usage": 2374,
+   "usage": 2184,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro.json"
   },
@@ -885,7 +885,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_t2i-1.webp"
    ],
    "title": "FLUX 3.1 Image: Text to Image",
-   "usage": 365,
+   "usage": 528,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_t2i.json"
   },
@@ -950,7 +950,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_image_edit-1.webp"
    ],
    "title": "FLUX 3.1 Image: Image Edit",
-   "usage": 564,
+   "usage": 704,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_image_edit.json"
   },
@@ -1018,7 +1018,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_image_bboxes-1.webp"
    ],
    "title": "FLUX 3.1 Image: Bounding Box Edit",
-   "usage": 57,
+   "usage": 176,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_image_bboxes.json"
   },
@@ -1108,7 +1108,7 @@
    ],
    "title": "Qwen Image Edit 2509",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-edit",
-   "usage": 1269,
+   "usage": 1227,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_edit_2509.json"
   },
@@ -1191,7 +1191,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_t2i-1.webp"
    ],
    "title": "Qwen Image 2.1: Text to Image",
-   "usage": 1173,
+   "usage": 1174,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_t2i.json"
   },
@@ -1236,7 +1236,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_t2i-1.webp"
    ],
    "title": "Seedream 5.5: Text to Image",
-   "usage": 2388,
+   "usage": 2464,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_t2i.json"
   },
@@ -1303,7 +1303,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_image_edit-2.webp"
    ],
    "title": "Grok: Image Edit",
-   "usage": 2019,
+   "usage": 1943,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_image_edit.json"
   },
@@ -1377,7 +1377,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_base_t2i-1.webp"
    ],
    "title": "MOSS-Image Base: Text to Image",
-   "usage": 1238,
+   "usage": 1278,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_base_t2i.json"
   },
@@ -1432,7 +1432,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_2_1_image_edit-1.webp"
    ],
    "title": "Nano Banana 2.1: Image Edit",
-   "usage": 1707,
+   "usage": 1725,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_2_1_image_edit.json"
   },
@@ -1486,7 +1486,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_pro_t2i-1.webp"
    ],
    "title": "Seedream 5.0 Pro: Text to Image",
-   "usage": 1373,
+   "usage": 1380,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_pro_t2i.json"
   },
@@ -1593,7 +1593,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_p_h3_image_edit-2.webp"
    ],
    "title": "P-H3-Image: Image Edit",
-   "usage": 621,
+   "usage": 575,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_p_h3_image_edit.json"
   },
@@ -1647,7 +1647,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_t2i-1.webp"
    ],
    "title": "GPT Image 2.6 Sunburst: Text to Image",
-   "usage": 1271,
+   "usage": 1192,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_t2i.json"
   },
@@ -1734,7 +1734,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_edit_2511_int8-2.webp"
    ],
    "title": "Qwen Image Edit 2511 Int8: Image Edit",
-   "usage": 798,
+   "usage": 791,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_edit_2511_int8.json"
   },
@@ -1836,7 +1836,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_image_edit-2.webp"
    ],
    "title": "SenseNova U1.6: Image Edit",
-   "usage": 1025,
+   "usage": 999,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_image_edit.json"
   },
@@ -1923,7 +1923,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_t2i-1.webp"
    ],
    "title": "SenseNova U1.6: Text to Image",
-   "usage": 934,
+   "usage": 960,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_t2i.json"
   },
@@ -2012,7 +2012,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_edit-2.webp"
    ],
    "title": "MOSS-Image: Image Edit LoRA",
-   "usage": 626,
+   "usage": 696,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_edit.json"
   },
@@ -2082,7 +2082,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_t2i-1.webp"
    ],
    "title": "FLUX 3 Image Klein: Text to Image",
-   "usage": 814,
+   "usage": 817,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_t2i.json"
   },
@@ -2140,7 +2140,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_image_edit-1.webp"
    ],
    "title": "Kling 4.0: Image Edit",
-   "usage": 632,
+   "usage": 610,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_image_edit.json"
   },
@@ -2196,7 +2196,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_sunburst_image_edit-1.webp"
    ],
    "title": "GPT Image 2.5 Sunburst: Image Edit",
-   "usage": 690,
+   "usage": 673,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_sunburst_image_edit.json"
   },
@@ -2282,7 +2282,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_t2i_int8-1.webp"
    ],
    "title": "Krea-2 Int8: Text to Image",
-   "usage": 454,
+   "usage": 435,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_t2i_int8.json"
   },
@@ -2335,7 +2335,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_image_edit-1.webp"
    ],
    "title": "GPT Image 2.6 Sunburst: Image Edit",
-   "usage": 723,
+   "usage": 693,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_image_edit.json"
   },
@@ -2440,7 +2440,7 @@
    ],
    "title": "FLUX.2 Dev",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-2-dev",
-   "usage": 465,
+   "usage": 480,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux2.json"
   },
@@ -2494,7 +2494,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_image_edit-1.webp"
    ],
    "title": "GPT Image 2.6 Flare: Image Edit",
-   "usage": 544,
+   "usage": 554,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_image_edit.json"
   },
@@ -2539,7 +2539,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_gif-1.webp"
    ],
    "title": "GPT Image 2.6 Flare: Animated GIF Loop",
-   "usage": 0,
+   "usage": 14,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_gif.json"
   },
@@ -2625,7 +2625,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_t2i-1.webp"
    ],
    "title": "MiniMax H3: Text to Image",
-   "usage": 483,
+   "usage": 573,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_t2i.json"
   },
@@ -2711,7 +2711,7 @@
    ],
    "title": "Z-Image-Turbo Fun Union ControlNet",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/z-image/z-image-turbo",
-   "usage": 427,
+   "usage": 395,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_z_image_turbo_fun_union_controlnet.json"
   },
@@ -2816,7 +2816,7 @@
    ],
    "title": "Qwen Image Edit 2511 - Material Replacement",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-edit-2511",
-   "usage": 445,
+   "usage": 453,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_edit_2511.json"
   },
@@ -2870,7 +2870,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_image_edit-1.webp"
    ],
    "title": "FLUX 3 Image: Image Edit",
-   "usage": 520,
+   "usage": 532,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_image_edit.json"
   },
@@ -2926,7 +2926,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_image_t2i-1.webp"
    ],
    "title": "Kling 4.0: Text to Image",
-   "usage": 436,
+   "usage": 410,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_image_t2i.json"
   },
@@ -2992,7 +2992,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_image_2_image_edit-1.webp"
    ],
    "title": "Grok Imagine Image 2.0: Image Edit",
-   "usage": 393,
+   "usage": 293,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_image_2_image_edit.json"
   },
@@ -3081,7 +3081,7 @@
    ],
    "title": "FLUX.2 [Klein] 9B: Image Edit",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-2-klein",
-   "usage": 469,
+   "usage": 488,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux2_klein_image_edit_9b_base.json"
   },
@@ -3174,7 +3174,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_image_edit-2.webp"
    ],
    "title": "FLUX 3 Image Klein: Image Edit",
-   "usage": 367,
+   "usage": 371,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_image_edit.json"
   },
@@ -3235,7 +3235,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_nano_banana2_image_edit-1.webp"
    ],
    "title": "Nano Banana 2: Image Edit",
-   "usage": 366,
+   "usage": 321,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_nano_banana2_image_edit.json"
   },
@@ -3319,7 +3319,7 @@
    ],
    "title": "Anima Base v1: Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/anima/anima",
-   "usage": 509,
+   "usage": 437,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_anima_base_v1.json"
   },
@@ -3384,7 +3384,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_lite_image_edit-2.webp"
    ],
    "title": "Seedream 5.0 Lite: Image Edit",
-   "usage": 543,
+   "usage": 519,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_lite_image_edit.json"
   },
@@ -3475,7 +3475,7 @@
    ],
    "title": "Flux Kontext Dev Image Edit",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-kontext-dev",
-   "usage": 325,
+   "usage": 310,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_kontext_dev_basic.json"
   },
@@ -3560,7 +3560,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_turbo_t2i-1.webp"
    ],
    "title": "Qwen Image 2.1 Turbo: Text to Image",
-   "usage": 403,
+   "usage": 397,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_turbo_t2i.json"
   },
@@ -3628,7 +3628,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream4-1.webp"
    ],
    "title": "Seedream 4.0: Image Edit",
-   "usage": 404,
+   "usage": 354,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream4.json"
   },
@@ -3733,7 +3733,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_color_depth_control-2.webp"
    ],
    "title": "MOSS-Image: Color & Depth Control",
-   "usage": 251,
+   "usage": 235,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_color_depth_control.json"
   },
@@ -3786,7 +3786,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_krea3_image_edit-1.webp"
    ],
    "title": "Krea 3: Image Edit",
-   "usage": 395,
+   "usage": 351,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_krea3_image_edit.json"
   },
@@ -3880,7 +3880,7 @@
    ],
    "title": "Flux.1 Inpaint",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-fill-dev",
-   "usage": 297,
+   "usage": 301,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_fill_inpaint_example.json"
   },
@@ -3937,7 +3937,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sdxl_simple-1.webp"
    ],
    "title": "SDXL1.0: Text to Image (Simple)",
-   "usage": 660,
+   "usage": 701,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sdxl_simple.json"
   },
@@ -3993,7 +3993,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_flare_image_edit-1.webp"
    ],
    "title": "GPT Image 2.5 Flare: Image Edit",
-   "usage": 236,
+   "usage": 215,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_flare_image_edit.json"
   },
@@ -4047,7 +4047,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_sunburst_t2i-1.webp"
    ],
    "title": "GPT Image 2.5 Sunburst: Text to Image",
-   "usage": 205,
+   "usage": 214,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_sunburst_t2i.json"
   },
@@ -4140,7 +4140,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_p_h3_t2i-1.webp"
    ],
    "title": "P-H3-Image: Text to Image",
-   "usage": 192,
+   "usage": 189,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_p_h3_t2i.json"
   },
@@ -4234,7 +4234,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_fibo2_edit_turbo_pe-2.webp"
    ],
    "title": "Fibo 2.0 Turbo: Image Edit",
-   "usage": 235,
+   "usage": 243,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_fibo2_edit_turbo_pe.json"
   },
@@ -4328,7 +4328,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_fibo2_edit_dev_pe-2.webp"
    ],
    "title": "Fibo 2.0 Dev: Image Edit",
-   "usage": 195,
+   "usage": 299,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_fibo2_edit_dev_pe.json"
   },
@@ -4418,7 +4418,7 @@
    ],
    "title": "FLUX.2 [Klein] 4B Distilled: Image Edit",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-2-klein",
-   "usage": 218,
+   "usage": 207,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux2_klein_image_edit_4b_distilled.json"
   },
@@ -4498,7 +4498,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_chroma_text_to_image-1.webp"
    ],
    "title": "Chroma: Text to Image",
-   "usage": 193,
+   "usage": 195,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_chroma_text_to_image.json"
   },
@@ -4567,7 +4567,7 @@
    ],
    "title": "FLUX.2 [Klein] 9B: Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-2-klein",
-   "usage": 228,
+   "usage": 234,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux2_text_to_image_9b.json"
   },
@@ -4670,7 +4670,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_int8_image_style_reference-1.webp"
    ],
    "title": "Krea-2 Int8: Image Style Reference",
-   "usage": 231,
+   "usage": 224,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_int8_image_style_reference.json"
   },
@@ -4755,7 +4755,7 @@
    ],
    "title": "Qwen Image 2512",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-2512",
-   "usage": 138,
+   "usage": 130,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_Image_2512.json"
   },
@@ -4841,7 +4841,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_distilled_image_edit-2.webp"
    ],
    "title": "FLUX 3 Image Klein Distilled: Image Edit",
-   "usage": 100,
+   "usage": 152,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_distilled_image_edit.json"
   },
@@ -4921,7 +4921,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_distilled_t2i-1.webp"
    ],
    "title": "FLUX 3 Image Klein Distilled: Text to Image",
-   "usage": 171,
+   "usage": 156,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_distilled_t2i.json"
   },
@@ -5029,7 +5029,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_image_to_real.app-2.webp"
    ],
    "title": "Illustration to Realism",
-   "usage": 149,
+   "usage": 150,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_image_to_real.app.json"
   },
@@ -5180,7 +5180,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ming_image_01_design_t2i-1.webp"
    ],
    "title": "Ming Image 0.2 Design: Text to Image",
-   "usage": 253,
+   "usage": 286,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ming_image_01_design_t2i.json"
   },
@@ -5234,7 +5234,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_6_t2i-1.webp"
    ],
    "title": "Ideogram 4.6: Text to Image",
-   "usage": 208,
+   "usage": 201,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_6_t2i.json"
   },
@@ -5291,7 +5291,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_6_image_edit-1.webp"
    ],
    "title": "Ideogram 4.6: Image Edit",
-   "usage": 114,
+   "usage": 149,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_6_image_edit.json"
   },
@@ -5379,7 +5379,7 @@
    ],
    "title": "FLUX.2 Dev Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-2-dev",
-   "usage": 162,
+   "usage": 174,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux2_text_to_image.json"
   },
@@ -5468,7 +5468,7 @@
    ],
    "title": "FLUX.2 [Klein] 4B: Image Edit",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-2-klein",
-   "usage": 133,
+   "usage": 135,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux2_klein_image_edit_4b_base.json"
   },
@@ -5569,7 +5569,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_anima_lllite_image_inpainting-2.webp"
    ],
    "title": "Anima Lllite: Image Inpainting",
-   "usage": 113,
+   "usage": 126,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_anima_lllite_image_inpainting.json"
   },
@@ -5644,7 +5644,7 @@
    ],
    "title": "Z-Image: Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/z-image/z-image",
-   "usage": 197,
+   "usage": 202,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_z_image.json"
   },
@@ -5698,7 +5698,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_flare_t2i-1.webp"
    ],
    "title": "GPT Image 2.5 Flare: Text to Image",
-   "usage": 125,
+   "usage": 123,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_flare_t2i.json"
   },
@@ -5796,7 +5796,7 @@
    ],
    "title": "Qwen-Image InstantX Inpainting ControlNet",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image",
-   "usage": 155,
+   "usage": 156,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_instantx_inpainting_controlnet.json"
   },
@@ -5892,7 +5892,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_firered_image_edit1_1-2.webp"
    ],
    "title": "FireRed Image Edit 1.1: Image Edit",
-   "usage": 126,
+   "usage": 134,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_firered_image_edit1_1.json"
   },
@@ -5940,7 +5940,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tencent_hy_image_3_5_preview_image_edit-1.webp"
    ],
    "title": "HY Image 3.5 Preview: Image Edit",
-   "usage": 33,
+   "usage": 31,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tencent_hy_image_3_5_preview_image_edit.json"
   },
@@ -5996,7 +5996,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_flash_image_edit-1.webp"
    ],
    "title": "Seedream 5.0 Flash: Image Edit",
-   "usage": 92,
+   "usage": 85,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_flash_image_edit.json"
   },
@@ -6093,7 +6093,7 @@
    ],
    "title": "Flux.1 Dev USO Reference Image Generation",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-uso",
-   "usage": 108,
+   "usage": 103,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux1_dev_uso_reference_image_gen.json"
   },
@@ -6144,7 +6144,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_krea3_t2i-1.webp"
    ],
    "title": "Krea 3: Text to Image",
-   "usage": 154,
+   "usage": 162,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_krea3_t2i.json"
   },
@@ -6198,7 +6198,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_t2i-1.webp"
    ],
    "title": "GPT Image 2.6 Flare: Text to Image",
-   "usage": 509,
+   "usage": 668,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_t2i.json"
   },
@@ -6280,7 +6280,7 @@
    ],
    "title": "Qwen-Image 2512 Turbo",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-2512",
-   "usage": 83,
+   "usage": 38,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2512_with_2steps_lora.json"
   },
@@ -6343,7 +6343,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_qwen3_image_edit-1.webp"
    ],
    "title": "Qwen Image 3.0 Pro: Image Edit",
-   "usage": 160,
+   "usage": 161,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_qwen3_image_edit.json"
   },
@@ -6423,7 +6423,7 @@
    ],
    "title": "Flux.1 Krea Dev",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux1-krea-dev",
-   "usage": 118,
+   "usage": 129,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux1_krea_dev.json"
   },
@@ -6486,7 +6486,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_2_image_edit-1.webp"
    ],
    "title": "GPT Image 2: Image Edit",
-   "usage": 117,
+   "usage": 122,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_2_image_edit.json"
   },
@@ -6532,7 +6532,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_t2i-1.webp"
    ],
    "title": "FLUX 3 Image: Text to Image",
-   "usage": 90,
+   "usage": 88,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_t2i.json"
   },
@@ -6605,7 +6605,7 @@
    ],
    "title": "Anima Anime Text-to-Image Generation",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/anima/anima",
-   "usage": 139,
+   "usage": 133,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_anima_preview.json"
   },
@@ -6656,7 +6656,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_nano_banana2_text_to_image-1.webp"
    ],
    "title": "Nano Banana 2: Text to Image",
-   "usage": 139,
+   "usage": 153,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_nano_banana2_text_to_image.json"
   },
@@ -6730,7 +6730,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_z_image_turbo_int8-1.webp"
    ],
    "title": "Z-Image-Turbo Int8: Text to Image",
-   "usage": 101,
+   "usage": 109,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_z_image_turbo_int8.json"
   },
@@ -6784,7 +6784,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_text_to_image-1.webp"
    ],
    "title": "Grok: Text to Image",
-   "usage": 79,
+   "usage": 80,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_text_to_image.json"
   },
@@ -6864,7 +6864,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_image_illustration_lora-1.webp"
    ],
    "title": "Qwen Image: Illustration LoRA",
-   "usage": 72,
+   "usage": 77,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_image_illustration_lora.json"
   },
@@ -7000,7 +7000,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_image_t2i-1.webp"
    ],
    "title": "MiniMax-H3-Image: Text to Image (API)",
-   "usage": 85,
+   "usage": 92,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_image_t2i.json"
   },
@@ -7059,7 +7059,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_6_precise_image_edit-2.webp"
    ],
    "title": "Ideogram 4.6 Precise Edit",
-   "usage": 106,
+   "usage": 97,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_6_precise_image_edit.json"
   },
@@ -7151,7 +7151,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram4_t2i_int8-1.webp"
    ],
    "title": "Ideogram v4 Int8: Text to Image",
-   "usage": 70,
+   "usage": 68,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram4_t2i_int8.json"
   },
@@ -7204,7 +7204,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_nano_banana_create_turnaround_sheet-1.webp"
    ],
    "title": "Character Turnaround Sheet Generator",
-   "usage": 51,
+   "usage": 45,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_nano_banana_create_turnaround_sheet.json"
   },
@@ -7308,7 +7308,7 @@
    ],
    "title": "Qwen-Image 2512: Fun Union ControlNet",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-2512",
-   "usage": 70,
+   "usage": 75,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_Image_2512_controlnet.json"
   },
@@ -7384,7 +7384,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_virtual_try_on-2.webp"
    ],
    "title": "Bria: Virtual Try-On",
-   "usage": 110,
+   "usage": 89,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_virtual_try_on.json"
   },
@@ -7452,7 +7452,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_image_edit-2.webp"
    ],
    "title": "Bria: FIBO 2.0 Image Edit",
-   "usage": 69,
+   "usage": 60,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_image_edit.json"
   },
@@ -7532,7 +7532,7 @@
    ],
    "title": "Flux.1 Dev: Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-text-to-image",
-   "usage": 77,
+   "usage": 68,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_dev_full_text_to_image.json"
   },
@@ -7609,7 +7609,7 @@
    ],
    "title": "Flux.1 Dev fp8: Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-text-to-image",
-   "usage": 80,
+   "usage": 63,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_dev_checkpoint_example.json"
   },
@@ -7665,7 +7665,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_image_bboxes-1.webp"
    ],
    "title": "FLUX 3 Image: Bounding Box Edit",
-   "usage": 113,
+   "usage": 120,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_image_bboxes.json"
   },
@@ -8053,7 +8053,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-image_to_real-2.webp"
    ],
    "title": "Illustration to Realism",
-   "usage": 54,
+   "usage": 60,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-image_to_real.json"
   },
@@ -8107,7 +8107,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_2_t2i-1.webp"
    ],
    "title": "GPT Image 2: Text to Image",
-   "usage": 67,
+   "usage": 71,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_2_t2i.json"
   },
@@ -8344,7 +8344,7 @@
    ],
    "title": "Flux.1 Canny Model",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-controlnet",
-   "usage": 68,
+   "usage": 71,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_canny_model_example.json"
   },
@@ -8397,7 +8397,7 @@
    ],
    "title": "Flux.1 Kontext Max",
    "tutorialUrl": "https://docs.comfy.org/tutorials/partner-nodes/black-forest-labs/flux-1-kontext",
-   "usage": 44,
+   "usage": 42,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux_1_kontext_max_image.json"
   },
@@ -8481,7 +8481,7 @@
    ],
    "title": "Qwen-Image: Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image",
-   "usage": 52,
+   "usage": 48,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image.json"
   },
@@ -8586,7 +8586,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_bernini_r_image_editing-2.webp"
    ],
    "title": "Bernini-R: Image Edit",
-   "usage": 70,
+   "usage": 74,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_bernini_r_image_editing.json"
   },
@@ -8677,7 +8677,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram4_t2i-1.webp"
    ],
    "title": "Ideogram v4: Text to Image",
-   "usage": 48,
+   "usage": 47,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram4_t2i.json"
   },
@@ -8734,7 +8734,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_5_image_edit-1.webp"
    ],
    "title": "Ideogram 4.5: Image Edit",
-   "usage": 40,
+   "usage": 39,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_5_image_edit.json"
   },
@@ -8799,7 +8799,7 @@
    ],
    "title": "NetaYume Lumina Text to Image",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/newbie-image/newbie-image-exp-0-1",
-   "usage": 55,
+   "usage": 57,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_netayume_lumina_t2i.json"
   },
@@ -8980,7 +8980,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_v4_style_reference-1.webp"
    ],
    "title": "Recraft V4: Style-Reference Image Generation",
-   "usage": 60,
+   "usage": 107,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_v4_style_reference.json"
   },
@@ -9036,7 +9036,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_qwen3_t2i-1.webp"
    ],
    "title": "Qwen Image 3.0 Pro: Text to Image",
-   "usage": 57,
+   "usage": 47,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_qwen3_t2i.json"
   },
@@ -9109,7 +9109,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_mage_flow_turbo_t2i_int8-1.webp"
    ],
    "title": "Mage-Flow Turbo: Text to Image",
-   "usage": 30,
+   "usage": 29,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_mage_flow_turbo_t2i_int8.json"
   },
@@ -9163,7 +9163,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_image_2_t2i-1.webp"
    ],
    "title": "Grok Imagine Image 2.0: Text to Image",
-   "usage": 58,
+   "usage": 60,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_image_2_t2i.json"
   },
@@ -9240,7 +9240,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_t2i_bboxes-1.webp"
    ],
    "title": "MOSS-Image: Layout-Guided Text to Image",
-   "usage": 44,
+   "usage": 43,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_t2i_bboxes.json"
   },
@@ -9311,7 +9311,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_boogu_image_0_1_turbo_t2i-1.webp"
    ],
    "title": "Boogu Turbo: Text to Image",
-   "usage": 39,
+   "usage": 41,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_boogu_image_0_1_turbo_t2i.json"
   },
@@ -9412,7 +9412,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ming_image_01_design_image_edit-2.webp"
    ],
    "title": "Ming Image 0.2 Design: Image Edit",
-   "usage": 57,
+   "usage": 61,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ming_image_01_design_image_edit.json"
   },
@@ -9602,7 +9602,7 @@
    ],
    "title": "SDXL Simple",
    "tutorialUrl": "https://comfyanonymous.github.io/ComfyUI_examples/sdxl/",
-   "usage": 44,
+   "usage": 43,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/sdxl_simple_example.json"
   },
@@ -9994,7 +9994,7 @@
    ],
    "title": "Image Relight",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-edit",
-   "usage": 30,
+   "usage": 27,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_edit_2509_relight.json"
   },
@@ -10209,7 +10209,7 @@
    ],
    "title": "Flux.1 Outpaint",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-fill-dev",
-   "usage": 51,
+   "usage": 48,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_fill_outpaint_example.json"
   },
@@ -10277,7 +10277,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux2-1.webp"
    ],
    "title": "FLUX.2 Pro",
-   "usage": 45,
+   "usage": 47,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux2.json"
   },
@@ -10968,7 +10968,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_flash_t2i-1.webp"
    ],
    "title": "Seedream 5.0 Flash: Text to Image",
-   "usage": 25,
+   "usage": 17,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_flash_t2i.json"
   },
@@ -11193,7 +11193,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_runway_reference_to_image-2.webp"
    ],
    "title": "Runway: Reference to Image",
-   "usage": 35,
+   "usage": 43,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_runway_reference_to_image.json"
   },
@@ -11295,7 +11295,7 @@
    ],
    "title": "Qwen-Image Union Control",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image",
-   "usage": 30,
+   "usage": 29,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_union_control_lora.json"
   },
@@ -11454,7 +11454,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_image-1.webp"
    ],
    "title": "Nano Banana",
-   "usage": 52,
+   "usage": 48,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_image.json"
   },
@@ -11549,7 +11549,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image-qwen_image_edit_2511_lora_inflation-2.webp"
    ],
    "title": "Image Inflation Effect with INFL8 LoRA",
-   "usage": 20,
+   "usage": 22,
    "username": "PurzBeats",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image-qwen_image_edit_2511_lora_inflation.json"
   },
@@ -11598,7 +11598,7 @@
    ],
    "title": "SDXL Turbo",
    "tutorialUrl": "https://comfyanonymous.github.io/ComfyUI_examples/sdturbo/",
-   "usage": 45,
+   "usage": 39,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/sdxlturbo_example.json"
   },
@@ -11808,7 +11808,7 @@
    ],
    "title": "SD3.5 Simple",
    "tutorialUrl": "https://comfyanonymous.github.io/ComfyUI_examples/sd3/#sd35",
-   "usage": 29,
+   "usage": 55,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/sd3.5_simple_example.json"
   },
@@ -11978,7 +11978,7 @@
    ],
    "title": "HiDream O1 Full: Image generation",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/hidream/hidream-o1",
-   "usage": 18,
+   "usage": 20,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_hidream_o1.json"
   },
@@ -12054,7 +12054,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_mage_flow_edit_turbo_int8-2.webp"
    ],
    "title": "Mage-Flow-Edit Turbo: Image Edit",
-   "usage": 18,
+   "usage": 17,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_mage_flow_edit_turbo_int8.json"
   },
@@ -12115,7 +12115,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_vto-2.webp"
    ],
    "title": "Kling: Virtual Try On",
-   "usage": 25,
+   "usage": 28,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_vto.json"
   },
@@ -12264,7 +12264,7 @@
    ],
    "title": "Flux.1 Depth Lora",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-controlnet",
-   "usage": 20,
+   "usage": 17,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_depth_lora_example.json"
   },
@@ -12345,7 +12345,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux2_max_sofa_swap-2.webp"
    ],
    "title": "FLUX.2 [max]: Object Swap",
-   "usage": 28,
+   "usage": 27,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux2_max_sofa_swap.json"
   },
@@ -12630,7 +12630,7 @@
    ],
    "title": "HiDream E1.1 Image Editing",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/hidream/hidream-e1",
-   "usage": 18,
+   "usage": 16,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/hidream_e1_1.json"
   },
@@ -12701,7 +12701,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_z_image_int8-1.webp"
    ],
    "title": "Z-Image Int8: Text to Image",
-   "usage": 19,
+   "usage": 32,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_z_image_int8.json"
   },
@@ -12971,7 +12971,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/Image_capybara_v0_1_text_to_image-1.webp"
    ],
    "title": "Capybara: Text to Image",
-   "usage": 19,
+   "usage": 25,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/Image_capybara_v0_1_text_to_image.json"
   },
@@ -13157,7 +13157,7 @@
    ],
    "title": "Qwen Image Edit",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-edit",
-   "usage": 70,
+   "usage": 67,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_edit.json"
   },
@@ -13440,7 +13440,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template-recraft_create_style-1.webp"
    ],
    "title": "Style Transfer - Recraft Text-to-Image",
-   "usage": 23,
+   "usage": 21,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template-recraft_create_style.json"
   },
@@ -13618,7 +13618,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_chroma1_radiance_text_to_image-1.webp"
    ],
    "title": "Chroma1 Radiance Text to Image",
-   "usage": 52,
+   "usage": 51,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_chroma1_radiance_text_to_image.json"
   },
@@ -14084,7 +14084,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_Image_2512_360_lora-1.webp"
    ],
    "title": "Qwen Image 2512: 360 Panorama Image",
-   "usage": 19,
+   "usage": 20,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_Image_2512_360_lora.json"
   },
@@ -14160,7 +14160,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_mage_flow_edit_int8-2.webp"
    ],
    "title": "Mage-Flow-Edit: Image Edit",
-   "usage": 22,
+   "usage": 20,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_mage_flow_edit_int8.json"
   },
@@ -14335,7 +14335,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_omni_image-1.webp"
    ],
    "title": "Kling O1: Image",
-   "usage": 19,
+   "usage": 21,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_omni_image.json"
   },
@@ -14454,7 +14454,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meta_muse_image_image_edit-2.webp"
    ],
    "title": "Muse Image 1.0: Image Edit",
-   "usage": 44,
+   "usage": 41,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meta_muse_image_image_edit.json"
   },
@@ -14598,7 +14598,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_lite_t2i-1.webp"
    ],
    "title": "Seedream 5.0 Lite: Text to Image",
-   "usage": 24,
+   "usage": 21,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_lite_t2i.json"
   },
@@ -14774,7 +14774,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_krea2_t2i-1.webp"
    ],
    "title": "Krea2: Text to Image",
-   "usage": 24,
+   "usage": 28,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_krea2_t2i.json"
   },
@@ -15004,7 +15004,7 @@
    ],
    "title": "Flux.1 Redux Model",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-1-controlnet",
-   "usage": 17,
+   "usage": 20,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/flux_redux_model_example.json"
   },
@@ -15292,7 +15292,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_sugar_coated_gummy_style_qwen-1.webp"
    ],
    "title": "Qwen Image: Gummy Animals LoRA",
-   "usage": 14,
+   "usage": 16,
    "username": "enigmatic_e",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_sugar_coated_gummy_style_qwen.json"
   },
@@ -15603,7 +15603,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_rob_realistic_2k_images_quick_variations-2.webp"
    ],
    "title": "Realistic 2k Images - Quick Variations",
-   "usage": 16,
+   "usage": 15,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_rob_realistic_2k_images_quick_variations.json"
   },
@@ -16233,7 +16233,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_long_image-1.webp"
    ],
    "title": "Kling 4.0: Long Image (Webpage)",
-   "usage": 16,
+   "usage": 18,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_long_image.json"
   },
@@ -17565,6 +17565,126 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_image_edit_2511_systms_action.json"
   },
   {
+   "category": "Image",
+   "categoryGroup": "Foundation",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-12-08",
+   "description": "Generate images from text with Nano Banana Pro 3, Google's Gemini-based image model, returning one finished image with no input files required. Ships 1K to 8K presets with any aspect ratio, exact custom pixel sizes, and native alpha so the same prompt can produce a poster, a product shot or a transparent sticker. Ideal for brand marketing visuals, e-commerce images and IP character series.",
+   "io": {
+    "outputs": [
+     {
+      "file": "api_nano_banana_pro_3_t2i.png",
+      "mediaType": "image",
+      "nodeId": 2,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.5",
+   "modelFiles": [],
+   "models": [
+    "Nano Banana Pro 3"
+   ],
+   "name": "api_nano_banana_pro_3_t2i",
+   "nodeTypes": {
+    "GeminiNanoBanana3": 1,
+    "MarkdownNote": 1,
+    "PreviewAny": 1,
+    "SaveImage": 1
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/image/api_nano_banana_pro_3_t2i.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image",
+    "Text to Image"
+   ],
+   "thumbnail": [
+    "output/api_nano_banana_pro_3_t2i.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_t2i-1.webp"
+   ],
+   "title": "Nano Banana Pro 3: Text to Image",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_t2i.json"
+  },
+  {
+   "category": "Image",
+   "categoryGroup": "Foundation",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-12-08",
+   "description": "Edit images with Nano Banana Pro 3: load a picture, describe the change in plain language, and the workflow returns the edited image. Up to 14 references per call, native alpha for cut-outs, and auto aspect ratio that follows the first input.",
+   "io": {
+    "inputs": [
+     {
+      "file": "nano_banana_3_pool_base.jpg",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_nano_banana_pro_3_image_edit.png",
+      "mediaType": "image",
+      "nodeId": 4,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.5",
+   "modelFiles": [],
+   "models": [
+    "Nano Banana Pro 3"
+   ],
+   "name": "api_nano_banana_pro_3_image_edit",
+   "nodeTypes": {
+    "GeminiNanoBanana3": 1,
+    "ImageCompare": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveImage": 1
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/image/api_nano_banana_pro_3_image_edit.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image",
+    "Image Edit"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_image_edit-1.webp"
+   ],
+   "title": "Nano Banana Pro 3: Image Edit",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_image_edit.json"
+  },
+  {
    "category": "Image Tools",
    "categoryGroup": "Foundation",
    "categoryType": "image",
@@ -17637,7 +17757,7 @@
    ],
    "title": "Image Upscale: SeedVR2",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/image-upscale",
-   "usage": 670,
+   "usage": 634,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_image_upscale.json"
   },
@@ -17720,7 +17840,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_7b_int8_upscale_image-2.webp"
    ],
    "title": "Image Upscale: SeedVR2 7B Int8",
-   "usage": 768,
+   "usage": 837,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_7b_int8_upscale_image.json"
   },
@@ -17816,7 +17936,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_rmbg3_remove_background-2.webp"
    ],
    "title": "Remove Background: RMBG 3.0",
-   "usage": 281,
+   "usage": 285,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_rmbg3_remove_background.json"
   },
@@ -17918,7 +18038,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_multiangle.app-1.webp"
    ],
    "title": "Generate Multiple Angles with 3D Camera Node",
-   "usage": 907,
+   "usage": 884,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_multiangle.app.json"
   },
@@ -18014,7 +18134,7 @@
    ],
    "title": "Image Upscale: Z-Image-Turbo 2K",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/image-upscale",
-   "usage": 161,
+   "usage": 165,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_z_image_turbo_2k_upscaler.app.json"
   },
@@ -18170,7 +18290,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_hellorob_facegen_skindetail_upscale-2.webp"
    ],
    "title": "Skin Enhancer + Upscaler",
-   "usage": 225,
+   "usage": 227,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_hellorob_facegen_skindetail_upscale.json"
   },
@@ -18288,7 +18408,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_image_enhance_wonder4-1.webp"
    ],
    "title": "Image Upscale: Topaz Wonder 4",
-   "usage": 326,
+   "usage": 352,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_image_enhance_wonder4.json"
   },
@@ -18355,7 +18475,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magnific_image_upscale_creative-2.webp"
    ],
    "title": "Image Upscale: Magnific Creative",
-   "usage": 171,
+   "usage": 182,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magnific_image_upscale_creative.json"
   },
@@ -18422,7 +18542,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magnific_skin_enhancer-2.webp"
    ],
    "title": "Portrait Enhancement: Magnific",
-   "usage": 49,
+   "usage": 48,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magnific_skin_enhancer.json"
   },
@@ -18489,7 +18609,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magnific_image_upscale_precise-2.webp"
    ],
    "title": "Image Upscale: Magnific Precise",
-   "usage": 95,
+   "usage": 92,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magnific_image_upscale_precise.json"
   },
@@ -18568,7 +18688,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_background_removal-2.webp"
    ],
    "title": "Remove Background: Qwen Image 2.1",
-   "usage": 164,
+   "usage": 138,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_background_removal.json"
   },
@@ -18674,7 +18794,7 @@
    ],
    "title": "Image Outpainting: FLUX.2 Klein 9B",
    "tutorialUrl": "https://docs.comfy.org/tutorials/flux/flux-2-klein",
-   "usage": 155,
+   "usage": 139,
    "username": "Doc_workBox",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_doc_workbox_klein_9b_image_extend.json"
   },
@@ -18741,7 +18861,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_nanobanana_pro_ai_image_fix-2.webp"
    ],
    "title": "Image Upscale: Nano Banana Pro",
-   "usage": 129,
+   "usage": 126,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_nanobanana_pro_ai_image_fix.json"
   },
@@ -18791,7 +18911,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_clarity_ai_crystal_upscale-2.webp"
    ],
    "title": "Clarity AI: Crystal Upscaler",
-   "usage": 188,
+   "usage": 189,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_clarity_ai_crystal_upscale.json"
   },
@@ -18874,7 +18994,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_3b_int8_upscale_image-2.webp"
    ],
    "title": "Image Upscale: SeedVR2 3B Int8",
-   "usage": 159,
+   "usage": 161,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_3b_int8_upscale_image.json"
   },
@@ -18936,7 +19056,7 @@
    ],
    "title": "Image Segmentation: SAM3",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/video-segment-sam3",
-   "usage": 99,
+   "usage": 103,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_image_segment_sam3.json"
   },
@@ -18995,7 +19115,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_image_segment_wevisone_vl-1.webp"
    ],
    "title": "Image Segmentation: WeVisOne-VL",
-   "usage": 186,
+   "usage": 180,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_image_segment_wevisone_vl.json"
   },
@@ -19055,7 +19175,7 @@
    ],
    "title": "Remove Background: BiRefNet",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/remove-background-birefnet",
-   "usage": 62,
+   "usage": 63,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_birefnet_remove_background.json"
   },
@@ -19257,7 +19377,7 @@
    ],
    "title": "Layer Decomposition: Qwen-Image-Layered",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-layered",
-   "usage": 67,
+   "usage": 65,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_layered.json"
   },
@@ -19332,7 +19452,7 @@
    ],
    "title": "Layer Decomposition: Qwen-Image-Layered Control",
    "tutorialUrl": "https://docs.comfy.org/tutorials/image/qwen/qwen-image-layered",
-   "usage": 19,
+   "usage": 18,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_layered_control.json"
   },
@@ -19481,7 +19601,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_marigold_v2_depth_estimation-2.webp"
    ],
    "title": "Depth Estimation: Marigold V2",
-   "usage": 43,
+   "usage": 38,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_marigold_v2_depth_estimation.json"
   },
@@ -19657,7 +19777,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_marigold_v2_albedo_estimation-2.webp"
    ],
    "title": "Albedo Estimation: Marigold V2",
-   "usage": 40,
+   "usage": 41,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_marigold_v2_albedo_estimation.json"
   },
@@ -19715,7 +19835,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_image_enhance-2.webp"
    ],
    "title": "Image Upscale: Topaz Reimagine",
-   "usage": 43,
+   "usage": 42,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_image_enhance.json"
   },
@@ -19833,7 +19953,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_moge3_geometry_estimation-2.webp"
    ],
    "title": "Geometry Estimation: MoGe 3",
-   "usage": 71,
+   "usage": 72,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_moge3_geometry_estimation.json"
   },
@@ -19901,7 +20021,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_nanobanana_pro_illustration_upscale-2.webp"
    ],
    "title": "Image Upscale: Nano Banana Pro Illustration",
-   "usage": 19,
+   "usage": 22,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_nanobanana_pro_illustration_upscale.json"
   },
@@ -19960,7 +20080,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_expand_image-2.webp"
    ],
    "title": "Image Outpainting: Bria",
-   "usage": 39,
+   "usage": 43,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_expand_image.json"
   },
@@ -20079,7 +20199,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_increase_resolution-2.webp"
    ],
    "title": "Image Upscale: Bria Increase Resolution",
-   "usage": 33,
+   "usage": 31,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_increase_resolution.json"
   },
@@ -20147,7 +20267,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_upscale_exact-2.webp"
    ],
    "title": "Image Upscale: Bria Upscale Exact",
-   "usage": 156,
+   "usage": 174,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_upscale_exact.json"
   },
@@ -20346,7 +20466,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux1_expand_image-2.webp"
    ],
    "title": "Image Outpainting: Flux.1",
-   "usage": 22,
+   "usage": 23,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux1_expand_image.json"
   },
@@ -20606,7 +20726,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-topaz_landscape_upscaler-2.webp"
    ],
    "title": "Image Upscale: Topaz Reimagine Landscape",
-   "usage": 46,
+   "usage": 42,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-topaz_landscape_upscaler.json"
   },
@@ -20733,7 +20853,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wavespeed_image_upscale-2.webp"
    ],
    "title": "Image Upscale: WaveSpeed",
-   "usage": 19,
+   "usage": 18,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wavespeed_image_upscale.json"
   },
@@ -21220,7 +21340,7 @@
    ],
    "title": "Image Upscale: Wan 2.2 Two-Stage",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/video-upscale",
-   "usage": 16,
+   "usage": 15,
    "username": "sirolim",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_sirolim_image_controlled_upscale.json"
   },
@@ -21299,7 +21419,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_sirolim_any_aspect_ratio_nb2-2.webp"
    ],
    "title": "Any Image → Any Aspect Ratio",
-   "usage": 20,
+   "usage": 25,
    "username": "sirolim",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_sirolim_any_aspect_ratio_nb2.json"
   },
@@ -21499,7 +21619,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_beeble_switchx_image_edit-1.webp"
    ],
    "title": "Relight: Beeble SwitchX",
-   "usage": 30,
+   "usage": 35,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_beeble_switchx_image_edit.json"
   },
@@ -21842,6 +21962,71 @@
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_image_upscale_supir.json"
   },
   {
+   "category": "Image Tools",
+   "categoryGroup": "Foundation",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-12-08",
+   "description": "Split an image into editable layers with Nano Banana Pro 3: one call returns a clean background plate plus each subject on its own full-canvas transparent layer, three to six images in total. Ask for a single subject instead and the same node isolates it onto a transparent PNG. Ideal for design iteration, e-commerce asset breakdown and element-level retouching.",
+   "io": {
+    "inputs": [
+     {
+      "file": "jackal_street.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_nano_banana_pro_3_layer_split.png",
+      "mediaType": "image",
+      "nodeId": 3,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Google"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.5",
+   "modelFiles": [],
+   "models": [
+    "Nano Banana Pro 3"
+   ],
+   "name": "api_nano_banana_pro_3_layer_split",
+   "nodeTypes": {
+    "GeminiNanoBanana3": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveImage": 1,
+    "SaveText": 1
+   },
+   "openSource": false,
+   "outputType": "image",
+   "page": "catalog/image-tools/api_nano_banana_pro_3_layer_split.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Layer Decompose"
+   ],
+   "thumbnail": [
+    "thumbnail/api_nano_banana_pro_3_layer_split.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split-1.webp"
+   ],
+   "title": "Layer Decomposition: Nano Banana Pro 3",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split.json"
+  },
+  {
    "category": "Video",
    "categoryGroup": "Foundation",
    "categoryType": "video",
@@ -21943,7 +22128,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_i2v-1.webp"
    ],
    "title": "MiniMax H3: Image to Video",
-   "usage": 11063,
+   "usage": 10806,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_i2v.json"
   },
@@ -22050,7 +22235,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_i2v-1.webp"
    ],
    "title": "LTX-2.3: Image to Video",
-   "usage": 13795,
+   "usage": 13867,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_i2v.json"
   },
@@ -22109,7 +22294,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_i2v-1.webp"
    ],
    "title": "MAGI-2: Image to Video",
-   "usage": 326,
+   "usage": 364,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_i2v.json"
   },
@@ -22158,7 +22343,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_t2v-1.webp"
    ],
    "title": "MAGI-2: Text to Video",
-   "usage": 86,
+   "usage": 97,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_t2v.json"
   },
@@ -22223,7 +22408,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_i2v-1.webp"
    ],
    "title": "HappyWan: Image to Video",
-   "usage": 0,
+   "usage": 26,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_i2v.json"
   },
@@ -22285,7 +22470,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_t2v-1.webp"
    ],
    "title": "HappyWan: Text to Video",
-   "usage": 0,
+   "usage": 41,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_t2v.json"
   },
@@ -22374,7 +22559,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_r2v-1.webp"
    ],
    "title": "HappyWan: Reference to Video",
-   "usage": 0,
+   "usage": 38,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_r2v.json"
   },
@@ -22439,7 +22624,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_r2v-1.webp"
    ],
    "title": "MAGI-2: Reference to Video",
-   "usage": 378,
+   "usage": 476,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_r2v.json"
   },
@@ -22547,7 +22732,7 @@
    ],
    "title": "Wan 2.2 14B Image to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan2_2",
-   "usage": 7623,
+   "usage": 7782,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v.json"
   },
@@ -22658,7 +22843,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_r2v-1.webp"
    ],
    "title": "MiniMax H3: Reference to Video",
-   "usage": 4391,
+   "usage": 4419,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_r2v.json"
   },
@@ -22728,7 +22913,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan3_0_r2v-1.webp"
    ],
    "title": "Wan3.0: Reference to Video",
-   "usage": 405,
+   "usage": 390,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan3_0_r2v.json"
   },
@@ -22792,7 +22977,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan3_0_i2v-1.webp"
    ],
    "title": "Wan3.0: Image to Video",
-   "usage": 450,
+   "usage": 429,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan3_0_i2v.json"
   },
@@ -22887,7 +23072,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_t2v-1.webp"
    ],
    "title": "MiniMax H3: Text to Video",
-   "usage": 2689,
+   "usage": 2712,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_t2v.json"
   },
@@ -23007,7 +23192,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_i2v-1.webp"
    ],
    "title": "LTX-2.5: Image to Video",
-   "usage": 3486,
+   "usage": 3593,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_i2v.json"
   },
@@ -23116,7 +23301,7 @@
    ],
    "title": "Pika H3 Flex: Reference to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/pika/pika-h3-flex",
-   "usage": 1755,
+   "usage": 1700,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_ref2va.json"
   },
@@ -23209,7 +23394,7 @@
    ],
    "title": "Pika H3 Flex: Text to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/pika/pika-h3-flex",
-   "usage": 1421,
+   "usage": 1443,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_t2v.json"
   },
@@ -23269,7 +23454,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_r2v-1.webp"
    ],
    "title": "Seedance 2.5: Reference to Video",
-   "usage": 1482,
+   "usage": 1498,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_r2v.json"
   },
@@ -23361,7 +23546,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_blockout_to_video-2.webp"
    ],
    "title": "Seedance 2.5: 3D Blockout to Video",
-   "usage": 70,
+   "usage": 84,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_blockout_to_video.json"
   },
@@ -23421,7 +23606,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_i2v_1080p-1.webp"
    ],
    "title": "Seedance2.5 1080P: Image to Video",
-   "usage": 1270,
+   "usage": 1197,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_i2v_1080p.json"
   },
@@ -23482,7 +23667,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_r2v-1.webp"
    ],
    "title": "Seedance2.5 Draft: Reference to Video",
-   "usage": 753,
+   "usage": 757,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_r2v.json"
   },
@@ -23580,7 +23765,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastvideo_fasth3_i2v-1.webp"
    ],
    "title": "FastVideo FastH3: Image to Video",
-   "usage": 2401,
+   "usage": 2475,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastvideo_fasth3_i2v.json"
   },
@@ -23667,7 +23852,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fasth3_ominiref_r2v-1.webp"
    ],
    "title": "FastH3 OmniRef: Reference to Video",
-   "usage": 1098,
+   "usage": 1062,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fasth3_ominiref_r2v.json"
   },
@@ -23788,7 +23973,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_animate2-1.webp"
    ],
    "title": "Wan Animate 2: Motion Transfer",
-   "usage": 1448,
+   "usage": 1518,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_animate2.json"
   },
@@ -23909,7 +24094,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan21_scail2_character_replacement-2.webp"
    ],
    "title": "SCAIL-2: Character Replacement",
-   "usage": 534,
+   "usage": 546,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan21_scail2_character_replacement.json"
   },
@@ -24043,7 +24228,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan21_scail2_character_replacement_int8-2.webp"
    ],
    "title": "SCAIL-2 Int8: Character Replacement",
-   "usage": 345,
+   "usage": 358,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan21_scail2_character_replacement_int8.json"
   },
@@ -24148,7 +24333,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_t2v-1.webp"
    ],
    "title": "LTX-2.5: Text to Video",
-   "usage": 820,
+   "usage": 783,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_t2v.json"
   },
@@ -24278,7 +24463,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_ia2v-1.webp"
    ],
    "title": "LTX-2.3: Image Audio to Video",
-   "usage": 821,
+   "usage": 833,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_ia2v.json"
   },
@@ -24395,7 +24580,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_flf2v-1.webp"
    ],
    "title": "LTX-2.5: FLF2V",
-   "usage": 601,
+   "usage": 520,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_flf2v.json"
   },
@@ -24504,7 +24689,7 @@
    ],
    "title": "Pika H3 Flex: FL2VA",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/pika/pika-h3-flex",
-   "usage": 869,
+   "usage": 820,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_fl2va.json"
   },
@@ -24571,7 +24756,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_video_editing-2.webp"
    ],
    "title": "Seedance2.5: Video Editing",
-   "usage": 370,
+   "usage": 380,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_video_editing.json"
   },
@@ -24627,7 +24812,7 @@
    ],
    "title": "Seedance 1.0 Pro: Image to Video",
    "tutorialUrl": "",
-   "usage": 299,
+   "usage": 249,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_image_to_video.json"
   },
@@ -24697,7 +24882,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_omnihuman_2_0-1.webp"
    ],
    "title": "ByteDance OmniHuman 2.0: Talking Avatar",
-   "usage": 92,
+   "usage": 105,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_omnihuman_2_0.json"
   },
@@ -24762,7 +24947,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_r2v-1.webp"
    ],
    "title": "Seedance 2.0: Reference to Video",
-   "usage": 286,
+   "usage": 287,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_r2v.json"
   },
@@ -24816,7 +25001,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_t2v-1.webp"
    ],
    "title": "Seedance 2.5: Text to Video",
-   "usage": 123,
+   "usage": 104,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_t2v.json"
   },
@@ -24870,7 +25055,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_t2v-1.webp"
    ],
    "title": "Seedance 2.5 Flash: Text to Video",
-   "usage": 340,
+   "usage": 306,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_t2v.json"
   },
@@ -24934,7 +25119,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_i2v-1.webp"
    ],
    "title": "Seedance 2.5 Flash: Image to Video",
-   "usage": 913,
+   "usage": 919,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_i2v.json"
   },
@@ -25010,7 +25195,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_r2v-1.webp"
    ],
    "title": "Seedance 2.5 Flash: Reference to Video",
-   "usage": 614,
+   "usage": 638,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_r2v.json"
   },
@@ -25107,7 +25292,7 @@
    ],
    "title": "Wan 2.2 14B First-Last Frame to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan2_2",
-   "usage": 250,
+   "usage": 266,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_flf2v.json"
   },
@@ -25178,7 +25363,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_5B_ti2v-1.webp"
    ],
    "title": "Wan 2.2 5B Video Generation",
-   "usage": 368,
+   "usage": 373,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_5B_ti2v.json"
   },
@@ -25260,7 +25445,7 @@
    ],
    "title": "Wan 2.2 14B Text to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan2_2",
-   "usage": 389,
+   "usage": 406,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_t2v.json"
   },
@@ -25370,7 +25555,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_t2v-1.webp"
    ],
    "title": "LTX-2.3: Text to Video",
-   "usage": 225,
+   "usage": 236,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_t2v.json"
   },
@@ -25518,7 +25703,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_dfr_i2v-1.webp"
    ],
    "title": "LTX-2.5 DFR: Image to Video",
-   "usage": 179,
+   "usage": 196,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_dfr_i2v.json"
   },
@@ -25642,7 +25827,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_id_lora-1.webp"
    ],
    "title": "LTX-2.3: ID LoRA",
-   "usage": 69,
+   "usage": 66,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_id_lora.json"
   },
@@ -25741,7 +25926,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_flf2v-1.webp"
    ],
    "title": "LTX-2.3: FLF2V",
-   "usage": 82,
+   "usage": 81,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_flf2v.json"
   },
@@ -25829,7 +26014,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastvideo_fasth3_t2v-1.webp"
    ],
    "title": "FastVideo FastH3: Text to Video",
-   "usage": 301,
+   "usage": 324,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastvideo_fasth3_t2v.json"
   },
@@ -25925,7 +26110,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_i2v_continuation-1.webp"
    ],
    "title": "Image to Video",
-   "usage": 466,
+   "usage": 459,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_i2v_continuation.json"
   },
@@ -25995,7 +26180,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_r2v-1.webp"
    ],
    "title": "MiniMax H3 Max: Reference to Video",
-   "usage": 156,
+   "usage": 154,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_r2v.json"
   },
@@ -26107,7 +26292,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_multiframe_reference-1.webp"
    ],
    "title": "MiniMax H3: Multiframe Reference",
-   "usage": 337,
+   "usage": 347,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_multiframe_reference.json"
   },
@@ -26177,7 +26362,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_reference_to_video-1.webp"
    ],
    "title": "Grok: Reference to Video",
-   "usage": 44,
+   "usage": 43,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_reference_to_video.json"
   },
@@ -26241,7 +26426,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_v3_video-1.webp"
    ],
    "title": "Kling 3.0: Video Generation",
-   "usage": 170,
+   "usage": 155,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_v3_video.json"
   },
@@ -26311,7 +26496,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_r2v-1.webp"
    ],
    "title": "Kling 4.0: Reference to Video",
-   "usage": 342,
+   "usage": 353,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_r2v.json"
   },
@@ -26375,7 +26560,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_i2v-1.webp"
    ],
    "title": "Kling 4.0: Image to Video",
-   "usage": 560,
+   "usage": 529,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_i2v.json"
   },
@@ -26445,7 +26630,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_v3_flf2v-1.webp"
    ],
    "title": "Kling 3.0: First Last Frame to Video",
-   "usage": 240,
+   "usage": 252,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_v3_flf2v.json"
   },
@@ -26506,7 +26691,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_i2v-1.webp"
    ],
    "title": "Gemini Omni 1.2 Flash: Image to Video",
-   "usage": 260,
+   "usage": 327,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_i2v.json"
   },
@@ -26573,7 +26758,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_1_edit-2.webp"
    ],
    "title": "Gemini Omni 1.1 Flash: Video Edit",
-   "usage": 56,
+   "usage": 58,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_1_edit.json"
   },
@@ -26640,7 +26825,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_r2v-1.webp"
    ],
    "title": "Gemini Omni 1.2 Flash: Reference to Video",
-   "usage": 149,
+   "usage": 156,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_r2v.json"
   },
@@ -26745,7 +26930,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_bernini_r_video_editing-1.webp"
    ],
    "title": "Bernini-R: Video Edit",
-   "usage": 186,
+   "usage": 187,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_bernini_r_video_editing.json"
   },
@@ -26798,7 +26983,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_video_1_5_lite_i2v-1.webp"
    ],
    "title": "Grok Imagine Video 1.5 Lite: Image to Video",
-   "usage": 138,
+   "usage": 129,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_video_1_5_lite_i2v.json"
   },
@@ -26856,7 +27041,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_video-1.webp"
    ],
    "title": "Grok: Video generation",
-   "usage": 608,
+   "usage": 558,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_video.json"
   },
@@ -26903,7 +27088,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_video_1_5-1.webp"
    ],
    "title": "Grok Imagine Video 1.5: Image to Video",
-   "usage": 114,
+   "usage": 115,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_video_1_5.json"
   },
@@ -26964,7 +27149,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux3_max_i2v-1.webp"
    ],
    "title": "FLUX 3 Max: Image to Video",
-   "usage": 65,
+   "usage": 61,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux3_max_i2v.json"
   },
@@ -27031,7 +27216,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_video_edit-2.webp"
    ],
    "title": "Flux Video Edit",
-   "usage": 82,
+   "usage": 83,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_video_edit.json"
   },
@@ -27269,7 +27454,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_flf2v-1.webp"
    ],
    "title": "Seedance2.0: First-Last-Frame to Video",
-   "usage": 293,
+   "usage": 279,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_flf2v.json"
   },
@@ -27327,7 +27512,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_i2v-1.webp"
    ],
    "title": "Seedance2.5 Draft: Image to Video",
-   "usage": 109,
+   "usage": 91,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_i2v.json"
   },
@@ -27510,7 +27695,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_flf2v-1.webp"
    ],
    "title": "Seedance 2.5: FLF2V",
-   "usage": 63,
+   "usage": 60,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_flf2v.json"
   },
@@ -27574,7 +27759,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_o3_video_edit-2.webp"
    ],
    "title": "Kling O3: Video Edit",
-   "usage": 81,
+   "usage": 91,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_o3_video_edit.json"
   },
@@ -27640,7 +27825,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_video_edit-2.webp"
    ],
    "title": "Kling 4.0: Video Edit",
-   "usage": 242,
+   "usage": 250,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_video_edit.json"
   },
@@ -27701,7 +27886,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_motion_control3-2.webp"
    ],
    "title": "Kling 3.0: Motion Control",
-   "usage": 78,
+   "usage": 74,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_motion_control3.json"
   },
@@ -27777,7 +27962,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_higgsfield_genjutsu_motion_transfer-1.webp"
    ],
    "title": "Higgsfield Genjutsu: Motion Transfer",
-   "usage": 135,
+   "usage": 136,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_higgsfield_genjutsu_motion_transfer.json"
   },
@@ -27889,7 +28074,7 @@
    ],
    "title": "Wan2.1 VACE Inpainting",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/vace",
-   "usage": 205,
+   "usage": 208,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_vace_inpainting.json"
   },
@@ -28004,7 +28189,7 @@
    ],
    "title": "Wan2.1 VACE Control Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/vace",
-   "usage": 157,
+   "usage": 163,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_vace_14B_v2v.json"
   },
@@ -28106,7 +28291,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video-wan21_scail-1.webp"
    ],
    "title": "Wan2.1 SCAIL",
-   "usage": 31,
+   "usage": 49,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video-wan21_scail.json"
   },
@@ -28208,7 +28393,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_animate2_distilled-1.webp"
    ],
    "title": "Wan Animate 2 Distilled: Motion Transfer",
-   "usage": 94,
+   "usage": 102,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_animate2_distilled.json"
   },
@@ -28270,7 +28455,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_i2v-1.webp"
    ],
    "title": "MiniMax H3 Max: Image to Video",
-   "usage": 91,
+   "usage": 89,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_i2v.json"
   },
@@ -28334,7 +28519,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_r2v-1.webp"
    ],
    "title": "MiniMax H3: Reference to Video",
-   "usage": 71,
+   "usage": 80,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_r2v.json"
   },
@@ -28395,7 +28580,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_t2v-1.webp"
    ],
    "title": "MiniMax H3 Max: Text to Video",
-   "usage": 36,
+   "usage": 43,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_t2v.json"
   },
@@ -28519,7 +28704,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_fun_controlnet_union-2.webp"
    ],
    "title": "MiniMax H3 Fun ControlNet Union",
-   "usage": 96,
+   "usage": 92,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_fun_controlnet_union.json"
   },
@@ -28570,7 +28755,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_t2v-1.webp"
    ],
    "title": "Gemini Omni 1.2 Flash: Text to Video",
-   "usage": 63,
+   "usage": 65,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_t2v.json"
   },
@@ -28634,7 +28819,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_1_i2v-1.webp"
    ],
    "title": "Gemini Omni 1.1 Flash: Image to Video",
-   "usage": 58,
+   "usage": 46,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_1_i2v.json"
   },
@@ -28883,7 +29068,7 @@
    ],
    "title": "Wan2.2 Animate, Character Animation and Replacement",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan2-2-animate",
-   "usage": 181,
+   "usage": 185,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_animate.json"
   },
@@ -28937,7 +29122,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan3_0_t2v-1.webp"
    ],
    "title": "Wan3.0: Text to Video",
-   "usage": 94,
+   "usage": 83,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan3_0_t2v.json"
   },
@@ -29036,7 +29221,7 @@
    ],
    "title": "Wan2.2-S2V Audio-Driven Video Generation",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan2-2-s2v",
-   "usage": 124,
+   "usage": 123,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_s2v.json"
   },
@@ -29160,7 +29345,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_1_infinitetalk-1.webp"
    ],
    "title": "InfiniteTalk: Audio-Driven Full-Body Video Dubbing",
-   "usage": 36,
+   "usage": 39,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_1_infinitetalk.json"
   },
@@ -29212,7 +29397,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_vidu_q2_flf2v-1.webp"
    ],
    "title": "Vidu Q2: FLF2V",
-   "usage": 116,
+   "usage": 119,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_vidu_q2_flf2v.json"
   },
@@ -29379,7 +29564,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_i2v-1.webp"
    ],
    "title": "LTX-2: Image to Video",
-   "usage": 47,
+   "usage": 61,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_i2v.json"
   },
@@ -29495,7 +29680,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_ic_lora-2.webp"
    ],
    "title": "LTX 2.3 IC-LoRA Union Control",
-   "usage": 120,
+   "usage": 118,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_ic_lora.json"
   },
@@ -29679,7 +29864,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx2_5_i2v-1.webp"
    ],
    "title": "LTX-2.5 (Pro): Image to Video",
-   "usage": 36,
+   "usage": 49,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx2_5_i2v.json"
   },
@@ -29985,7 +30170,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_i2v-1.webp"
    ],
    "title": "Pruna P-Video 2: Image to Video",
-   "usage": 55,
+   "usage": 54,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_i2v.json"
   },
@@ -30131,7 +30316,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_turbo_i2v-1.webp"
    ],
    "title": "MiniMax H3 Max Turbo: Image to Video",
-   "usage": 301,
+   "usage": 270,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_turbo_i2v.json"
   },
@@ -30201,7 +30386,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_flf2v-1.webp"
    ],
    "title": "MiniMax H3: FLF2V",
-   "usage": 55,
+   "usage": 60,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_flf2v.json"
   },
@@ -30277,7 +30462,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_flf2v-1.webp"
    ],
    "title": "MiniMax H3 Max: FLF2V",
-   "usage": 25,
+   "usage": 68,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_flf2v.json"
   },
@@ -30414,7 +30599,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_causal_forcing_i2v-1.webp"
    ],
    "title": "Causal Forcing: Image to Video",
-   "usage": 67,
+   "usage": 71,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_causal_forcing_i2v.json"
   },
@@ -30493,7 +30678,7 @@
    ],
    "title": "Wan 2.1 Image to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan-video",
-   "usage": 64,
+   "usage": 62,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_to_video_wan.json"
   },
@@ -30553,7 +30738,7 @@
    ],
    "title": "Wan 2.1 Text to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan-video",
-   "usage": 39,
+   "usage": 43,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/text_to_video_wan.json"
   },
@@ -30676,7 +30861,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-6-key-frames-1.webp"
    ],
    "title": "Multi-Keyframe Video Stitching",
-   "usage": 20,
+   "usage": 23,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-6-key-frames.json"
   },
@@ -30776,7 +30961,7 @@
    ],
    "title": "Wan 2.2 14B Fun Control",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan2-2-fun-control",
-   "usage": 54,
+   "usage": 55,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_fun_control.json"
   },
@@ -30852,7 +31037,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan2_7_video_edit-2.webp"
    ],
    "title": "Wan2.7: Video Edit",
-   "usage": 28,
+   "usage": 24,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan2_7_video_edit.json"
   },
@@ -31027,7 +31212,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_o3_i2v-1.webp"
    ],
    "title": "Kling O3: Reference to Video",
-   "usage": 35,
+   "usage": 36,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_o3_i2v.json"
   },
@@ -31089,7 +31274,7 @@
    ],
    "title": "Kling O1: Video Edit",
    "tutorialUrl": "",
-   "usage": 18,
+   "usage": 21,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling_omni_edit_video.json"
   },
@@ -31268,7 +31453,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_r2v_4k-1.webp"
    ],
    "title": "Seedance2.0 4K: Reference to Video",
-   "usage": 19,
+   "usage": 25,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_r2v_4k.json"
   },
@@ -31513,7 +31698,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sync_so_lip_sync_video-1.webp"
    ],
    "title": "Sync 3: Video Lip-Sync",
-   "usage": 50,
+   "usage": 49,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sync_so_lip_sync_video.json"
   },
@@ -31615,7 +31800,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_video_1_5_lite_t2v-1.webp"
    ],
    "title": "Grok Imagine Video 1.5 Lite: Text to Video",
-   "usage": 22,
+   "usage": 28,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_imagine_video_1_5_lite_t2v.json"
   },
@@ -31679,7 +31864,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_runway_aleph2_video_edit-2.webp"
    ],
    "title": "Runway Aleph2: Video Edit",
-   "usage": 46,
+   "usage": 53,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_runway_aleph2_video_edit.json"
   },
@@ -31786,7 +31971,7 @@
    ],
    "title": "Wan2.5: Image to Video",
    "tutorialUrl": "",
-   "usage": 32,
+   "usage": 33,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan_image_to_video.json"
   },
@@ -31888,7 +32073,7 @@
    ],
    "title": "Wan2.1 VACE Reference to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/vace",
-   "usage": 25,
+   "usage": 28,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_vace_14B_ref2v.json"
   },
@@ -31970,7 +32155,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_5B_fun_control-1.webp"
    ],
    "title": "Wan 2.2 5B Fun Control",
-   "usage": 31,
+   "usage": 35,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_5B_fun_control.json"
   },
@@ -32165,7 +32350,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_i2v-1.webp"
    ],
    "title": "Gemini Omni Flash: Image to Video",
-   "usage": 52,
+   "usage": 50,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_i2v.json"
   },
@@ -32420,7 +32605,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pixverse_v6_max_i2v-1.webp"
    ],
    "title": "PixVerse V6 Max: Image to Video",
-   "usage": 49,
+   "usage": 48,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pixverse_v6_max_i2v.json"
   },
@@ -32609,7 +32794,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happyhorse1_0_video_edit-2.webp"
    ],
    "title": "HappyHorse: Video Edit",
-   "usage": 14,
+   "usage": 15,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happyhorse1_0_video_edit.json"
   },
@@ -32783,7 +32968,7 @@
    ],
    "title": "Seedance1.0 Pro: Start End to Video",
    "tutorialUrl": "",
-   "usage": 48,
+   "usage": 14,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_flf2v.json"
   },
@@ -32837,7 +33022,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_t2v_1080p-1.webp"
    ],
    "title": "Seedance2.5 1080P: Text to Video",
-   "usage": 18,
+   "usage": 19,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_t2v_1080p.json"
   },
@@ -33142,7 +33327,7 @@
    ],
    "title": "Wan2.1 VACE Outpainting",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/vace",
-   "usage": 22,
+   "usage": 21,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_vace_outpainting.json"
   },
@@ -33274,7 +33459,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_t2v-1.webp"
    ],
    "title": "Kling 4.0: Text to Video",
-   "usage": 17,
+   "usage": 23,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_t2v.json"
   },
@@ -34236,7 +34421,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_capybara_v0_1_video_edit-2.webp"
    ],
    "title": "Capybara: Video Edit",
-   "usage": 20,
+   "usage": 21,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_capybara_v0_1_video_edit.json"
   },
@@ -34382,7 +34567,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_t2v-1.webp"
    ],
    "title": "MiniMax H3: Text to Video",
-   "usage": 18,
+   "usage": 17,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_t2v.json"
   },
@@ -34437,7 +34622,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_turbo_t2v-1.webp"
    ],
    "title": "MiniMax H3 Turbo: Text to Video",
-   "usage": 16,
+   "usage": 17,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_turbo_t2v.json"
   },
@@ -34573,7 +34758,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_i2v_distilled-1.webp"
    ],
    "title": "LTX-2 Image to Video (Distilled)",
-   "usage": 16,
+   "usage": 15,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_i2v_distilled.json"
   },
@@ -35001,7 +35186,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_hunyuan_video_1.5_720p_t2v-1.webp"
    ],
    "title": "Hunyuan Video 1.5 Text to Video",
-   "usage": 15,
+   "usage": 17,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_hunyuan_video_1.5_720p_t2v.json"
   },
@@ -35249,7 +35434,7 @@
    ],
    "title": "Wan2.1 VACE First-Last Frame",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/vace",
-   "usage": 22,
+   "usage": 23,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_vace_flf2v.json"
   },
@@ -35692,7 +35877,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_shane_video_restyle-2.webp"
    ],
    "title": "Video Restyle",
-   "usage": 24,
+   "usage": 30,
    "username": "shane",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_shane_video_restyle.json"
   },
@@ -35786,7 +35971,7 @@
    ],
    "title": "Wan 2.1 ControlNet",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/fun-control",
-   "usage": 23,
+   "usage": 22,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/wan2.1_fun_control.json"
   },
@@ -36129,7 +36314,7 @@
    ],
    "title": "LTXV Image to Video",
    "tutorialUrl": "https://docs.comfy.org/tutorials/video/ltxv",
-   "usage": 15,
+   "usage": 16,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/ltxv_image_to_video.json"
   },
@@ -39195,7 +39380,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_vidu_q3_image_to_video-1.webp"
    ],
    "title": "Vidu Q3 Image-to-Video with Audio",
-   "usage": 7,
+   "usage": 15,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_vidu_q3_image_to_video.json"
   },
@@ -39636,7 +39821,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_nvidia_rtx_video_enhance-2.webp"
    ],
    "title": "RTX Video Enhance: HDR",
-   "usage": 467,
+   "usage": 454,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_nvidia_rtx_video_enhance.json"
   },
@@ -39724,7 +39909,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_3b_int8_upscale_video-2.webp"
    ],
    "title": "Video Upscale: SeedVR2 3B Int8",
-   "usage": 414,
+   "usage": 417,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_3b_int8_upscale_video.json"
   },
@@ -39785,7 +39970,7 @@
    ],
    "title": "Video Upscale: SeedVR2",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/video-upscale",
-   "usage": 208,
+   "usage": 195,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_video_upscale.json"
   },
@@ -39918,7 +40103,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_starlight_precise25-1.webp"
    ],
    "title": "Video Upscale: Topaz Starlight Precise 2.5",
-   "usage": 183,
+   "usage": 193,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_starlight_precise25.json"
   },
@@ -39972,7 +40157,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_astra2-2.webp"
    ],
    "title": "Video Upscale: Topaz Astra 2 Creative",
-   "usage": 92,
+   "usage": 111,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_astra2.json"
   },
@@ -40033,7 +40218,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_depth_anything3_video_depth_estimation-2.webp"
    ],
    "title": "Depth Map: Depth Anything 3",
-   "usage": 142,
+   "usage": 150,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_depth_anything3_video_depth_estimation.json"
   },
@@ -40098,7 +40283,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_upscale-1.webp"
    ],
    "title": "Upscale: LTX VFX",
-   "usage": 107,
+   "usage": 97,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_upscale.json"
   },
@@ -40165,7 +40350,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_compositing-2.webp"
    ],
    "title": "Compositing: LTX VFX",
-   "usage": 23,
+   "usage": 26,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_compositing.json"
   },
@@ -40245,7 +40430,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_shot_edit-2.webp"
    ],
    "title": "Shot Edit: LTX VFX",
-   "usage": 88,
+   "usage": 110,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_shot_edit.json"
   },
@@ -40310,7 +40495,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_video_upscale-1.webp"
    ],
    "title": "Flux Video Upscale",
-   "usage": 25,
+   "usage": 32,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_video_upscale.json"
   },
@@ -40382,7 +40567,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_lipsync-1.webp"
    ],
    "title": "Lip Sync: MiniMax H3 Max",
-   "usage": 124,
+   "usage": 131,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_lipsync.json"
   },
@@ -40460,7 +40645,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x2_upscale-1.webp"
    ],
    "title": "Video Upscale: RelayVSR 2x",
-   "usage": 129,
+   "usage": 124,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x2_upscale.json"
   },
@@ -40538,7 +40723,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x4_upscale-1.webp"
    ],
    "title": "Video Upscale: RelayVSR 4x",
-   "usage": 450,
+   "usage": 465,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x4_upscale.json"
   },
@@ -40775,7 +40960,7 @@
    ],
    "title": "Video Upscale: Wan 2.2 Creative",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/video-upscale",
-   "usage": 54,
+   "usage": 41,
    "username": "sirolim",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_video_upscale.json"
   },
@@ -40896,7 +41081,7 @@
    ],
    "title": "Video Inpainting: VOID",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/void-video-inpainting",
-   "usage": 91,
+   "usage": 95,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_void_video_inpainting.json"
   },
@@ -40957,7 +41142,7 @@
    ],
    "title": "Video Segmentation: SAM3",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/video-segment-sam3",
-   "usage": 150,
+   "usage": 153,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_video_segment_sam3.json"
   },
@@ -41020,7 +41205,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_edit-2.webp"
    ],
    "title": "Gemini Omni 1.2 Flash: Video Edit",
-   "usage": 38,
+   "usage": 39,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_2_edit.json"
   },
@@ -41387,7 +41572,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_video_extend-1.webp"
    ],
    "title": "Video Extend: Seedance 2.5",
-   "usage": 42,
+   "usage": 46,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_video_extend.json"
   },
@@ -41477,7 +41662,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_horizontal_vertical_extension-2.webp"
    ],
    "title": "Aspect Ratio Extend: Kling O3",
-   "usage": 25,
+   "usage": 20,
    "username": "shane",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_horizontal_vertical_extension.json"
   },
@@ -41584,7 +41769,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_video_enhance-2.webp"
    ],
    "title": "Video Upscale: Topaz Astra Fast",
-   "usage": 67,
+   "usage": 51,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_video_enhance.json"
   },
@@ -41642,7 +41827,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_clarity_ai_crystal_video_upscale-2.webp"
    ],
    "title": "Clarity AI: Crystal Video Upscaler",
-   "usage": 22,
+   "usage": 23,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_clarity_ai_crystal_video_upscale.json"
   },
@@ -41708,7 +41893,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_beeble_switchx_video_edit-2.webp"
    ],
    "title": "Video Edit: Beeble SwitchX",
-   "usage": 96,
+   "usage": 104,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_beeble_switchx_video_edit.json"
   },
@@ -41784,7 +41969,7 @@
    ],
    "title": "Frame Interpolation: FILM or RIFE",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/frame-interpolation",
-   "usage": 33,
+   "usage": 31,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_video_frame_interpolation.json"
   },
@@ -41887,7 +42072,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_remove_video_background-1.webp"
    ],
    "title": "VEED Remove Video Background: Matte Export",
-   "usage": 23,
+   "usage": 20,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_remove_video_background.json"
   },
@@ -42051,7 +42236,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_remove_video_background_transparent-2.webp"
    ],
    "title": "Remove Background: Bria Transparent",
-   "usage": 28,
+   "usage": 27,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_remove_video_background_transparent.json"
   },
@@ -42105,7 +42290,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_h3_flex_t2v-1.webp"
    ],
    "title": "Pika H3 Flex: Text to Video (API)",
-   "usage": 51,
+   "usage": 54,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_h3_flex_t2v.json"
   },
@@ -42275,7 +42460,7 @@
    ],
    "title": "Video Upscale: Real-ESRGAN",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/image-upscale",
-   "usage": 62,
+   "usage": 60,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-gan_upscaler.json"
   },
@@ -42334,7 +42519,7 @@
    ],
    "title": "Depth Map: Depth Anything v2",
    "tutorialUrl": "https://docs.comfy.org/tutorials/utility/preprocessors",
-   "usage": 18,
+   "usage": 17,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-depthAnything-v2-relative-video.json"
   },
@@ -42508,7 +42693,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_1_extend-1.webp"
    ],
    "title": "Video Extend: Gemini Omni 1.1 Flash",
-   "usage": 28,
+   "usage": 26,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini_omni_flash_1_1_extend.json"
   },
@@ -42764,7 +42949,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_lora_video_outpainting-1.webp"
    ],
    "title": "LTX2.3 LoRA: Video Outpainting",
-   "usage": 98,
+   "usage": 89,
    "username": "PurzBeats",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_lora_video_outpainting.json"
   },
@@ -42867,7 +43052,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_lora_restore_archival_footage-1.webp"
    ],
    "title": "Restore Archival Footage - LTX 2.3 Dearchive LoRA",
-   "usage": 35,
+   "usage": 28,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_lora_restore_archival_footage.json"
   },
@@ -42985,7 +43170,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_shane_change_any_objects-1.webp"
    ],
    "title": "Change Any Objects",
-   "usage": 53,
+   "usage": 35,
    "username": "shane",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_shane_change_any_objects.json"
   },
@@ -43763,7 +43948,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_reframe-1.webp"
    ],
    "title": "Reframe: LTX VFX",
-   "usage": 83,
+   "usage": 85,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_reframe.json"
   },
@@ -44044,7 +44229,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_remove_watermark_from_video-1.webp"
    ],
    "title": "Remove Watermark from Video - LTX 2.3 LoRA",
-   "usage": 21,
+   "usage": 20,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_remove_watermark_from_video.json"
   },
@@ -44099,7 +44284,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech-1.webp"
    ],
    "title": "Fish Audio: Text to Speech",
-   "usage": 75,
+   "usage": 82,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech.json"
   },
@@ -44156,7 +44341,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts-1.webp"
    ],
    "title": "Fish Audio: Voice Clone to Speech",
-   "usage": 544,
+   "usage": 558,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts.json"
   },
@@ -44214,7 +44399,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_speech-1.webp"
    ],
    "title": "Eleven v4: Text to Speech",
-   "usage": 481,
+   "usage": 472,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_speech.json"
   },
@@ -44272,7 +44457,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue-1.webp"
    ],
    "title": "Eleven v4: Text to Dialogue",
-   "usage": 30,
+   "usage": 20,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue.json"
   },
@@ -44337,7 +44522,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts-1.webp"
    ],
    "title": "Breeze TTS 2: Text to Speech",
-   "usage": 140,
+   "usage": 132,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts.json"
   },
@@ -44640,7 +44825,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech-1.webp"
    ],
    "title": "ElevenLabs: Text to Speech",
-   "usage": 89,
+   "usage": 92,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech.json"
   },
@@ -44707,7 +44892,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech-1.webp"
    ],
    "title": "Fish Audio S3 Pro: Text to Speech",
-   "usage": 61,
+   "usage": 66,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech.json"
   },
@@ -44815,7 +45000,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual-1.mp3"
    ],
    "title": "Chatter Box: Multilingual Text-to-Speech with Voice Cloning",
-   "usage": 46,
+   "usage": 47,
    "username": "PurzBeats",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual.json"
   },
@@ -44928,7 +45113,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue-1.webp"
    ],
    "title": "ElevenLabs: Text to Dialogue",
-   "usage": 28,
+   "usage": 32,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue.json"
   },
@@ -44993,7 +45178,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech-1.webp"
    ],
    "title": "ElevenLabs: Speech to Speech",
-   "usage": 50,
+   "usage": 48,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech.json"
   },
@@ -45105,7 +45290,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation-2.webp"
    ],
    "title": "ElevenLabs: Voice Isolation",
-   "usage": 22,
+   "usage": 16,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation.json"
   },
@@ -45264,7 +45449,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog-1.mp3"
    ],
    "title": "Chatter Box: Multi-Speaker Conversation with Cloned Voices",
-   "usage": 13,
+   "usage": 15,
    "username": "PurzBeats",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog.json"
   },
@@ -45545,7 +45730,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_speech-1.webp"
    ],
    "title": "Gemini 3.8 Flash: Text to Speech",
-   "usage": 49,
+   "usage": 66,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_speech.json"
   },
@@ -45601,7 +45786,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_dialog-1.webp"
    ],
    "title": "Gemini 3.8 Flash: Text to Dialog",
-   "usage": 0,
+   "usage": 32,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_dialog.json"
   },
@@ -45656,7 +45841,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed-1.webp"
    ],
    "title": "Fish Audio Drama 3: Directed Performance",
-   "usage": 129,
+   "usage": 149,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed.json"
   },
@@ -45777,7 +45962,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a-1.webp"
    ],
    "title": "Seed Audio 1.0: Text + Audio to Audio",
-   "usage": 46,
+   "usage": 34,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a.json"
   },
@@ -45824,7 +46009,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a-1.webp"
    ],
    "title": "Seed Audio 1.5: Text to Audio",
-   "usage": 62,
+   "usage": 78,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a.json"
   },
@@ -45927,7 +46112,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_t2a-1.webp"
    ],
    "title": "Seed Audio 1.0: Text to Audio",
-   "usage": 44,
+   "usage": 30,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_t2a.json"
   },
@@ -46049,7 +46234,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_minimax_music_3-1.webp"
    ],
    "title": "MiniMax Music 3: Text to Music",
-   "usage": 419,
+   "usage": 398,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_minimax_music_3.json"
   },
@@ -46115,7 +46300,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_sft-1.webp"
    ],
    "title": "ACE-Step 1.5XL SFT: Text to Music",
-   "usage": 128,
+   "usage": 130,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_sft.json"
   },
@@ -46183,7 +46368,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_video_to_sfx-1.webp"
    ],
    "title": "Mirelo SFX 2.0: Video to SFX",
-   "usage": 101,
+   "usage": 128,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_video_to_sfx.json"
   },
@@ -46226,7 +46411,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_text_to_sfx-1.webp"
    ],
    "title": "Mirelo SFX 2.0: Text to SFX",
-   "usage": 125,
+   "usage": 123,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_text_to_sfx.json"
   },
@@ -46293,7 +46478,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium-1.webp"
    ],
    "title": "Stable Audio 3.0 Medium",
-   "usage": 94,
+   "usage": 101,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium.json"
   },
@@ -46360,7 +46545,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium_base-1.webp"
    ],
    "title": "Stable Audio 3.0 Medium Base",
-   "usage": 54,
+   "usage": 61,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium_base.json"
   },
@@ -46428,7 +46613,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_turbo-1.webp"
    ],
    "title": "ACE-Step 1.5XL Turbo: Text to Music",
-   "usage": 233,
+   "usage": 223,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_turbo.json"
   },
@@ -46479,7 +46664,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_checkpoint-1.mp3"
    ],
    "title": "ACE-Step 1.5 Music Generation AIO",
-   "usage": 57,
+   "usage": 55,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_checkpoint.json"
   },
@@ -46547,7 +46732,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split-1.mp3"
    ],
    "title": "ACE-Step 1.5 Music Generation Workflow",
-   "usage": 29,
+   "usage": 26,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split.json"
   },
@@ -46592,7 +46777,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_sound_effects-1.webp"
    ],
    "title": "ElevenLabs: Text to Sound Effects",
-   "usage": 183,
+   "usage": 198,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_sound_effects.json"
   },
@@ -46644,7 +46829,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_music-1.webp"
    ],
    "title": "Pika Music: Text to Music",
-   "usage": 117,
+   "usage": 110,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_music.json"
   },
@@ -46696,7 +46881,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_sfx-1.webp"
    ],
    "title": "Pika: Text to Sound Effects",
-   "usage": 112,
+   "usage": 107,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_sfx.json"
   },
@@ -46744,7 +46929,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_music1_5-1.webp"
    ],
    "title": "Sonilo Music 1.5: Lyrics to Song",
-   "usage": 85,
+   "usage": 83,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_music1_5.json"
   },
@@ -46786,7 +46971,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_t2m-1.webp"
    ],
    "title": "Sonilo: Text to Music Generation",
-   "usage": 69,
+   "usage": 67,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_t2m.json"
   },
@@ -46845,7 +47030,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_v2m-1.webp"
    ],
    "title": "Sonilo: Video Soundtrack Generation",
-   "usage": 49,
+   "usage": 46,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_sonilo_v2m.json"
   },
@@ -46899,7 +47084,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_melbandroformer_audio_separation-1.webp"
    ],
    "title": "MelBandRoFormer Audio Separation",
-   "usage": 14,
+   "usage": 16,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_melbandroformer_audio_separation.json"
   },
@@ -46949,7 +47134,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-audioseparation-1.webp"
    ],
    "title": "Audio Separation",
-   "usage": 26,
+   "usage": 19,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility-audioseparation.json"
   },
@@ -47230,7 +47415,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_4b-1.mp3"
    ],
    "title": "ACE-Step 1.5 Music Generation (4B LLM )",
-   "usage": 51,
+   "usage": 43,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_4b.json"
   },
@@ -47365,7 +47550,7 @@
    ],
    "title": "ACE Step v1 M2M Editing",
    "tutorialUrl": "https://docs.comfy.org/tutorials/audio/ace-step/ace-step-v1",
-   "usage": 24,
+   "usage": 22,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_m2m_editing.json"
   },
@@ -47654,7 +47839,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_trellis2_image_to_model-1.webp"
    ],
    "title": "Pixal3D & TRELLIS.2: Image to Model",
-   "usage": 538,
+   "usage": 516,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_trellis2_image_to_model.json"
   },
@@ -47748,7 +47933,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_idol_image_to_gaussian_splat-1.webp"
    ],
    "title": "Idol: Image to Gaussian Splat",
-   "usage": 185,
+   "usage": 171,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_idol_image_to_gaussian_splat.json"
   },
@@ -47859,7 +48044,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_multi_views-1.webp"
    ],
    "title": "Pixal3D: Multi Views to 3D",
-   "usage": 206,
+   "usage": 211,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_multi_views.json"
   },
@@ -48004,7 +48189,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_ultratex_texture_3d_model-2.webp"
    ],
    "title": "UltraTex: Texture a 3D Model",
-   "usage": 235,
+   "usage": 237,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_ultratex_texture_3d_model.json"
   },
@@ -48097,7 +48282,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_triposplat_image_to_gaussian_splat-1.webp"
    ],
    "title": "TripoSplat: Image to Gaussian Splat",
-   "usage": 148,
+   "usage": 162,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_triposplat_image_to_gaussian_splat.json"
   },
@@ -48162,7 +48347,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_multiview_to_model-2.webp"
    ],
    "title": "Tripo P2: Multiview to Model",
-   "usage": 68,
+   "usage": 54,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_multiview_to_model.json"
   },
@@ -48222,7 +48407,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_image_to_model-2.webp"
    ],
    "title": "Tripo P2: Image to Model",
-   "usage": 76,
+   "usage": 73,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_image_to_model.json"
   },
@@ -48279,7 +48464,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_image_to_model-1.webp"
    ],
    "title": "Tripo H3.1: Image to Model",
-   "usage": 58,
+   "usage": 51,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_image_to_model.json"
   },
@@ -48351,7 +48536,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_image_to_model-1.webp"
    ],
    "title": "Tripo H3.5: Image to Model",
-   "usage": 119,
+   "usage": 154,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_image_to_model.json"
   },
@@ -48437,7 +48622,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_sam3d_body-1.webp"
    ],
    "title": "SAM 3D Body: 3D Human Mesh Extraction From Video",
-   "usage": 124,
+   "usage": 119,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_sam3d_body.json"
   },
@@ -48500,7 +48685,7 @@
    ],
    "title": "HY 3D 2.1: Single View to Model",
    "tutorialUrl": "",
-   "usage": 135,
+   "usage": 140,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d-v2.1.json"
   },
@@ -48581,7 +48766,7 @@
    ],
    "title": "HY 3D 2.0 MV",
    "tutorialUrl": "",
-   "usage": 70,
+   "usage": 79,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model.json"
   },
@@ -48644,7 +48829,7 @@
    ],
    "title": "HY 3D 2.0",
    "tutorialUrl": "",
-   "usage": 16,
+   "usage": 14,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_image_to_model.json"
   },
@@ -48707,7 +48892,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_1_image_to_model-2.webp"
    ],
    "title": "Meshy 7.1: Image to 3D",
-   "usage": 114,
+   "usage": 110,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_1_image_to_model.json"
   },
@@ -48837,7 +49022,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_image_to_model-1.webp"
    ],
    "title": "Meshy 7: Image to 3D",
-   "usage": 41,
+   "usage": 40,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_image_to_model.json"
   },
@@ -48892,7 +49077,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_t2_5_smart_topology_i2m-2.webp"
    ],
    "title": "Meshy T2.5: Image to Model (Smart Topology)",
-   "usage": 51,
+   "usage": 46,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_t2_5_smart_topology_i2m.json"
   },
@@ -48961,7 +49146,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_multiview_to_model-1.webp"
    ],
    "title": "Tripo H3.1: Multiview to Model",
-   "usage": 54,
+   "usage": 32,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_multiview_to_model.json"
   },
@@ -49051,7 +49236,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_multiview_to_model-1.webp"
    ],
    "title": "Tripo H3.5: Multiview to Model",
-   "usage": 37,
+   "usage": 48,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_multiview_to_model.json"
   },
@@ -49235,7 +49420,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_moge_perspective_to_mesh-1.webp"
    ],
    "title": "MoGe: Perspective Geometry Estimation",
-   "usage": 37,
+   "usage": 38,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_moge_perspective_to_mesh.json"
   },
@@ -49288,7 +49473,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_gen2_5_image_to_3d-1.webp"
    ],
    "title": "Rodin Gen2.5: Image to Model",
-   "usage": 17,
+   "usage": 22,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_gen2_5_image_to_3d.json"
   },
@@ -49344,7 +49529,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model-1.webp"
    ],
    "title": "Hy3D: Image to Model",
-   "usage": 32,
+   "usage": 33,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model.json"
   },
@@ -49437,7 +49622,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model-1.webp"
    ],
    "title": "Hy3D 3.6: Image to Model",
-   "usage": 64,
+   "usage": 74,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model.json"
   },
@@ -49548,7 +49733,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model-1.webp"
    ],
    "title": "Hy3D 3.6: Multiview to Model",
-   "usage": 48,
+   "usage": 57,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model.json"
   },
@@ -49714,7 +49899,7 @@
    ],
    "title": "HY 3D 2.0 MV Turbo",
    "tutorialUrl": "",
-   "usage": 21,
+   "usage": 19,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model_turbo.json"
   },
@@ -49992,7 +50177,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_i2m-1.webp"
    ],
    "title": "Patina: Image to Material",
-   "usage": 19,
+   "usage": 15,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_i2m.json"
   },
@@ -50075,7 +50260,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_multi_image_to_model-1.webp"
    ],
    "title": "Meshy 6: Multi-Image to Model",
-   "usage": 28,
+   "usage": 19,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_multi_image_to_model.json"
   },
@@ -50580,7 +50765,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_mjm_image_to_3d-2.webp"
    ],
    "title": "Generate 3D Model From Single Image",
-   "usage": 29,
+   "usage": 16,
    "username": "Julien | MJM",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_mjm_image_to_3d.json"
   },
@@ -51463,7 +51648,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_extract-1.webp"
    ],
    "title": "Patina: Material Extract",
-   "usage": 36,
+   "usage": 31,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_extract.json"
   },
@@ -51516,7 +51701,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_image_to_svg-1.webp"
    ],
    "title": "Ideogram Vector 1: Image to SVG",
-   "usage": 68,
+   "usage": 72,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_image_to_svg.json"
   },
@@ -51615,7 +51800,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_v4_1_text_to_vector-1.webp"
    ],
    "title": "Recraft 4.1: Text to Vector",
-   "usage": 47,
+   "usage": 49,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_v4_1_text_to_vector.json"
   },
@@ -51961,7 +52146,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_text_to_svg-1.webp"
    ],
    "title": "Ideogram Vector 1: Text to SVG",
-   "usage": 15,
+   "usage": 21,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_text_to_svg.json"
   },
@@ -52074,7 +52259,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/llm_qwen3vl_text_gen-1.webp"
    ],
    "title": "Qwen3-VL: Text Generation",
-   "usage": 160,
+   "usage": 158,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/llm_qwen3vl_text_gen.json"
   },
@@ -52129,7 +52314,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openrouter_grok4_5-1.webp"
    ],
    "title": "Grok: Grok 4.5",
-   "usage": 73,
+   "usage": 67,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openrouter_grok4_5.json"
   },
@@ -52184,7 +52369,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_anthropic_claude_opus_5_5-1.webp"
    ],
    "title": "Claude: Opus 5.5",
-   "usage": 18,
+   "usage": 16,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_anthropic_claude_opus_5_5.json"
   },
@@ -52530,7 +52715,7 @@
    ],
    "title": "Gemma4: Text Generation",
    "tutorialUrl": "https://docs.comfy.org/tutorials/llm/gemma4/gemma4",
-   "usage": 49,
+   "usage": 47,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/llm_gemma4_text_gen.json"
   },
@@ -52807,7 +52992,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openrouter_gpt5_6_sol-1.webp"
    ],
    "title": "GPT-5.6: Sol",
-   "usage": 20,
+   "usage": 19,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openrouter_gpt5_6_sol.json"
   },
@@ -52862,7 +53047,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt6_astra-1.webp"
    ],
    "title": "GPT-6 Astra",
-   "usage": 43,
+   "usage": 34,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt6_astra.json"
   },
@@ -52916,7 +53101,7 @@
    ],
    "title": "OpenAI: ChatGPT",
    "tutorialUrl": "",
-   "usage": 35,
+   "usage": 31,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_chat.json"
   },
@@ -53072,7 +53257,7 @@
    ],
    "title": "Qwen3.0: Text Generation",
    "tutorialUrl": "https://docs.comfy.org/tutorials/llm/qwen/qwen3",
-   "usage": 24,
+   "usage": 25,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/llm_qwen3_text_gen.json"
   },
@@ -53290,7 +53475,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openrouter_llm-1.webp"
    ],
    "title": "OpenRouter LLM",
-   "usage": 53,
+   "usage": 52,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openrouter_llm.json"
   },
@@ -53344,7 +53529,7 @@
    ],
    "title": "Google Gemini",
    "tutorialUrl": "",
-   "usage": 26,
+   "usage": 24,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_gemini.json"
   },
@@ -54516,7 +54701,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-product_scene_relight-2.webp"
    ],
    "title": "Composite your Product + Scene and Relight",
-   "usage": 21,
+   "usage": 20,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-product_scene_relight.json"
   },
@@ -54601,7 +54786,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_vton-1.webp"
    ],
    "title": "Character + Clothing (OOTD) Flat Lay to Studio Photoshoot",
-   "usage": 39,
+   "usage": 35,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-fashion_shoot_vton.json"
   },
@@ -54831,7 +55016,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_image_speech_to_video-1.webp"
    ],
    "title": "Generate UGC Video With Voice Clone",
-   "usage": 53,
+   "usage": 52,
    "username": "sirolim",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_image_speech_to_video.json"
   },
@@ -55133,7 +55318,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_product_holding-2.webp"
    ],
    "title": "Bria: Product Holding",
-   "usage": 30,
+   "usage": 28,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_product_holding.json"
   },
@@ -55308,7 +55493,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-qwen_image_edit-crop_and_stitch-fusion-2.webp"
    ],
    "title": "Relight Composited Product",
-   "usage": 17,
+   "usage": 16,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-qwen_image_edit-crop_and_stitch-fusion.json"
   },
@@ -55454,7 +55639,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_sferro21_product_ad.app-1.webp"
    ],
    "title": "Product Ad Cinematic Sequence Generator",
-   "usage": 56,
+   "usage": 102,
    "username": "sferro21",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_sferro21_product_ad.app.json"
   },
@@ -55980,7 +56165,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_character_swap-2.webp"
    ],
    "title": "MiniMax-H3-Image: Character Swap",
-   "usage": 4165,
+   "usage": 4088,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_character_swap.json"
   },
@@ -56052,7 +56237,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_h3-1.webp"
    ],
    "title": "VEED Fabric H3: Talking Photo",
-   "usage": 32,
+   "usage": 36,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_h3.json"
   },
@@ -56126,7 +56311,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_creatify_aurora_2_avatar-1.webp"
    ],
    "title": "Creatify Aurora 2.0: Talking Avatar",
-   "usage": 15,
+   "usage": 19,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_creatify_aurora_2_avatar.json"
   },
@@ -56263,7 +56448,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_purz_wan22_animate_auto_character_replace-2.webp"
    ],
    "title": "Wan2.2 Animate: Automatic Character Replacement",
-   "usage": 639,
+   "usage": 663,
    "username": "PurzBeats",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_purz_wan22_animate_auto_character_replace.json"
   },
@@ -56360,7 +56545,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-wan2_1_infinitetalk_music-1.webp"
    ],
    "title": "Audio-Driven Character Lip Sync Video",
-   "usage": 247,
+   "usage": 249,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-wan2_1_infinitetalk_music.json"
   },
@@ -56432,7 +56617,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_i2v-1.webp"
    ],
    "title": "HeyGen Avatar 6: Photo to Video",
-   "usage": 355,
+   "usage": 341,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_i2v.json"
   },
@@ -56524,7 +56709,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-1_click_multiple_character_angles-v1.0-1.webp"
    ],
    "title": "1 Click Multiple Character Angles",
-   "usage": 173,
+   "usage": 193,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-1_click_multiple_character_angles-v1.0.json"
   },
@@ -56585,7 +56770,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_i2v-1.webp"
    ],
    "title": "HeyGen Video 1.0: Image to Video",
-   "usage": 136,
+   "usage": 141,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_i2v.json"
   },
@@ -56644,7 +56829,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-character_sheet-1.webp"
    ],
    "title": "360 Full-body Turnaround",
-   "usage": 247,
+   "usage": 246,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-character_sheet.json"
   },
@@ -56780,7 +56965,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_r2v-1.webp"
    ],
    "title": "HeyGen Video 1.0: Reference to Video",
-   "usage": 51,
+   "usage": 52,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_video_1_r2v.json"
   },
@@ -56868,7 +57053,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-1_click_multiple_scene_angles-v1.0-1.webp"
    ],
    "title": "1 click Multiple Scene Angles",
-   "usage": 166,
+   "usage": 171,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-1_click_multiple_scene_angles-v1.0.json"
   },
@@ -56973,7 +57158,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_ic_lora_ingredients-1.webp"
    ],
    "title": "LTX-2.3 IC-LoRA: Reference Sheet Control",
-   "usage": 63,
+   "usage": 60,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_ic_lora_ingredients.json"
   },
@@ -57046,7 +57231,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_id2v-1.webp"
    ],
    "title": "HeyGen Avatar 6: Identity to Video",
-   "usage": 28,
+   "usage": 33,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_avatar_6_id2v.json"
   },
@@ -57193,7 +57378,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-multiple_consistent_shots-nb_pro-1.webp"
    ],
    "title": "Single Image to Multiple Consistent Shots",
-   "usage": 22,
+   "usage": 21,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-multiple_consistent_shots-nb_pro.json"
   },
@@ -57342,7 +57527,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_rob_split_stack_qwen_multi_wan22-1.webp"
    ],
    "title": "1 image input Split Stack - Qwen Multiangle + Wan 2.2",
-   "usage": 31,
+   "usage": 33,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_rob_split_stack_qwen_multi_wan22.json"
   },
@@ -57453,7 +57638,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_portrait_light_migration.app-2.webp"
    ],
    "title": "Portrait Relight",
-   "usage": 46,
+   "usage": 39,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_rob_portrait_light_migration.app.json"
   },
@@ -57870,7 +58055,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_purz_wan22_animate_auto_full_scene-2.webp"
    ],
    "title": "Wan Animate 2.2 Character Replacement Workflow",
-   "usage": 21,
+   "usage": 24,
    "username": "PurzBeats",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_purz_wan22_animate_auto_full_scene.json"
   },
@@ -59236,7 +59421,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-3D_logo_texture_animation-1.webp"
    ],
    "title": "Dynamic 3D Logo Animations",
-   "usage": 16,
+   "usage": 15,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-3D_logo_texture_animation.json"
   },
@@ -59332,7 +59517,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-sprite_sheet-1.webp"
    ],
    "title": "Sprite Sheet Generator",
-   "usage": 43,
+   "usage": 39,
    "username": "hellorob",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-sprite_sheet.json"
   },

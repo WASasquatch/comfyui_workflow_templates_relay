@@ -2,7 +2,7 @@
 
 [← All categories](../README.md) · [All templates](../all.md)
 
-59 templates · Foundation.
+60 templates · Foundation.
 
 | Preview | Template | Models | Date |
 |---|---|---|---|
@@ -65,3 +65,4 @@
 | <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_lotus_depth_v1_1-1.webp" width="200" alt="Depth Estimation: Lotus"> | **[Depth Estimation: Lotus](image_lotus_depth_v1_1.md)**<br>Run Lotus Depth in ComfyUI for zero-shot, efficient monocular depth estimation with high detail retention.<br><sub>image · open source · 1.9 GB</sub> | SD1.5, Stability | 2025-05-21 |
 | <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_pid_latent_upscale_dit-1.webp" width="200" alt="Image Upscale: PiD Latent Decode"> | **[Image Upscale: PiD Latent Decode](utility_pid_latent_upscale_dit.md)**<br>Input a latent image from a diffusion model and select a PiD checkpoint. Generate a high-resolution decoded image with 4x or 8x upscaling in a single pass.<br><sub>image · open source · 24.2 GB</sub> | PiD | 2026-05-19 |
 | <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_image_upscale_supir-1.webp" width="200" alt="Image Restoration: SUPIR"> | **[Image Restoration: SUPIR](utility_image_upscale_supir.md)**<br>Restore and enhance images using SUPIR's generative prior and text guidance. Accepts image and optional text prompts for intelligent restoration with high-quality results.<br><sub>image · open source · 17.8 GB</sub> | SUPIR | 2026-04-20 |
+| <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split-1.webp" width="200" alt="Layer Decomposition: Nano Banana Pro 3"> | **[Layer Decomposition: Nano Banana Pro 3](api_nano_banana_pro_3_layer_split.md)**<br>Split an image into editable layers with Nano Banana Pro 3: one call returns a clean background plate plus each subject on its own full-canvas transparent layer, three to six images in total. Ask for a single subject instead and the same node isolates it onto a transparent PNG. Ideal for design iteration, e-commerce asset breakdown and element-level retouching.<br><sub>image · API</sub> | Nano Banana Pro 3 | 2026-12-08 |

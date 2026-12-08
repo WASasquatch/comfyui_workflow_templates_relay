@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-823 templates.
+826 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -387,6 +387,7 @@
 | [Krea-2 Int8: Text to Image](image/image_krea2_turbo_t2i_int8.md) | Image | image | Krea 2 | Text to Image, Int8 | 2026-07-08 | open source |
 | [Krea-2: Text to Image](image/image_krea2_turbo_t2i.md) | Image | image | Krea 2 | Text to Image | 2026-06-24 | open source |
 | [Krea2: Text to Image](image/api_krea2_t2i.md) | Image | image | Krea 2 | API, Text to Image | 2026-05-27 | API |
+| [Layer Decomposition: Nano Banana Pro 3](image-tools/api_nano_banana_pro_3_layer_split.md) | Image Tools | image | Nano Banana Pro 3 | API, Layer Decompose | 2026-12-08 | API |
 | [Layer Decomposition: Qwen-Image-Layered](image-tools/image_qwen_image_layered.md) | Image Tools | image | Qwen-Image-Layered | Layer Decompose | 2025-12-22 | open source |
 | [Layer Decomposition: Qwen-Image-Layered Control](image-tools/image_qwen_image_layered_control.md) | Image Tools | image | Qwen-Image-Layered | Layer Decompose | 2026-01-15 | open source |
 | [Layer Decomposition: Seedream 5.0 Pro](image-tools/api_bytedance_seedream_5_0_layer_separation.md) | Image Tools | image | Seedream 5.0 Pro | API, Layer Decompose | 2026-08-07 | API |
@@ -502,6 +503,8 @@
 | [Nano Banana 2: Image Edit](image/api_google_nano_banana2_image_edit.md) | Image | image | Google, Nano Banana 2 | API, Image Edit | 2026-02-26 | API |
 | [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) | Image | image | Nano Banana 2 | API, Text to Image | 2026-06-16 | API |
 | [Nano Banana Pro](image/api_nano_banana_pro.md) | Image | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Image, Image Edit | 2025-11-21 | API |
+| [Nano Banana Pro 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana Pro 3 | API, Image, Image Edit | 2026-12-08 | API |
+| [Nano Banana Pro 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) | Image | image | Nano Banana Pro 3 | API, Image, Text to Image | 2026-12-08 | API |
 | [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) | Image | image | OmniGen | Anime, Image, Text to Image | 2025-10-10 | open source |
 | [NewBie Exp0.1: Anime Generation](image/image_newbieimage_exp0_1-t2i.md) | Image | image | NewBie | Anime, Image, Text to Image | 2025-12-19 | open source |
 | [Noise Injected VideoGen](video/templates_mjm_Injected.md) | Video | video | SD1.5 | Video, Image to Video | 2026-03-02 | open source |

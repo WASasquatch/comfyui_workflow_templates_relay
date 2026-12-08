@@ -24,7 +24,7 @@
 | Date | 2026-01-26 |
 | Author | hellorob |
 | Min ComfyUI version | 0.36.0 |
-| Usage | 22 |
+| Usage | 21 |
 | Nodes | 94 |
 
 ## Inputs & outputs

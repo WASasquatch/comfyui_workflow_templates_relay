@@ -104,6 +104,7 @@ Model families as declared in `index.json`.
 | [Kandinsky](#kandinsky) | 3 |
 | [MAGI-2](#magi-2) | 3 |
 | [Marigold v2](#marigold-v2) | 3 |
+| [Nano Banana Pro 3](#nano-banana-pro-3) | 3 |
 | [OmniGen](#omnigen) | 3 |
 | [Qwen-Image 2512](#qwen-image-2512) | 3 |
 | [SAM3](#sam3) | 3 |
@@ -1575,6 +1576,14 @@ Model families as declared in `index.json`.
 - [Albedo Estimation: Marigold V2](image-tools/image_marigold_v2_albedo_estimation.md) — Image Tools
 - [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) — Image Tools
 - [Surface Normal Estimation: Marigold V2](image-tools/image_marigold_v2_surface_normal_estimation.md) — Image Tools
+
+<a id="nano-banana-pro-3"></a>
+
+## Nano Banana Pro 3
+
+- [Layer Decomposition: Nano Banana Pro 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
+- [Nano Banana Pro 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
+- [Nano Banana Pro 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 
 <a id="omnigen"></a>
 

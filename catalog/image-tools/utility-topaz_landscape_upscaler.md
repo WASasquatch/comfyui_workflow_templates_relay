@@ -24,7 +24,7 @@
 | Date | 2026-02-02 |
 | Author | ComfyUI |
 | Min ComfyUI version | 0.30.2 |
-| Usage | 46 |
+| Usage | 42 |
 | Nodes | 7 |
 
 ## Inputs & outputs

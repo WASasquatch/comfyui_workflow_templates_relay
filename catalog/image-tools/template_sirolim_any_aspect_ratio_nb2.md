@@ -24,7 +24,7 @@
 | Date | 2026-03-08 |
 | Author | sirolim |
 | Min ComfyUI version | 0.20.3 |
-| Usage | 20 |
+| Usage | 25 |
 | Nodes | 22 |
 
 ## Inputs & outputs

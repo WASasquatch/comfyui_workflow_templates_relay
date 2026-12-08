@@ -2,22 +2,22 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@16779bd`](https://github.com/Comfy-Org/workflow_templates/tree/16779bd76e7247f0875feb9776d079aef3d3e598/templates) (upstream commit 2026-12-08).
+Generated from [`Comfy-Org/workflow_templates@6c27c34`](https://github.com/Comfy-Org/workflow_templates/tree/6c27c3440b9a553b6eac75a6f1cbccf31fcb955a/templates) (upstream commit 2026-12-09).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**823 templates** in 13 categories (328 open source, 495 API).
+**826 templates** in 13 categories (328 open source, 498 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1893 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 823 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 1899 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 826 workflow JSONs in that folder.
 
 ## Categories
 
 | Group | Category | Templates | Output | Gallery |
 |---|---|---|---|---|
-| Foundation | [Image](#dir-image) | 237 | image | [thumbnails](catalog/image/README.md) |
-| Foundation | [Image Tools](#dir-image-tools) | 59 | image | [thumbnails](catalog/image-tools/README.md) |
+| Foundation | [Image](#dir-image) | 239 | image | [thumbnails](catalog/image/README.md) |
+| Foundation | [Image Tools](#dir-image-tools) | 60 | image | [thumbnails](catalog/image-tools/README.md) |
 | Foundation | [Video](#dir-video) | 231 | video | [thumbnails](catalog/video/README.md) |
 | Foundation | [Video Tools](#dir-video-tools) | 64 | video | [thumbnails](catalog/video-tools/README.md) |
 | Foundation | [Speech & Voice](#dir-speech-voice) | 34 | audio | [thumbnails](catalog/speech-voice/README.md) |
@@ -44,7 +44,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-image"></a>
 
-### Image (237)
+### Image (239)
 
 [Gallery with thumbnails](catalog/image/README.md)
 
@@ -287,12 +287,14 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Apply Glitch And Distortion Effects](catalog/image/templates_purz_image_glitch.md) | None | image | open source | 2026-03-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_purz_image_glitch.json) |
 | [Recraft: Style Control Image Generation](catalog/image/api_recraft_image_gen_with_style_control.md) | Recraft | image | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_image_gen_with_style_control.json) |
 | [Qwen Image Edit 2511: SYSTMS ACTION LoRA](catalog/image/template_qwen_image_edit_2511_systms_action.md) | Qwen Image Edit 2511 | image | open source | 2026-05-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_image_edit_2511_systms_action.json) |
+| [Nano Banana Pro 3: Text to Image](catalog/image/api_nano_banana_pro_3_t2i.md) | Nano Banana Pro 3 | image | API | 2026-12-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_t2i.json) |
+| [Nano Banana Pro 3: Image Edit](catalog/image/api_nano_banana_pro_3_image_edit.md) | Nano Banana Pro 3 | image | API | 2026-12-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_image_edit.json) |
 
 [↑ Top](#categories)
 
 <a id="dir-image-tools"></a>
 
-### Image Tools (59)
+### Image Tools (60)
 
 [Gallery with thumbnails](catalog/image-tools/README.md)
 
@@ -357,6 +359,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Depth Estimation: Lotus](catalog/image-tools/image_lotus_depth_v1_1.md) | SD1.5, Stability | image | open source | 2025-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_lotus_depth_v1_1.json) |
 | [Image Upscale: PiD Latent Decode](catalog/image-tools/utility_pid_latent_upscale_dit.md) | PiD | image | open source | 2026-05-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_pid_latent_upscale_dit.json) |
 | [Image Restoration: SUPIR](catalog/image-tools/utility_image_upscale_supir.md) | SUPIR | image | open source | 2026-04-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_image_upscale_supir.json) |
+| [Layer Decomposition: Nano Banana Pro 3](catalog/image-tools/api_nano_banana_pro_3_layer_split.md) | Nano Banana Pro 3 | image | API | 2026-12-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split.json) |
 
 [↑ Top](#categories)
 
