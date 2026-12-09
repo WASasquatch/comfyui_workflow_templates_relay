@@ -1,10 +1,10 @@
-# Layer Decomposition: Nano Banana Pro 3
+# Layer Decomposition: Nano Banana 3
 
 [← Image Tools](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_nano_banana_pro_3_layer_split)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split-1.webp" width="360" alt="Layer Decomposition: Nano Banana Pro 3 api_nano_banana_pro_3_layer_split-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split-1.webp" width="360" alt="Layer Decomposition: Nano Banana 3 api_nano_banana_pro_3_layer_split-1.webp">
 
-> Split an image into editable layers with Nano Banana Pro 3: one call returns a clean background plate plus each subject on its own full-canvas transparent layer, three to six images in total. Ask for a single subject instead and the same node isolates it onto a transparent PNG. Ideal for design iteration, e-commerce asset breakdown and element-level retouching.
+> Split an image into editable layers with Nano Banana 3: one call returns a clean background plate plus each subject on its own full-canvas transparent layer, three to six images in total. Ask for a single subject instead and the same node isolates it onto a transparent PNG. Ideal for design iteration, e-commerce asset breakdown and element-level retouching.
 
 ## Get the workflow
 
@@ -18,7 +18,7 @@
 | Name | `api_nano_banana_pro_3_layer_split` |
 | Category | Foundation › Image Tools |
 | Output | image |
-| Models | Nano Banana Pro 3 |
+| Models | Nano Banana 3 |
 | Tags | API, Layer Decompose |
 | Type | API |
 | Date | 2026-12-08 |

@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-420 distinct model files referenced by template workflows (from node `properties.models`). Place each file in `ComfyUI/models/<folder>/`.
+421 distinct model files referenced by template workflows (from node `properties.models`). Place each file in `ComfyUI/models/<folder>/`.
 
 | File | Folder | Download | Used by |
 |---|---|---|---|
@@ -11,6 +11,7 @@
 | `wav2vec2_large_english_fp16.safetensors` | `audio_encoders` | [link](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/audio_encoders/wav2vec2_large_english_fp16.safetensors) | [Wan2.2-S2V Audio-Driven Video Generation](video/video_wan2_2_14B_s2v.md) |
 | `whisper_large_v3_fp16.safetensors` | `audio_encoders` | [link](https://huggingface.co/Comfy-Org/HuMo_ComfyUI/resolve/main/split_files/audio_encoders/whisper_large_v3_fp16.safetensors) | [HuMo Video Generation](video/video_humo.md) |
 | `birefnet.safetensors` | `background_removal` | [link](https://huggingface.co/Comfy-Org/BiRefNet/resolve/main/background_removal/birefnet.safetensors) | [Idol: Image to Gaussian Splat](3d-model/3d_idol_image_to_gaussian_splat.md), [Pixal3D: Multi Views to 3D](3d-model/3d_pixal3d_multi_views.md), [Pixal3D & TRELLIS.2: Image to Model](3d-model/3d_pixal3d_trellis2_image_to_model.md), [TripoSplat: Image to Gaussian Splat](3d-model/3d_triposplat_image_to_gaussian_splat.md), [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md), [Remove Background: BiRefNet](image-tools/utility_birefnet_remove_background.md) |
+| `birefnet_v2_dis5k_bf16.safetensors` | `background_removal` | [link](https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/main/background_removal/birefnet_v2_dis5k_bf16.safetensors) | [Remove Background: BiRefNet v2](image-tools/utility_birefnet_v2_remove_background.md) |
 | `ace_step_1.5_turbo_aio.safetensors` | `checkpoints` | [link](https://huggingface.co/Comfy-Org/ace_step_1.5_ComfyUI_files/resolve/main/checkpoints/ace_step_1.5_turbo_aio.safetensors) | [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) |
 | `ace_step_v1_3.5b.safetensors` | `checkpoints` | [link](https://huggingface.co/Comfy-Org/ACE-Step_ComfyUI_repackaged/resolve/main/all_in_one/ace_step_v1_3.5b.safetensors?download=true) | [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md), [ACE-Step v1 Text to Instrumentals Music](music-sfx/audio_ace_step_1_t2a_instrumentals.md), [ACE Step v1 Text to Song](music-sfx/audio_ace_step_1_t2a_song.md) |
 | `flux1-dev-fp8.safetensors` | `checkpoints` | [link](https://huggingface.co/Comfy-Org/flux1-dev/resolve/main/flux1-dev-fp8.safetensors) | [Flux.1 Dev USO Reference Image Generation](image/flux1_dev_uso_reference_image_gen.md) |

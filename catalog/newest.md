@@ -2,18 +2,19 @@
 
 [← Catalog](README.md)
 
-826 templates.
+827 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
-| [Nano Banana Pro 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) | Image | image | Nano Banana Pro 3 | API, Image, Text to Image | 2026-12-08 | API |
-| [Layer Decomposition: Nano Banana Pro 3](image-tools/api_nano_banana_pro_3_layer_split.md) | Image Tools | image | Nano Banana Pro 3 | API, Layer Decompose | 2026-12-08 | API |
-| [Nano Banana Pro 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana Pro 3 | API, Image, Image Edit | 2026-12-08 | API |
+| [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) | Image | image | Nano Banana 3 | API, Image, Text to Image | 2026-12-08 | API |
+| [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) | Image Tools | image | Nano Banana 3 | API, Layer Decompose | 2026-12-08 | API |
+| [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana 3 | API, Image, Image Edit | 2026-12-08 | API |
 | [HappyWan: Video Extension](video-tools/api_happywan_video_extend.md) | Video Tools | video | HappyWan | API, Video Extension | 2026-12-08 | API |
 | [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) | Video Tools | video | HappyWan | API, Video Edit | 2026-12-07 | API |
 | [HappyWan: Text to Video](video/api_happywan_t2v.md) | Video | video | HappyWan | API, Text to Video | 2026-12-07 | API |
 | [HappyWan: Reference to Video](video/api_happywan_r2v.md) | Video | video | HappyWan | API, Reference to Video | 2026-12-07 | API |
 | [HappyWan: Image to Video](video/api_happywan_i2v.md) | Video | video | HappyWan | API, Image to Video | 2026-12-07 | API |
+| [Remove Background: BiRefNet v2](image-tools/utility_birefnet_v2_remove_background.md) | Image Tools | image | BiRefNet v2 | Remove Background | 2026-12-06 | open source |
 | [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
 | [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
 | [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) | Video Tools | video | LTX-2.5 | API, Video, Video Edit | 2026-12-04 | API |

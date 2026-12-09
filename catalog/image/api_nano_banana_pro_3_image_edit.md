@@ -1,10 +1,10 @@
-# Nano Banana Pro 3: Image Edit
+# Nano Banana 3: Image Edit
 
 [← Image](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_nano_banana_pro_3_image_edit)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_image_edit-1.webp" width="360" alt="Nano Banana Pro 3: Image Edit api_nano_banana_pro_3_image_edit-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_image_edit-1.webp" width="360" alt="Nano Banana 3: Image Edit api_nano_banana_pro_3_image_edit-1.webp">
 
-> Edit images with Nano Banana Pro 3: load a picture, describe the change in plain language, and the workflow returns the edited image. Up to 14 references per call, native alpha for cut-outs, and auto aspect ratio that follows the first input.
+> Edit images with Nano Banana 3: load a picture, describe the change in plain language, and the workflow returns the edited image. Up to 14 references per call, native alpha for cut-outs, and auto aspect ratio that follows the first input.
 
 ## Get the workflow
 
@@ -18,7 +18,7 @@
 | Name | `api_nano_banana_pro_3_image_edit` |
 | Category | Foundation › Image |
 | Output | image |
-| Models | Nano Banana Pro 3 |
+| Models | Nano Banana 3 |
 | Tags | API, Image, Image Edit |
 | Type | API |
 | Date | 2026-12-08 |

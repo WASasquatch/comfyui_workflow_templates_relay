@@ -28,7 +28,7 @@ Tags as declared in `index.json`.
 | [Text to Audio](#text-to-audio) | 16 |
 | [Video Upscale](#video-upscale) | 14 |
 | [Outpainting](#outpainting) | 13 |
-| [Remove Background](#remove-background) | 12 |
+| [Remove Background](#remove-background) | 13 |
 | [Text to 3D](#text-to-3d) | 12 |
 | [Inpainting](#inpainting) | 11 |
 | [Text to Speech](#text-to-speech) | 11 |
@@ -324,7 +324,7 @@ Tags as declared in `index.json`.
 - [Krea 3: Image Edit](image/api_krea3_image_edit.md) — Image
 - [Krea 3: Text to Image](image/api_krea3_t2i.md) — Image
 - [Krea2: Text to Image](image/api_krea2_t2i.md) — Image
-- [Layer Decomposition: Nano Banana Pro 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
+- [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
 - [Layer Decomposition: Seedream 5.0 Pro](image-tools/api_bytedance_seedream_5_0_layer_separation.md) — Image Tools
 - [LED Billboard Message](brand-design/templates-led_billboard.md) — Brand & Design
 - [Lip Sync: MiniMax H3 Max](video-tools/api_minimax_h3_max_lipsync.md) — Video Tools
@@ -380,9 +380,9 @@ Tags as declared in `index.json`.
 - [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) — Image
 - [Nano Banana 2: Image Edit](image/api_google_nano_banana2_image_edit.md) — Image
 - [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) — Image
+- [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
+- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 - [Nano Banana Pro](image/api_nano_banana_pro.md) — Image
-- [Nano Banana Pro 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
-- [Nano Banana Pro 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 - [Object Removal: Bria Eraser](image-tools/api_bria_eraser.md) — Image Tools
 - [Object Removal: Flux](image-tools/api_flux_erase_image.md) — Image Tools
 - [OpenAI: ChatGPT](llm/api_openai_chat.md) — LLM
@@ -838,8 +838,8 @@ Tags as declared in `index.json`.
 - [Nano Banana 2 Lite: Image Edit](image/api_nano_banana_2_lite_image_edit.md) — Image
 - [Nano Banana 2.1: Image Edit](image/api_nano_banana_2_1_image_edit.md) — Image
 - [Nano Banana 2: Image Edit](image/api_google_nano_banana2_image_edit.md) — Image
+- [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
 - [Nano Banana Pro](image/api_nano_banana_pro.md) — Image
-- [Nano Banana Pro 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
 - [OmniGen2 Image Edit](image/image_omnigen2_image_edit.md) — Image
 - [P-H3-Image: Image Edit](image/image_p_h3_image_edit.md) — Image
 - [Photo to Blueprint to Model](image/api_from_photo_2_miniature.md) — Image
@@ -953,9 +953,9 @@ Tags as declared in `index.json`.
 - [Nano Banana](image/api_google_gemini_image.md) — Image
 - [Nano Banana 2.1: Image Edit](image/api_nano_banana_2_1_image_edit.md) — Image
 - [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) — Image
+- [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
+- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 - [Nano Banana Pro](image/api_nano_banana_pro.md) — Image
-- [Nano Banana Pro 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
-- [Nano Banana Pro 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 - [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) — Image
 - [NewBie Exp0.1: Anime Generation](image/image_newbieimage_exp0_1-t2i.md) — Image
 - [OmniGen2 Image Edit](image/image_omnigen2_image_edit.md) — Image
@@ -1084,7 +1084,7 @@ Tags as declared in `index.json`.
 - [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) — Image
 - [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) — Image
 - [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) — Image
-- [Nano Banana Pro 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
+- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 - [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) — Image
 - [NewBie Exp0.1: Anime Generation](image/image_newbieimage_exp0_1-t2i.md) — Image
 - [OmniGen2: Text to Image](image/image_omnigen2_t2i.md) — Image
@@ -1801,6 +1801,7 @@ Tags as declared in `index.json`.
 - [Green Screen: Bria](video-tools/api_bria_video_green_screen.md) — Video Tools
 - [Image Segmentation: WeVisOne-VL](image-tools/utility_image_segment_wevisone_vl.md) — Image Tools
 - [Remove Background: BiRefNet](image-tools/utility_birefnet_remove_background.md) — Image Tools
+- [Remove Background: BiRefNet v2](image-tools/utility_birefnet_v2_remove_background.md) — Image Tools
 - [Remove Background: Bria](image-tools/utility_bria_remove_image_background.md) — Image Tools
 - [Remove Background: Bria Local](video-tools/utility-bria_remove_video_background.md) — Video Tools
 - [Remove Background: Bria Solid Color](video-tools/api_bria_remove_video_background.md) — Video Tools
@@ -2118,7 +2119,7 @@ Tags as declared in `index.json`.
 
 ## Layer Decompose
 
-- [Layer Decomposition: Nano Banana Pro 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
+- [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
 - [Layer Decomposition: Qwen-Image-Layered](image-tools/image_qwen_image_layered.md) — Image Tools
 - [Layer Decomposition: Qwen-Image-Layered Control](image-tools/image_qwen_image_layered_control.md) — Image Tools
 - [Layer Decomposition: Seedream 5.0 Pro](image-tools/api_bytedance_seedream_5_0_layer_separation.md) — Image Tools

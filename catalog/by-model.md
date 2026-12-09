@@ -104,7 +104,7 @@ Model families as declared in `index.json`.
 | [Kandinsky](#kandinsky) | 3 |
 | [MAGI-2](#magi-2) | 3 |
 | [Marigold v2](#marigold-v2) | 3 |
-| [Nano Banana Pro 3](#nano-banana-pro-3) | 3 |
+| [Nano Banana 3](#nano-banana-3) | 3 |
 | [OmniGen](#omnigen) | 3 |
 | [Qwen-Image 2512](#qwen-image-2512) | 3 |
 | [SAM3](#sam3) | 3 |
@@ -166,6 +166,7 @@ Model families as declared in `index.json`.
 | [YuE2](#yue2) | 2 |
 | [Z-Image](#z-image) | 2 |
 | [BiRefNet](#birefnet) | 1 |
+| [BiRefNet v2](#birefnet-v2) | 1 |
 | [Breeze Blue](#breeze-blue) | 1 |
 | [ChronoEdit](#chronoedit) | 1 |
 | [Creatify Aurora 2.0](#creatify-aurora-2-0) | 1 |
@@ -1577,13 +1578,13 @@ Model families as declared in `index.json`.
 - [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) — Image Tools
 - [Surface Normal Estimation: Marigold V2](image-tools/image_marigold_v2_surface_normal_estimation.md) — Image Tools
 
-<a id="nano-banana-pro-3"></a>
+<a id="nano-banana-3"></a>
 
-## Nano Banana Pro 3
+## Nano Banana 3
 
-- [Layer Decomposition: Nano Banana Pro 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
-- [Nano Banana Pro 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
-- [Nano Banana Pro 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
+- [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
+- [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
+- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 
 <a id="omnigen"></a>
 
@@ -2027,6 +2028,12 @@ Model families as declared in `index.json`.
 ## BiRefNet
 
 - [Remove Background: BiRefNet](image-tools/utility_birefnet_remove_background.md) — Image Tools
+
+<a id="birefnet-v2"></a>
+
+## BiRefNet v2
+
+- [Remove Background: BiRefNet v2](image-tools/utility_birefnet_v2_remove_background.md) — Image Tools
 
 <a id="breeze-blue"></a>
 

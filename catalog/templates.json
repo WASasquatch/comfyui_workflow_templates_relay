@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "6c27c3440b9a553b6eac75a6f1cbccf31fcb955a",
-  "commitDate": "2026-12-09T01:29:58+08:00",
+  "commit": "d005a1d19176a2eff9cd9d47a9dc954f262ccea9",
+  "commitDate": "2026-12-09T06:29:51-05:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -17570,7 +17570,7 @@
    "categoryType": "image",
    "customNodes": [],
    "date": "2026-12-08",
-   "description": "Generate images from text with Nano Banana Pro 3, Google's Gemini-based image model, returning one finished image with no input files required. Ships 1K to 8K presets with any aspect ratio, exact custom pixel sizes, and native alpha so the same prompt can produce a poster, a product shot or a transparent sticker. Ideal for brand marketing visuals, e-commerce images and IP character series.",
+   "description": "Generate images from text with Nano Banana 3, Google's Gemini-based image model, returning one finished image with no input files required. Ships 1K to 8K presets with any aspect ratio, exact custom pixel sizes, and native alpha so the same prompt can produce a poster, a product shot or a transparent sticker. Ideal for brand marketing visuals, e-commerce images and IP character series.",
    "io": {
     "outputs": [
      {
@@ -17591,7 +17591,7 @@
    "minComfyUIVersion": "0.47.5",
    "modelFiles": [],
    "models": [
-    "Nano Banana Pro 3"
+    "Nano Banana 3"
    ],
    "name": "api_nano_banana_pro_3_t2i",
    "nodeTypes": {
@@ -17616,7 +17616,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_t2i-1.webp"
    ],
-   "title": "Nano Banana Pro 3: Text to Image",
+   "title": "Nano Banana 3: Text to Image",
    "usage": 0,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_t2i.json"
@@ -17627,7 +17627,7 @@
    "categoryType": "image",
    "customNodes": [],
    "date": "2026-12-08",
-   "description": "Edit images with Nano Banana Pro 3: load a picture, describe the change in plain language, and the workflow returns the edited image. Up to 14 references per call, native alpha for cut-outs, and auto aspect ratio that follows the first input.",
+   "description": "Edit images with Nano Banana 3: load a picture, describe the change in plain language, and the workflow returns the edited image. Up to 14 references per call, native alpha for cut-outs, and auto aspect ratio that follows the first input.",
    "io": {
     "inputs": [
      {
@@ -17656,7 +17656,7 @@
    "minComfyUIVersion": "0.47.5",
    "modelFiles": [],
    "models": [
-    "Nano Banana Pro 3"
+    "Nano Banana 3"
    ],
    "name": "api_nano_banana_pro_3_image_edit",
    "nodeTypes": {
@@ -17679,7 +17679,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_image_edit-1.webp"
    ],
-   "title": "Nano Banana Pro 3: Image Edit",
+   "title": "Nano Banana 3: Image Edit",
    "usage": 0,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_image_edit.json"
@@ -19178,6 +19178,79 @@
    "usage": 63,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_birefnet_remove_background.json"
+  },
+  {
+   "category": "Image Tools",
+   "categoryGroup": "Foundation",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-12-06",
+   "description": "Remove any background with BiRefNet v2 and keep fine structure in the cutout, down to single hair strands, wires and thin edges. Returns an RGBA cutout plus the raw mask.",
+   "io": {
+    "inputs": [
+     {
+      "file": "snowboarder_airborne.png",
+      "mediaType": "image",
+      "nodeId": 17,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "utility_birefnet_v2_remove_background.png",
+      "mediaType": "image",
+      "nodeId": 22,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.48.0",
+   "modelFiles": [
+    {
+     "directory": "background_removal",
+     "name": "birefnet_v2_dis5k_bf16.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/BiRefNet-v2/resolve/main/background_removal/birefnet_v2_dis5k_bf16.safetensors"
+    }
+   ],
+   "models": [
+    "BiRefNet v2"
+   ],
+   "name": "utility_birefnet_v2_remove_background",
+   "nodeTypes": {
+    "GrowMask": 1,
+    "ImageCompare": 1,
+    "InvertMask": 1,
+    "JoinImageWithAlpha": 1,
+    "LoadBackgroundRemovalModel": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "MaskPreview": 1,
+    "RemoveBackground": 1,
+    "SaveImage": 1
+   },
+   "openSource": true,
+   "outputType": "image",
+   "page": "catalog/image-tools/utility_birefnet_v2_remove_background.md",
+   "searchRank": 0,
+   "size": 644245094,
+   "tags": [
+    "Remove Background"
+   ],
+   "thumbnail": [
+    "input/snowboarder_airborne.png",
+    "output/utility_birefnet_v2_remove_background.png"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_birefnet_v2_remove_background-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_birefnet_v2_remove_background-2.webp"
+   ],
+   "title": "Remove Background: BiRefNet v2",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_birefnet_v2_remove_background.json"
   },
   {
    "category": "Image Tools",
@@ -21967,7 +22040,7 @@
    "categoryType": "image",
    "customNodes": [],
    "date": "2026-12-08",
-   "description": "Split an image into editable layers with Nano Banana Pro 3: one call returns a clean background plate plus each subject on its own full-canvas transparent layer, three to six images in total. Ask for a single subject instead and the same node isolates it onto a transparent PNG. Ideal for design iteration, e-commerce asset breakdown and element-level retouching.",
+   "description": "Split an image into editable layers with Nano Banana 3: one call returns a clean background plate plus each subject on its own full-canvas transparent layer, three to six images in total. Ask for a single subject instead and the same node isolates it onto a transparent PNG. Ideal for design iteration, e-commerce asset breakdown and element-level retouching.",
    "io": {
     "inputs": [
      {
@@ -21996,7 +22069,7 @@
    "minComfyUIVersion": "0.47.5",
    "modelFiles": [],
    "models": [
-    "Nano Banana Pro 3"
+    "Nano Banana 3"
    ],
    "name": "api_nano_banana_pro_3_layer_split",
    "nodeTypes": {
@@ -22021,7 +22094,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split-1.webp"
    ],
-   "title": "Layer Decomposition: Nano Banana Pro 3",
+   "title": "Layer Decomposition: Nano Banana 3",
    "usage": 0,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split.json"

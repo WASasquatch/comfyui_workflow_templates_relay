@@ -117,6 +117,12 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 
 ## MoGe — models & downloads
 
+## Model Links
+
+- [Hugging Face:Comfy-Org/MoGe](https://huggingface.co/Comfy-Org/MoGe)
+
+### Alternative Repos
+
 - [ModelScope:Comfy-Org/MoGe](https://modelscope.cn/models/Comfy-Org/MoGe)
 
 Research repo: [microsoft/MoGe](https://github.com/microsoft/MoGe) (CVPR'25, monocular geometry from a single image).
@@ -135,7 +141,6 @@ MoGe-2 adds metric scale and normals in one forward pass; MoGe-1 does not predic
 ### Downloads
 - [moge_1_vitl_fp16.safetensors](https://huggingface.co/Comfy-Org/MoGe/resolve/main/geometry_estimation/moge_1_vitl_fp16.safetensors) (599.3 MB)
 - [moge_2_vitl_normal_fp16.safetensors](https://huggingface.co/Comfy-Org/MoGe/resolve/main/geometry_estimation/moge_2_vitl_normal_fp16.safetensors) (631.2 MB)
-
 
 ## Model Storage Location
 
