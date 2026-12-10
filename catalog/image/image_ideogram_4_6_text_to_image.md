@@ -1,8 +1,8 @@
-# Ideogram 4.6: Text to Image
+# Ideogram 4.6 Dev: Text to Image
 
 [← Image](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=image_ideogram_4_6_text_to_image)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image-1.webp" width="360" alt="Ideogram 4.6: Text to Image image_ideogram_4_6_text_to_image-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image-1.webp" width="360" alt="Ideogram 4.6 Dev: Text to Image image_ideogram_4_6_text_to_image-1.webp">
 
 > Generate an image from a text prompt with Ideogram 4.6 open weights (int8). A magic-prompt pass rewrites your caption before sampling, and the model renders long, well-kerned typography, so posters, covers and layout-driven graphics come back with the copy spelled correctly.
 

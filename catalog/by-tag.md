@@ -6,13 +6,13 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 494 |
+| [API](#api) | 498 |
 | [Video](#video) | 158 |
 | [Image Edit](#image-edit) | 131 |
 | [Text to Image](#text-to-image) | 122 |
 | [Image](#image) | 121 |
-| [Image to Video](#image-to-video) | 96 |
-| [Text to Video](#text-to-video) | 62 |
+| [Image to Video](#image-to-video) | 97 |
+| [Text to Video](#text-to-video) | 63 |
 | [3D](#3d) | 55 |
 | [Int8](#int8) | 53 |
 | [Audio](#audio) | 38 |
@@ -20,7 +20,7 @@ Tags as declared in `index.json`.
 | [Video Edit](#video-edit) | 34 |
 | [Image Upscale](#image-upscale) | 30 |
 | [FLF2V](#flf2v) | 29 |
-| [Reference to Video](#reference-to-video) | 28 |
+| [Reference to Video](#reference-to-video) | 29 |
 | [ControlNet](#controlnet) | 26 |
 | [Lip Sync](#lip-sync) | 19 |
 | [Text Generation](#text-generation) | 19 |
@@ -30,8 +30,8 @@ Tags as declared in `index.json`.
 | [Outpainting](#outpainting) | 13 |
 | [Remove Background](#remove-background) | 13 |
 | [Text to 3D](#text-to-3d) | 12 |
+| [Text to Speech](#text-to-speech) | 12 |
 | [Inpainting](#inpainting) | 11 |
-| [Text to Speech](#text-to-speech) | 11 |
 | [Voice Cloning](#voice-cloning) | 11 |
 | [Character Reference](#character-reference) | 10 |
 | [Motion Control](#motion-control) | 10 |
@@ -43,10 +43,10 @@ Tags as declared in `index.json`.
 | [Anime](#anime) | 7 |
 | [Brand Design](#brand-design) | 7 |
 | [Character Replacement](#character-replacement) | 7 |
+| [TTS](#tts) | 7 |
 | [LLM](#llm) | 6 |
 | [Music](#music) | 6 |
 | [Style Transfer](#style-transfer) | 6 |
-| [TTS](#tts) | 6 |
 | [Audio to Video](#audio-to-video) | 5 |
 | [Portrait](#portrait) | 5 |
 | [Pose Map](#pose-map) | 5 |
@@ -160,6 +160,9 @@ Tags as declared in `index.json`.
 - [FLUX 3.1 Image: Bounding Box Edit](image/api_bfl_flux3_1_image_bboxes.md) — Image
 - [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) — Image
 - [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) — Image
+- [FLUX 3.1 Video: Image to Video](video/api_bfl_flux3_1_i2v.md) — Video
+- [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) — Video
+- [FLUX 3.1 Video: Text to Video](video/api_bfl_flux3_1_t2v.md) — Video
 - [Flux Video Edit](video/api_flux_video_edit.md) — Video
 - [Flux Video Upscale](video-tools/api_flux_video_upscale.md) — Video Tools
 - [Flux.1 [Pro]: Text to Image](image/api_bfl_flux_pro_t2i.md) — Image
@@ -456,6 +459,7 @@ Tags as declared in `index.json`.
 - [Seed Audio 1.5: Text to Audio](speech-voice/api_bytedance_seed_audio1_5_t2a.md) — Speech & Voice
 - [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) — Speech & Voice
 - [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) — Speech & Voice
+- [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) — Speech & Voice
 - [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
 - [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) — Video
 - [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) — Video
@@ -810,9 +814,9 @@ Tags as declared in `index.json`.
 - [HY Image 3.5 Preview: Image Edit](image/api_tencent_hy_image_3_5_preview_image_edit.md) — Image
 - [Ideogram 4.5 Precise Edit](image/api_ideogram_v4_5_precise_image_edit.md) — Image
 - [Ideogram 4.5: Image Edit](image/api_ideogram_v4_5_image_edit.md) — Image
+- [Ideogram 4.6 Dev: Image Edit](image/image_ideogram_4_6_image_edit.md) — Image
 - [Ideogram 4.6 Precise Edit](image/api_ideogram_v4_6_precise_image_edit.md) — Image
 - [Ideogram 4.6: Image Edit](image/api_ideogram_v4_6_image_edit.md) — Image
-- [Ideogram 4.6: Image Edit](image/image_ideogram_4_6_image_edit.md) — Image
 - [Illustration to Realism](image/templates_rob_image_to_real.app.md) — Image
 - [Image Edit](image/api_google_nano_banana2_image_edit_continuation.md) — Image
 - [Image Inflation Effect with INFL8 LoRA](image/image-qwen_image_edit_2511_lora_inflation.md) — Image
@@ -924,8 +928,8 @@ Tags as declared in `index.json`.
 - [HiDream O1 Full: Image generation](image/image_hidream_o1.md) — Image
 - [HY Image 3.5 Preview: Text to Image](image/api_tencent_hy_image_3_5_preview_t2i.md) — Image
 - [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) — Image
+- [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
 - [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) — Image
-- [Ideogram 4.6: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
 - [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) — Image
 - [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
 - [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) — Image
@@ -1150,6 +1154,7 @@ Tags as declared in `index.json`.
 - [FastVideo FastH3: Image to Video](video/video_fastvideo_fasth3_i2v.md) — Video
 - [FLUX 3 Max: Image to Video](video/api_flux3_max_i2v.md) — Video
 - [FLUX 3 Video: Image to Video](video/api_bfl_flux3_i2v.md) — Video
+- [FLUX 3.1 Video: Image to Video](video/api_bfl_flux3_1_i2v.md) — Video
 - [Gemini Omni 1.1 Flash: Image to Video](video/api_google_gemini_omni_flash_1_1_i2v.md) — Video
 - [Gemini Omni 1.2 Flash: Image to Video](video/api_google_gemini_omni_flash_1_2_i2v.md) — Video
 - [Gemini Omni Flash: Image to Video](video/api_google_gemini_omni_flash_i2v.md) — Video
@@ -1240,6 +1245,7 @@ Tags as declared in `index.json`.
 - [FastVideo FastH3: Text to Video](video/video_fastvideo_fasth3_t2v.md) — Video
 - [FLUX 3 Max: Text to Video](video/api_flux3_max_t2v.md) — Video
 - [FLUX 3 Video: Text to Video](video/api_bfl_flux3_t2v.md) — Video
+- [FLUX 3.1 Video: Text to Video](video/api_bfl_flux3_1_t2v.md) — Video
 - [Gemini Omni 1.1 Flash: Text to Video](video/api_google_gemini_omni_flash_1_1_t2v.md) — Video
 - [Gemini Omni 1.2 Flash: Text to Video](video/api_google_gemini_omni_flash_1_2_t2v.md) — Video
 - [Gemini Omni Flash: Text to Video](video/api_google_gemini_omni_flash_t2v.md) — Video
@@ -1371,8 +1377,8 @@ Tags as declared in `index.json`.
 - [Fibo 2.0 Dev: Image Edit](image/image_fibo2_edit_dev_pe.md) — Image
 - [Fibo 2.0 Turbo: Image Edit](image/image_fibo2_edit_turbo_pe.md) — Image
 - [Gemma4: Text Generation](llm/llm_gemma4_text_gen.md) — LLM
-- [Ideogram 4.6: Image Edit](image/image_ideogram_4_6_image_edit.md) — Image
-- [Ideogram 4.6: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
+- [Ideogram 4.6 Dev: Image Edit](image/image_ideogram_4_6_image_edit.md) — Image
+- [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
 - [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
 - [Image to Video](video/video_minimax_h3_i2v_continuation.md) — Video
 - [Image Upscale: SeedVR2 3B Int8](image-tools/utility_seedvr2_3b_int8_upscale_image.md) — Image Tools
@@ -1613,6 +1619,7 @@ Tags as declared in `index.json`.
 ## Reference to Video
 
 - [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) — Video
+- [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) — Video
 - [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) — Video
 - [Gemini Omni 1.2 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_2_r2v.md) — Video
 - [HappyHorse 1.1: Reference to Video](video/api_happyhorse1_1_r2v.md) — Video
@@ -1835,22 +1842,6 @@ Tags as declared in `index.json`.
 - [Tripo P2: Text to Model](3d-model/api_tripo_p2_text_to_model.md) — 3D Model
 - [Tripo3.0: Text to Model](3d-model/api_tripo3_0_text_to_model.md) — 3D Model
 
-<a id="inpainting"></a>
-
-## Inpainting
-
-- [Anima Lllite: Image Inpainting](image/image_anima_lllite_image_inpainting.md) — Image
-- [Change Any Objects](video-tools/templates_shane_change_any_objects.md) — Video Tools
-- [Flux.1 Dev OneReward](image/image_flux.1_fill_dev_OneReward.md) — Image
-- [Flux.1 Inpaint](image/flux_fill_inpaint_example.md) — Image
-- [Inpainting: Bria Generative Fill](image-tools/api_bria_genfill.md) — Image Tools
-- [Object Removal: Bria Eraser](image-tools/api_bria_eraser.md) — Image Tools
-- [Object Removal: Flux](image-tools/api_flux_erase_image.md) — Image Tools
-- [Qwen-Image InstantX Inpainting ControlNet](image/image_qwen_image_instantx_inpainting_controlnet.md) — Image
-- [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) — Video Tools
-- [Wan 2.1 Inpainting](video/wan2.1_fun_inp.md) — Video
-- [Wan2.1 VACE Inpainting](video/video_wan_vace_inpainting.md) — Video
-
 <a id="text-to-speech"></a>
 
 ## Text to Speech
@@ -1866,6 +1857,23 @@ Tags as declared in `index.json`.
 - [HeyGen Voice 1.0: Instant Clone TTS](speech-voice/api_heygen_voice_1_instant_clone.md) — Speech & Voice
 - [HeyGen Voice 1.0: Voice Clone to Speech](speech-voice/api_heygen_voice_1.md) — Speech & Voice
 - [HeyGen: Text to Speech](speech-voice/api_heygen_text_to_speech.md) — Speech & Voice
+- [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) — Speech & Voice
+
+<a id="inpainting"></a>
+
+## Inpainting
+
+- [Anima Lllite: Image Inpainting](image/image_anima_lllite_image_inpainting.md) — Image
+- [Change Any Objects](video-tools/templates_shane_change_any_objects.md) — Video Tools
+- [Flux.1 Dev OneReward](image/image_flux.1_fill_dev_OneReward.md) — Image
+- [Flux.1 Inpaint](image/flux_fill_inpaint_example.md) — Image
+- [Inpainting: Bria Generative Fill](image-tools/api_bria_genfill.md) — Image Tools
+- [Object Removal: Bria Eraser](image-tools/api_bria_eraser.md) — Image Tools
+- [Object Removal: Flux](image-tools/api_flux_erase_image.md) — Image Tools
+- [Qwen-Image InstantX Inpainting ControlNet](image/image_qwen_image_instantx_inpainting_controlnet.md) — Image
+- [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) — Video Tools
+- [Wan 2.1 Inpainting](video/wan2.1_fun_inp.md) — Video
+- [Wan2.1 VACE Inpainting](video/video_wan_vace_inpainting.md) — Video
 
 <a id="voice-cloning"></a>
 
@@ -2019,6 +2027,18 @@ Tags as declared in `index.json`.
 - [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
 - [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
 
+<a id="tts"></a>
+
+## TTS
+
+- [Breeze TTS 2: Text to Speech](speech-voice/breeze_tts2_tts.md) — Speech & Voice
+- [Fish Audio Drama 3: Directed Performance](speech-voice/api_fishaudio_drama3_directed.md) — Speech & Voice
+- [Fish Audio Drama 3: Two-Speaker Dialogue](speech-voice/api_fishaudio_drama3_dialogue.md) — Speech & Voice
+- [Fish Audio S3 Pro: Text to Speech](speech-voice/api_fishaudio_s3_pro_text_to_speech.md) — Speech & Voice
+- [Fish Audio: Text to Speech](speech-voice/api_fishaudio_text_to_speech.md) — Speech & Voice
+- [Fish Audio: Voice Clone to Speech](speech-voice/api_fishaudio_voice_clone_tts.md) — Speech & Voice
+- [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) — Speech & Voice
+
 <a id="llm"></a>
 
 ## LLM
@@ -2051,17 +2071,6 @@ Tags as declared in `index.json`.
 - [Product Ad Cinematic Sequence Generator](product-ads/template_sferro21_product_ad.app.md) — Product & Ads
 - [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) — Product & Ads
 - [Style Transfer - Recraft Text-to-Image](image/template-recraft_create_style.md) — Image
-
-<a id="tts"></a>
-
-## TTS
-
-- [Breeze TTS 2: Text to Speech](speech-voice/breeze_tts2_tts.md) — Speech & Voice
-- [Fish Audio Drama 3: Directed Performance](speech-voice/api_fishaudio_drama3_directed.md) — Speech & Voice
-- [Fish Audio Drama 3: Two-Speaker Dialogue](speech-voice/api_fishaudio_drama3_dialogue.md) — Speech & Voice
-- [Fish Audio S3 Pro: Text to Speech](speech-voice/api_fishaudio_s3_pro_text_to_speech.md) — Speech & Voice
-- [Fish Audio: Text to Speech](speech-voice/api_fishaudio_text_to_speech.md) — Speech & Voice
-- [Fish Audio: Voice Clone to Speech](speech-voice/api_fishaudio_voice_clone_tts.md) — Speech & Voice
 
 <a id="audio-to-video"></a>
 

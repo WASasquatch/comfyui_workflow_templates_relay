@@ -2,13 +2,17 @@
 
 [← Catalog](README.md)
 
-830 templates.
+834 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [FLUX 3.1 Video: Text to Video](video/api_bfl_flux3_1_t2v.md) | Video | video | FLUX 3.1 Video | API, Text to Video | 2026-12-10 | API |
+| [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) | Video | video | FLUX 3.1 Video | API, Reference to Video | 2026-12-10 | API |
+| [FLUX 3.1 Video: Image to Video](video/api_bfl_flux3_1_i2v.md) | Video | video | FLUX 3.1 Video | API, Image to Video | 2026-12-10 | API |
 | [FastPAN2: World Model](video/video_fastpan2.md) | Video | video | PAN2 | Image to Video, Video, Text to Video | 2026-12-09 | open source |
-| [Ideogram 4.6: Text to Image](image/image_ideogram_4_6_text_to_image.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-12-09 | open source |
-| [Ideogram 4.6: Image Edit](image/image_ideogram_4_6_image_edit.md) | Image | image | Ideogram | Image Edit, Int8 | 2026-12-09 | open source |
+| [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-12-09 | open source |
+| [Ideogram 4.6 Dev: Image Edit](image/image_ideogram_4_6_image_edit.md) | Image | image | Ideogram | Image Edit, Int8 | 2026-12-09 | open source |
+| [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) | Speech & Voice | audio | Seed TTS 3.0 | API, TTS, Text to Speech | 2026-12-09 | API |
 | [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) | Image | image | Nano Banana 3 | API, Image, Text to Image | 2026-12-08 | API |
 | [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) | Image Tools | image | Nano Banana 3 | API, Layer Decompose | 2026-12-08 | API |
 | [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana 3 | API, Image, Image Edit | 2026-12-08 | API |

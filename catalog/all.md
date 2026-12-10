@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-830 templates.
+834 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -150,6 +150,9 @@
 | [FLUX 3.1 Image: Bounding Box Edit](image/api_bfl_flux3_1_image_bboxes.md) | Image | image | FLUX 3.1 Image | API, Image Edit | 2026-12-03 | API |
 | [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) | Image | image | FLUX 3.1 Image | Image Edit, API | 2026-12-03 | API |
 | [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) | Image | image | FLUX 3.1 Image | Text to Image, API | 2026-12-03 | API |
+| [FLUX 3.1 Video: Image to Video](video/api_bfl_flux3_1_i2v.md) | Video | video | FLUX 3.1 Video | API, Image to Video | 2026-12-10 | API |
+| [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) | Video | video | FLUX 3.1 Video | API, Reference to Video | 2026-12-10 | API |
+| [FLUX 3.1 Video: Text to Video](video/api_bfl_flux3_1_t2v.md) | Video | video | FLUX 3.1 Video | API, Text to Video | 2026-12-10 | API |
 | [Flux Kontext Dev Image Edit](image/flux_kontext_dev_basic.md) | Image | image | FLUX.1 Kontext, FLUX | Image Edit | 2025-06-26 | open source |
 | [Flux Video Edit](video/api_flux_video_edit.md) | Video | video | FLUX | API, Video Edit | 2026-09-14 | API |
 | [Flux Video Upscale](video-tools/api_flux_video_upscale.md) | Video Tools | video | FLUX | API, Upscale, Video | 2026-12-03 | API |
@@ -296,10 +299,10 @@
 | [Ideogram 4.5 Precise Edit](image/api_ideogram_v4_5_precise_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-09-30 | API |
 | [Ideogram 4.5: Image Edit](image/api_ideogram_v4_5_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-09-30 | API |
 | [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) | Image | image | Ideogram | Text to Image, API | 2026-09-30 | API |
+| [Ideogram 4.6 Dev: Image Edit](image/image_ideogram_4_6_image_edit.md) | Image | image | Ideogram | Image Edit, Int8 | 2026-12-09 | open source |
+| [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-12-09 | open source |
 | [Ideogram 4.6 Precise Edit](image/api_ideogram_v4_6_precise_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-11-19 | API |
-| [Ideogram 4.6: Image Edit](image/image_ideogram_4_6_image_edit.md) | Image | image | Ideogram | Image Edit, Int8 | 2026-12-09 | open source |
 | [Ideogram 4.6: Image Edit](image/api_ideogram_v4_6_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-11-19 | API |
-| [Ideogram 4.6: Text to Image](image/image_ideogram_4_6_text_to_image.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-12-09 | open source |
 | [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) | Image | image | Ideogram | API, Text to Image | 2026-11-19 | API |
 | [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) | Image | image | Ideogram | API, Text to Image | 2026-07-30 | API |
 | [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-07-13 | open source |
@@ -650,6 +653,7 @@
 | [Seed Audio 1.5: Text to Audio](speech-voice/api_bytedance_seed_audio1_5_t2a.md) | Speech & Voice | audio | Seed Audio 1.5 | Text to Audio, API, Audio | 2026-11-30 | API |
 | [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
+| [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) | Speech & Voice | audio | Seed TTS 3.0 | API, TTS, Text to Speech | 2026-12-09 | API |
 | [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) | Video | video | Seedance1.0 Pro, ByteDance | API, Image to Video, Video | 2025-10-06 | API |
 | [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) | Video | video | Gemini-3.1-Pro, Seedance 2.0 | API, Reference to Video | 2026-05-10 | API |
 | [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) | Video | video | Seedance 2.0 | API, Image to Video, Reference to Video | 2026-06-25 | API |

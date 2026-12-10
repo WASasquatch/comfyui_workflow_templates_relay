@@ -97,6 +97,7 @@ Model families as declared in `index.json`.
 | [Wan2.7](#wan2-7) | 4 |
 | [Boogu](#boogu) | 3 |
 | [FLUX 3.1 Image](#flux-3-1-image) | 3 |
+| [FLUX 3.1 Video](#flux-3-1-video) | 3 |
 | [Gemini Omni](#gemini-omni) | 3 |
 | [GPT Image 2](#gpt-image-2) | 3 |
 | [HappyHorse 1.1](#happyhorse-1-1) | 3 |
@@ -213,6 +214,7 @@ Model families as declared in `index.json`.
 | [RMBG 3.0](#rmbg-3-0) | 1 |
 | [SAM 3D Body](#sam-3d-body) | 1 |
 | [Seed 2.0](#seed-2-0) | 1 |
+| [Seed TTS 3.0](#seed-tts-3-0) | 1 |
 | [Seedream 4.0](#seedream-4-0) | 1 |
 | [Seedream 4.5](#seedream-4-5) | 1 |
 | [SUPIR](#supir) | 1 |
@@ -597,11 +599,11 @@ Model families as declared in `index.json`.
 - [Ideogram 4.5 Precise Edit](image/api_ideogram_v4_5_precise_image_edit.md) — Image
 - [Ideogram 4.5: Image Edit](image/api_ideogram_v4_5_image_edit.md) — Image
 - [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) — Image
+- [Ideogram 4.6 Dev: Image Edit](image/image_ideogram_4_6_image_edit.md) — Image
+- [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
 - [Ideogram 4.6 Precise Edit](image/api_ideogram_v4_6_precise_image_edit.md) — Image
 - [Ideogram 4.6: Image Edit](image/api_ideogram_v4_6_image_edit.md) — Image
-- [Ideogram 4.6: Image Edit](image/image_ideogram_4_6_image_edit.md) — Image
 - [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) — Image
-- [Ideogram 4.6: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
 - [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) — Image
 - [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
 - [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) — Image
@@ -1525,6 +1527,14 @@ Model families as declared in `index.json`.
 - [FLUX 3.1 Image: Image Edit](image/api_bfl_flux3_1_image_edit.md) — Image
 - [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) — Image
 
+<a id="flux-3-1-video"></a>
+
+## FLUX 3.1 Video
+
+- [FLUX 3.1 Video: Image to Video](video/api_bfl_flux3_1_i2v.md) — Video
+- [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) — Video
+- [FLUX 3.1 Video: Text to Video](video/api_bfl_flux3_1_t2v.md) — Video
+
 <a id="gemini-omni"></a>
 
 ## Gemini Omni
@@ -2313,6 +2323,12 @@ Model families as declared in `index.json`.
 ## Seed 2.0
 
 - [ByteDance: Seed 2.0](llm/api_bytedance_seed.md) — LLM
+
+<a id="seed-tts-3-0"></a>
+
+## Seed TTS 3.0
+
+- [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) — Speech & Voice
 
 <a id="seedream-4-0"></a>
 

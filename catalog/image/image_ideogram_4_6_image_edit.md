@@ -1,8 +1,8 @@
-# Ideogram 4.6: Image Edit
+# Ideogram 4.6 Dev: Image Edit
 
 [← Image](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=image_ideogram_4_6_image_edit)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit-1.webp" width="360" alt="Ideogram 4.6: Image Edit image_ideogram_4_6_image_edit-1.webp"> <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit-2.webp" width="360" alt="Ideogram 4.6: Image Edit image_ideogram_4_6_image_edit-2.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit-1.webp" width="360" alt="Ideogram 4.6 Dev: Image Edit image_ideogram_4_6_image_edit-1.webp"> <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit-2.webp" width="360" alt="Ideogram 4.6 Dev: Image Edit image_ideogram_4_6_image_edit-2.webp">
 
 > Edit an existing image with Ideogram 4.6 open weights (int8) by describing the change in words. The graph re-encodes the source as a reference, runs the magic-prompt pass on your edit instruction, then a snapback step puts back every pixel the model was not asked to touch.
 
@@ -32,7 +32,7 @@
 
 | Direction | Node | Media | File |
 |---|---|---|---|
-| input | `LoadImage` #55 | image | studio_portrait_young.png |
+| input | `LoadImage` #55 | image | portrait_young_man.png |
 | output | `SaveImage` #18 | image | ideogram_4_6_image_edit.png |
 
 ## Model files

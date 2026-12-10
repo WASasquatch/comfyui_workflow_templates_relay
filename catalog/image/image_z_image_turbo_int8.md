@@ -103,7 +103,12 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 
 ## Report Issue
 
-Note: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.
+Note: if this workflow does not run, first make sure ComfyUI is up to date and its models are prepared ([update guide](https://docs.comfy.org/installation/update_comfyui)).
+
+1. **Desktop**: on the build's Overview tab click **Update**; if a node or feature is still missing, switch the update channel there to **Latest on GitHub** and update again (Stable is the default).
+2. **Portable**: run `update/update_comfyui.bat`.
+3. **Manual install**: `git checkout master && git pull` in the ComfyUI folder.
+4. **Comfy Cloud**: follows stable releases only, so this template may not be available there yet.
 
 - Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)
 - UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)

@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "122c445307a8af3e48d1e62e95e75b7bfa521ece",
-  "commitDate": "2026-12-10T02:33:55+08:00",
+  "commit": "4c11a13120e354e70ebcd20f197e3886b961a084",
+  "commitDate": "2026-12-11T00:56:59+08:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -333,7 +333,7 @@
    "thumbnails": [
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image-1.webp"
    ],
-   "title": "Ideogram 4.6: Text to Image",
+   "title": "Ideogram 4.6 Dev: Text to Image",
    "usage": 9500,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image.json"
@@ -348,7 +348,7 @@
    "io": {
     "inputs": [
      {
-      "file": "studio_portrait_young.png",
+      "file": "portrait_young_man.png",
       "mediaType": "image",
       "nodeId": 55,
       "nodeType": "LoadImage"
@@ -436,7 +436,7 @@
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit-1.webp",
     "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit-2.webp"
    ],
-   "title": "Ideogram 4.6: Image Edit",
+   "title": "Ideogram 4.6 Dev: Image Edit",
    "usage": 9000,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit.json"
@@ -579,12 +579,10 @@
     "CLIPLoader": 1,
     "CLIPTextEncode": 2,
     "ComfySwitchNode": 2,
-    "CreateBoundingBoxes": 1,
     "EmptyFlux2LatentImage": 1,
     "KSampler": 1,
-    "MOSSImageLayoutPrompt": 1,
-    "MarkdownNote": 4,
-    "PreviewAny": 2,
+    "MarkdownNote": 3,
+    "PreviewAny": 1,
     "PrimitiveStringMultiline": 2,
     "ResolutionSelector": 1,
     "SaveImage": 1,
@@ -22508,6 +22506,234 @@
    "categoryGroup": "Foundation",
    "categoryType": "video",
    "customNodes": [],
+   "date": "2026-08-11",
+   "description": "Generate video from a single image using LTX-2.5, producing a high-fidelity clip with industry-leading pixel quality and native multishot capability that holds character, environment, and lighting across connected scenes. Ideal for cinematic production, VFX shot creation, and content pipelines requiring fast, locally deployable video generation.",
+   "io": {
+    "inputs": [
+     {
+      "file": "neon_cyborg_portrait.png",
+      "mediaType": "image",
+      "nodeId": 395,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "video_ltx2_5_i2v.mp4",
+      "mediaType": "video",
+      "nodeId": 75,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.32.0",
+   "modelFiles": [
+    {
+     "directory": "diffusion_models",
+     "name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
+    },
+    {
+     "directory": "latent_upscale_models",
+     "name": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
+    },
+    {
+     "directory": "text_encoders",
+     "name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
+    },
+    {
+     "directory": "text_encoders",
+     "name": "gemma4_e2b_it_int8_convrot.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/gemma-4/resolve/main/text_encoders/gemma4_e2b_it_int8_convrot.safetensors"
+    },
+    {
+     "directory": "vae",
+     "name": "ltx-2.5-audio-vae-bf16.safetensors",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/vae/ltx-2.5-audio-vae-bf16.safetensors"
+    },
+    {
+     "directory": "vae",
+     "name": "ltx-2.5-video-vae-bf16.safetensors",
+     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/vae/ltx-2.5-video-vae-bf16.safetensors"
+    }
+   ],
+   "models": [
+    "LTX-2.5"
+   ],
+   "name": "video_ltx2_5_i2v",
+   "nodeTypes": {
+    "CLIPLoader": 2,
+    "CLIPTextEncode": 2,
+    "ComfyMathExpression": 4,
+    "ComfySwitchNode": 1,
+    "CreateVideo": 1,
+    "EmptyLTXVLatentVideo": 1,
+    "KSamplerSelect": 2,
+    "LTXVAudioVAEDecode": 1,
+    "LTXVConcatAVLatent": 2,
+    "LTXVConditioning": 1,
+    "LTXVDualCFGGuider": 2,
+    "LTXVEmptyLatentAudio": 1,
+    "LTXVImgToVideoInplace": 2,
+    "LTXVLatentUpsampler": 1,
+    "LTXVPreprocess": 1,
+    "LTXVSeparateAVLatent": 2,
+    "LatentUpscaleModelLoader": 1,
+    "LoadImage": 1,
+    "ManualSigmas": 2,
+    "MarkdownNote": 4,
+    "PreviewAny": 1,
+    "PrimitiveBoolean": 2,
+    "PrimitiveInt": 4,
+    "PrimitiveStringMultiline": 1,
+    "RandomNoise": 2,
+    "ResizeImageMaskNode": 1,
+    "ResolutionSelector": 1,
+    "SamplerCustomAdvanced": 2,
+    "SaveVideo": 1,
+    "TextGenerateLTX2Prompt": 1,
+    "UNETLoader": 1,
+    "VAEDecodeTiled": 1,
+    "VAELoader": 2
+   },
+   "openSource": true,
+   "outputType": "video",
+   "page": "catalog/video/video_ltx2_5_i2v.md",
+   "searchRank": 0,
+   "size": 56908316672,
+   "tags": [
+    "Image to Video",
+    "Int8",
+    "Video"
+   ],
+   "thumbnail": [
+    "output/video_ltx2_5_i2v.mp4"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_i2v-1.webp"
+   ],
+   "title": "LTX-2.5: Image to Video",
+   "usage": 3593,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_i2v.json"
+  },
+  {
+   "category": "Video",
+   "categoryGroup": "Foundation",
+   "categoryType": "video",
+   "customNodes": [],
+   "date": "2025-07-29",
+   "description": "Transform static images into dynamic videos with precise motion control and style preservation using Wan 2.2.",
+   "io": {
+    "inputs": [
+     {
+      "file": "video_wan2_2_14B_i2v_input_image.jpg",
+      "mediaType": "image",
+      "nodeId": 97,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "video_wan2_2_14B_i2v.mp4",
+      "mediaType": "video",
+      "nodeId": 108,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.16.4",
+   "modelFiles": [
+    {
+     "directory": "diffusion_models",
+     "name": "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors"
+    },
+    {
+     "directory": "diffusion_models",
+     "name": "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors"
+    },
+    {
+     "directory": "loras",
+     "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors"
+    },
+    {
+     "directory": "loras",
+     "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"
+    },
+    {
+     "directory": "text_encoders",
+     "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+    },
+    {
+     "directory": "vae",
+     "name": "wan_2.1_vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors"
+    }
+   ],
+   "models": [
+    "Wan",
+    "Wan2.2"
+   ],
+   "name": "video_wan2_2_14B_i2v",
+   "nodeTypes": {
+    "CLIPLoader": 1,
+    "CLIPTextEncode": 2,
+    "ComfyMathExpression": 1,
+    "ComfySwitchNode": 5,
+    "CreateVideo": 1,
+    "KSamplerAdvanced": 2,
+    "LoadImage": 1,
+    "LoraLoaderModelOnly": 2,
+    "MarkdownNote": 2,
+    "ModelSamplingSD3": 2,
+    "PrimitiveBoolean": 1,
+    "PrimitiveFloat": 4,
+    "PrimitiveInt": 4,
+    "SaveVideo": 1,
+    "UNETLoader": 2,
+    "VAEDecode": 1,
+    "VAELoader": 1,
+    "WanImageToVideo": 1
+   },
+   "openSource": true,
+   "outputType": "video",
+   "page": "catalog/video/video_wan2_2_14B_i2v.md",
+   "searchRank": 0,
+   "size": 38010460570,
+   "tags": [
+    "Image to Video",
+    "Video"
+   ],
+   "thumbnail": [
+    "output/video_wan2_2_14B_i2v.mp4"
+   ],
+   "thumbnailVariant": "hoverDissolve",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v-2.webp"
+   ],
+   "title": "Wan 2.2 14B Image to Video",
+   "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan2_2",
+   "usage": 7782,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v.json"
+  },
+  {
+   "category": "Video",
+   "categoryGroup": "Foundation",
+   "categoryType": "video",
+   "customNodes": [],
    "date": "2026-11-28",
    "description": "Animate a first frame, or a first and last frame, into a 1080p video of 4 to 30 seconds with native audio using MAGI-2, Sand.ai's 480B video model. Keeps a supplied composition exactly where you put it while the camera, subject motion and sound all follow the prompt.",
    "io": {
@@ -22832,6 +23058,199 @@
    "categoryGroup": "Foundation",
    "categoryType": "video",
    "customNodes": [],
+   "date": "2026-12-10",
+   "description": "Generate a clip with synchronized audio from a text prompt with FLUX 3.1 Video. The prompt is expanded into one continuous shot with motion, physics and sound: 'quality' mode gives the best result, 'fast' returns sooner and costs less per second. Choose an aspect ratio from 9:21 to 21:9, 5 to 20 seconds, and 720p to 2160p. No input files are needed, which makes it the quickest way to test an idea, a look or a sound design.",
+   "io": {
+    "outputs": [
+     {
+      "file": "api_bfl_flux3_1_t2v.mp4",
+      "mediaType": "video",
+      "nodeId": 2,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Black Forest Labs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.48.2",
+   "modelFiles": [],
+   "models": [
+    "FLUX 3.1 Video"
+   ],
+   "name": "api_bfl_flux3_1_t2v",
+   "nodeTypes": {
+    "Flux31TextToVideoNode": 1,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/video/api_bfl_flux3_1_t2v.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Text to Video"
+   ],
+   "thumbnail": [
+    "output/api_bfl_flux3_1_t2v.mp4"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_t2v-1.webp"
+   ],
+   "title": "FLUX 3.1 Video: Text to Video",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_t2v.json"
+  },
+  {
+   "category": "Video",
+   "categoryGroup": "Foundation",
+   "categoryType": "video",
+   "customNodes": [],
+   "date": "2026-12-10",
+   "description": "Animate a still with FLUX 3.1 Video: the connected image becomes the opening frame and the prompt directs what moves, how the camera behaves and what the clip sounds like. Pick 'quality' for the best result or 'fast' for iteration, then set the aspect ratio, length (5 to 20 seconds) and resolution up to 2160p. Use it to bring posters, product shots and character stills to life with matching audio.",
+   "io": {
+    "inputs": [
+     {
+      "file": "opera_box_dog_reader.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_bfl_flux3_1_i2v.mp4",
+      "mediaType": "video",
+      "nodeId": 3,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Black Forest Labs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.48.2",
+   "modelFiles": [],
+   "models": [
+    "FLUX 3.1 Video"
+   ],
+   "name": "api_bfl_flux3_1_i2v",
+   "nodeTypes": {
+    "Flux31ImageToVideoNode": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/video/api_bfl_flux3_1_i2v.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Image to Video"
+   ],
+   "thumbnail": [
+    "output/api_bfl_flux3_1_i2v.mp4"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_i2v-1.webp"
+   ],
+   "title": "FLUX 3.1 Video: Image to Video",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_i2v.json"
+  },
+  {
+   "category": "Video",
+   "categoryGroup": "Foundation",
+   "categoryType": "video",
+   "customNodes": [],
+   "date": "2026-12-10",
+   "description": "Direct a clip from references with FLUX 3.1 Video: images carry subjects and settings, a clip lends its motion or is edited in place, and audio becomes the score or the voice. Address each one in the prompt as @Image1, @Video1 or @Audio1; up to eight references can be mixed in one run. 'quality' mode handles references best, and the output is a single clip with synchronized audio.",
+   "io": {
+    "inputs": [
+     {
+      "file": "x_robot.png",
+      "mediaType": "image",
+      "nodeId": 10,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "retro_industrial_cityscape.png",
+      "mediaType": "image",
+      "nodeId": 11,
+      "nodeType": "LoadImage"
+     },
+     {
+      "file": "fox_samurai_katana.png",
+      "mediaType": "image",
+      "nodeId": 12,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "api_bfl_flux3_1_r2v.mp4",
+      "mediaType": "video",
+      "nodeId": 2,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "Black Forest Labs"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.48.2",
+   "modelFiles": [],
+   "models": [
+    "FLUX 3.1 Video"
+   ],
+   "name": "api_bfl_flux3_1_r2v",
+   "nodeTypes": {
+    "Flux31ReferenceToVideoNode": 1,
+    "LoadImage": 3,
+    "SaveVideo": 1
+   },
+   "openSource": false,
+   "outputType": "video",
+   "page": "catalog/video/api_bfl_flux3_1_r2v.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "Reference to Video"
+   ],
+   "thumbnail": [
+    "output/api_bfl_flux3_1_r2v.mp4"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_r2v-1.webp"
+   ],
+   "title": "FLUX 3.1 Video: Reference to Video",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_r2v.json"
+  },
+  {
+   "category": "Video",
+   "categoryGroup": "Foundation",
+   "categoryType": "video",
+   "customNodes": [],
    "date": "2026-11-28",
    "description": "Generate a 1080p video of 4 to 30 seconds with native audio from up to ten reference images, five reference videos and five reference audio clips using MAGI-2, Sand.ai's 480B video model. Use it to hold a character, a location, a camera move or a voice consistent across shots - reference them in the prompt as @Image1, @Video1 and @Audio1.",
    "io": {
@@ -22891,114 +23310,6 @@
    "usage": 476,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_r2v.json"
-  },
-  {
-   "category": "Video",
-   "categoryGroup": "Foundation",
-   "categoryType": "video",
-   "customNodes": [],
-   "date": "2025-07-29",
-   "description": "Transform static images into dynamic videos with precise motion control and style preservation using Wan 2.2.",
-   "io": {
-    "inputs": [
-     {
-      "file": "video_wan2_2_14B_i2v_input_image.jpg",
-      "mediaType": "image",
-      "nodeId": 97,
-      "nodeType": "LoadImage"
-     }
-    ],
-    "outputs": [
-     {
-      "file": "video_wan2_2_14B_i2v.mp4",
-      "mediaType": "video",
-      "nodeId": 108,
-      "nodeType": "SaveVideo"
-     }
-    ]
-   },
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.16.4",
-   "modelFiles": [
-    {
-     "directory": "diffusion_models",
-     "name": "wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors",
-     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors"
-    },
-    {
-     "directory": "diffusion_models",
-     "name": "wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors",
-     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors"
-    },
-    {
-     "directory": "loras",
-     "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors",
-     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors"
-    },
-    {
-     "directory": "loras",
-     "name": "wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors",
-     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors"
-    },
-    {
-     "directory": "text_encoders",
-     "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
-     "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
-    },
-    {
-     "directory": "vae",
-     "name": "wan_2.1_vae.safetensors",
-     "url": "https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors"
-    }
-   ],
-   "models": [
-    "Wan",
-    "Wan2.2"
-   ],
-   "name": "video_wan2_2_14B_i2v",
-   "nodeTypes": {
-    "CLIPLoader": 1,
-    "CLIPTextEncode": 2,
-    "ComfyMathExpression": 1,
-    "ComfySwitchNode": 5,
-    "CreateVideo": 1,
-    "KSamplerAdvanced": 2,
-    "LoadImage": 1,
-    "LoraLoaderModelOnly": 2,
-    "MarkdownNote": 2,
-    "ModelSamplingSD3": 2,
-    "PrimitiveBoolean": 1,
-    "PrimitiveFloat": 4,
-    "PrimitiveInt": 4,
-    "SaveVideo": 1,
-    "UNETLoader": 2,
-    "VAEDecode": 1,
-    "VAELoader": 1,
-    "WanImageToVideo": 1
-   },
-   "openSource": true,
-   "outputType": "video",
-   "page": "catalog/video/video_wan2_2_14B_i2v.md",
-   "searchRank": 0,
-   "size": 38010460570,
-   "tags": [
-    "Image to Video",
-    "Video"
-   ],
-   "thumbnail": [
-    "output/video_wan2_2_14B_i2v.mp4"
-   ],
-   "thumbnailVariant": "hoverDissolve",
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v-1.webp",
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v-2.webp"
-   ],
-   "title": "Wan 2.2 14B Image to Video",
-   "tutorialUrl": "https://docs.comfy.org/tutorials/video/wan/wan2_2",
-   "usage": 7782,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v.json"
   },
   {
    "category": "Video",
@@ -23339,126 +23650,6 @@
    "usage": 2712,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_t2v.json"
-  },
-  {
-   "category": "Video",
-   "categoryGroup": "Foundation",
-   "categoryType": "video",
-   "customNodes": [],
-   "date": "2026-08-11",
-   "description": "Generate video from a single image using LTX-2.5, producing a high-fidelity clip with industry-leading pixel quality and native multishot capability that holds character, environment, and lighting across connected scenes. Ideal for cinematic production, VFX shot creation, and content pipelines requiring fast, locally deployable video generation.",
-   "io": {
-    "inputs": [
-     {
-      "file": "neon_cyborg_portrait.png",
-      "mediaType": "image",
-      "nodeId": 395,
-      "nodeType": "LoadImage"
-     }
-    ],
-    "outputs": [
-     {
-      "file": "video_ltx2_5_i2v.mp4",
-      "mediaType": "video",
-      "nodeId": 75,
-      "nodeType": "SaveVideo"
-     }
-    ]
-   },
-   "mediaSubtype": "webp",
-   "mediaType": "image",
-   "minComfyUIVersion": "0.32.0",
-   "modelFiles": [
-    {
-     "directory": "diffusion_models",
-     "name": "ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
-     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors"
-    },
-    {
-     "directory": "latent_upscale_models",
-     "name": "ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
-     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors"
-    },
-    {
-     "directory": "text_encoders",
-     "name": "gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
-     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors"
-    },
-    {
-     "directory": "text_encoders",
-     "name": "gemma4_e2b_it_int8_convrot.safetensors",
-     "url": "https://huggingface.co/Comfy-Org/gemma-4/resolve/main/text_encoders/gemma4_e2b_it_int8_convrot.safetensors"
-    },
-    {
-     "directory": "vae",
-     "name": "ltx-2.5-audio-vae-bf16.safetensors",
-     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/vae/ltx-2.5-audio-vae-bf16.safetensors"
-    },
-    {
-     "directory": "vae",
-     "name": "ltx-2.5-video-vae-bf16.safetensors",
-     "url": "https://huggingface.co/Lightricks/LTX-2.5/resolve/main/vae/ltx-2.5-video-vae-bf16.safetensors"
-    }
-   ],
-   "models": [
-    "LTX-2.5"
-   ],
-   "name": "video_ltx2_5_i2v",
-   "nodeTypes": {
-    "CLIPLoader": 2,
-    "CLIPTextEncode": 2,
-    "ComfyMathExpression": 4,
-    "ComfySwitchNode": 1,
-    "CreateVideo": 1,
-    "EmptyLTXVLatentVideo": 1,
-    "KSamplerSelect": 2,
-    "LTXVAudioVAEDecode": 1,
-    "LTXVConcatAVLatent": 2,
-    "LTXVConditioning": 1,
-    "LTXVDualCFGGuider": 2,
-    "LTXVEmptyLatentAudio": 1,
-    "LTXVImgToVideoInplace": 2,
-    "LTXVLatentUpsampler": 1,
-    "LTXVPreprocess": 1,
-    "LTXVSeparateAVLatent": 2,
-    "LatentUpscaleModelLoader": 1,
-    "LoadImage": 1,
-    "ManualSigmas": 2,
-    "MarkdownNote": 4,
-    "PreviewAny": 1,
-    "PrimitiveBoolean": 2,
-    "PrimitiveInt": 4,
-    "PrimitiveStringMultiline": 1,
-    "RandomNoise": 2,
-    "ResizeImageMaskNode": 1,
-    "ResolutionSelector": 1,
-    "SamplerCustomAdvanced": 2,
-    "SaveVideo": 1,
-    "TextGenerateLTX2Prompt": 1,
-    "UNETLoader": 1,
-    "VAEDecodeTiled": 1,
-    "VAELoader": 2
-   },
-   "openSource": true,
-   "outputType": "video",
-   "page": "catalog/video/video_ltx2_5_i2v.md",
-   "searchRank": 0,
-   "size": 56908316672,
-   "tags": [
-    "Image to Video",
-    "Int8",
-    "Video"
-   ],
-   "thumbnail": [
-    "output/video_ltx2_5_i2v.mp4"
-   ],
-   "thumbnails": [
-    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_i2v-1.webp"
-   ],
-   "title": "LTX-2.5: Image to Video",
-   "usage": 3593,
-   "username": "ComfyUI",
-   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_i2v.json"
   },
   {
    "category": "Video",
@@ -46427,6 +46618,63 @@
    "usage": 0,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_stem_separation.json"
+  },
+  {
+   "category": "Speech & Voice",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
+   "date": "2026-12-09",
+   "description": "Turn a script into finished voice with Seed TTS 3.0: pick one of 538 voices and any of 119 languages and dialects, then direct the delivery with audio tags such as [laughs], [whispering] or [sighs] placed inline. The node returns the MP3 and SRT subtitles, so the result already has timing for your edit.",
+   "io": {
+    "outputs": [
+     {
+      "file": "api_bytedance_seed_tts3.mp3",
+      "mediaType": "audio",
+      "nodeId": 3,
+      "nodeType": "SaveAudioAdvanced"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.47.6",
+   "modelFiles": [],
+   "models": [
+    "Seed TTS 3.0"
+   ],
+   "name": "api_bytedance_seed_tts3",
+   "nodeTypes": {
+    "ByteDanceSeedTTS3": 1,
+    "MarkdownNote": 1,
+    "SaveAudioAdvanced": 1,
+    "SaveText": 1
+   },
+   "openSource": false,
+   "outputType": "audio",
+   "page": "catalog/speech-voice/api_bytedance_seed_tts3.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "API",
+    "TTS",
+    "Text to Speech"
+   ],
+   "thumbnail": [
+    "thumbnail/api_bytedance_seed_tts3-1.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_tts3-1.webp"
+   ],
+   "title": "Seed TTS 3.0: Text to Speech",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_tts3.json"
   },
   {
    "category": "Speech & Voice",
