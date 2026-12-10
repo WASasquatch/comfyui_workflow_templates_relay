@@ -19,6 +19,7 @@ Model families as declared in `index.json`.
 | [Grok](#grok) | 15 |
 | [LTX-2.3](#ltx-2-3) | 15 |
 | [Hunyuan3D](#hunyuan3d) | 14 |
+| [Ideogram](#ideogram) | 14 |
 | [Nano Banana 2](#nano-banana-2) | 14 |
 | [Seedance 2.5](#seedance-2-5) | 14 |
 | [FLUX.1](#flux-1) | 13 |
@@ -27,7 +28,6 @@ Model families as declared in `index.json`.
 | [Recraft](#recraft) | 13 |
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
 | [ByteDance](#bytedance) | 12 |
-| [Ideogram](#ideogram) | 12 |
 | [LTX-2.5](#ltx-2-5) | 12 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
 | [Tripo](#tripo) | 12 |
@@ -201,6 +201,7 @@ Model families as declared in `index.json`.
 | [OmniHuman 2.0](#omnihuman-2-0) | 1 |
 | [OpenRouter](#openrouter) | 1 |
 | [Ovis-Image](#ovis-image) | 1 |
+| [PAN2](#pan2) | 1 |
 | [PiD](#pid) | 1 |
 | [Pika H3 Flex](#pika-h3-flex) | 1 |
 | [PixelDiT](#pixeldit) | 1 |
@@ -589,6 +590,25 @@ Model families as declared in `index.json`.
 - [Hy3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) — 3D Model
 - [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 
+<a id="ideogram"></a>
+
+## Ideogram
+
+- [Ideogram 4.5 Precise Edit](image/api_ideogram_v4_5_precise_image_edit.md) — Image
+- [Ideogram 4.5: Image Edit](image/api_ideogram_v4_5_image_edit.md) — Image
+- [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) — Image
+- [Ideogram 4.6 Precise Edit](image/api_ideogram_v4_6_precise_image_edit.md) — Image
+- [Ideogram 4.6: Image Edit](image/api_ideogram_v4_6_image_edit.md) — Image
+- [Ideogram 4.6: Image Edit](image/image_ideogram_4_6_image_edit.md) — Image
+- [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) — Image
+- [Ideogram 4.6: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
+- [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) — Image
+- [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
+- [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) — Image
+- [Ideogram v4: Text to Image (API)](image/api_ideogram_v4_t2i.md) — Image
+- [Ideogram Vector 1: Image to SVG](vector/api_ideogram_vector_1_image_to_svg.md) — Vector
+- [Ideogram Vector 1: Text to SVG](vector/api_ideogram_vector_1_text_to_svg.md) — Vector
+
 <a id="nano-banana-2"></a>
 
 ## Nano Banana 2
@@ -733,23 +753,6 @@ Model families as declared in `index.json`.
 - [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
 - [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
-
-<a id="ideogram"></a>
-
-## Ideogram
-
-- [Ideogram 4.5 Precise Edit](image/api_ideogram_v4_5_precise_image_edit.md) — Image
-- [Ideogram 4.5: Image Edit](image/api_ideogram_v4_5_image_edit.md) — Image
-- [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) — Image
-- [Ideogram 4.6 Precise Edit](image/api_ideogram_v4_6_precise_image_edit.md) — Image
-- [Ideogram 4.6: Image Edit](image/api_ideogram_v4_6_image_edit.md) — Image
-- [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) — Image
-- [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) — Image
-- [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
-- [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) — Image
-- [Ideogram v4: Text to Image (API)](image/api_ideogram_v4_t2i.md) — Image
-- [Ideogram Vector 1: Image to SVG](vector/api_ideogram_vector_1_image_to_svg.md) — Vector
-- [Ideogram Vector 1: Text to SVG](vector/api_ideogram_vector_1_text_to_svg.md) — Vector
 
 <a id="ltx-2-5"></a>
 
@@ -2238,6 +2241,12 @@ Model families as declared in `index.json`.
 ## Ovis-Image
 
 - [Ovis-Image Text to Image](image/image_ovis_text_to_image.md) — Image
+
+<a id="pan2"></a>
+
+## PAN2
+
+- [FastPAN2: World Model](video/video_fastpan2.md) — Video
 
 <a id="pid"></a>
 

@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "d005a1d19176a2eff9cd9d47a9dc954f262ccea9",
-  "commitDate": "2026-12-09T06:29:51-05:00",
+  "commit": "122c445307a8af3e48d1e62e95e75b7bfa521ece",
+  "commitDate": "2026-12-10T02:33:55+08:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -249,6 +249,197 @@
    "usage": 7631,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_t2i.json"
+  },
+  {
+   "category": "Image",
+   "categoryGroup": "Foundation",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-12-09",
+   "description": "Generate an image from a text prompt with Ideogram 4.6 open weights (int8). A magic-prompt pass rewrites your caption before sampling, and the model renders long, well-kerned typography, so posters, covers and layout-driven graphics come back with the copy spelled correctly.",
+   "io": {
+    "outputs": [
+     {
+      "file": "image_ideogram_4_6_text_to_image.png",
+      "mediaType": "image",
+      "nodeId": 18,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.48.0",
+   "modelFiles": [
+    {
+     "directory": "diffusion_models",
+     "name": "ideogram_4.6_int8_convrot.safetensors",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors"
+    },
+    {
+     "directory": "loras",
+     "name": "qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors"
+    },
+    {
+     "directory": "text_encoders",
+     "name": "qwen3vl_8b_int8_convrot.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors"
+    },
+    {
+     "directory": "vae",
+     "name": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors"
+    }
+   ],
+   "models": [
+    "Ideogram"
+   ],
+   "name": "image_ideogram_4_6_text_to_image",
+   "nodeTypes": {
+    "BasicGuider": 1,
+    "CLIPLoader": 1,
+    "CLIPTextEncode": 1,
+    "ComfySwitchNode": 1,
+    "EmptyFlux2LatentImage": 1,
+    "Ideogram46MagicPrompt": 1,
+    "Ideogram4Scheduler": 1,
+    "KSamplerSelect": 1,
+    "LoraLoader": 1,
+    "MarkdownNote": 2,
+    "PreviewAny": 1,
+    "PrimitiveBoolean": 1,
+    "PrimitiveStringMultiline": 1,
+    "RandomNoise": 1,
+    "ResolutionSelector": 1,
+    "SamplerCustomAdvanced": 1,
+    "SaveImage": 1,
+    "UNETLoader": 1,
+    "VAEDecode": 1,
+    "VAELoader": 1
+   },
+   "openSource": true,
+   "outputType": "image",
+   "page": "catalog/image/image_ideogram_4_6_text_to_image.md",
+   "searchRank": 0,
+   "size": 20078972109,
+   "tags": [
+    "Text to Image",
+    "Int8"
+   ],
+   "thumbnail": [
+    "output/image_ideogram_4_6_text_to_image.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image-1.webp"
+   ],
+   "title": "Ideogram 4.6: Text to Image",
+   "usage": 9500,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image.json"
+  },
+  {
+   "category": "Image",
+   "categoryGroup": "Foundation",
+   "categoryType": "image",
+   "customNodes": [],
+   "date": "2026-12-09",
+   "description": "Edit an existing image with Ideogram 4.6 open weights (int8) by describing the change in words. The graph re-encodes the source as a reference, runs the magic-prompt pass on your edit instruction, then a snapback step puts back every pixel the model was not asked to touch.",
+   "io": {
+    "inputs": [
+     {
+      "file": "studio_portrait_young.png",
+      "mediaType": "image",
+      "nodeId": 55,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "ideogram_4_6_image_edit.png",
+      "mediaType": "image",
+      "nodeId": 18,
+      "nodeType": "SaveImage"
+     }
+    ]
+   },
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.48.0",
+   "modelFiles": [
+    {
+     "directory": "diffusion_models",
+     "name": "ideogram_4.6_int8_convrot.safetensors",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/diffusion_models/ideogram_4.6_int8_convrot.safetensors"
+    },
+    {
+     "directory": "loras",
+     "name": "qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors",
+     "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors"
+    },
+    {
+     "directory": "text_encoders",
+     "name": "qwen3vl_8b_int8_convrot.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Qwen3-VL/resolve/main/text_encoders/qwen3vl_8b_int8_convrot.safetensors"
+    },
+    {
+     "directory": "vae",
+     "name": "flux2-vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/vae/flux2-vae.safetensors"
+    }
+   ],
+   "models": [
+    "Ideogram"
+   ],
+   "name": "image_ideogram_4_6_image_edit",
+   "nodeTypes": {
+    "BasicGuider": 1,
+    "CLIPLoader": 1,
+    "CLIPTextEncode": 1,
+    "ComfySwitchNode": 1,
+    "GetImageSize": 1,
+    "Ideogram46MagicPrompt": 1,
+    "Ideogram46Snapback": 1,
+    "Ideogram4Scheduler": 1,
+    "ImageCompare": 1,
+    "KSamplerSelect": 1,
+    "LoadImage": 1,
+    "LoraLoader": 1,
+    "MarkdownNote": 3,
+    "PreviewAny": 1,
+    "PrimitiveBoolean": 1,
+    "PrimitiveStringMultiline": 1,
+    "RandomNoise": 1,
+    "ReferenceMultiLatent": 1,
+    "ResizeImageMaskNode": 1,
+    "SamplerCustomAdvanced": 1,
+    "SaveImage": 1,
+    "UNETLoader": 1,
+    "VAEDecode": 1,
+    "VAELoader": 1
+   },
+   "openSource": true,
+   "outputType": "image",
+   "page": "catalog/image/image_ideogram_4_6_image_edit.md",
+   "searchRank": 0,
+   "size": 20078972109,
+   "tags": [
+    "Image Edit",
+    "Int8"
+   ],
+   "thumbnail": [
+    "input/image_ideogram_4_6_image_edit_input.png",
+    "output/image_ideogram_4_6_image_edit.png"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit-2.webp"
+   ],
+   "title": "Ideogram 4.6: Image Edit",
+   "usage": 9000,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit.json"
   },
   {
    "category": "Image",
@@ -27530,6 +27721,100 @@
    "usage": 279,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_flf2v.json"
+  },
+  {
+   "category": "Video",
+   "categoryGroup": "Foundation",
+   "categoryType": "video",
+   "customNodes": [],
+   "date": "2026-12-09",
+   "description": "A world model that simulates how a scene plays out: describe the scene and the action, and it renders the outcome as continuous video",
+   "io": {
+    "inputs": [
+     {
+      "file": "architectural_rendering_modern.png",
+      "mediaType": "image",
+      "nodeId": 5,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "video_fastpan2.mp4",
+      "mediaType": "video",
+      "nodeId": 20,
+      "nodeType": "SaveVideo"
+     }
+    ]
+   },
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.48.0",
+   "modelFiles": [
+    {
+     "directory": "diffusion_models",
+     "name": "fastpan2_int8_convrot.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/PAN2/resolve/main/diffusion_models/fastpan2_int8_convrot.safetensors"
+    },
+    {
+     "directory": "text_encoders",
+     "name": "qwen3.5_9b_int8_convrot.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/PAN2/resolve/main/text_encoders/qwen3.5_9b_int8_convrot.safetensors"
+    },
+    {
+     "directory": "text_encoders",
+     "name": "qwen3.8_27b_w4a8.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/Qwen3.8-27B/resolve/main/text_encoders/qwen3.8_27b_w4a8.safetensors"
+    },
+    {
+     "directory": "vae",
+     "name": "wan2.2_vae.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/PAN2/resolve/main/vae/wan2.2_vae.safetensors"
+    }
+   ],
+   "models": [
+    "PAN2"
+   ],
+   "name": "video_fastpan2",
+   "nodeTypes": {
+    "BlockSparseAttention": 1,
+    "CLIPLoader": 2,
+    "CLIPTextEncode": 2,
+    "ComfyMathExpression": 1,
+    "CreateVideo": 1,
+    "KSampler": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 3,
+    "PreviewAny": 1,
+    "PrimitiveFloat": 1,
+    "PrimitiveStringMultiline": 2,
+    "RegexExtract": 1,
+    "RegexReplace": 3,
+    "SaveVideo": 1,
+    "StringFormat": 2,
+    "TextGenerateV2": 1,
+    "UNETLoader": 1,
+    "VAEDecode": 1,
+    "VAELoader": 1,
+    "Wan22ImageToVideoLatent": 1
+   },
+   "openSource": true,
+   "outputType": "video",
+   "page": "catalog/video/video_fastpan2.md",
+   "searchRank": 0,
+   "size": 57982058496,
+   "tags": [
+    "Image to Video",
+    "Video",
+    "Text to Video"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastpan2-1.webp"
+   ],
+   "title": "FastPAN2: World Model",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastpan2.json"
   },
   {
    "category": "Video",

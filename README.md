@@ -2,23 +2,23 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@d005a1d`](https://github.com/Comfy-Org/workflow_templates/tree/d005a1d19176a2eff9cd9d47a9dc954f262ccea9/templates) (upstream commit 2026-12-09).
+Generated from [`Comfy-Org/workflow_templates@122c445`](https://github.com/Comfy-Org/workflow_templates/tree/122c445307a8af3e48d1e62e95e75b7bfa521ece/templates) (upstream commit 2026-12-10).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**827 templates** in 13 categories (329 open source, 498 API).
+**830 templates** in 13 categories (332 open source, 498 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1902 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 827 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 1909 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 830 workflow JSONs in that folder.
 
 ## Categories
 
 | Group | Category | Templates | Output | Gallery |
 |---|---|---|---|---|
-| Foundation | [Image](#dir-image) | 239 | image | [thumbnails](catalog/image/README.md) |
+| Foundation | [Image](#dir-image) | 241 | image | [thumbnails](catalog/image/README.md) |
 | Foundation | [Image Tools](#dir-image-tools) | 61 | image | [thumbnails](catalog/image-tools/README.md) |
-| Foundation | [Video](#dir-video) | 231 | video | [thumbnails](catalog/video/README.md) |
+| Foundation | [Video](#dir-video) | 232 | video | [thumbnails](catalog/video/README.md) |
 | Foundation | [Video Tools](#dir-video-tools) | 64 | video | [thumbnails](catalog/video-tools/README.md) |
 | Foundation | [Speech & Voice](#dir-speech-voice) | 34 | audio | [thumbnails](catalog/speech-voice/README.md) |
 | Foundation | [Music & SFX](#dir-music-sfx) | 26 | audio | [thumbnails](catalog/music-sfx/README.md) |
@@ -44,7 +44,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-image"></a>
 
-### Image (239)
+### Image (241)
 
 [Gallery with thumbnails](catalog/image/README.md)
 
@@ -53,6 +53,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Z-Image-Turbo: Text to Image](catalog/image/image_z_image_turbo.md) | Z-Image-Turbo | image | open source | 2025-11-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_z_image_turbo.json) |
 | [Qwen Image 2.1: Image Edit](catalog/image/image_qwen_image_2_1_image_edit.md) | Qwen Image 2.1 | image | open source | 2026-09-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_image_edit.json) |
 | [Krea-2: Text to Image](catalog/image/image_krea2_turbo_t2i.md) | Krea 2 | image | open source | 2026-06-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_t2i.json) |
+| [Ideogram 4.6: Text to Image](catalog/image/image_ideogram_4_6_text_to_image.md) | Ideogram | image | open source | 2026-12-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_text_to_image.json) |
+| [Ideogram 4.6: Image Edit](catalog/image/image_ideogram_4_6_image_edit.md) | Ideogram | image | open source | 2026-12-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit.json) |
 | [MiniMax-H3-Image: Image Edit](catalog/image/image_minimax_h3_image_edit.md) | MiniMax H3 Image | image | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_edit.json) |
 | [MOSS-Image: Text to Image](catalog/image/image_moss_image_t2i.md) | MOSS-Image | image | open source | 2026-10-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_t2i.json) |
 | [Seedream 5.5: Image Edit](catalog/image/api_bytedance_seedream_5_5_image_edit.md) | Seedream 5.5 | image | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_image_edit.json) |
@@ -366,7 +368,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-video"></a>
 
-### Video (231)
+### Video (232)
 
 [Gallery with thumbnails](catalog/video/README.md)
 
@@ -438,6 +440,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [FLUX 3 Video: Text to Video](catalog/video/api_bfl_flux3_t2v.md) | FLUX 3 Video | video | API | 2026-08-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_t2v.json) |
 | [FLUX 3 Max: Text to Video](catalog/video/api_flux3_max_t2v.md) | FLUX 3 Video | video | API | 2026-10-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux3_max_t2v.json) |
 | [Seedance2.0: First-Last-Frame to Video](catalog/video/api_seedance2_0_flf2v.md) | Seedance 2.0 | video | API | 2026-04-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_flf2v.json) |
+| [FastPAN2: World Model](catalog/video/video_fastpan2.md) | PAN2 | video | open source | 2026-12-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastpan2.json) |
 | [Seedance2.5 Draft: Image to Video](catalog/video/api_seedance2_5_draft_i2v.md) | Seedance 2.5 | video | API | 2026-09-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_i2v.json) |
 | [Vidu Q2: Image to Video](catalog/video/api_vidu_q2_i2v.md) | Vidu Q2, Vidu | video | API | 2026-01-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_vidu_q2_i2v.json) |
 | [Seedance 2.0 Mini: Reference to Video](catalog/video/api_seedance2_0_mini_r2v.md) | Seedance 2.0 | video | API | 2026-06-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_mini_r2v.json) |

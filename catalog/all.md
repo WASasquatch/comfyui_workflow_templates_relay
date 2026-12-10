@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-827 templates.
+830 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -123,6 +123,7 @@
 | [Fashion Billboard Generator](image/api_openai_fashion_billboard_generator.md) | Image | image | GPT Image 2.6, OpenAI | Image Edit, Image, API | 2025-12-18 | API |
 | [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) | Product & Ads | image | Nano Banana Pro, Google, Google Gemini Image | API, Image Edit | 2026-01-13 | API |
 | [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) | Video | video | MiniMax H3 | Reference to Video, Video | 2026-10-20 | open source |
+| [FastPAN2: World Model](video/video_fastpan2.md) | Video | video | PAN2 | Image to Video, Video, Text to Video | 2026-12-09 | open source |
 | [FastVideo FastH3: Image to Video](video/video_fastvideo_fasth3_i2v.md) | Video | video | MiniMax H3 | Image to Video, Int8 | 2026-09-15 | open source |
 | [FastVideo FastH3: Text to Video](video/video_fastvideo_fasth3_t2v.md) | Video | video | MiniMax H3 | Text to Video, Int8 | 2026-09-15 | open source |
 | [Fibo 2.0 Dev: Image Edit](image/image_fibo2_edit_dev_pe.md) | Image | image | Fibo 2.0 | Image Edit, Int8 | 2026-10-26 | open source |
@@ -296,7 +297,9 @@
 | [Ideogram 4.5: Image Edit](image/api_ideogram_v4_5_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-09-30 | API |
 | [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) | Image | image | Ideogram | Text to Image, API | 2026-09-30 | API |
 | [Ideogram 4.6 Precise Edit](image/api_ideogram_v4_6_precise_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-11-19 | API |
+| [Ideogram 4.6: Image Edit](image/image_ideogram_4_6_image_edit.md) | Image | image | Ideogram | Image Edit, Int8 | 2026-12-09 | open source |
 | [Ideogram 4.6: Image Edit](image/api_ideogram_v4_6_image_edit.md) | Image | image | Ideogram | API, Image Edit | 2026-11-19 | API |
+| [Ideogram 4.6: Text to Image](image/image_ideogram_4_6_text_to_image.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-12-09 | open source |
 | [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) | Image | image | Ideogram | API, Text to Image | 2026-11-19 | API |
 | [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) | Image | image | Ideogram | API, Text to Image | 2026-07-30 | API |
 | [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-07-13 | open source |

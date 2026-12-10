@@ -2,10 +2,13 @@
 
 [← Catalog](README.md)
 
-827 templates.
+830 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [FastPAN2: World Model](video/video_fastpan2.md) | Video | video | PAN2 | Image to Video, Video, Text to Video | 2026-12-09 | open source |
+| [Ideogram 4.6: Text to Image](image/image_ideogram_4_6_text_to_image.md) | Image | image | Ideogram | Text to Image, Int8 | 2026-12-09 | open source |
+| [Ideogram 4.6: Image Edit](image/image_ideogram_4_6_image_edit.md) | Image | image | Ideogram | Image Edit, Int8 | 2026-12-09 | open source |
 | [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) | Image | image | Nano Banana 3 | API, Image, Text to Image | 2026-12-08 | API |
 | [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) | Image Tools | image | Nano Banana 3 | API, Layer Decompose | 2026-12-08 | API |
 | [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana 3 | API, Image, Image Edit | 2026-12-08 | API |
