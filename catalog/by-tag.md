@@ -6,17 +6,17 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 498 |
+| [API](#api) | 500 |
 | [Video](#video) | 158 |
 | [Image Edit](#image-edit) | 131 |
 | [Text to Image](#text-to-image) | 122 |
 | [Image](#image) | 121 |
 | [Image to Video](#image-to-video) | 97 |
 | [Text to Video](#text-to-video) | 63 |
-| [3D](#3d) | 55 |
+| [3D](#3d) | 57 |
 | [Int8](#int8) | 53 |
 | [Audio](#audio) | 38 |
-| [Image to 3D](#image-to-3d) | 35 |
+| [Image to 3D](#image-to-3d) | 37 |
 | [Video Edit](#video-edit) | 34 |
 | [Image Upscale](#image-upscale) | 30 |
 | [FLF2V](#flf2v) | 29 |
@@ -38,14 +38,14 @@ Tags as declared in `index.json`.
 | [Style Reference](#style-reference) | 10 |
 | [Vector](#vector) | 10 |
 | [Audio Editing](#audio-editing) | 9 |
+| [Text to Music](#text-to-music) | 9 |
 | [Relight](#relight) | 8 |
-| [Text to Music](#text-to-music) | 8 |
 | [Anime](#anime) | 7 |
 | [Brand Design](#brand-design) | 7 |
 | [Character Replacement](#character-replacement) | 7 |
+| [Music](#music) | 7 |
 | [TTS](#tts) | 7 |
 | [LLM](#llm) | 6 |
-| [Music](#music) | 6 |
 | [Style Transfer](#style-transfer) | 6 |
 | [Audio to Video](#audio-to-video) | 5 |
 | [Portrait](#portrait) | 5 |
@@ -460,6 +460,8 @@ Tags as declared in `index.json`.
 - [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) — Speech & Voice
 - [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) — Speech & Voice
 - [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) — Speech & Voice
+- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
+- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
 - [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
 - [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) — Video
 - [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) — Video
@@ -1345,6 +1347,8 @@ Tags as declared in `index.json`.
 - [Rodin: Image to Model](3d-model/api_rodin_image_to_model.md) — 3D Model
 - [Rodin: Multiview to Model](3d-model/api_rodin_multiview_to_model.md) — 3D Model
 - [SAM 3D Body: 3D Human Mesh Extraction From Video](3d-model/utility_sam3d_body.md) — 3D Model
+- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
+- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
 - [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 - [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) — 3D Model
 - [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) — 3D Model
@@ -1493,6 +1497,8 @@ Tags as declared in `index.json`.
 - [Rodin: Gen-2 Image to Model](3d-model/api_rodin_gen2.md) — 3D Model
 - [Rodin: Image to Model](3d-model/api_rodin_image_to_model.md) — 3D Model
 - [Rodin: Multiview to Model](3d-model/api_rodin_multiview_to_model.md) — 3D Model
+- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
+- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
 - [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 - [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) — 3D Model
 - [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) — 3D Model
@@ -1965,6 +1971,20 @@ Tags as declared in `index.json`.
 - [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) — Speech & Voice
 - [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
 
+<a id="text-to-music"></a>
+
+## Text to Music
+
+- [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) — Music & SFX
+- [ACE-Step 1.5XL Base: Text to Music](music-sfx/audio_ace_step1_5_xl_base.md) — Music & SFX
+- [ACE-Step 1.5XL SFT: Text to Music](music-sfx/audio_ace_step1_5_xl_sft.md) — Music & SFX
+- [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
+- [MiniMax Music 3: Text to Music](music-sfx/audio_minimax_music_3.md) — Music & SFX
+- [Pika Music: Text to Music](music-sfx/api_pika_music.md) — Music & SFX
+- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
+- [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) — Music & SFX
+- [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) — Music & SFX
+
 <a id="relight"></a>
 
 ## Relight
@@ -1977,19 +1997,6 @@ Tags as declared in `index.json`.
 - [Relight Composited Product](product-ads/templates-qwen_image_edit-crop_and_stitch-fusion.md) — Product & Ads
 - [Relight: Beeble SwitchX](image-tools/api_beeble_switchx_image_edit.md) — Image Tools
 - [Relight: Magnific](image-tools/api_magnific_image_relight.md) — Image Tools
-
-<a id="text-to-music"></a>
-
-## Text to Music
-
-- [ACE-Step 1.5XL Base: Text to Music](music-sfx/audio_ace_step1_5_xl_base.md) — Music & SFX
-- [ACE-Step 1.5XL SFT: Text to Music](music-sfx/audio_ace_step1_5_xl_sft.md) — Music & SFX
-- [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
-- [MiniMax Music 3: Text to Music](music-sfx/audio_minimax_music_3.md) — Music & SFX
-- [Pika Music: Text to Music](music-sfx/api_pika_music.md) — Music & SFX
-- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
-- [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) — Music & SFX
-- [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) — Music & SFX
 
 <a id="anime"></a>
 
@@ -2027,6 +2034,18 @@ Tags as declared in `index.json`.
 - [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
 - [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
 
+<a id="music"></a>
+
+## Music
+
+- [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) — Music & SFX
+- [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
+- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
+- [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
+
 <a id="tts"></a>
 
 ## TTS
@@ -2049,17 +2068,6 @@ Tags as declared in `index.json`.
 - [GPT-6 Astra](llm/api_openai_gpt6_astra.md) — LLM
 - [HeyGen Decision 1: Gate and Pick](llm/api_heygen_decision_1.md) — LLM
 - [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) — LLM
-
-<a id="music"></a>
-
-## Music
-
-- [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) — Music & SFX
-- [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) — Music & SFX
-- [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) — Music & SFX
-- [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
-- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
-- [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
 
 <a id="style-transfer"></a>
 

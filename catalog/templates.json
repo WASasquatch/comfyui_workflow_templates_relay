@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "f4eea6486576820fcf12b4dfbee24ba24c26cbd8",
-  "commitDate": "2026-12-11T21:54:15+08:00",
+  "commit": "9c8a4c6118b70478780197f17be9685503c6d5c5",
+  "commitDate": "2026-12-12T02:45:04+08:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -46849,6 +46849,71 @@
    "categoryGroup": "Foundation",
    "categoryType": "audio",
    "customNodes": [],
+   "date": "2026-12-11",
+   "description": "Generate a complete song with vocals from one description. The model writes a musical score and a plan first, then sings it — up to 10 minutes of 48 kHz stereo, in 30 languages, or instrumental when the lyrics box is left empty.",
+   "io": {
+    "outputs": [
+     {
+      "file": "audio_ace_music_flash.mp3",
+      "mediaType": "audio",
+      "nodeId": 13,
+      "nodeType": "SaveAudioAdvanced"
+     }
+    ]
+   },
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.49.0",
+   "modelFiles": [
+    {
+     "directory": "checkpoints",
+     "name": "ace_music_v1_flash_int8_convrot.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash/resolve/main/checkpoints/ace_music_v1_flash_int8_convrot.safetensors"
+    }
+   ],
+   "models": [
+    "ACE Music"
+   ],
+   "name": "audio_ace_music_flash",
+   "nodeTypes": {
+    "AceMusicFlashGenerateABC": 1,
+    "CheckpointLoaderSimple": 1,
+    "ConditioningZeroOut": 1,
+    "EmptyAceMusicFlashLatentAudio": 1,
+    "KSampler": 1,
+    "MarkdownNote": 3,
+    "PrimitiveFloat": 1,
+    "PrimitiveStringMultiline": 2,
+    "SaveAudioAdvanced": 1,
+    "SeedNode": 1,
+    "TextEncodeAceMusicFlash": 1,
+    "VAEDecodeAudio": 1
+   },
+   "openSource": true,
+   "outputType": "audio",
+   "page": "catalog/music-sfx/audio_ace_music_flash.md",
+   "searchRank": 0,
+   "size": 6871947674,
+   "tags": [
+    "Music",
+    "Text to Music"
+   ],
+   "thumbnail": [
+    "thumbnail/audio_ace_music_flash.png"
+   ],
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_music_flash-1.webp"
+   ],
+   "title": "ACE Music V1 Flash: Text to Music",
+   "usage": 7000,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_music_flash.json"
+  },
+  {
+   "category": "Music & SFX",
+   "categoryGroup": "Foundation",
+   "categoryType": "audio",
+   "customNodes": [],
    "date": "2026-04-10",
    "description": "Generate high-quality music from text prompts using a 4B parameter SFT model. Control output with CFG for precise prompt adherence.",
    "mediaSubtype": "webp",
@@ -49501,6 +49566,169 @@
    "usage": 110,
    "username": "ComfyUI",
    "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_1_image_to_model.json"
+  },
+  {
+   "category": "3D Model",
+   "categoryGroup": "Foundation",
+   "categoryType": "3d",
+   "customNodes": [],
+   "date": "2026-12-11",
+   "description": "Turn a photo of an object into a textured 3D model with ByteDance Seed3D 3.0. The front view is required and a back view fixes the side the front cannot show. Geometry detail is a five-tier choice with a target face count, textures come out at 4K or 8K, and the node also returns the base colour, metallic and roughness maps.",
+   "includeOnDistributions": [
+    "cloud"
+   ],
+   "io": {
+    "inputs": [
+     {
+      "file": "3d_seed3d_3_0_image_to_model_input_image.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "3d/seed3d_3_0.glb",
+      "mediaType": "3d",
+      "nodeId": 3,
+      "nodeType": "Save3DAdvanced"
+     },
+     {
+      "file": "3d/seed3d_3_0_base_color.png",
+      "mediaType": "image",
+      "nodeId": 6,
+      "nodeType": "SaveImageAdvanced"
+     },
+     {
+      "file": "3d/seed3d_3_0_metallic.png",
+      "mediaType": "image",
+      "nodeId": 7,
+      "nodeType": "SaveImageAdvanced"
+     },
+     {
+      "file": "3d/roughness.png",
+      "mediaType": "image",
+      "nodeId": 8,
+      "nodeType": "SaveImageAdvanced"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.49.0",
+   "modelFiles": [],
+   "models": [
+    "ByteDance",
+    "Seed3D"
+   ],
+   "name": "3d_seed3d_3_0_image_to_model",
+   "nodeTypes": {
+    "ByteDanceSeed3DImageToModel": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "Save3DAdvanced": 1,
+    "SaveImageAdvanced": 3
+   },
+   "openSource": false,
+   "outputType": "3d",
+   "page": "catalog/3d-model/3d_seed3d_3_0_image_to_model.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "3D",
+    "API",
+    "Image to 3D"
+   ],
+   "thumbnail": [
+    "thumbnail/3d_seed3d_3_0_image_to_model-1.mp4",
+    "thumbnail/3d_seed3d_3_0_image_to_model-2.mp4"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_model-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_model-2.webp"
+   ],
+   "title": "Seed3D 3.0: Image to 3D",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_model.json"
+  },
+  {
+   "category": "3D Model",
+   "categoryGroup": "Foundation",
+   "categoryType": "3d",
+   "customNodes": [],
+   "date": "2026-12-11",
+   "description": "Turn a photo of an object into an untextured 3D mesh with ByteDance Seed3D 3.0, the base-mesh path for 3D printing and DCC retopology. Geometry detail is a five-tier choice with a target face count, and the mesh can be exported as GLB, or as STL/3MF scaled to a printable size in millimetres.",
+   "includeOnDistributions": [
+    "cloud"
+   ],
+   "io": {
+    "inputs": [
+     {
+      "file": "3d_seed3d_3_0_image_to_mesh_input_image.png",
+      "mediaType": "image",
+      "nodeId": 1,
+      "nodeType": "LoadImage"
+     }
+    ],
+    "outputs": [
+     {
+      "file": "3d/seed3d_3_0_mesh.glb",
+      "mediaType": "3d",
+      "nodeId": 3,
+      "nodeType": "Save3DAdvanced"
+     }
+    ]
+   },
+   "logos": [
+    {
+     "provider": "ByteDance"
+    }
+   ],
+   "mediaSubtype": "webp",
+   "mediaType": "image",
+   "minComfyUIVersion": "0.48.3",
+   "modelFiles": [],
+   "models": [
+    "ByteDance",
+    "Seed3D"
+   ],
+   "name": "3d_seed3d_3_0_image_to_mesh",
+   "nodeTypes": {
+    "ByteDanceSeed3DImageToMesh": 1,
+    "LoadImage": 1,
+    "MarkdownNote": 1,
+    "Save3DAdvanced": 1
+   },
+   "openSource": false,
+   "outputType": "3d",
+   "page": "catalog/3d-model/3d_seed3d_3_0_image_to_mesh.md",
+   "searchRank": 0,
+   "size": 0,
+   "tags": [
+    "3D",
+    "API",
+    "Image to 3D"
+   ],
+   "thumbnail": [
+    "thumbnail/3d_seed3d_3_0_image_to_mesh-1.mp4",
+    "thumbnail/3d_seed3d_3_0_image_to_mesh-2.mp4"
+   ],
+   "thumbnailVariant": "compareSlider",
+   "thumbnails": [
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_mesh-1.webp",
+    "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_mesh-2.webp"
+   ],
+   "title": "Seed3D 3.0: Image to Mesh",
+   "usage": 0,
+   "username": "ComfyUI",
+   "workflowUrl": "https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_mesh.json"
   },
   {
    "category": "3D Model",

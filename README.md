@@ -2,15 +2,15 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@f4eea64`](https://github.com/Comfy-Org/workflow_templates/tree/f4eea6486576820fcf12b4dfbee24ba24c26cbd8/templates) (upstream commit 2026-12-11).
+Generated from [`Comfy-Org/workflow_templates@9c8a4c6`](https://github.com/Comfy-Org/workflow_templates/tree/9c8a4c6118b70478780197f17be9685503c6d5c5/templates) (upstream commit 2026-12-12).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**834 templates** in 13 categories (332 open source, 502 API).
+**837 templates** in 13 categories (333 open source, 504 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1917 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 834 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 1925 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 837 workflow JSONs in that folder.
 
 ## Categories
 
@@ -21,8 +21,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | Foundation | [Video](#dir-video) | 235 | video | [thumbnails](catalog/video/README.md) |
 | Foundation | [Video Tools](#dir-video-tools) | 64 | video | [thumbnails](catalog/video-tools/README.md) |
 | Foundation | [Speech & Voice](#dir-speech-voice) | 35 | audio | [thumbnails](catalog/speech-voice/README.md) |
-| Foundation | [Music & SFX](#dir-music-sfx) | 26 | audio | [thumbnails](catalog/music-sfx/README.md) |
-| Foundation | [3D Model](#dir-3d-model) | 59 | 3d | [thumbnails](catalog/3d-model/README.md) |
+| Foundation | [Music & SFX](#dir-music-sfx) | 27 | audio | [thumbnails](catalog/music-sfx/README.md) |
+| Foundation | [3D Model](#dir-3d-model) | 61 | 3d | [thumbnails](catalog/3d-model/README.md) |
 | Foundation | [Vector](#dir-vector) | 10 | image | [thumbnails](catalog/vector/README.md) |
 | Foundation | [LLM](#dir-llm) | 25 | llm | [thumbnails](catalog/llm/README.md) |
 | Foundation | [Node Basics](#dir-node-basics) | 7 | image | [thumbnails](catalog/node-basics/README.md) |
@@ -735,13 +735,14 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-music-sfx"></a>
 
-### Music & SFX (26)
+### Music & SFX (27)
 
 [Gallery with thumbnails](catalog/music-sfx/README.md)
 
 | Template | Models | Output | Type | Date | JSON |
 |---|---|---|---|---|---|
 | [MiniMax Music 3: Text to Music](catalog/music-sfx/audio_minimax_music_3.md) | MiniMax Music 3 | audio | open source | 2026-08-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_minimax_music_3.json) |
+| [ACE Music V1 Flash: Text to Music](catalog/music-sfx/audio_ace_music_flash.md) | ACE Music | audio | open source | 2026-12-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_music_flash.json) |
 | [ACE-Step 1.5XL SFT: Text to Music](catalog/music-sfx/audio_ace_step1_5_xl_sft.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_sft.json) |
 | [Mirelo SFX 2.0: Video to SFX](catalog/music-sfx/api_mirelo_video_to_sfx.md) | Mirelo | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_video_to_sfx.json) |
 | [Mirelo SFX 2.0: Text to SFX](catalog/music-sfx/api_mirelo_text_to_sfx.md) | Mirelo | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_text_to_sfx.json) |
@@ -772,7 +773,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-3d-model"></a>
 
-### 3D Model (59)
+### 3D Model (61)
 
 [Gallery with thumbnails](catalog/3d-model/README.md)
 
@@ -792,6 +793,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [HY 3D 2.0 MV](catalog/3d-model/3d_hunyuan3d_multiview_to_model.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model.json) |
 | [HY 3D 2.0](catalog/3d-model/3d_hunyuan3d_image_to_model.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_image_to_model.json) |
 | [Meshy 7.1: Image to 3D](catalog/3d-model/api_meshy7_1_image_to_model.md) | Meshy | 3d | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_1_image_to_model.json) |
+| [Seed3D 3.0: Image to 3D](catalog/3d-model/3d_seed3d_3_0_image_to_model.md) | ByteDance, Seed3D | 3d | API | 2026-12-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_model.json) |
+| [Seed3D 3.0: Image to Mesh](catalog/3d-model/3d_seed3d_3_0_image_to_mesh.md) | ByteDance, Seed3D | 3d | API | 2026-12-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_mesh.json) |
 | [Meshy: Image to Relief](catalog/3d-model/api_meshy_image_to_relief.md) | Meshy | 3d | API | 2026-11-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_image_to_relief.json) |
 | [Meshy 7: Image to 3D](catalog/3d-model/api_meshy7_image_to_model.md) | Meshy | 3d | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_image_to_model.json) |
 | [Meshy T2.5: Image to Model (Smart Topology)](catalog/3d-model/api_meshy_t2_5_smart_topology_i2m.md) | Meshy | 3d | API | 2026-10-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_t2_5_smart_topology_i2m.json) |

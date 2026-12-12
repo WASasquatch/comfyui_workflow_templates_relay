@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-834 templates.
+837 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@
 | [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Brand Design, Image Edit | 2026-01-13 | API |
 | [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) | Characters & Avatars | image | Nano Banana 2 | API, Image, Image Edit | 2026-05-21 | API |
 | [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) | Product & Ads | image | Nano Banana Pro, Google | API, Image Edit, Image | 2025-12-06 | API |
+| [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) | Music & SFX | audio | ACE Music | Music, Text to Music | 2026-12-11 | open source |
 | [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) | Music & SFX | audio | ACE-Step | Audio Editing, Audio | 2025-03-01 | open source |
 | [ACE Step v1 Text to Song](music-sfx/audio_ace_step_1_t2a_song.md) | Music & SFX | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
 | [ACE-Step 1.5 AI Lyric Song Generation](music-sfx/audio_ace_step_1_5_split_llm.md) | Music & SFX | audio | ACE-Step, Google Gemini | API, Text to Audio | 2026-02-09 | API |
@@ -654,6 +655,8 @@
 | [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) | Speech & Voice | audio | Seed TTS 3.0 | API, TTS, Text to Speech | 2026-12-09 | API |
+| [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) | 3D Model | 3d | ByteDance, Seed3D | 3D, API, Image to 3D | 2026-12-11 | API |
+| [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) | 3D Model | 3d | ByteDance, Seed3D | 3D, API, Image to 3D | 2026-12-11 | API |
 | [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) | Video | video | Seedance1.0 Pro, ByteDance | API, Image to Video, Video | 2025-10-06 | API |
 | [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) | Video | video | Gemini-3.1-Pro, Seedance 2.0 | API, Reference to Video | 2026-05-10 | API |
 | [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) | Video | video | Seedance 2.0 | API, Image to Video, Reference to Video | 2026-06-25 | API |

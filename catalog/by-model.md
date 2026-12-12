@@ -18,6 +18,7 @@ Model families as declared in `index.json`.
 | [Wan2.2](#wan2-2) | 16 |
 | [Grok](#grok) | 15 |
 | [LTX-2.3](#ltx-2-3) | 15 |
+| [ByteDance](#bytedance) | 14 |
 | [Hunyuan3D](#hunyuan3d) | 14 |
 | [Ideogram](#ideogram) | 14 |
 | [Nano Banana 2](#nano-banana-2) | 14 |
@@ -27,7 +28,6 @@ Model families as declared in `index.json`.
 | [None](#none) | 13 |
 | [Recraft](#recraft) | 13 |
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
-| [ByteDance](#bytedance) | 12 |
 | [LTX-2.5](#ltx-2-5) | 12 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
 | [Tripo](#tripo) | 12 |
@@ -155,6 +155,7 @@ Model families as declared in `index.json`.
 | [Qwen-Image-Layered](#qwen-image-layered) | 2 |
 | [RelayVSR](#relayvsr) | 2 |
 | [SCAIL-2](#scail-2) | 2 |
+| [Seed3D](#seed3d) | 2 |
 | [Seedream 5.5](#seedream-5-5) | 2 |
 | [SenseNova U1.6](#sensenova-u1-6) | 2 |
 | [SwitchX](#switchx) | 2 |
@@ -166,6 +167,7 @@ Model families as declared in `index.json`.
 | [Wan2.1 InfiniteTalk](#wan2-1-infinitetalk) | 2 |
 | [YuE2](#yue2) | 2 |
 | [Z-Image](#z-image) | 2 |
+| [ACE Music](#ace-music) | 1 |
 | [BiRefNet](#birefnet) | 1 |
 | [BiRefNet v2](#birefnet-v2) | 1 |
 | [Breeze Blue](#breeze-blue) | 1 |
@@ -573,6 +575,25 @@ Model families as declared in `index.json`.
 - [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) — Video Tools
 - [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
 
+<a id="bytedance"></a>
+
+## ByteDance
+
+- [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
+- [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
+- [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) — Video
+- [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
+- [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
+- [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
+- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
+- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
+- [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
+- [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
+- [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
+- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
+- [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
+- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
+
 <a id="hunyuan3d"></a>
 
 ## Hunyuan3D
@@ -738,23 +759,6 @@ Model families as declared in `index.json`.
 - [Z-Image-Turbo Fun Union ControlNet](image/image_z_image_turbo_fun_union_controlnet.md) — Image
 - [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
 - [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
-
-<a id="bytedance"></a>
-
-## ByteDance
-
-- [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
-- [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
-- [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) — Video
-- [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
-- [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
-- [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
-- [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
-- [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
-- [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
-- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
-- [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
-- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
 
 <a id="ltx-2-5"></a>
 
@@ -1959,6 +1963,13 @@ Model families as declared in `index.json`.
 - [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) — Video
 - [SCAIL-2: Character Replacement](video/video_wan21_scail2_character_replacement.md) — Video
 
+<a id="seed3d"></a>
+
+## Seed3D
+
+- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
+- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
+
 <a id="seedream-5-5"></a>
 
 ## Seedream 5.5
@@ -2035,6 +2046,12 @@ Model families as declared in `index.json`.
 
 - [Z-Image Int8: Text to Image](image/image_z_image_int8.md) — Image
 - [Z-Image: Text to Image](image/image_z_image.md) — Image
+
+<a id="ace-music"></a>
+
+## ACE Music
+
+- [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) — Music & SFX
 
 <a id="birefnet"></a>
 
