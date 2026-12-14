@@ -83,12 +83,12 @@ Each big node has its own note: **Generate ABC** writes the score, **Generate Mu
 # ACE Music Flash Generate ABC — writes the score
 caption + lyrics → an ABC score (two voices + chord symbols) and a YAML plan (bpm / key / metre / language). **No audio.**
 
-Its `abc` and `plan` outputs are already wired into Generate Music, so score and plan stay in sync. `seed` changes the tune; `plan_mode = use supplied plan` is the only way to pin an exact bpm or `language: ja`. To skip this node: select it, **Ctrl+B**.
+Its `abc` and `plan` outputs are already wired into Generate Music, so score and plan stay in sync. `seed` changes the tune; `plan_mode = use supplied plan` is the only way to pin an exact bpm or `language: ja`. To skip this node, disconnect its `abc` and `plan` outputs: **Ctrl+B** would feed the caption into `plan`, where Generate Music expects a YAML mapping.
 
 # ACE Music Flash Generate Music — turns text into audio
 caption + lyrics + the wired score → audio codes: `CONDITIONING` for KSampler and `seconds` for the empty latent. **`seconds` is the real length**; your duration only caps it.
 
-How to run it: score wired (default, best structure) · **Ctrl+B** on the ABC node + `use_abc = true` (writes its own score) · **Ctrl+B** + `use_abc = false` (no score, fastest). Empty lyrics = instrumental.
+How to run it: score wired (default, best structure) · `abc` and `plan` disconnected + `plan_mode = generate` + `use_abc = true` (Generate Music writes its own score) · the same with `use_abc = false` (no score, fastest). Empty lyrics = instrumental.
 
 Keep `plan_mode = use supplied plan` while the plan wire is connected; `generate` would invent a plan and ignore that wire.
 
@@ -97,8 +97,12 @@ Keep `plan_mode = use supplied plan` while the plan wire is connected; `generate
 <details><summary>Model download — ACE Music Flash</summary>
 
 ## Model Links
-**Repo**
+
 - [Hugging Face:Comfy-Org/ACE-Music-V1-Flash](https://huggingface.co/Comfy-Org/ACE-Music-V1-Flash)
+
+### Alternative Repos
+
+- [ModelScope:Comfy-Org/ACE-Music-V1-Flash](https://modelscope.cn/models/Comfy-Org/ACE-Music-V1-Flash)
 
 **checkpoints**
 

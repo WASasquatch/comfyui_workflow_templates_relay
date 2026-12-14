@@ -109,6 +109,11 @@ OpenAI ChatGPT, Anthropic Claude, Google Gemini or OpenRouter LLM -- with the sa
 - [Hugging Face:Comfy-Org/PAN2](https://huggingface.co/Comfy-Org/PAN2)
 - [Hugging Face:Comfy-Org/Qwen3.8-27B](https://huggingface.co/Comfy-Org/Qwen3.8-27B)
 
+### Alternative Repos
+
+- [ModelScope:Comfy-Org/PAN2](https://modelscope.cn/models/Comfy-Org/PAN2)
+- [ModelScope:Comfy-Org/Qwen3.8-27B](https://modelscope.cn/models/Comfy-Org/Qwen3.8-27B)
+
 **diffusion_models**
 
 - [fastpan2_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/PAN2/resolve/main/diffusion_models/fastpan2_int8_convrot.safetensors)
@@ -121,7 +126,6 @@ OpenAI ChatGPT, Anthropic Claude, Google Gemini or OpenRouter LLM -- with the sa
 **vae**
 
 - [wan2.2_vae.safetensors](https://huggingface.co/Comfy-Org/PAN2/resolve/main/vae/wan2.2_vae.safetensors) (1.31 GB)
-
 
 ## Model Storage Location
 
