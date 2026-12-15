@@ -26,7 +26,7 @@
 | Download size | 10.0 GB |
 | Min ComfyUI version | 0.20.0 |
 | Distributions | cloud |
-| Usage | 35 |
+| Usage | 34 |
 | Nodes | 30 |
 
 ## Inputs & outputs

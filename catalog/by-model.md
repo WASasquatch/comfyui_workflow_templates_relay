@@ -18,7 +18,6 @@ Model families as declared in `index.json`.
 | [Wan2.2](#wan2-2) | 16 |
 | [Grok](#grok) | 15 |
 | [LTX-2.3](#ltx-2-3) | 15 |
-| [ByteDance](#bytedance) | 14 |
 | [Hunyuan3D](#hunyuan3d) | 14 |
 | [Ideogram](#ideogram) | 14 |
 | [Nano Banana 2](#nano-banana-2) | 14 |
@@ -28,11 +27,13 @@ Model families as declared in `index.json`.
 | [None](#none) | 13 |
 | [Recraft](#recraft) | 13 |
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
+| [ByteDance](#bytedance) | 12 |
 | [LTX-2.5](#ltx-2-5) | 12 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
 | [Tripo](#tripo) | 12 |
 | [Google Gemini](#google-gemini) | 11 |
 | [Meshy](#meshy) | 11 |
+| [PixVerse](#pixverse) | 11 |
 | [Stability](#stability) | 11 |
 | [ACE-Step](#ace-step) | 10 |
 | [FLUX.2 Klein](#flux-2-klein) | 10 |
@@ -44,7 +45,6 @@ Model families as declared in `index.json`.
 | [LTX-2](#ltx-2) | 9 |
 | [Topaz](#topaz) | 9 |
 | [Kling 3.0](#kling-3-0) | 8 |
-| [PixVerse](#pixverse) | 8 |
 | [Fish Audio](#fish-audio) | 7 |
 | [FLUX 3 Image](#flux-3-image) | 7 |
 | [GPT Image 2.6](#gpt-image-2-6) | 7 |
@@ -137,6 +137,7 @@ Model families as declared in `index.json`.
 | [HeyGen Avatar 6](#heygen-avatar-6) | 2 |
 | [HitPaw](#hitpaw) | 2 |
 | [HY Image 3.5](#hy-image-3-5) | 2 |
+| [Kling 4.5 Preview](#kling-4-5-preview) | 2 |
 | [Krea 3](#krea-3) | 2 |
 | [Lens](#lens) | 2 |
 | [LTX-0.9.5](#ltx-0-9-5) | 2 |
@@ -155,7 +156,6 @@ Model families as declared in `index.json`.
 | [Qwen-Image-Layered](#qwen-image-layered) | 2 |
 | [RelayVSR](#relayvsr) | 2 |
 | [SCAIL-2](#scail-2) | 2 |
-| [Seed3D](#seed3d) | 2 |
 | [Seedream 5.5](#seedream-5-5) | 2 |
 | [SenseNova U1.6](#sensenova-u1-6) | 2 |
 | [SwitchX](#switchx) | 2 |
@@ -575,25 +575,6 @@ Model families as declared in `index.json`.
 - [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) — Video Tools
 - [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
 
-<a id="bytedance"></a>
-
-## ByteDance
-
-- [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
-- [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
-- [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) — Video
-- [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
-- [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
-- [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
-- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
-- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
-- [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
-- [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
-- [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
-- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
-- [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
-- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
-
 <a id="hunyuan3d"></a>
 
 ## Hunyuan3D
@@ -760,6 +741,23 @@ Model families as declared in `index.json`.
 - [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
 - [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
 
+<a id="bytedance"></a>
+
+## ByteDance
+
+- [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
+- [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
+- [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) — Video
+- [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
+- [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
+- [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
+- [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
+- [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
+- [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
+- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
+- [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
+- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
+
 <a id="ltx-2-5"></a>
 
 ## LTX-2.5
@@ -842,6 +840,22 @@ Model families as declared in `index.json`.
 - [Meshy T2.5: Image to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_i2m.md) — 3D Model
 - [Meshy T2.5: Text to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_t2m.md) — 3D Model
 - [Meshy: Image to Relief](3d-model/api_meshy_image_to_relief.md) — 3D Model
+
+<a id="pixverse"></a>
+
+## PixVerse
+
+- [PixVerse 6.0: Image to Video](video/api_pixverse6_i2v.md) — Video
+- [PixVerse 6.0: Reference to Video](video/api_pixverse6_r2v.md) — Video
+- [PixVerse 6.0: Text to Video](video/api_pixverse6_t2v.md) — Video
+- [PixVerse Templates: Image to Video](video/api_pixverse_template_i2v.md) — Video
+- [PixVerse V6 Max: Image to Video](video/api_pixverse_v6_max_i2v.md) — Video
+- [PixVerse V6 Max: Text to Video](video/api_pixverse_v6_max_t2v.md) — Video
+- [PixVerse V7: Image to Video](video/api_pixverse_v7_i2v.md) — Video
+- [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) — Video
+- [PixVerse V7: Text to Video](video/api_pixverse_v7_t2v.md) — Video
+- [PixVerse: Image to Video](video/api_pixverse_i2v.md) — Video
+- [PixVerse: Text to Video](video/api_pixverse_t2v.md) — Video
 
 <a id="stability"></a>
 
@@ -1001,19 +1015,6 @@ Model families as declared in `index.json`.
 - [Kling 3.0: Video Generation](video/api_kling_v3_video.md) — Video
 - [Product Placement](product-ads/template_product_placement.md) — Product & Ads
 - [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) — Characters & Avatars
-
-<a id="pixverse"></a>
-
-## PixVerse
-
-- [PixVerse 6.0: Image to Video](video/api_pixverse6_i2v.md) — Video
-- [PixVerse 6.0: Reference to Video](video/api_pixverse6_r2v.md) — Video
-- [PixVerse 6.0: Text to Video](video/api_pixverse6_t2v.md) — Video
-- [PixVerse Templates: Image to Video](video/api_pixverse_template_i2v.md) — Video
-- [PixVerse V6 Max: Image to Video](video/api_pixverse_v6_max_i2v.md) — Video
-- [PixVerse V6 Max: Text to Video](video/api_pixverse_v6_max_t2v.md) — Video
-- [PixVerse: Image to Video](video/api_pixverse_i2v.md) — Video
-- [PixVerse: Text to Video](video/api_pixverse_t2v.md) — Video
 
 <a id="fish-audio"></a>
 
@@ -1837,6 +1838,13 @@ Model families as declared in `index.json`.
 - [HY Image 3.5 Preview: Image Edit](image/api_tencent_hy_image_3_5_preview_image_edit.md) — Image
 - [HY Image 3.5 Preview: Text to Image](image/api_tencent_hy_image_3_5_preview_t2i.md) — Image
 
+<a id="kling-4-5-preview"></a>
+
+## Kling 4.5 Preview
+
+- [Kling 4.5 Preview: Image to Video](video/api_kling45_preview_i2v.md) — Video
+- [Kling 4.5 Preview: Text to Video](video/api_kling45_preview_t2v.md) — Video
+
 <a id="krea-3"></a>
 
 ## Krea 3
@@ -1962,13 +1970,6 @@ Model families as declared in `index.json`.
 
 - [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) — Video
 - [SCAIL-2: Character Replacement](video/video_wan21_scail2_character_replacement.md) — Video
-
-<a id="seed3d"></a>
-
-## Seed3D
-
-- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
-- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
 
 <a id="seedream-5-5"></a>
 

@@ -2,13 +2,16 @@
 
 [← Catalog](README.md)
 
-837 templates.
+840 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [PixVerse V7: Text to Video](video/api_pixverse_v7_t2v.md) | Video | video | PixVerse | API, Text to Video | 2026-12-15 | API |
+| [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) | Video | video | PixVerse | API, Reference to Video | 2026-12-15 | API |
+| [PixVerse V7: Image to Video](video/api_pixverse_v7_i2v.md) | Video | video | PixVerse | API, Image to Video | 2026-12-15 | API |
+| [Kling 4.5 Preview: Text to Video](video/api_kling45_preview_t2v.md) | Video | video | Kling 4.5 Preview | API, Text to Video | 2026-12-14 | API |
+| [Kling 4.5 Preview: Image to Video](video/api_kling45_preview_i2v.md) | Video | video | Kling 4.5 Preview | API, Image to Video | 2026-12-14 | API |
 | [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) | Music & SFX | audio | ACE Music | Music, Text to Music | 2026-12-11 | open source |
-| [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) | 3D Model | 3d | ByteDance, Seed3D | 3D, API, Image to 3D | 2026-12-11 | API |
-| [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) | 3D Model | 3d | ByteDance, Seed3D | 3D, API, Image to 3D | 2026-12-11 | API |
 | [FLUX 3.1 Video: Text to Video](video/api_bfl_flux3_1_t2v.md) | Video | video | FLUX 3.1 Video | API, Text to Video | 2026-12-10 | API |
 | [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) | Video | video | FLUX 3.1 Video | API, Reference to Video | 2026-12-10 | API |
 | [FLUX 3.1 Video: Image to Video](video/api_bfl_flux3_1_i2v.md) | Video | video | FLUX 3.1 Video | API, Image to Video | 2026-12-10 | API |

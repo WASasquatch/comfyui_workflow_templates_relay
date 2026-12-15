@@ -6,21 +6,21 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 500 |
+| [API](#api) | 503 |
 | [Video](#video) | 158 |
 | [Image Edit](#image-edit) | 131 |
 | [Text to Image](#text-to-image) | 122 |
 | [Image](#image) | 121 |
-| [Image to Video](#image-to-video) | 97 |
-| [Text to Video](#text-to-video) | 63 |
-| [3D](#3d) | 57 |
+| [Image to Video](#image-to-video) | 99 |
+| [Text to Video](#text-to-video) | 65 |
+| [3D](#3d) | 55 |
 | [Int8](#int8) | 53 |
 | [Audio](#audio) | 38 |
-| [Image to 3D](#image-to-3d) | 37 |
+| [Image to 3D](#image-to-3d) | 35 |
 | [Video Edit](#video-edit) | 34 |
 | [Image Upscale](#image-upscale) | 30 |
+| [Reference to Video](#reference-to-video) | 30 |
 | [FLF2V](#flf2v) | 29 |
-| [Reference to Video](#reference-to-video) | 29 |
 | [ControlNet](#controlnet) | 26 |
 | [Lip Sync](#lip-sync) | 19 |
 | [Text Generation](#text-generation) | 19 |
@@ -310,6 +310,8 @@ Tags as declared in `index.json`.
 - [Kling 4.0: Text to Image](image/api_kling4_image_t2i.md) — Image
 - [Kling 4.0: Text to Video](video/api_kling4_t2v.md) — Video
 - [Kling 4.0: Video Edit](video/api_kling4_video_edit.md) — Video
+- [Kling 4.5 Preview: Image to Video](video/api_kling45_preview_i2v.md) — Video
+- [Kling 4.5 Preview: Text to Video](video/api_kling45_preview_t2v.md) — Video
 - [Kling O1: Image](image/api_kling_omni_image.md) — Image
 - [Kling O1: Image to Video](video/api_kling_omni_i2v.md) — Video
 - [Kling O1: Text to Video](video/api_kling_omni_t2v.md) — Video
@@ -407,6 +409,9 @@ Tags as declared in `index.json`.
 - [PixVerse Templates: Image to Video](video/api_pixverse_template_i2v.md) — Video
 - [PixVerse V6 Max: Image to Video](video/api_pixverse_v6_max_i2v.md) — Video
 - [PixVerse V6 Max: Text to Video](video/api_pixverse_v6_max_t2v.md) — Video
+- [PixVerse V7: Image to Video](video/api_pixverse_v7_i2v.md) — Video
+- [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) — Video
+- [PixVerse V7: Text to Video](video/api_pixverse_v7_t2v.md) — Video
 - [PixVerse: Image to Video](video/api_pixverse_i2v.md) — Video
 - [PixVerse: Text to Video](video/api_pixverse_t2v.md) — Video
 - [Portrait Enhancement: Magnific](image-tools/api_magnific_skin_enhancer.md) — Image Tools
@@ -460,8 +465,6 @@ Tags as declared in `index.json`.
 - [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) — Speech & Voice
 - [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) — Speech & Voice
 - [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) — Speech & Voice
-- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
-- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
 - [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
 - [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) — Video
 - [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) — Video
@@ -1177,6 +1180,7 @@ Tags as declared in `index.json`.
 - [Kandinsky 5.0 Video Lite Image to Video](video/video_kandinsky5_i2v.md) — Video
 - [Kling 3.0: Video Generation](video/api_kling_v3_video.md) — Video
 - [Kling 4.0: Image to Video](video/api_kling4_i2v.md) — Video
+- [Kling 4.5 Preview: Image to Video](video/api_kling45_preview_i2v.md) — Video
 - [Kling O1: Video Edit](video/api_kling_omni_edit_video.md) — Video
 - [Kling O3: Reference to Video](video/api_kling_o3_i2v.md) — Video
 - [Kling2.6: Animate Images with Audio](video/api_kling2_6_i2v.md) — Video
@@ -1201,6 +1205,7 @@ Tags as declared in `index.json`.
 - [PixVerse 6.0: Image to Video](video/api_pixverse6_i2v.md) — Video
 - [PixVerse Templates: Image to Video](video/api_pixverse_template_i2v.md) — Video
 - [PixVerse V6 Max: Image to Video](video/api_pixverse_v6_max_i2v.md) — Video
+- [PixVerse V7: Image to Video](video/api_pixverse_v7_i2v.md) — Video
 - [PixVerse: Image to Video](video/api_pixverse_i2v.md) — Video
 - [Pruna P-Video 2: Image to Video](video/api_pruna_p_video_i2v.md) — Video
 - [Pruna P-Video-2 Pro Avatar: Portrait to Talking Video](characters-avatars/api_pruna_p_video_2_pro_avatar.md) — Characters & Avatars
@@ -1264,6 +1269,7 @@ Tags as declared in `index.json`.
 - [Kandinsky 5.0 Video Lite Text to Video](video/video_kandinsky5_t2v.md) — Video
 - [Kling 3.0: 1 Click Multishot](product-ads/templates_rob_kling3_0_multishot_llm_product.md) — Product & Ads
 - [Kling 4.0: Text to Video](video/api_kling4_t2v.md) — Video
+- [Kling 4.5 Preview: Text to Video](video/api_kling45_preview_t2v.md) — Video
 - [Kling O1: Text to Video](video/api_kling_omni_t2v.md) — Video
 - [Kling O1: Video Edit](video/api_kling_omni_edit_video.md) — Video
 - [Kling O3: Text to Video](video/api_kling_o3_t2v.md) — Video
@@ -1283,6 +1289,7 @@ Tags as declared in `index.json`.
 - [Pika H3 Flex: Text to Video (API)](video-tools/api_pika_h3_flex_t2v.md) — Video Tools
 - [PixVerse 6.0: Text to Video](video/api_pixverse6_t2v.md) — Video
 - [PixVerse V6 Max: Text to Video](video/api_pixverse_v6_max_t2v.md) — Video
+- [PixVerse V7: Text to Video](video/api_pixverse_v7_t2v.md) — Video
 - [PixVerse: Text to Video](video/api_pixverse_t2v.md) — Video
 - [Pruna P-Video 2: Text to Video](video/api_pruna_p_video_t2v.md) — Video
 - [Seedance 2.0 Mini: Text to Video](video/api_seedance2_0_mini_t2v.md) — Video
@@ -1347,8 +1354,6 @@ Tags as declared in `index.json`.
 - [Rodin: Image to Model](3d-model/api_rodin_image_to_model.md) — 3D Model
 - [Rodin: Multiview to Model](3d-model/api_rodin_multiview_to_model.md) — 3D Model
 - [SAM 3D Body: 3D Human Mesh Extraction From Video](3d-model/utility_sam3d_body.md) — 3D Model
-- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
-- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
 - [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 - [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) — 3D Model
 - [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) — 3D Model
@@ -1497,8 +1502,6 @@ Tags as declared in `index.json`.
 - [Rodin: Gen-2 Image to Model](3d-model/api_rodin_gen2.md) — 3D Model
 - [Rodin: Image to Model](3d-model/api_rodin_image_to_model.md) — 3D Model
 - [Rodin: Multiview to Model](3d-model/api_rodin_multiview_to_model.md) — 3D Model
-- [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) — 3D Model
-- [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) — 3D Model
 - [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 - [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) — 3D Model
 - [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) — 3D Model
@@ -1586,6 +1589,41 @@ Tags as declared in `index.json`.
 - [Realistic 2k Images - Quick Variations](image/template_rob_realistic_2k_images_quick_variations.md) — Image
 - [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) — Image Tools
 
+<a id="reference-to-video"></a>
+
+## Reference to Video
+
+- [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) — Video
+- [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) — Video
+- [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) — Video
+- [Gemini Omni 1.2 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_2_r2v.md) — Video
+- [HappyHorse 1.1: Reference to Video](video/api_happyhorse1_1_r2v.md) — Video
+- [HappyHorse: Reference to Video](video/api_happyhorse1_0_r2v.md) — Video
+- [HappyWan: Reference to Video](video/api_happywan_r2v.md) — Video
+- [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) — Characters & Avatars
+- [Kling 4.0: Reference to Video](video/api_kling4_r2v.md) — Video
+- [LTX-2.3 IC-LoRA: Reference Sheet Control](characters-avatars/template_ltx2_3_ic_lora_ingredients.md) — Characters & Avatars
+- [MAGI-2: Reference to Video](video/api_magi2_r2v.md) — Video
+- [MiniMax H3 Max Turbo: Image to Video](video/api_minimax_h3_max_turbo_i2v.md) — Video
+- [MiniMax H3 Max: Reference to Video](video/api_minimax_h3_max_r2v.md) — Video
+- [MiniMax H3: Multiframe Reference](video/video_minimax_h3_multiframe_reference.md) — Video
+- [MiniMax H3: Reference to Video](video/api_minimax_h3_r2v.md) — Video
+- [MiniMax H3: Reference to Video](video/video_minimax_h3_r2v.md) — Video
+- [Pika H3 Flex: Reference to Video](video/video_pika_h3_flex_ref2va.md) — Video
+- [PixVerse 6.0: Reference to Video](video/api_pixverse6_r2v.md) — Video
+- [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) — Video
+- [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) — Video
+- [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) — Video
+- [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) — Video
+- [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) — Video
+- [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
+- [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
+- [Seedance2.0 Real Human: Reference to Video](video/api_seedance2_0_r2v_real_human.md) — Video
+- [Seedance2.5 Draft: Reference to Video](video/api_seedance2_5_draft_r2v.md) — Video
+- [Vidu Q4 Preview: Reference to Video](video/api_vidu_q4_preview_r2v.md) — Video
+- [Wan2.7: Reference to Video](video/api_wan2_7_r2v.md) — Video
+- [Wan3.0: Reference to Video](video/api_wan3_0_r2v.md) — Video
+
 <a id="flf2v"></a>
 
 ## FLF2V
@@ -1619,40 +1657,6 @@ Tags as declared in `index.json`.
 - [Wan 2.2 14B First-Last Frame to Video](video/video_wan2_2_14B_flf2v.md) — Video
 - [Wan 2.2 14B Fun Inpaint](video/video_wan2_2_14B_fun_inpaint.md) — Video
 - [Wan2.1 VACE First-Last Frame](video/video_wan_vace_flf2v.md) — Video
-
-<a id="reference-to-video"></a>
-
-## Reference to Video
-
-- [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) — Video
-- [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) — Video
-- [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) — Video
-- [Gemini Omni 1.2 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_2_r2v.md) — Video
-- [HappyHorse 1.1: Reference to Video](video/api_happyhorse1_1_r2v.md) — Video
-- [HappyHorse: Reference to Video](video/api_happyhorse1_0_r2v.md) — Video
-- [HappyWan: Reference to Video](video/api_happywan_r2v.md) — Video
-- [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) — Characters & Avatars
-- [Kling 4.0: Reference to Video](video/api_kling4_r2v.md) — Video
-- [LTX-2.3 IC-LoRA: Reference Sheet Control](characters-avatars/template_ltx2_3_ic_lora_ingredients.md) — Characters & Avatars
-- [MAGI-2: Reference to Video](video/api_magi2_r2v.md) — Video
-- [MiniMax H3 Max Turbo: Image to Video](video/api_minimax_h3_max_turbo_i2v.md) — Video
-- [MiniMax H3 Max: Reference to Video](video/api_minimax_h3_max_r2v.md) — Video
-- [MiniMax H3: Multiframe Reference](video/video_minimax_h3_multiframe_reference.md) — Video
-- [MiniMax H3: Reference to Video](video/api_minimax_h3_r2v.md) — Video
-- [MiniMax H3: Reference to Video](video/video_minimax_h3_r2v.md) — Video
-- [Pika H3 Flex: Reference to Video](video/video_pika_h3_flex_ref2va.md) — Video
-- [PixVerse 6.0: Reference to Video](video/api_pixverse6_r2v.md) — Video
-- [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) — Video
-- [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) — Video
-- [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) — Video
-- [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) — Video
-- [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
-- [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
-- [Seedance2.0 Real Human: Reference to Video](video/api_seedance2_0_r2v_real_human.md) — Video
-- [Seedance2.5 Draft: Reference to Video](video/api_seedance2_5_draft_r2v.md) — Video
-- [Vidu Q4 Preview: Reference to Video](video/api_vidu_q4_preview_r2v.md) — Video
-- [Wan2.7: Reference to Video](video/api_wan2_7_r2v.md) — Video
-- [Wan3.0: Reference to Video](video/api_wan3_0_r2v.md) — Video
 
 <a id="controlnet"></a>
 

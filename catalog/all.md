@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-837 templates.
+840 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -373,6 +373,8 @@
 | [Kling 4.0: Text to Image](image/api_kling4_image_t2i.md) | Image | image | Kling, Kling 4.0 | API, Image, Text to Image | 2026-11-17 | API |
 | [Kling 4.0: Text to Video](video/api_kling4_t2v.md) | Video | video | Kling 4.0 | API, Text to Video | 2026-10-27 | API |
 | [Kling 4.0: Video Edit](video/api_kling4_video_edit.md) | Video | video | Kling 4.0 | Video Edit, API | 2026-10-27 | API |
+| [Kling 4.5 Preview: Image to Video](video/api_kling45_preview_i2v.md) | Video | video | Kling 4.5 Preview | API, Image to Video | 2026-12-14 | API |
+| [Kling 4.5 Preview: Text to Video](video/api_kling45_preview_t2v.md) | Video | video | Kling 4.5 Preview | API, Text to Video | 2026-12-14 | API |
 | [Kling O1: Image](image/api_kling_omni_image.md) | Image | image | Kling O1 | API, Character Reference, Text to Image | 2026-01-05 | API |
 | [Kling O1: Image to Video](video/api_kling_omni_i2v.md) | Video | video | Kling O1 | API, Video, Character Reference | 2026-01-12 | API |
 | [Kling O1: Text to Video](video/api_kling_omni_t2v.md) | Video | video | Kling O1 | API, Text to Video, Video | 2026-01-12 | API |
@@ -549,6 +551,9 @@
 | [PixVerse Templates: Image to Video](video/api_pixverse_template_i2v.md) | Video | video | PixVerse | Image to Video, Video, API | 2025-03-01 | API |
 | [PixVerse V6 Max: Image to Video](video/api_pixverse_v6_max_i2v.md) | Video | video | PixVerse | API, Image to Video | 2026-10-23 | API |
 | [PixVerse V6 Max: Text to Video](video/api_pixverse_v6_max_t2v.md) | Video | video | PixVerse | API, Text to Video | 2026-10-23 | API |
+| [PixVerse V7: Image to Video](video/api_pixverse_v7_i2v.md) | Video | video | PixVerse | API, Image to Video | 2026-12-15 | API |
+| [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) | Video | video | PixVerse | API, Reference to Video | 2026-12-15 | API |
+| [PixVerse V7: Text to Video](video/api_pixverse_v7_t2v.md) | Video | video | PixVerse | API, Text to Video | 2026-12-15 | API |
 | [PixVerse: Image to Video](video/api_pixverse_i2v.md) | Video | video | PixVerse | Image to Video, Video, API | 2025-03-01 | API |
 | [PixVerse: Text to Video](video/api_pixverse_t2v.md) | Video | video | PixVerse | Text to Video, Video, API | 2025-03-01 | API |
 | [Portrait Enhancement: Magnific](image-tools/api_magnific_skin_enhancer.md) | Image Tools | image | Magnific | API, Portrait | 2026-01-26 | API |
@@ -655,8 +660,6 @@
 | [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) | Speech & Voice | audio | Seed TTS 3.0 | API, TTS, Text to Speech | 2026-12-09 | API |
-| [Seed3D 3.0: Image to 3D](3d-model/3d_seed3d_3_0_image_to_model.md) | 3D Model | 3d | ByteDance, Seed3D | 3D, API, Image to 3D | 2026-12-11 | API |
-| [Seed3D 3.0: Image to Mesh](3d-model/3d_seed3d_3_0_image_to_mesh.md) | 3D Model | 3d | ByteDance, Seed3D | 3D, API, Image to 3D | 2026-12-11 | API |
 | [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) | Video | video | Seedance1.0 Pro, ByteDance | API, Image to Video, Video | 2025-10-06 | API |
 | [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) | Video | video | Gemini-3.1-Pro, Seedance 2.0 | API, Reference to Video | 2026-05-10 | API |
 | [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) | Video | video | Seedance 2.0 | API, Image to Video, Reference to Video | 2026-06-25 | API |
