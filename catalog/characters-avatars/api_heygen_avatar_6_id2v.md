@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Min ComfyUI version | 0.46.0 |
 | Usage | 23 |
-| Nodes | 12 |
+| Nodes | 7 |
 
 ## Inputs & outputs
 
@@ -39,15 +39,13 @@
 
 | Node | Count | Pack |
 |---|---|---|
-| `MarkdownNote` | 2 |  |
-| `SaveText` | 2 |  |
-| `StringConcatenate` | 2 |  |
 | `HeyGenAvatar6IdentityToVideoNode` | 1 |  |
 | `HeyGenCreateAvatarNode` | 1 |  |
-| `HeyGenVoiceCloneNode` | 1 |  |
-| `LoadAudio` | 1 |  |
 | `LoadImage` | 1 |  |
+| `MarkdownNote` | 1 |  |
+| `SaveText` | 1 |  |
 | `SaveVideo` | 1 |  |
+| `StringConcatenate` | 1 |  |
 
 ## Notes embedded in the workflow
 
@@ -85,44 +83,5 @@ The default run needs no files. The two optional flows above use:
 
 - The script length is the clip length: this one-sentence script is a 4.5 s read.
 - One look + one script renders a single clip. Re-run with a new seed for a different take.
-
-</details>
-
-<details><summary>Note: voice_id and avatar_id</summary>
-
-## Reuse your own avatar and voice
-
-The two groups above are parked, bypassed, so the default prompt stays one cheap render.
-Select a group and press **Ctrl+B** to enable it.
-
-### Where the two IDs come from
-
-**Avatar ID** (`avatar_id`)
-1. Enable `Create your own avatar for reuse` and load a photo into `Load Image`: head and
-   shoulders, face clearly visible, hands out of frame. `pink_hair_portrait.png` ships with
-   this template.
-2. `HeyGen Create Avatar` with `source = photo` returns the new look's ID on its `avatar_id`
-   STRING output, plus a preview frame.
-3. `Concatenate Text` prefixes the name you type with the ID and `Save Text` writes it to
-   `output/HeyGen_Avatar_*.txt`. Keep that string: it is the ID.
-
-**Voice ID** (`voice_id`)
-1. Enable `Create your own voice for reuse` and load at least 10 seconds of one speaker,
-   clean and continuous, into `Load Audio`. `avatar6_voice_sample.mp3` ships with this
-   template (17.8 s, single speaker).
-2. `HeyGen Voice 1.0 Instant Clone` returns the cloned `voice_id` STRING; `Concatenate Text`
-   and `Save Text` save it the same way.
-
-### How to use them
-
-- **Avatar**: on `HeyGen Avatar 6 Identity to Video` set `avatar` to `custom avatar`, then
-  paste the saved ID into the `custom_avatar_id` field that appears underneath.
-- **Voice**: keep `speech` = `script` and paste the saved ID into the optional
-  `custom_voice_id` field. It wins over the `voice` dropdown whenever it is non-empty, so
-  leave it empty to fall back to a stock voice.
-- Or route the cloned voice through `HeyGen Voice 1.0 Text to Speech` (`voice_id` + `text`)
-  and switch `speech` to `audio` with that AUDIO plugged in.
-- Both IDs are scoped to the HeyGen workspace behind the Comfy account you are signed in
-  with: an ID made in one workspace will not resolve in another.
 
 </details>

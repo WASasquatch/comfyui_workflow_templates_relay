@@ -143,6 +143,6 @@ Note: if this workflow does not run, first make sure ComfyUI is up to date and i
 
 Use `Empty Flux 2 Latent` node to customize image size
 
-`Create Bounding Boxes` node for node for creating prompts for precise editing
+`Create Bounding Boxes` node for creating prompts for precise editing
 
 </details>

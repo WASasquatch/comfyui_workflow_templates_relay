@@ -2,24 +2,35 @@
 
 [← Catalog](README.md)
 
-849 templates.
+860 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) | 3D & Textures | 3d | Comfy Tatami, Marigold v2, Qwen-Image-Edit, MiniMax H3 Image | Image, Text to Image, 3D Texturing | 2026-12-16 | open source |
+| [Comfy Tatami: Image to Material](3d-textures/image_tatami_i2mat.md) | 3D & Textures | 3d | Comfy Tatami, Marigold v2, Qwen-Image-Edit | Image, Image Edit, 3D Texturing | 2026-12-16 | open source |
 | [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-16 | API |
 | [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) | Image Tools | image | Nano Banana 3 | API, Image Upscale | 2026-12-16 | API |
 | [Layout to Render: LTX VFX](video-tools/api_ltx_video_layout_to_render.md) | Video Tools | video | LTX-2.5 | API, Video | 2026-12-16 | API |
 | [AlphaGen: LTX VFX](video-tools/api_ltx_video_alpha_gen.md) | Video Tools | video | LTX-2.5 | API, Video | 2026-12-16 | API |
+| [Hi3D 3.0: Texture Model (Multi-View)](3d-textures/api_hi3d_texture_model_multiview.md) | 3D & Textures | 3d | Hi3D | 3D, 3D Texturing, API | 2026-12-16 | API |
+| [Hi3D 3.0: Texture Model](3d-textures/api_hi3d_texture_model.md) | 3D & Textures | 3d | Hi3D | 3D, 3D Texturing, API | 2026-12-16 | API |
+| [Hi3D 3.0: Split Model](3d-textures/api_hi3d_split_model.md) | 3D & Textures | 3d | Hi3D | 3D, API | 2026-12-16 | API |
+| [Hi3D 3.0: Multi-View to Model](3d-textures/api_hi3d_multiview_to_model.md) | 3D & Textures | 3d | Hi3D | 3D, API, Image to 3D | 2026-12-16 | API |
+| [Hi3D 3.0: Multicolor Model](3d-textures/api_hi3d_multicolor_model.md) | 3D & Textures | 3d | Hi3D | 3D, API | 2026-12-16 | API |
+| [Hi3D 3.0: Image to Relief](3d-textures/api_hi3d_image_to_relief.md) | 3D & Textures | 3d | Hi3D | 3D, API, Image to 3D | 2026-12-16 | API |
+| [Hi3D 3.0: Image to Model](3d-textures/api_hi3d_image_to_model.md) | 3D & Textures | 3d | Hi3D | 3D, API, Image to 3D | 2026-12-16 | API |
 | [PixVerse V7: Text to Video](video/api_pixverse_v7_t2v.md) | Video | video | PixVerse | API, Text to Video | 2026-12-15 | API |
 | [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) | Video | video | PixVerse | API, Reference to Video | 2026-12-15 | API |
 | [PixVerse V7: Image to Video](video/api_pixverse_v7_i2v.md) | Video | video | PixVerse | API, Image to Video | 2026-12-15 | API |
 | [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) | Video Tools | video | Fal Recast Pro | API, Character Replacement, Video, Video Edit | 2026-12-15 | API |
 | [Kling 4.5 Preview: Text to Video](video/api_kling45_preview_t2v.md) | Video | video | Kling 4.5 Preview | API, Text to Video | 2026-12-14 | API |
 | [Kling 4.5 Preview: Image to Video](video/api_kling45_preview_i2v.md) | Video | video | Kling 4.5 Preview | API, Image to Video | 2026-12-14 | API |
-| [Meshy 7.5: Text to Model](3d-model/api_meshy7_5_text_to_model.md) | 3D Model | 3d | Meshy | API, Text to 3D | 2026-12-13 | API |
-| [Meshy 7.5: Multi-Image to Model](3d-model/api_meshy7_5_multi_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-12-13 | API |
-| [Meshy 7.5: Image to Model](3d-model/api_meshy7_5_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-12-13 | API |
+| [Meshy 7.5: Text to Model](3d-textures/api_meshy7_5_text_to_model.md) | 3D & Textures | 3d | Meshy | API, Text to 3D | 2026-12-13 | API |
+| [Meshy 7.5: Multi-Image to Model](3d-textures/api_meshy7_5_multi_image_to_model.md) | 3D & Textures | 3d | Meshy | 3D, API, Image to 3D | 2026-12-13 | API |
+| [Meshy 7.5: Image to Model](3d-textures/api_meshy7_5_image_to_model.md) | 3D & Textures | 3d | Meshy | 3D, API, Image to 3D | 2026-12-13 | API |
 | [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) | Music & SFX | audio | ACE Music | Music, Text to Music | 2026-12-11 | open source |
+| [Seed3D 3.0: Image to 3D](3d-textures/3d_seed3d_3_0_image_to_model.md) | 3D & Textures | 3d | ByteDance, Seed3D | 3D, API, Image to 3D | 2026-12-11 | API |
+| [Seed3D 3.0: Image to Mesh](3d-textures/3d_seed3d_3_0_image_to_mesh.md) | 3D & Textures | 3d | ByteDance, Seed3D | 3D, API, Image to 3D | 2026-12-11 | API |
 | [FLUX 3.1 Video: Text to Video](video/api_bfl_flux3_1_t2v.md) | Video | video | FLUX 3.1 Video | API, Text to Video | 2026-12-10 | API |
 | [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) | Video | video | FLUX 3.1 Video | API, Reference to Video | 2026-12-10 | API |
 | [FLUX 3.1 Video: Image to Video](video/api_bfl_flux3_1_i2v.md) | Video | video | FLUX 3.1 Video | API, Image to Video | 2026-12-10 | API |
@@ -51,12 +62,12 @@
 | [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) | Video | video | OmniHuman 2.0, ByteDance | API, Image to Video, Lip Sync | 2026-12-02 | API |
 | [Image Upscale: Bria Upscale Exact](image-tools/utility_bria_upscale_exact.md) | Image Tools | image | BRIA | API, Image Upscale | 2026-12-01 | API |
 | [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-01 | API |
-| [Tripo H3.5: Text to Model](3d-model/api_tripo3_5_text_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Text to 3D | 2026-11-30 | API |
-| [Tripo H3.5: Multiview to Model](3d-model/api_tripo3_5_multiview_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
-| [Tripo H3.5: Image to Model](3d-model/api_tripo3_5_image_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
-| [Hy3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Text to 3D | 2026-11-30 | API |
-| [Hy3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
-| [Hy3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Tripo H3.5: Text to Model](3d-textures/api_tripo3_5_text_to_model.md) | 3D & Textures | 3d | Tripo | 3D, API, Text to 3D | 2026-11-30 | API |
+| [Tripo H3.5: Multiview to Model](3d-textures/api_tripo3_5_multiview_to_model.md) | 3D & Textures | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Tripo H3.5: Image to Model](3d-textures/api_tripo3_5_image_to_model.md) | 3D & Textures | 3d | Tripo | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Hy3D 3.6: Text to Model](3d-textures/api_hunyuan3d_3_6_text_to_model.md) | 3D & Textures | 3d | Hunyuan3D | 3D, API, Text to 3D | 2026-11-30 | API |
+| [Hy3D 3.6: Multiview to Model](3d-textures/api_hunyuan3d_3_6_multiview_to_model.md) | 3D & Textures | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
+| [Hy3D 3.6: Image to Model](3d-textures/api_hunyuan3d_3_6_image_to_model.md) | 3D & Textures | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-11-30 | API |
 | [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) | Speech & Voice | video | Seed Audio 1.5 | Video, Audio, API | 2026-11-30 | API |
 | [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) | Speech & Voice | audio | Seed Audio 1.5 | API, Audio, Audio Editing | 2026-11-30 | API |
@@ -71,11 +82,11 @@
 | [Ming Image 0.2 Design: Image Edit](image/image_ming_image_01_design_image_edit.md) | Image | image | Ming Image | Image Edit | 2026-11-26 | open source |
 | [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) | LLM | llm | Gemini Decision 1, Google | API, Image, LLM | 2026-11-25 | API |
 | [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) | LLM | llm | TypeSafe Jev | API, Image, LLM | 2026-11-24 | API |
-| [Meshy: Image to Relief](3d-model/api_meshy_image_to_relief.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-11-24 | API |
+| [Meshy: Image to Relief](3d-textures/api_meshy_image_to_relief.md) | 3D & Textures | 3d | Meshy | 3D, API, Image to 3D | 2026-11-24 | API |
 | [HeyGen Voice 1.0: Instant Clone TTS](speech-voice/api_heygen_voice_1_instant_clone.md) | Speech & Voice | audio | HeyGen Voice 1.0 | API, Text to Speech, Voice Cloning | 2026-11-24 | API |
 | [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) | Image | image | SenseNova U1.6 | Text to Image, Int8 | 2026-11-23 | open source |
 | [SenseNova U1.6: Image Edit](image/image_sensenova_u16_image_edit.md) | Image | image | SenseNova U1.6 | Image Edit, Int8 | 2026-11-23 | open source |
-| [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md) | 3D Model | 3d | UltraTex, FLUX.2 Klein | 3D, 3D Texturing | 2026-11-22 | open source |
+| [UltraTex: Texture a 3D Model](3d-textures/3d_ultratex_texture_3d_model.md) | 3D & Textures | 3d | UltraTex, FLUX.2 Klein | 3D, 3D Texturing | 2026-11-22 | open source |
 | [Remove Background: RMBG 3.0](image-tools/utility_rmbg3_remove_background.md) | Image Tools | image | RMBG 3.0 | Remove Background | 2026-11-21 | open source |
 | [HeyGen Decision 1: Gate and Pick](llm/api_heygen_decision_1.md) | LLM | llm | HeyGen Decision 1 | API, Image, LLM | 2026-11-21 | API |
 | [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) | Characters & Avatars | video | Creatify Aurora 2.0 | API, Lip Sync, Video | 2026-11-20 | API |
@@ -127,16 +138,16 @@
 | [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) | Music & SFX | audio | Sonilo | API, Audio, Music, Text to Music | 2026-11-03 | API |
 | [Aspect Ratio Reframe: MiniMax H3 Max](video-tools/api_minimax_h3_max_reframe.md) | Video Tools | video | MiniMax H3 | API, Outpainting, Video | 2026-11-03 | API |
 | [Cast Swap: MiniMax H3 Max](video-tools/api_minimax_h3_max_recast.md) | Video Tools | video | MiniMax H3 | API, Video, Video Edit | 2026-11-03 | API |
-| [Idol: Image to Gaussian Splat](3d-model/3d_idol_image_to_gaussian_splat.md) | 3D Model | 3d | Idol, TripoSplat | 3D, Image to 3D | 2026-11-03 | open source |
+| [Idol: Image to Gaussian Splat](3d-textures/3d_idol_image_to_gaussian_splat.md) | 3D & Textures | 3d | Idol, TripoSplat | 3D, Image to 3D | 2026-11-03 | open source |
 | [Pika H3 Flex: FL2VA](video/video_pika_h3_flex_fl2va.md) | Video | video | MiniMax H3 | FLF2V, Video, Image to Video | 2026-10-29 | open source |
 | [Pika H3 Flex: Text to Video](video/video_pika_h3_flex_t2v.md) | Video | video | MiniMax H3 | Text to Video, Video | 2026-10-28 | open source |
 | [Pika H3 Flex: Reference to Video](video/video_pika_h3_flex_ref2va.md) | Video | video | MiniMax H3 | Reference to Video, LoRA, Video | 2026-10-28 | open source |
 | [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) | Video Tools | video | VEED | API, Video | 2026-10-28 | API |
-| [Patina: PBR Maps](3d-model/api_patina_pbr_maps.md) | 3D Model | image | Patina | API, 3D | 2026-10-28 | API |
+| [Patina: PBR Maps](3d-textures/api_patina_pbr_maps.md) | 3D & Textures | image | Patina | API, 3D | 2026-10-28 | API |
 | [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) | Image | image | MiniMax H3 | Text to Image, Int8 | 2026-10-27 | open source |
-| [Patina: Text to Material](3d-model/api_patina_material_t2m.md) | 3D Model | image | Patina | 3D, API | 2026-10-27 | API |
-| [Patina: Image to Material](3d-model/api_patina_material_i2m.md) | 3D Model | image | Patina | API, 3D | 2026-10-27 | API |
-| [Patina: Material Extract](3d-model/api_patina_material_extract.md) | 3D Model | image | Patina | 3D, API | 2026-10-27 | API |
+| [Patina: Text to Material](3d-textures/api_patina_material_t2m.md) | 3D & Textures | image | Patina | 3D, API | 2026-10-27 | API |
+| [Patina: Image to Material](3d-textures/api_patina_material_i2m.md) | 3D & Textures | image | Patina | API, 3D | 2026-10-27 | API |
+| [Patina: Material Extract](3d-textures/api_patina_material_extract.md) | 3D & Textures | image | Patina | 3D, API | 2026-10-27 | API |
 | [Kling 4.0: Video Edit](video/api_kling4_video_edit.md) | Video | video | Kling 4.0 | Video Edit, API | 2026-10-27 | API |
 | [Kling 4.0: Text to Video](video/api_kling4_t2v.md) | Video | video | Kling 4.0 | API, Text to Video | 2026-10-27 | API |
 | [Kling 4.0: Reference to Video](video/api_kling4_r2v.md) | Video | video | Kling 4.0 | API, Reference to Video | 2026-10-27 | API |
@@ -147,8 +158,8 @@
 | [Fibo 2.0 Dev: Image Edit](image/image_fibo2_edit_dev_pe.md) | Image | image | Fibo 2.0 | Image Edit, Int8 | 2026-10-26 | open source |
 | [PixVerse V6 Max: Text to Video](video/api_pixverse_v6_max_t2v.md) | Video | video | PixVerse | API, Text to Video | 2026-10-23 | API |
 | [PixVerse V6 Max: Image to Video](video/api_pixverse_v6_max_i2v.md) | Video | video | PixVerse | API, Image to Video | 2026-10-23 | API |
-| [Meshy T2.5: Text to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_t2m.md) | 3D Model | 3d | Meshy | API, Text to 3D | 2026-10-23 | API |
-| [Meshy T2.5: Image to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_i2m.md) | 3D Model | 3d | Meshy | API, Image to 3D | 2026-10-23 | API |
+| [Meshy T2.5: Text to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_t2m.md) | 3D & Textures | 3d | Meshy | API, Text to 3D | 2026-10-23 | API |
+| [Meshy T2.5: Image to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_i2m.md) | 3D & Textures | 3d | Meshy | API, Image to 3D | 2026-10-23 | API |
 | [Bria: Virtual Try-On](image/api_bria_virtual_try_on.md) | Image | image | BRIA | API, Fashion, Image, Image Edit | 2026-10-23 | API |
 | [Bria: Product Holding](product-ads/api_bria_product_holding.md) | Product & Ads | image | BRIA | API, Image, Image Edit | 2026-10-23 | API |
 | [Bria: Guided Background Removal](image/api_bria_guided_remove_background.md) | Image | image | BRIA | API, Image, Remove Background | 2026-10-23 | API |
@@ -213,8 +224,8 @@
 | [Recraft 4.1 flash: Text to Image](image/api_recraft_v4_1_flash_t2i.md) | Image | image | Recraft | API | 2026-09-23 | API |
 | [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-09-23 | API |
 | [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-09-23 | API |
-| [Meshy 7.1: Text to Model](3d-model/api_meshy7_1_text_to_model.md) | 3D Model | 3d | Meshy | API, Text to 3D | 2026-09-23 | API |
-| [Meshy 7.1: Image to 3D](3d-model/api_meshy7_1_image_to_model.md) | 3D Model | 3d | Meshy | API, Image to 3D | 2026-09-23 | API |
+| [Meshy 7.1: Text to Model](3d-textures/api_meshy7_1_text_to_model.md) | 3D & Textures | 3d | Meshy | API, Text to 3D | 2026-09-23 | API |
+| [Meshy 7.1: Image to 3D](3d-textures/api_meshy7_1_image_to_model.md) | 3D & Textures | 3d | Meshy | API, Image to 3D | 2026-09-23 | API |
 | [Claude: Opus 5.5](llm/api_anthropic_claude_opus_5_5.md) | LLM | llm | Claude | API, LLM | 2026-09-23 | API |
 | [HY Image 3.5 Preview: Text to Image](image/api_tencent_hy_image_3_5_preview_t2i.md) | Image | image | HY Image 3.5 | API, Text to Image | 2026-09-21 | API |
 | [HY Image 3.5 Preview: Image Edit](image/api_tencent_hy_image_3_5_preview_image_edit.md) | Image | image | HY Image 3.5 | API, Image Edit | 2026-09-21 | API |
@@ -223,9 +234,9 @@
 | [Remove Background: Qwen Image 2.1](image-tools/image_qwen_image_2_1_background_removal.md) | Image Tools | image | Qwen Image 2.1 | Remove Background, Int8 | 2026-09-20 | open source |
 | [LTX-2.5 DFR: Image to Video](video/video_ltx2_5_dfr_i2v.md) | Video | video | LTX-2.5 | Image to Video, Int8, Video | 2026-09-19 | open source |
 | [Geometry Estimation: MoGe 3](image-tools/utility_moge3_geometry_estimation.md) | Image Tools | image | MoGe | Depth Estimation, Normal Estimation | 2026-09-18 | open source |
-| [Tripo P2: Multiview to Model](3d-model/api_tripo_p2_multiview_to_model.md) | 3D Model | 3d | Tripo P2 | 3D, API | 2026-09-18 | API |
-| [Tripo P2: Text to Model](3d-model/api_tripo_p2_text_to_model.md) | 3D Model | 3d | Tripo, Tripo P2 | API, Text to 3D | 2026-09-16 | API |
-| [Tripo P2: Image to Model](3d-model/api_tripo_p2_image_to_model.md) | 3D Model | 3d | Tripo P2 | 3D, API, Image to 3D | 2026-09-16 | API |
+| [Tripo P2: Multiview to Model](3d-textures/api_tripo_p2_multiview_to_model.md) | 3D & Textures | 3d | Tripo P2 | 3D, API | 2026-09-18 | API |
+| [Tripo P2: Text to Model](3d-textures/api_tripo_p2_text_to_model.md) | 3D & Textures | 3d | Tripo, Tripo P2 | API, Text to 3D | 2026-09-16 | API |
+| [Tripo P2: Image to Model](3d-textures/api_tripo_p2_image_to_model.md) | 3D & Textures | 3d | Tripo P2 | 3D, API, Image to 3D | 2026-09-16 | API |
 | [Pruna P-Video 2: Text to Video](video/api_pruna_p_video_t2v.md) | Video | video | P-Video-2 | API, Text to Video | 2026-09-16 | API |
 | [Pruna P-Video 2: Image to Video](video/api_pruna_p_video_i2v.md) | Video | video | P-Video-2 | API, Image to Video | 2026-09-16 | API |
 | [Pruna P-Video-2 Pro Reference: Put a Subject in Another World](video/api_pruna_p_video_2_pro_reference.md) | Video | video | P-Video-2 | API, Image to Video | 2026-09-16 | API |
@@ -247,7 +258,7 @@
 | [GPT Image 2.5 Flare: Text to Image](image/api_openai_gpt_image_25_flare_t2i.md) | Image | image | GPT Image 2.5 | API, Text to Image | 2026-09-09 | API |
 | [GPT Image 2.5 Flare: Image Edit](image/api_openai_gpt_image_25_flare_image_edit.md) | Image | image | GPT Image 2.5 | API, Image Edit | 2026-09-09 | API |
 | [Character Turnaround Sheet Generator](image/api_google_nano_banana_create_turnaround_sheet.md) | Image | image | Nano Banana | API, Image Edit | 2026-09-09 | API |
-| [Pixal3D: Multi Views to 3D](3d-model/3d_pixal3d_multi_views.md) | 3D Model | 3d | Pixal3D | 3D, Image to 3D, Int8 | 2026-09-09 | open source |
+| [Pixal3D: Multi Views to 3D](3d-textures/3d_pixal3d_multi_views.md) | 3D & Textures | 3d | Pixal3D | 3D, Image to 3D, Int8 | 2026-09-09 | open source |
 | [MiniMax H3 Fun ControlNet Union](video/video_minimax_h3_fun_controlnet_union.md) | Video | video | MiniMax H3 | ControlNet, Int8 | 2026-09-07 | open source |
 | [GPT-6 Astra](llm/api_openai_gpt6_astra.md) | LLM | llm | ChatGPT | API, LLM | 2026-09-05 | API |
 | [MiniMax H3: Multiframe Reference](video/video_minimax_h3_multiframe_reference.md) | Video | video | MiniMax H3 | Reference to Video, Int8 | 2026-09-04 | open source |
@@ -272,14 +283,14 @@
 | [Gemini Omni 1.1 Flash: Image to Video](video/api_google_gemini_omni_flash_1_1_i2v.md) | Video | video | Gemini Omni 1.1 Flash | API, Image to Video | 2026-08-27 | API |
 | [Video Extend: Gemini Omni 1.1 Flash](video-tools/api_google_gemini_omni_flash_1_1_extend.md) | Video Tools | video | Gemini Omni 1.1 Flash | Video Extend | 2026-08-27 | API |
 | [Gemini Omni 1.1 Flash: Video Edit](video/api_google_gemini_omni_flash_1_1_edit.md) | Video | video | Gemini Omni 1.1 Flash | API, Video Edit | 2026-08-27 | API |
-| [SAM 3D Body: 3D Human Mesh Extraction From Video](3d-model/utility_sam3d_body.md) | 3D Model | 3d | SAM 3D Body | 3D | 2026-08-25 | open source |
-| [Pixal3D & TRELLIS.2: Image to Model](3d-model/3d_pixal3d_trellis2_image_to_model.md) | 3D Model | 3d | Pixal3D, TRELLIS.2 | 3D, Image to 3D, Int8 | 2026-08-25 | open source |
+| [SAM 3D Body: 3D Human Mesh Extraction From Video](3d-textures/utility_sam3d_body.md) | 3D & Textures | 3d | SAM 3D Body | 3D | 2026-08-25 | open source |
+| [Pixal3D & TRELLIS.2: Image to Model](3d-textures/3d_pixal3d_trellis2_image_to_model.md) | 3D & Textures | 3d | Pixal3D, TRELLIS.2 | 3D, Image to 3D, Int8 | 2026-08-25 | open source |
 | [Image to Video](video/video_minimax_h3_i2v_continuation.md) | Video | video | MiniMax H3 | Image to Video, Int8, Video | 2026-08-24 | open source |
 | [Wan3.0: Text to Video](video/api_wan3_0_t2v.md) | Video | video | Wan3.0 | API, Text to Video | 2026-08-24 | API |
 | [Wan3.0: Reference to Video](video/api_wan3_0_r2v.md) | Video | video | Wan3.0 | API, Reference to Video | 2026-08-24 | API |
 | [Wan3.0: Image to Video](video/api_wan3_0_i2v.md) | Video | video | Wan3.0 | API, Image to Video | 2026-08-24 | API |
-| [Meshy 7: Text to 3D](3d-model/api_meshy7_text_to_model.md) | 3D Model | 3d | Meshy | API, 3D | 2026-08-24 | API |
-| [Meshy 7: Image to 3D](3d-model/api_meshy7_image_to_model.md) | 3D Model | 3d | Meshy | API, Image to 3D | 2026-08-24 | API |
+| [Meshy 7: Text to 3D](3d-textures/api_meshy7_text_to_model.md) | 3D & Textures | 3d | Meshy | API, 3D | 2026-08-24 | API |
+| [Meshy 7: Image to 3D](3d-textures/api_meshy7_image_to_model.md) | 3D & Textures | 3d | Meshy | API, Image to 3D | 2026-08-24 | API |
 | [Image Edit](image/api_google_nano_banana2_image_edit_continuation.md) | Image | image | Google, Nano Banana 2 | API, Image Edit | 2026-08-24 | API |
 | [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) | Video Tools | video | ByteDance | API, Video Upscale | 2026-08-24 | API |
 | [Video Extend: Seedance 2.5](video-tools/api_seedance2_5_video_extend.md) | Video Tools | video | Seedance 2.5 | Video Extend | 2026-08-17 | API |
@@ -394,13 +405,13 @@
 | [Remove Background: Bria Solid Color](video-tools/api_bria_remove_video_background.md) | Video Tools | video | BRIA | API, Remove Background | 2026-06-04 | API |
 | [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) | Image | image | Ideogram | Text to Image | 2026-06-03 | open source |
 | [Ideogram v4: Text to Image (API)](image/api_ideogram_v4_t2i.md) | Image | image | Ideogram | API, Text to Image | 2026-06-03 | API |
-| [TripoSplat: Image to Gaussian Splat](3d-model/3d_triposplat_image_to_gaussian_splat.md) | 3D Model | 3d | TripoSplat | 3D, Image to 3D | 2026-06-02 | open source |
+| [TripoSplat: Image to Gaussian Splat](3d-textures/3d_triposplat_image_to_gaussian_splat.md) | 3D & Textures | 3d | TripoSplat | 3D, Image to 3D | 2026-06-02 | open source |
 | [Grok Imagine Video 1.5: Image to Video](video/api_grok_imagine_video_1_5.md) | Video | video | Grok | API, Image to Video | 2026-06-01 | API |
 | [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) | Video Tools | video | SwitchX | API, Video Edit | 2026-05-29 | API |
 | [Relight: Beeble SwitchX](image-tools/api_beeble_switchx_image_edit.md) | Image Tools | image | SwitchX | API, Relight, Image Edit | 2026-05-29 | API |
-| [Tripo P1: Text to Model](3d-model/api_tripo_p1_text_to_model.md) | 3D Model | 3d | Tripo P1 | API, 3D, Text to 3D | 2026-05-28 | API |
-| [Tripo P1: Multiview to Model](3d-model/api_tripo_p1_mv_to_model.md) | 3D Model | 3d | Tripo P1 | 3D, API, Image to 3D | 2026-05-28 | API |
-| [Tripo P1: Image to Model](3d-model/api_tripo_p1_image_to_model.md) | 3D Model | 3d | Tripo P1 | 3D, API, Image to 3D | 2026-05-28 | API |
+| [Tripo P1: Text to Model](3d-textures/api_tripo_p1_text_to_model.md) | 3D & Textures | 3d | Tripo P1 | API, 3D, Text to 3D | 2026-05-28 | API |
+| [Tripo P1: Multiview to Model](3d-textures/api_tripo_p1_mv_to_model.md) | 3D & Textures | 3d | Tripo P1 | 3D, API, Image to 3D | 2026-05-28 | API |
+| [Tripo P1: Image to Model](3d-textures/api_tripo_p1_image_to_model.md) | 3D & Textures | 3d | Tripo P1 | 3D, API, Image to 3D | 2026-05-28 | API |
 | [Krea2: Text to Image](image/api_krea2_t2i.md) | Image | image | Krea 2 | API, Text to Image | 2026-05-27 | API |
 | [Krea 2: Style Reference](image/api_krea2_style_reference.md) | Image | image | Krea 2 | API, Style Reference | 2026-05-27 | API |
 | [Lens Turbo: Text to Image](image/image_lens_turbo_t2i.md) | Image | image | Lens | Text to Image | 2026-05-26 | open source |
@@ -408,8 +419,8 @@
 | [Seedance 2.0: Reference to Video](video/api_seedance2_0_r2v.md) | Video | video | Seedance 2.0 | API, Image to Video, Video | 2026-05-25 | API |
 | [Face Detection: MediaPipe](image-tools/utility_face_detection_mediapipe.md) | Image Tools | image | Mediapipe | Element Segmentation | 2026-05-24 | open source |
 | [Anima Base v1: Text to Image](image/image_anima_base_v1.md) | Image | image | Anima | Anime, Text to Image | 2026-05-23 | open source |
-| [Rodin Gen2.5: Text to Model](3d-model/api_rodin3d_gen2_5_text_to_3d.md) | 3D Model | 3d | Rodin | 3D, API, Text to 3D | 2026-05-23 | API |
-| [Rodin Gen2.5: Image to Model](3d-model/api_rodin3d_gen2_5_image_to_3d.md) | 3D Model | 3d | Rodin | 3D, API, Image to 3D | 2026-05-23 | API |
+| [Rodin Gen2.5: Text to Model](3d-textures/api_rodin3d_gen2_5_text_to_3d.md) | 3D & Textures | 3d | Rodin | 3D, API, Text to 3D | 2026-05-23 | API |
+| [Rodin Gen2.5: Image to Model](3d-textures/api_rodin3d_gen2_5_image_to_3d.md) | 3D & Textures | 3d | Rodin | 3D, API, Image to 3D | 2026-05-23 | API |
 | [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) | Video Tools | video | LTX-2.3 | Video Edit, Video, LoRA | 2026-05-21 | open source |
 | [Remove Object from Video - LTX 2.3 Obscura Remova LoRA](video-tools/template_ltx2_3_obscura_remova_lora_remove_object_from_video.md) | Video Tools | video | LTX-2.3 | Video Edit, LoRA | 2026-05-21 | open source |
 | [LTX2.3 LoRA: Video Outpainting](video-tools/template_ltx2_3_lora_video_outpainting.md) | Video Tools | video | LTX-2.3 | Outpainting, LoRA | 2026-05-21 | open source |
@@ -418,7 +429,7 @@
 | [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) | Video | video | LTX-2.3 | Video Edit, LoRA | 2026-05-21 | open source |
 | [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) | Characters & Avatars | image | Nano Banana 2 | API, Image, Image Edit | 2026-05-21 | API |
 | [OpenRouter LLM](llm/api_openrouter_llm.md) | LLM | llm | OpenRouter | Text Generation, API | 2026-05-21 | API |
-| [Hy3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) | 3D Model | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-05-21 | API |
+| [Hy3D: Image to Model](3d-textures/api_hunyuan3d_image_to_model.md) | 3D & Textures | 3d | Hunyuan3D | 3D, API, Image to 3D | 2026-05-21 | API |
 | [Depth Estimation: MoGe](image-tools/utility_moge_depth_estimation.md) | Image Tools | image | MoGe | ControlNet | 2026-05-20 | open source |
 | [Stable Audio 3.0 Medium Base](music-sfx/audio_stable_audio_3_medium_base.md) | Music & SFX | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
 | [Stable Audio 3.0 Medium](music-sfx/audio_stable_audio_3_medium.md) | Music & SFX | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
@@ -426,17 +437,17 @@
 | [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) | Characters & Avatars | image | GPT Image 2, Google Gemini, Seedance 2.0 | API, Character Replacement, Image to Video | 2026-05-19 | API |
 | [Qwen Image 2512: 360 Panorama Image](image/template_qwen_Image_2512_360_lora.md) | Image | image | Qwen-Image 2512 | Text to Image, LoRA | 2026-05-19 | open source |
 | [ByteDance: Seed 2.0](llm/api_bytedance_seed.md) | LLM | llm | Seed 2.0 | API, Text Generation | 2026-05-19 | API |
-| [MoGe: Panorama to Mesh](3d-model/3d_moge_panorama_to_mesh.md) | 3D Model | 3d | MoGe | 3D, Image to 3D | 2026-05-19 | open source |
-| [MoGe: Perspective Geometry Estimation](3d-model/3d_moge_perspective_to_mesh.md) | 3D Model | 3d | MoGe | 3D, Image to 3D | 2026-05-15 | open source |
+| [MoGe: Panorama to Mesh](3d-textures/3d_moge_panorama_to_mesh.md) | 3D & Textures | 3d | MoGe | 3D, Image to 3D | 2026-05-19 | open source |
+| [MoGe: Perspective Geometry Estimation](3d-textures/3d_moge_perspective_to_mesh.md) | 3D & Textures | 3d | MoGe | 3D, Image to 3D | 2026-05-15 | open source |
 | [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) | Video Tools | video | VOID | Video Edit, Inpainting | 2026-05-14 | open source |
 | [HiDream O1 Dev](image/image_hidream_o1_dev.md) | Image | image | HiDream | Image Edit, Text to Image | 2026-05-14 | open source |
 | [HiDream O1 Full: Image generation](image/image_hidream_o1.md) | Image | image | HiDream | Text to Image, Image Edit | 2026-05-14 | open source |
 | [Remove Background: BiRefNet](image-tools/utility_birefnet_remove_background.md) | Image Tools | image | BiRefNet | Remove Background | 2026-05-10 | open source |
 | [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) | Video | video | Gemini-3.1-Pro, Seedance 2.0 | API, Reference to Video | 2026-05-10 | API |
 | [Qwen Image Edit 2511: SYSTMS ACTION LoRA](image/template_qwen_image_edit_2511_systms_action.md) | Image | image | Qwen Image Edit 2511 | Image Edit, LoRA | 2026-05-10 | open source |
-| [Tripo H3.1: Text to Model](3d-model/api_tripo3_1_text_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Text to 3D | 2026-05-09 | API |
-| [Tripo H3.1: Multiview to Model](3d-model/api_tripo3_1_multiview_to_model.md) | 3D Model | 3d | Tripo | API, 3D, Image to 3D | 2026-05-09 | API |
-| [Tripo H3.1: Image to Model](3d-model/api_tripo3_1_image_to_model.md) | 3D Model | 3d | Tripo | 3D, API, Image to 3D | 2026-05-09 | API |
+| [Tripo H3.1: Text to Model](3d-textures/api_tripo3_1_text_to_model.md) | 3D & Textures | 3d | Tripo | 3D, API, Text to 3D | 2026-05-09 | API |
+| [Tripo H3.1: Multiview to Model](3d-textures/api_tripo3_1_multiview_to_model.md) | 3D & Textures | 3d | Tripo | API, 3D, Image to 3D | 2026-05-09 | API |
+| [Tripo H3.1: Image to Model](3d-textures/api_tripo3_1_image_to_model.md) | 3D & Textures | 3d | Tripo | 3D, API, Image to 3D | 2026-05-09 | API |
 | [Grok Imagine Image Quality: Generation](image/api_grok_imagine_image_quality_image_generation.md) | Image | image | Grok | API, Image, Text to Image | 2026-05-06 | API |
 | [Grok Imagine Image Quality: Edit](image/api_grok_imagine_image_quality_image_edit.md) | Image | image | Grok | API, Image Edit | 2026-05-06 | API |
 | [Luma UNI-1: Image Edit](image/api_luma_uni_1_image_edit.md) | Image | image | Luma UNI-1 | Image Edit, API | 2026-05-05 | API |
@@ -512,7 +523,7 @@
 | [Apply Glitch And Distortion Effects](image/templates_purz_image_glitch.md) | Image | image | None | Image, Image Edit | 2026-03-19 | open source |
 | [Video Edit: Crossfade Merge](video-tools/templates_purz_crossfade.md) | Video Tools | video | None | Video, Video Edit | 2026-03-19 | open source |
 | [Image to Video](video/templates_ohneis_i2v.md) | Video | video | Kling 2.6, Nano Banana Pro, Z-Image-Turbo | API, Image to Video, Text to Image, Video | 2026-03-19 | API |
-| [Generate 3D Model From Single Image](3d-model/templates_mjm_image_to_3d.md) | 3D Model | 3d | Meshy, Nano Banana 2 | API, 3D, Image to 3D | 2026-03-19 | API |
+| [Generate 3D Model From Single Image](3d-textures/templates_mjm_image_to_3d.md) | 3D & Textures | 3d | Meshy, Nano Banana 2 | API, 3D, Image to 3D | 2026-03-19 | API |
 | [Image Outpainting: FLUX.2 Klein 9B](image-tools/templates_doc_workbox_klein_9b_image_extend.md) | Image Tools | image | FLUX.2 Klein | Image, Outpainting | 2026-03-19 | open source |
 | [Wan ATI Motion Control](video/templates_rob_wan_ati_motion_control.md) | Video | video | Wan ATI | Motion Control, Image to Video | 2026-03-18 | open source |
 | [Kling 3.0: 1 Click Multishot](product-ads/templates_rob_kling3_0_multishot_llm_product.md) | Product & Ads | image | Kling 3.0 | API, Text to Video, Video | 2026-03-18 | API |
@@ -536,9 +547,9 @@
 | [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) | Characters & Avatars | video | wan2.2 Animate | Video, Character Replacement, Video Edit | 2026-03-08 | open source |
 | [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) | Brand & Design | image | Nano Banana 2 | API, Game | 2026-03-08 | API |
 | [Outfit Application for Character Portraits](product-ads/template_eric_seedance_5_subject_and_outfit_combine.md) | Product & Ads | image | Seedream 4.5 | API, Virtual Try-On | 2026-03-08 | API |
-| [Hy3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
-| [Hy3D: Model Retopology and UV Unwrapping](3d-model/api_hunyuan3d_retopo_uv.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
-| [Hy3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) | 3D Model | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
+| [Hy3D: Smart Topology](3d-textures/api_hunyuan3d_smart_topology.md) | 3D & Textures | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
+| [Hy3D: Model Retopology and UV Unwrapping](3d-textures/api_hunyuan3d_retopo_uv.md) | 3D & Textures | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
+| [Hy3D: UV Unwrapping](3d-textures/api_hunyuan3d_model2uv.md) | 3D & Textures | 3d | Hunyuan3D | API, 3D | 2026-03-07 | API |
 | [Equirectangular HDR Skybox Generator](brand-design/templates_text_prompt_to_360hdr.app.md) | Brand & Design | image | Qwen-Image, SeedVR2 | Game, LoRA, 3D | 2026-03-06 | open source |
 | [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) | Characters & Avatars | image | LivePortrait | Video, Lip Sync | 2026-03-06 | open source |
 | [Game Asset Style Transfer Sprite Generator](brand-design/templates_3d_match_game_art_style.app.md) | Brand & Design | image | Nano Banana Pro | API, Game, Style Reference | 2026-03-06 | API |
@@ -547,7 +558,7 @@
 | [Kling 3.0: Motion Control](video/api_kling_motion_control3.md) | Video | video | Kling 3.0 | API, Motion Control | 2026-03-06 | API |
 | [LTX-2.3: Text to Video](video/video_ltx2_3_t2v.md) | Video | video | LTX-2.3, Lightricks | Text to Video, Video | 2026-03-05 | open source |
 | [LTX-2.3: Image to Video](video/video_ltx2_3_i2v.md) | Video | video | LTX-2.3, Lightricks | Image to Video, Video | 2026-03-05 | open source |
-| [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) | 3D Model | image | Hunyuan3D, Qwen-Image-Edit | API, 3D, Image to 3D | 2026-03-04 | API |
+| [Single Image to 3D model](3d-textures/templates_shane_single_image_to_3d_model.md) | 3D & Textures | image | Hunyuan3D, Qwen-Image-Edit | API, 3D, Image to 3D | 2026-03-04 | API |
 | [Change Any Objects](video-tools/templates_shane_change_any_objects.md) | Video Tools | video | SAM3, Wan2.1 VACE | Inpainting, Video | 2026-03-04 | open source |
 | [AnimateDiff - IPAdapters Looping Animation](video/templates_purz_animatediff_simple_weighted_ipadapters_looping_animation.md) | Video | video | SD1.5 | Video, Image to Video | 2026-03-04 | open source |
 | [Video Restyle](video/templates_shane_video_restyle.md) | Video | video | Wan2.1 VACE | Video, Video to Video | 2026-03-03 | open source |
@@ -584,7 +595,7 @@
 | [Qwen-Image 2512: Fun Union ControlNet](image/image_qwen_Image_2512_controlnet.md) | Image | image | Qwen-Image 2512 | ControlNet, Image | 2026-02-16 | open source |
 | [Image Upscale: Magnific Precise](image-tools/api_magnific_image_upscale_precise.md) | Image Tools | image | Magnific | API, Image Upscale | 2026-02-13 | API |
 | [Image Upscale: Magnific Creative](image-tools/api_magnific_image_upscale_creative.md) | Image Tools | image | Magnific | API, Image Upscale | 2026-02-13 | API |
-| [Hy3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) | 3D Model | 3d | Hunyuan3D | 3D, API | 2026-02-13 | API |
+| [Hy3D: 3D Parts Decomposition](3d-textures/api_hunyuan3d_part.md) | 3D & Textures | 3d | Hunyuan3D | 3D, API | 2026-02-13 | API |
 | [Style Transfer - Recraft Text-to-Image](image/template-recraft_create_style.md) | Image | image | Recraft | API, Style Transfer | 2026-02-11 | API |
 | [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) | Product & Ads | video | Kling, Nano Banana Pro, Wan | API, Style Transfer, Video | 2026-02-10 | API |
 | [Kling 3.0: Video Generation](video/api_kling_v3_video.md) | Video | video | Kling 3.0 | API, Image to Video, Video | 2026-02-10 | API |
@@ -633,7 +644,7 @@
 | [Portrait Enhancement: Magnific](image-tools/api_magnific_skin_enhancer.md) | Image Tools | image | Magnific | API, Portrait | 2026-01-26 | API |
 | [Magnific: Style Reference](image/api_magnific_image_style_transfer.md) | Image | image | Magnific | API, Style Reference | 2026-01-26 | API |
 | [Relight: Magnific](image-tools/api_magnific_image_relight.md) | Image Tools | image | Magnific | API, Relight | 2026-01-26 | API |
-| [Hy3D: Text to Model](3d-model/api_hunyuan3d_text_to_model.md) | 3D Model | 3d | Hunyuan3D | API, 3D, Text to 3D | 2026-01-26 | API |
+| [Hy3D: Text to Model](3d-textures/api_hunyuan3d_text_to_model.md) | 3D & Textures | 3d | Hunyuan3D | API, 3D, Text to 3D | 2026-01-26 | API |
 | [Image Upscale: WaveSpeed](image-tools/api_wavespeed_image_upscale.md) | Image Tools | image | WaveSpeed | API, Image Upscale | 2026-01-23 | API |
 | [Video Upscale: WaveSpeed FlashVSR](video-tools/api_wavespeed_flshvsr_video_upscale.md) | Video Tools | video | FlashVSR, WaveSpeed | API, Video Upscale | 2026-01-23 | API |
 | [Video Upscale: Wan 2.2 Creative](video-tools/utility_video_upscale.md) | Video Tools | video | Wan2.2 | Video Upscale | 2026-01-22 | open source |
@@ -645,9 +656,9 @@
 | [Wan2.1 SCAIL](video/video-wan21_scail.md) | Video | video | Wan2.1 SCAIL | Motion Control, Video | 2026-01-19 | open source |
 | [LED Billboard Message](brand-design/templates-led_billboard.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Kling, Nano Banana Pro | API, Brand Design | 2026-01-19 | API |
 | [Isometric Miniatures from a Selfie](characters-avatars/templates-2x2_grid-iso_miniatures.md) | Characters & Avatars | image | Nano Banana Pro, Gemini3 Pro Image Preview, Google | API, Portrait | 2026-01-19 | API |
-| [Meshy 6: Text to Model](3d-model/api_meshy_text_to_model.md) | 3D Model | 3d | Meshy | 3D, Text to 3D, API | 2026-01-19 | API |
-| [Meshy 6: Multi-Image to Model](3d-model/api_meshy_multi_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-01-19 | API |
-| [Meshy 6: Image to Model](3d-model/api_meshy_image_to_model.md) | 3D Model | 3d | Meshy | 3D, Image to 3D, API | 2026-01-19 | API |
+| [Meshy 6: Text to Model](3d-textures/api_meshy_text_to_model.md) | 3D & Textures | 3d | Meshy | 3D, Text to 3D, API | 2026-01-19 | API |
+| [Meshy 6: Multi-Image to Model](3d-textures/api_meshy_multi_image_to_model.md) | 3D & Textures | 3d | Meshy | 3D, API, Image to 3D | 2026-01-19 | API |
+| [Meshy 6: Image to Model](3d-textures/api_meshy_image_to_model.md) | 3D & Textures | 3d | Meshy | 3D, Image to 3D, API | 2026-01-19 | API |
 | [FLUX.2 [Klein] 9B: Text to Image](image/image_flux2_text_to_image_9b.md) | Image | image | FLUX, FLUX.2 Klein | Image, Text to Image | 2026-01-16 | open source |
 | [FLUX.2 [Klein] 4B: Text to Image](image/image_flux2_klein_text_to_image.md) | Image | image | FLUX, FLUX.2 Klein | Image, Text to Image | 2026-01-16 | open source |
 | [FLUX.2 [Klein] 9B Distilled: Image Edit](image/image_flux2_klein_image_edit_9b_distilled.md) | Image | image | FLUX, FLUX.2 Klein | Image, Text to Image | 2026-01-16 | open source |
@@ -685,8 +696,8 @@
 | [WAN2.6: Reference to Video](video/api_wan_r2v.md) | Video | video | Wan2.6, Wan | API, Character Reference, Video | 2026-01-03 | API |
 | [Qwen Image 2512](image/image_qwen_Image_2512.md) | Image | image | Qwen, Qwen-Image | Image, Text to Image | 2025-12-31 | open source |
 | [Qwen Image Edit 2511 - Material Replacement](image/image_qwen_image_edit_2511.md) | Image | image | Qwen-Image-Edit | Image Edit | 2025-12-23 | open source |
-| [Tripo3.0: Text to Model](3d-model/api_tripo3_0_text_to_model.md) | 3D Model | 3d | Tripo | Text to 3D, 3D, API | 2025-12-23 | API |
-| [Tripo3.0: Image to Model](3d-model/api_tripo3_0_image_to_model.md) | 3D Model | 3d | Tripo | Image to 3D, 3D, API | 2025-12-23 | API |
+| [Tripo3.0: Text to Model](3d-textures/api_tripo3_0_text_to_model.md) | 3D & Textures | 3d | Tripo | Text to 3D, 3D, API | 2025-12-23 | API |
+| [Tripo3.0: Image to Model](3d-textures/api_tripo3_0_image_to_model.md) | 3D & Textures | 3d | Tripo | Image to 3D, 3D, API | 2025-12-23 | API |
 | [Layer Decomposition: Qwen-Image-Layered](image-tools/image_qwen_image_layered.md) | Image Tools | image | Qwen-Image-Layered | Layer Decompose | 2025-12-22 | open source |
 | [Kling2.6: Storytelling Videos with Audio](video/api_kling2_6_t2v.md) | Video | video | Kling, Kling 2.6 | API, Audio, Text to Video, Video | 2025-12-22 | API |
 | [Kling2.6: Animate Images with Audio](video/api_kling2_6_i2v.md) | Video | video | Kling 2.6, Kling | Image to Video, Video, API, Audio | 2025-12-22 | API |
@@ -747,7 +758,7 @@
 | [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) | Video | video | Seedance1.0 Pro, ByteDance | API, FLF2V, Video | 2025-10-06 | API |
 | [Wan2.5: Text to Video](video/api_wan_text_to_video.md) | Video | video | Wan2.5, Wan | Image to Video, Video, API | 2025-09-27 | API |
 | [Wan2.5: Image to Video](video/api_wan_image_to_video.md) | Video | video | Wan2.5, Wan | Image to Video, Video, API | 2025-09-27 | API |
-| [Rodin: Gen-2 Image to Model](3d-model/api_rodin_gen2.md) | 3D Model | 3d | Rodin | 3D, API, Image to 3D | 2025-09-27 | API |
+| [Rodin: Gen-2 Image to Model](3d-textures/api_rodin_gen2.md) | 3D & Textures | 3d | Rodin | 3D, API, Image to 3D | 2025-09-27 | API |
 | [Qwen Image Edit 2509](image/image_qwen_image_edit_2509.md) | Image | image | Qwen-Image | ControlNet, Image Edit | 2025-09-25 | open source |
 | [Wan2.5: Text to Image](image/api_wan_text_to_image.md) | Image | image | Wan2.5, Wan | Text to Image, Image, API | 2025-09-25 | API |
 | [Wan2.2 Animate, Character Animation and Replacement](video/video_wan2_2_14B_animate.md) | Video | video | Wan, wan2.2 Animate | Video, Image to Video | 2025-09-22 | open source |
@@ -832,14 +843,14 @@
 | [ACE Step v1 Text to Song](music-sfx/audio_ace_step_1_t2a_song.md) | Music & SFX | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
 | [ACE-Step v1 Text to Instrumentals Music](music-sfx/audio_ace_step_1_t2a_instrumentals.md) | Music & SFX | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
 | [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) | Music & SFX | audio | ACE-Step | Audio Editing, Audio | 2025-03-01 | open source |
-| [Tripo 2.5: Text to Model](3d-model/api_tripo_text_to_model.md) | 3D Model | 3d | Tripo | Text to 3D, 3D, API | 2025-03-01 | API |
-| [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) | 3D Model | 3d | Tripo | Image to 3D, 3D, API | 2025-03-01 | API |
-| [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) | 3D Model | 3d | Tripo | 3D, Image to 3D, API | 2025-03-01 | API |
+| [Tripo 2.5: Text to Model](3d-textures/api_tripo_text_to_model.md) | 3D & Textures | 3d | Tripo | Text to 3D, 3D, API | 2025-03-01 | API |
+| [Tripo 2.5: Multiview to Model](3d-textures/api_tripo_multiview_to_model.md) | 3D & Textures | 3d | Tripo | Image to 3D, 3D, API | 2025-03-01 | API |
+| [Tripo 2.5: Image to Model](3d-textures/api_tripo_image_to_model.md) | 3D & Textures | 3d | Tripo | 3D, Image to 3D, API | 2025-03-01 | API |
 | [Runway: Text to Image](image/api_runway_text_to_image.md) | Image | image | Runway | Text to Image, Image, API | 2025-03-01 | API |
 | [Runway: Reference to Image](image/api_runway_reference_to_image.md) | Image | image | Runway | Image, API, Style Reference | 2025-03-01 | API |
 | [Runway: Gen4 Turbo Image to Video](video/api_runway_gen4_turbo_image_to_video.md) | Video | video | Runway | Image to Video, Video, API | 2025-03-01 | API |
-| [Rodin: Multiview to Model](3d-model/api_rodin_multiview_to_model.md) | 3D Model | 3d | Rodin | Image to 3D, 3D, API | 2025-03-01 | API |
-| [Rodin: Image to Model](3d-model/api_rodin_image_to_model.md) | 3D Model | 3d | Rodin | Image to 3D, 3D, API | 2025-03-01 | API |
+| [Rodin: Multiview to Model](3d-textures/api_rodin_multiview_to_model.md) | 3D & Textures | 3d | Rodin | Image to 3D, 3D, API | 2025-03-01 | API |
+| [Rodin: Image to Model](3d-textures/api_rodin_image_to_model.md) | 3D & Textures | 3d | Rodin | Image to 3D, 3D, API | 2025-03-01 | API |
 | [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) | Vector | image | Recraft | Text to Image, Image, API, Vector | 2025-03-01 | API |
 | [Recraft: Style Control Image Generation](image/api_recraft_image_gen_with_style_control.md) | Image | image | Recraft | Text to Image, Image, API | 2025-03-01 | API |
 | [Recraft: Color Control Image Generation](image/api_recraft_image_gen_with_color_control.md) | Image | image | Recraft | Text to Image, Image, API | 2025-03-01 | API |
@@ -850,8 +861,8 @@
 | [Luma Photon: Style Reference](image/api_luma_photon_style_ref.md) | Image | image | Luma | API, Image, Text to Image | 2025-03-01 | API |
 | [Luma Photon: Image to Image](image/api_luma_photon_i2i.md) | Image | image | Luma | Image, API, Image Edit | 2025-03-01 | API |
 | [Google Gemini](llm/api_google_gemini.md) | LLM | llm | Google, Google Gemini | API, Text Generation | 2025-03-01 | API |
-| [HY 3D 2.0 MV Turbo](3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) | 3D Model | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
-| [HY 3D 2.0 MV](3d-model/3d_hunyuan3d_multiview_to_model.md) | 3D Model | 3d | Hunyuan3D, Tencent | 3D, Image to 3D | 2025-03-01 | open source |
-| [HY 3D 2.0](3d-model/3d_hunyuan3d_image_to_model.md) | 3D Model | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
-| [HY 3D 2.1: Single View to Model](3d-model/3d_hunyuan3d-v2.1.md) | 3D Model | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
+| [HY 3D 2.0 MV Turbo](3d-textures/3d_hunyuan3d_multiview_to_model_turbo.md) | 3D & Textures | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
+| [HY 3D 2.0 MV](3d-textures/3d_hunyuan3d_multiview_to_model.md) | 3D & Textures | 3d | Hunyuan3D, Tencent | 3D, Image to 3D | 2025-03-01 | open source |
+| [HY 3D 2.0](3d-textures/3d_hunyuan3d_image_to_model.md) | 3D & Textures | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
+| [HY 3D 2.1: Single View to Model](3d-textures/3d_hunyuan3d-v2.1.md) | 3D & Textures | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
 | [SDXL1.0: Text to Image (Simple)](image/image_sdxl_simple.md) | Image | image | SDXL | Image, Text to Image | 2024-02-22 | open source |

@@ -12,12 +12,13 @@ Model families as declared in `index.json`.
 | [Google](#google) | 30 |
 | [MiniMax H3](#minimax-h3) | 29 |
 | [Wan2.1](#wan2-1) | 20 |
+| [Qwen-Image-Edit](#qwen-image-edit) | 18 |
 | [BRIA](#bria) | 17 |
 | [Gemini3 Pro Image Preview](#gemini3-pro-image-preview) | 16 |
-| [Qwen-Image-Edit](#qwen-image-edit) | 16 |
 | [Wan2.2](#wan2-2) | 16 |
 | [Grok](#grok) | 15 |
 | [LTX-2.3](#ltx-2-3) | 15 |
+| [ByteDance](#bytedance) | 14 |
 | [Hunyuan3D](#hunyuan3d) | 14 |
 | [Ideogram](#ideogram) | 14 |
 | [LTX-2.5](#ltx-2-5) | 14 |
@@ -29,7 +30,6 @@ Model families as declared in `index.json`.
 | [None](#none) | 13 |
 | [Recraft](#recraft) | 13 |
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
-| [ByteDance](#bytedance) | 12 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
 | [Tripo](#tripo) | 12 |
 | [Google Gemini](#google-gemini) | 11 |
@@ -49,12 +49,14 @@ Model families as declared in `index.json`.
 | [Fish Audio](#fish-audio) | 7 |
 | [FLUX 3 Image](#flux-3-image) | 7 |
 | [GPT Image 2.6](#gpt-image-2-6) | 7 |
+| [Hi3D](#hi3d) | 7 |
 | [HiDream](#hidream) | 7 |
 | [Kling 4.0](#kling-4-0) | 7 |
 | [Kling O3](#kling-o3) | 7 |
 | [SeedVR2](#seedvr2) | 7 |
 | [Claude](#claude) | 6 |
 | [Google Gemini Image](#google-gemini-image) | 6 |
+| [MiniMax H3 Image](#minimax-h3-image) | 6 |
 | [MOSS-Image](#moss-image) | 6 |
 | [SDXL](#sdxl) | 6 |
 | [Seedream](#seedream) | 6 |
@@ -67,7 +69,7 @@ Model families as declared in `index.json`.
 | [Krea 2](#krea-2) | 5 |
 | [Luma](#luma) | 5 |
 | [Magnific](#magnific) | 5 |
-| [MiniMax H3 Image](#minimax-h3-image) | 5 |
+| [Marigold v2](#marigold-v2) | 5 |
 | [Nano Banana](#nano-banana) | 5 |
 | [Qwen Image 2.1](#qwen-image-2-1) | 5 |
 | [Rodin](#rodin) | 5 |
@@ -105,7 +107,6 @@ Model families as declared in `index.json`.
 | [Hunyuan Video](#hunyuan-video) | 3 |
 | [Kandinsky](#kandinsky) | 3 |
 | [MAGI-2](#magi-2) | 3 |
-| [Marigold v2](#marigold-v2) | 3 |
 | [OmniGen](#omnigen) | 3 |
 | [Qwen-Image 2512](#qwen-image-2512) | 3 |
 | [SAM3](#sam3) | 3 |
@@ -126,6 +127,7 @@ Model families as declared in `index.json`.
 | [(none)](#none) | 2 |
 | [Bernini-R](#bernini-r) | 2 |
 | [Chroma](#chroma) | 2 |
+| [Comfy Tatami](#comfy-tatami) | 2 |
 | [Crystal Upscaler](#crystal-upscaler) | 2 |
 | [Depth Anything v3](#depth-anything-v3) | 2 |
 | [ERNIE-Image](#ernie-image) | 2 |
@@ -156,6 +158,7 @@ Model families as declared in `index.json`.
 | [Qwen-Image-Layered](#qwen-image-layered) | 2 |
 | [RelayVSR](#relayvsr) | 2 |
 | [SCAIL-2](#scail-2) | 2 |
+| [Seed3D](#seed3d) | 2 |
 | [Seedream 5.5](#seedream-5-5) | 2 |
 | [SenseNova U1.6](#sensenova-u1-6) | 2 |
 | [SwitchX](#switchx) | 2 |
@@ -452,6 +455,29 @@ Model families as declared in `index.json`.
 - [Wan2.1 VACE Text to Video](video/video_wan_vace_14B_t2v.md) — Video
 - [WanMove: Daydream Illusion](video/video_wanmove_480p_hallucination.md) — Video
 
+<a id="qwen-image-edit"></a>
+
+## Qwen-Image-Edit
+
+- [1 Click Multiple Character Angles](characters-avatars/templates-1_click_multiple_character_angles-v1.0.md) — Characters & Avatars
+- [1 click Multiple Scene Angles](characters-avatars/templates-1_click_multiple_scene_angles-v1.0.md) — Characters & Avatars
+- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
+- [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) — Image
+- [1 input and multiple editing model comparison](image/templates_all_in_one_image_edit_models.app.md) — Image
+- [Comfy Tatami: Image to Material](3d-textures/image_tatami_i2mat.md) — 3D & Textures
+- [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) — 3D & Textures
+- [Generate Multiple Angles with 3D Camera Node](image-tools/template_qwen_multiangle.app.md) — Image Tools
+- [Illustration to Realism](image/templates-image_to_real.md) — Image
+- [Illustration to Realism](image/templates_rob_image_to_real.app.md) — Image
+- [Image Inflation Effect with INFL8 LoRA](image/image-qwen_image_edit_2511_lora_inflation.md) — Image
+- [Image Relight](image/image_qwen_image_edit_2509_relight.md) — Image
+- [Light Migration for Character Portrait](characters-avatars/templates-portrait_light_migration.md) — Characters & Avatars
+- [Portrait Relight](characters-avatars/templates_rob_portrait_light_migration.app.md) — Characters & Avatars
+- [Qwen Image Edit](image/image_qwen_image_edit.md) — Image
+- [Qwen Image Edit 2511 - Material Replacement](image/image_qwen_image_edit_2511.md) — Image
+- [Relight Composited Product](product-ads/templates-qwen_image_edit-crop_and_stitch-fusion.md) — Product & Ads
+- [Single Image to 3D model](3d-textures/templates_shane_single_image_to_3d_model.md) — 3D & Textures
+
 <a id="bria"></a>
 
 ## BRIA
@@ -494,27 +520,6 @@ Model families as declared in `index.json`.
 - [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
-
-<a id="qwen-image-edit"></a>
-
-## Qwen-Image-Edit
-
-- [1 Click Multiple Character Angles](characters-avatars/templates-1_click_multiple_character_angles-v1.0.md) — Characters & Avatars
-- [1 click Multiple Scene Angles](characters-avatars/templates-1_click_multiple_scene_angles-v1.0.md) — Characters & Avatars
-- [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
-- [1 input and multiple editing model comparison](image/templates-all_in_one-image_edit_models.md) — Image
-- [1 input and multiple editing model comparison](image/templates_all_in_one_image_edit_models.app.md) — Image
-- [Generate Multiple Angles with 3D Camera Node](image-tools/template_qwen_multiangle.app.md) — Image Tools
-- [Illustration to Realism](image/templates-image_to_real.md) — Image
-- [Illustration to Realism](image/templates_rob_image_to_real.app.md) — Image
-- [Image Inflation Effect with INFL8 LoRA](image/image-qwen_image_edit_2511_lora_inflation.md) — Image
-- [Image Relight](image/image_qwen_image_edit_2509_relight.md) — Image
-- [Light Migration for Character Portrait](characters-avatars/templates-portrait_light_migration.md) — Characters & Avatars
-- [Portrait Relight](characters-avatars/templates_rob_portrait_light_migration.app.md) — Characters & Avatars
-- [Qwen Image Edit](image/image_qwen_image_edit.md) — Image
-- [Qwen Image Edit 2511 - Material Replacement](image/image_qwen_image_edit_2511.md) — Image
-- [Relight Composited Product](product-ads/templates-qwen_image_edit-crop_and_stitch-fusion.md) — Product & Ads
-- [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
 
 <a id="wan2-2"></a>
 
@@ -577,24 +582,43 @@ Model families as declared in `index.json`.
 - [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) — Video Tools
 - [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
 
+<a id="bytedance"></a>
+
+## ByteDance
+
+- [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
+- [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
+- [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) — Video
+- [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
+- [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
+- [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
+- [Seed3D 3.0: Image to 3D](3d-textures/3d_seed3d_3_0_image_to_model.md) — 3D & Textures
+- [Seed3D 3.0: Image to Mesh](3d-textures/3d_seed3d_3_0_image_to_mesh.md) — 3D & Textures
+- [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
+- [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
+- [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
+- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
+- [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
+- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
+
 <a id="hunyuan3d"></a>
 
 ## Hunyuan3D
 
-- [HY 3D 2.0](3d-model/3d_hunyuan3d_image_to_model.md) — 3D Model
-- [HY 3D 2.0 MV](3d-model/3d_hunyuan3d_multiview_to_model.md) — 3D Model
-- [HY 3D 2.0 MV Turbo](3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) — 3D Model
-- [HY 3D 2.1: Single View to Model](3d-model/3d_hunyuan3d-v2.1.md) — 3D Model
-- [Hy3D 3.6: Image to Model](3d-model/api_hunyuan3d_3_6_image_to_model.md) — 3D Model
-- [Hy3D 3.6: Multiview to Model](3d-model/api_hunyuan3d_3_6_multiview_to_model.md) — 3D Model
-- [Hy3D 3.6: Text to Model](3d-model/api_hunyuan3d_3_6_text_to_model.md) — 3D Model
-- [Hy3D: 3D Parts Decomposition](3d-model/api_hunyuan3d_part.md) — 3D Model
-- [Hy3D: Image to Model](3d-model/api_hunyuan3d_image_to_model.md) — 3D Model
-- [Hy3D: Model Retopology and UV Unwrapping](3d-model/api_hunyuan3d_retopo_uv.md) — 3D Model
-- [Hy3D: Smart Topology](3d-model/api_hunyuan3d_smart_topology.md) — 3D Model
-- [Hy3D: Text to Model](3d-model/api_hunyuan3d_text_to_model.md) — 3D Model
-- [Hy3D: UV Unwrapping](3d-model/api_hunyuan3d_model2uv.md) — 3D Model
-- [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
+- [HY 3D 2.0](3d-textures/3d_hunyuan3d_image_to_model.md) — 3D & Textures
+- [HY 3D 2.0 MV](3d-textures/3d_hunyuan3d_multiview_to_model.md) — 3D & Textures
+- [HY 3D 2.0 MV Turbo](3d-textures/3d_hunyuan3d_multiview_to_model_turbo.md) — 3D & Textures
+- [HY 3D 2.1: Single View to Model](3d-textures/3d_hunyuan3d-v2.1.md) — 3D & Textures
+- [Hy3D 3.6: Image to Model](3d-textures/api_hunyuan3d_3_6_image_to_model.md) — 3D & Textures
+- [Hy3D 3.6: Multiview to Model](3d-textures/api_hunyuan3d_3_6_multiview_to_model.md) — 3D & Textures
+- [Hy3D 3.6: Text to Model](3d-textures/api_hunyuan3d_3_6_text_to_model.md) — 3D & Textures
+- [Hy3D: 3D Parts Decomposition](3d-textures/api_hunyuan3d_part.md) — 3D & Textures
+- [Hy3D: Image to Model](3d-textures/api_hunyuan3d_image_to_model.md) — 3D & Textures
+- [Hy3D: Model Retopology and UV Unwrapping](3d-textures/api_hunyuan3d_retopo_uv.md) — 3D & Textures
+- [Hy3D: Smart Topology](3d-textures/api_hunyuan3d_smart_topology.md) — 3D & Textures
+- [Hy3D: Text to Model](3d-textures/api_hunyuan3d_text_to_model.md) — 3D & Textures
+- [Hy3D: UV Unwrapping](3d-textures/api_hunyuan3d_model2uv.md) — 3D & Textures
+- [Single Image to 3D model](3d-textures/templates_shane_single_image_to_3d_model.md) — 3D & Textures
 
 <a id="ideogram"></a>
 
@@ -638,20 +662,20 @@ Model families as declared in `index.json`.
 
 ## Meshy
 
-- [Generate 3D Model From Single Image](3d-model/templates_mjm_image_to_3d.md) — 3D Model
-- [Meshy 6: Image to Model](3d-model/api_meshy_image_to_model.md) — 3D Model
-- [Meshy 6: Multi-Image to Model](3d-model/api_meshy_multi_image_to_model.md) — 3D Model
-- [Meshy 6: Text to Model](3d-model/api_meshy_text_to_model.md) — 3D Model
-- [Meshy 7.1: Image to 3D](3d-model/api_meshy7_1_image_to_model.md) — 3D Model
-- [Meshy 7.1: Text to Model](3d-model/api_meshy7_1_text_to_model.md) — 3D Model
-- [Meshy 7.5: Image to Model](3d-model/api_meshy7_5_image_to_model.md) — 3D Model
-- [Meshy 7.5: Multi-Image to Model](3d-model/api_meshy7_5_multi_image_to_model.md) — 3D Model
-- [Meshy 7.5: Text to Model](3d-model/api_meshy7_5_text_to_model.md) — 3D Model
-- [Meshy 7: Image to 3D](3d-model/api_meshy7_image_to_model.md) — 3D Model
-- [Meshy 7: Text to 3D](3d-model/api_meshy7_text_to_model.md) — 3D Model
-- [Meshy T2.5: Image to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_i2m.md) — 3D Model
-- [Meshy T2.5: Text to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_t2m.md) — 3D Model
-- [Meshy: Image to Relief](3d-model/api_meshy_image_to_relief.md) — 3D Model
+- [Generate 3D Model From Single Image](3d-textures/templates_mjm_image_to_3d.md) — 3D & Textures
+- [Meshy 6: Image to Model](3d-textures/api_meshy_image_to_model.md) — 3D & Textures
+- [Meshy 6: Multi-Image to Model](3d-textures/api_meshy_multi_image_to_model.md) — 3D & Textures
+- [Meshy 6: Text to Model](3d-textures/api_meshy_text_to_model.md) — 3D & Textures
+- [Meshy 7.1: Image to 3D](3d-textures/api_meshy7_1_image_to_model.md) — 3D & Textures
+- [Meshy 7.1: Text to Model](3d-textures/api_meshy7_1_text_to_model.md) — 3D & Textures
+- [Meshy 7.5: Image to Model](3d-textures/api_meshy7_5_image_to_model.md) — 3D & Textures
+- [Meshy 7.5: Multi-Image to Model](3d-textures/api_meshy7_5_multi_image_to_model.md) — 3D & Textures
+- [Meshy 7.5: Text to Model](3d-textures/api_meshy7_5_text_to_model.md) — 3D & Textures
+- [Meshy 7: Image to 3D](3d-textures/api_meshy7_image_to_model.md) — 3D & Textures
+- [Meshy 7: Text to 3D](3d-textures/api_meshy7_text_to_model.md) — 3D & Textures
+- [Meshy T2.5: Image to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_i2m.md) — 3D & Textures
+- [Meshy T2.5: Text to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_t2m.md) — 3D & Textures
+- [Meshy: Image to Relief](3d-textures/api_meshy_image_to_relief.md) — 3D & Textures
 
 <a id="nano-banana-2"></a>
 
@@ -661,7 +685,7 @@ Model families as declared in `index.json`.
 - [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) — Characters & Avatars
 - [Any Image → Any Aspect Ratio](image-tools/template_sirolim_any_aspect_ratio_nb2.md) — Image Tools
 - [Exploded View Animation](product-ads/template_eric_exploded_view.md) — Product & Ads
-- [Generate 3D Model From Single Image](3d-model/templates_mjm_image_to_3d.md) — 3D Model
+- [Generate 3D Model From Single Image](3d-textures/templates_mjm_image_to_3d.md) — 3D & Textures
 - [Graphic Design Recomposer](brand-design/templates_graphic_design_recomposer.md) — Brand & Design
 - [Image Edit](image/api_google_nano_banana2_image_edit_continuation.md) — Image
 - [Image to Script to Kling Video Generation](video/template_sirolim_image_script_video.md) — Video
@@ -781,23 +805,6 @@ Model families as declared in `index.json`.
 - [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
 - [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
 
-<a id="bytedance"></a>
-
-## ByteDance
-
-- [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
-- [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
-- [ByteDance OmniHuman 2.0: Talking Avatar](video/api_bytedance_omnihuman_2_0.md) — Video
-- [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
-- [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
-- [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
-- [Seedance 1.0 Pro: Image to Video](video/api_bytedance_image_to_video.md) — Video
-- [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
-- [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
-- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
-- [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
-- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
-
 <a id="seedance-2-0"></a>
 
 ## Seedance 2.0
@@ -819,18 +826,18 @@ Model families as declared in `index.json`.
 
 ## Tripo
 
-- [Tripo 2.5: Image to Model](3d-model/api_tripo_image_to_model.md) — 3D Model
-- [Tripo 2.5: Multiview to Model](3d-model/api_tripo_multiview_to_model.md) — 3D Model
-- [Tripo 2.5: Text to Model](3d-model/api_tripo_text_to_model.md) — 3D Model
-- [Tripo H3.1: Image to Model](3d-model/api_tripo3_1_image_to_model.md) — 3D Model
-- [Tripo H3.1: Multiview to Model](3d-model/api_tripo3_1_multiview_to_model.md) — 3D Model
-- [Tripo H3.1: Text to Model](3d-model/api_tripo3_1_text_to_model.md) — 3D Model
-- [Tripo H3.5: Image to Model](3d-model/api_tripo3_5_image_to_model.md) — 3D Model
-- [Tripo H3.5: Multiview to Model](3d-model/api_tripo3_5_multiview_to_model.md) — 3D Model
-- [Tripo H3.5: Text to Model](3d-model/api_tripo3_5_text_to_model.md) — 3D Model
-- [Tripo P2: Text to Model](3d-model/api_tripo_p2_text_to_model.md) — 3D Model
-- [Tripo3.0: Image to Model](3d-model/api_tripo3_0_image_to_model.md) — 3D Model
-- [Tripo3.0: Text to Model](3d-model/api_tripo3_0_text_to_model.md) — 3D Model
+- [Tripo 2.5: Image to Model](3d-textures/api_tripo_image_to_model.md) — 3D & Textures
+- [Tripo 2.5: Multiview to Model](3d-textures/api_tripo_multiview_to_model.md) — 3D & Textures
+- [Tripo 2.5: Text to Model](3d-textures/api_tripo_text_to_model.md) — 3D & Textures
+- [Tripo H3.1: Image to Model](3d-textures/api_tripo3_1_image_to_model.md) — 3D & Textures
+- [Tripo H3.1: Multiview to Model](3d-textures/api_tripo3_1_multiview_to_model.md) — 3D & Textures
+- [Tripo H3.1: Text to Model](3d-textures/api_tripo3_1_text_to_model.md) — 3D & Textures
+- [Tripo H3.5: Image to Model](3d-textures/api_tripo3_5_image_to_model.md) — 3D & Textures
+- [Tripo H3.5: Multiview to Model](3d-textures/api_tripo3_5_multiview_to_model.md) — 3D & Textures
+- [Tripo H3.5: Text to Model](3d-textures/api_tripo3_5_text_to_model.md) — 3D & Textures
+- [Tripo P2: Text to Model](3d-textures/api_tripo_p2_text_to_model.md) — 3D & Textures
+- [Tripo3.0: Image to Model](3d-textures/api_tripo3_0_image_to_model.md) — 3D & Textures
+- [Tripo3.0: Text to Model](3d-textures/api_tripo3_0_text_to_model.md) — 3D & Textures
 
 <a id="google-gemini"></a>
 
@@ -908,7 +915,7 @@ Model families as declared in `index.json`.
 - [FLUX.2 [Klein] 9B: Text to Image](image/image_flux2_text_to_image_9b.md) — Image
 - [FLUX.2 Klein KV: Image Edit](image/image_flux2_klein_9b_kv_image_edit.md) — Image
 - [Image Outpainting: FLUX.2 Klein 9B](image-tools/templates_doc_workbox_klein_9b_image_extend.md) — Image Tools
-- [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md) — 3D Model
+- [UltraTex: Texture a 3D Model](3d-textures/3d_ultratex_texture_3d_model.md) — 3D & Textures
 
 <a id="qwen-image"></a>
 
@@ -1072,6 +1079,18 @@ Model families as declared in `index.json`.
 - [GPT Image 2.6 Sunburst: Text to Image](image/api_openai_gpt_image_26_sunburst_t2i.md) — Image
 - [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) — Vector
 
+<a id="hi3d"></a>
+
+## Hi3D
+
+- [Hi3D 3.0: Image to Model](3d-textures/api_hi3d_image_to_model.md) — 3D & Textures
+- [Hi3D 3.0: Image to Relief](3d-textures/api_hi3d_image_to_relief.md) — 3D & Textures
+- [Hi3D 3.0: Multi-View to Model](3d-textures/api_hi3d_multiview_to_model.md) — 3D & Textures
+- [Hi3D 3.0: Multicolor Model](3d-textures/api_hi3d_multicolor_model.md) — 3D & Textures
+- [Hi3D 3.0: Split Model](3d-textures/api_hi3d_split_model.md) — 3D & Textures
+- [Hi3D 3.0: Texture Model](3d-textures/api_hi3d_texture_model.md) — 3D & Textures
+- [Hi3D 3.0: Texture Model (Multi-View)](3d-textures/api_hi3d_texture_model_multiview.md) — 3D & Textures
+
 <a id="hidream"></a>
 
 ## HiDream
@@ -1141,6 +1160,17 @@ Model families as declared in `index.json`.
 - [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
 - [Generate Brand Packaging from Dieline](product-ads/templates-assemble_dieline.md) — Product & Ads
 - [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
+
+<a id="minimax-h3-image"></a>
+
+## MiniMax H3 Image
+
+- [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) — 3D & Textures
+- [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) — Characters & Avatars
+- [MiniMax-H3-Image: Image Edit](image/image_minimax_h3_image_edit.md) — Image
+- [MiniMax-H3-Image: Image Edit (API)](image/api_minimax_h3_image_image_edit.md) — Image
+- [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) — Image
+- [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) — Image
 
 <a id="moss-image"></a>
 
@@ -1265,15 +1295,15 @@ Model families as declared in `index.json`.
 - [Portrait Enhancement: Magnific](image-tools/api_magnific_skin_enhancer.md) — Image Tools
 - [Relight: Magnific](image-tools/api_magnific_image_relight.md) — Image Tools
 
-<a id="minimax-h3-image"></a>
+<a id="marigold-v2"></a>
 
-## MiniMax H3 Image
+## Marigold v2
 
-- [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) — Characters & Avatars
-- [MiniMax-H3-Image: Image Edit](image/image_minimax_h3_image_edit.md) — Image
-- [MiniMax-H3-Image: Image Edit (API)](image/api_minimax_h3_image_image_edit.md) — Image
-- [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) — Image
-- [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) — Image
+- [Albedo Estimation: Marigold V2](image-tools/image_marigold_v2_albedo_estimation.md) — Image Tools
+- [Comfy Tatami: Image to Material](3d-textures/image_tatami_i2mat.md) — 3D & Textures
+- [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) — 3D & Textures
+- [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) — Image Tools
+- [Surface Normal Estimation: Marigold V2](image-tools/image_marigold_v2_surface_normal_estimation.md) — Image Tools
 
 <a id="nano-banana"></a>
 
@@ -1299,11 +1329,11 @@ Model families as declared in `index.json`.
 
 ## Rodin
 
-- [Rodin Gen2.5: Image to Model](3d-model/api_rodin3d_gen2_5_image_to_3d.md) — 3D Model
-- [Rodin Gen2.5: Text to Model](3d-model/api_rodin3d_gen2_5_text_to_3d.md) — 3D Model
-- [Rodin: Gen-2 Image to Model](3d-model/api_rodin_gen2.md) — 3D Model
-- [Rodin: Image to Model](3d-model/api_rodin_image_to_model.md) — 3D Model
-- [Rodin: Multiview to Model](3d-model/api_rodin_multiview_to_model.md) — 3D Model
+- [Rodin Gen2.5: Image to Model](3d-textures/api_rodin3d_gen2_5_image_to_3d.md) — 3D & Textures
+- [Rodin Gen2.5: Text to Model](3d-textures/api_rodin3d_gen2_5_text_to_3d.md) — 3D & Textures
+- [Rodin: Gen-2 Image to Model](3d-textures/api_rodin_gen2.md) — 3D & Textures
+- [Rodin: Image to Model](3d-textures/api_rodin_image_to_model.md) — 3D & Textures
+- [Rodin: Multiview to Model](3d-textures/api_rodin_multiview_to_model.md) — 3D & Textures
 
 <a id="seed-audio-1-5"></a>
 
@@ -1320,10 +1350,10 @@ Model families as declared in `index.json`.
 ## Tencent
 
 - [Hunyuan Video Text to Video](video/hunyuan_video_text_to_video.md) — Video
-- [HY 3D 2.0](3d-model/3d_hunyuan3d_image_to_model.md) — 3D Model
-- [HY 3D 2.0 MV](3d-model/3d_hunyuan3d_multiview_to_model.md) — 3D Model
-- [HY 3D 2.0 MV Turbo](3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) — 3D Model
-- [HY 3D 2.1: Single View to Model](3d-model/3d_hunyuan3d-v2.1.md) — 3D Model
+- [HY 3D 2.0](3d-textures/3d_hunyuan3d_image_to_model.md) — 3D & Textures
+- [HY 3D 2.0 MV](3d-textures/3d_hunyuan3d_multiview_to_model.md) — 3D & Textures
+- [HY 3D 2.0 MV Turbo](3d-textures/3d_hunyuan3d_multiview_to_model_turbo.md) — 3D & Textures
+- [HY 3D 2.1: Single View to Model](3d-textures/3d_hunyuan3d-v2.1.md) — 3D & Textures
 
 <a id="vidu-q2"></a>
 
@@ -1431,8 +1461,8 @@ Model families as declared in `index.json`.
 
 - [Depth Estimation: MoGe](image-tools/utility_moge_depth_estimation.md) — Image Tools
 - [Geometry Estimation: MoGe 3](image-tools/utility_moge3_geometry_estimation.md) — Image Tools
-- [MoGe: Panorama to Mesh](3d-model/3d_moge_panorama_to_mesh.md) — 3D Model
-- [MoGe: Perspective Geometry Estimation](3d-model/3d_moge_perspective_to_mesh.md) — 3D Model
+- [MoGe: Panorama to Mesh](3d-textures/3d_moge_panorama_to_mesh.md) — 3D & Textures
+- [MoGe: Perspective Geometry Estimation](3d-textures/3d_moge_perspective_to_mesh.md) — 3D & Textures
 
 <a id="nano-banana-3"></a>
 
@@ -1456,10 +1486,10 @@ Model families as declared in `index.json`.
 
 ## Patina
 
-- [Patina: Image to Material](3d-model/api_patina_material_i2m.md) — 3D Model
-- [Patina: Material Extract](3d-model/api_patina_material_extract.md) — 3D Model
-- [Patina: PBR Maps](3d-model/api_patina_pbr_maps.md) — 3D Model
-- [Patina: Text to Material](3d-model/api_patina_material_t2m.md) — 3D Model
+- [Patina: Image to Material](3d-textures/api_patina_material_i2m.md) — 3D & Textures
+- [Patina: Material Extract](3d-textures/api_patina_material_extract.md) — 3D & Textures
+- [Patina: PBR Maps](3d-textures/api_patina_pbr_maps.md) — 3D & Textures
+- [Patina: Text to Material](3d-textures/api_patina_material_t2m.md) — 3D & Textures
 
 <a id="quiver"></a>
 
@@ -1605,14 +1635,6 @@ Model families as declared in `index.json`.
 - [MAGI-2: Reference to Video](video/api_magi2_r2v.md) — Video
 - [MAGI-2: Text to Video](video/api_magi2_t2v.md) — Video
 
-<a id="marigold-v2"></a>
-
-## Marigold v2
-
-- [Albedo Estimation: Marigold V2](image-tools/image_marigold_v2_albedo_estimation.md) — Image Tools
-- [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) — Image Tools
-- [Surface Normal Estimation: Marigold V2](image-tools/image_marigold_v2_surface_normal_estimation.md) — Image Tools
-
 <a id="omnigen"></a>
 
 ## OmniGen
@@ -1697,17 +1719,17 @@ Model families as declared in `index.json`.
 
 ## Tripo P1
 
-- [Tripo P1: Image to Model](3d-model/api_tripo_p1_image_to_model.md) — 3D Model
-- [Tripo P1: Multiview to Model](3d-model/api_tripo_p1_mv_to_model.md) — 3D Model
-- [Tripo P1: Text to Model](3d-model/api_tripo_p1_text_to_model.md) — 3D Model
+- [Tripo P1: Image to Model](3d-textures/api_tripo_p1_image_to_model.md) — 3D & Textures
+- [Tripo P1: Multiview to Model](3d-textures/api_tripo_p1_mv_to_model.md) — 3D & Textures
+- [Tripo P1: Text to Model](3d-textures/api_tripo_p1_text_to_model.md) — 3D & Textures
 
 <a id="tripo-p2"></a>
 
 ## Tripo P2
 
-- [Tripo P2: Image to Model](3d-model/api_tripo_p2_image_to_model.md) — 3D Model
-- [Tripo P2: Multiview to Model](3d-model/api_tripo_p2_multiview_to_model.md) — 3D Model
-- [Tripo P2: Text to Model](3d-model/api_tripo_p2_text_to_model.md) — 3D Model
+- [Tripo P2: Image to Model](3d-textures/api_tripo_p2_image_to_model.md) — 3D & Textures
+- [Tripo P2: Multiview to Model](3d-textures/api_tripo_p2_multiview_to_model.md) — 3D & Textures
+- [Tripo P2: Text to Model](3d-textures/api_tripo_p2_text_to_model.md) — 3D & Textures
 
 <a id="wan2-1-vace"></a>
 
@@ -1769,6 +1791,13 @@ Model families as declared in `index.json`.
 
 - [Chroma1 Radiance Text to Image](image/image_chroma1_radiance_text_to_image.md) — Image
 - [Chroma: Text to Image](image/image_chroma_text_to_image.md) — Image
+
+<a id="comfy-tatami"></a>
+
+## Comfy Tatami
+
+- [Comfy Tatami: Image to Material](3d-textures/image_tatami_i2mat.md) — 3D & Textures
+- [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) — 3D & Textures
 
 <a id="crystal-upscaler"></a>
 
@@ -1928,8 +1957,8 @@ Model families as declared in `index.json`.
 
 ## Pixal3D
 
-- [Pixal3D & TRELLIS.2: Image to Model](3d-model/3d_pixal3d_trellis2_image_to_model.md) — 3D Model
-- [Pixal3D: Multi Views to 3D](3d-model/3d_pixal3d_multi_views.md) — 3D Model
+- [Pixal3D & TRELLIS.2: Image to Model](3d-textures/3d_pixal3d_trellis2_image_to_model.md) — 3D & Textures
+- [Pixal3D: Multi Views to 3D](3d-textures/3d_pixal3d_multi_views.md) — 3D & Textures
 
 <a id="qwen"></a>
 
@@ -1980,6 +2009,13 @@ Model families as declared in `index.json`.
 - [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) — Video
 - [SCAIL-2: Character Replacement](video/video_wan21_scail2_character_replacement.md) — Video
 
+<a id="seed3d"></a>
+
+## Seed3D
+
+- [Seed3D 3.0: Image to 3D](3d-textures/3d_seed3d_3_0_image_to_model.md) — 3D & Textures
+- [Seed3D 3.0: Image to Mesh](3d-textures/3d_seed3d_3_0_image_to_mesh.md) — 3D & Textures
+
 <a id="seedream-5-5"></a>
 
 ## Seedream 5.5
@@ -2012,8 +2048,8 @@ Model families as declared in `index.json`.
 
 ## TripoSplat
 
-- [Idol: Image to Gaussian Splat](3d-model/3d_idol_image_to_gaussian_splat.md) — 3D Model
-- [TripoSplat: Image to Gaussian Splat](3d-model/3d_triposplat_image_to_gaussian_splat.md) — 3D Model
+- [Idol: Image to Gaussian Splat](3d-textures/3d_idol_image_to_gaussian_splat.md) — 3D & Textures
+- [TripoSplat: Image to Gaussian Splat](3d-textures/3d_triposplat_image_to_gaussian_splat.md) — 3D & Textures
 
 <a id="vidu-q3"></a>
 
@@ -2199,7 +2235,7 @@ Model families as declared in `index.json`.
 
 ## Idol
 
-- [Idol: Image to Gaussian Splat](3d-model/3d_idol_image_to_gaussian_splat.md) — 3D Model
+- [Idol: Image to Gaussian Splat](3d-textures/3d_idol_image_to_gaussian_splat.md) — 3D & Textures
 
 <a id="ip-adapter"></a>
 
@@ -2349,7 +2385,7 @@ Model families as declared in `index.json`.
 
 ## SAM 3D Body
 
-- [SAM 3D Body: 3D Human Mesh Extraction From Video](3d-model/utility_sam3d_body.md) — 3D Model
+- [SAM 3D Body: 3D Human Mesh Extraction From Video](3d-textures/utility_sam3d_body.md) — 3D & Textures
 
 <a id="seed-2-0"></a>
 
@@ -2391,7 +2427,7 @@ Model families as declared in `index.json`.
 
 ## TRELLIS.2
 
-- [Pixal3D & TRELLIS.2: Image to Model](3d-model/3d_pixal3d_trellis2_image_to_model.md) — 3D Model
+- [Pixal3D & TRELLIS.2: Image to Model](3d-textures/3d_pixal3d_trellis2_image_to_model.md) — 3D & Textures
 
 <a id="typesafe-jev"></a>
 
@@ -2403,7 +2439,7 @@ Model families as declared in `index.json`.
 
 ## UltraTex
 
-- [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md) — 3D Model
+- [UltraTex: Texture a 3D Model](3d-textures/3d_ultratex_texture_3d_model.md) — 3D & Textures
 
 <a id="viggle"></a>
 

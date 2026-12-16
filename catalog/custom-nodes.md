@@ -286,7 +286,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 ## [comfyui-qwenmultiangle](https://registry.comfy.org/nodes/comfyui-qwenmultiangle)
 
 - [1 image input Split Stack - Qwen Multiangle + Wan 2.2](characters-avatars/template_rob_split_stack_qwen_multi_wan22.md) — Characters & Avatars
-- [Single Image to 3D model](3d-model/templates_shane_single_image_to_3d_model.md) — 3D Model
+- [Single Image to 3D model](3d-textures/templates_shane_single_image_to_3d_model.md) — 3D & Textures
 
 <a id="comfyui-wanvideowrapper"></a>
 

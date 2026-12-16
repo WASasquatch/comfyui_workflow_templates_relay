@@ -2,15 +2,15 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@d0e8a52`](https://github.com/Comfy-Org/workflow_templates/tree/d0e8a529073adb5397b1ce686a48d818b3cf90b5/templates) (upstream commit 2026-12-16).
+Generated from [`Comfy-Org/workflow_templates@1e877c8`](https://github.com/Comfy-Org/workflow_templates/tree/1e877c8e3544b1e499fcaeb6c03bcc7778ee4d4a/templates) (upstream commit 2026-12-17).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**849 templates** in 13 categories (333 open source, 516 API).
+**860 templates** in 13 categories (335 open source, 525 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1954 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 849 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 1986 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 860 workflow JSONs in that folder.
 
 ## Categories
 
@@ -22,7 +22,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | Foundation | [Video Tools](#dir-video-tools) | 67 | video | [thumbnails](catalog/video-tools/README.md) |
 | Foundation | [Speech & Voice](#dir-speech-voice) | 35 | audio | [thumbnails](catalog/speech-voice/README.md) |
 | Foundation | [Music & SFX](#dir-music-sfx) | 27 | audio | [thumbnails](catalog/music-sfx/README.md) |
-| Foundation | [3D Model](#dir-3d-model) | 62 | 3d | [thumbnails](catalog/3d-model/README.md) |
+| Foundation | [3D & Textures](#dir-3d-textures) | 73 | 3d | [thumbnails](catalog/3d-textures/README.md) |
 | Foundation | [Vector](#dir-vector) | 10 | image | [thumbnails](catalog/vector/README.md) |
 | Foundation | [LLM](#dir-llm) | 25 | llm | [thumbnails](catalog/llm/README.md) |
 | Foundation | [Node Basics](#dir-node-basics) | 7 | image | [thumbnails](catalog/node-basics/README.md) |
@@ -780,76 +780,87 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 [↑ Top](#categories)
 
-<a id="dir-3d-model"></a>
+<a id="dir-3d-textures"></a>
 
-### 3D Model (62)
+### 3D & Textures (73)
 
-[Gallery with thumbnails](catalog/3d-model/README.md)
+[Gallery with thumbnails](catalog/3d-textures/README.md)
 
 | Template | Models | Output | Type | Date | JSON |
 |---|---|---|---|---|---|
-| [Pixal3D & TRELLIS.2: Image to Model](catalog/3d-model/3d_pixal3d_trellis2_image_to_model.md) | Pixal3D, TRELLIS.2 | 3d | open source | 2026-08-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_trellis2_image_to_model.json) |
-| [Pixal3D: Multi Views to 3D](catalog/3d-model/3d_pixal3d_multi_views.md) | Pixal3D | 3d | open source | 2026-09-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_multi_views.json) |
-| [Idol: Image to Gaussian Splat](catalog/3d-model/3d_idol_image_to_gaussian_splat.md) | Idol, TripoSplat | 3d | open source | 2026-11-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_idol_image_to_gaussian_splat.json) |
-| [UltraTex: Texture a 3D Model](catalog/3d-model/3d_ultratex_texture_3d_model.md) | UltraTex, FLUX.2 Klein | 3d | open source | 2026-11-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_ultratex_texture_3d_model.json) |
-| [TripoSplat: Image to Gaussian Splat](catalog/3d-model/3d_triposplat_image_to_gaussian_splat.md) | TripoSplat | 3d | open source | 2026-06-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_triposplat_image_to_gaussian_splat.json) |
-| [Tripo P2: Multiview to Model](catalog/3d-model/api_tripo_p2_multiview_to_model.md) | Tripo P2 | 3d | API | 2026-09-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_multiview_to_model.json) |
-| [Tripo P2: Image to Model](catalog/3d-model/api_tripo_p2_image_to_model.md) | Tripo P2 | 3d | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_image_to_model.json) |
-| [Tripo H3.1: Image to Model](catalog/3d-model/api_tripo3_1_image_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_image_to_model.json) |
-| [Tripo H3.5: Image to Model](catalog/3d-model/api_tripo3_5_image_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_image_to_model.json) |
-| [Tripo H3.1: Multiview to Model](catalog/3d-model/api_tripo3_1_multiview_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_multiview_to_model.json) |
-| [Tripo H3.5: Multiview to Model](catalog/3d-model/api_tripo3_5_multiview_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_multiview_to_model.json) |
-| [Tripo H3.5: Text to Model](catalog/3d-model/api_tripo3_5_text_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_text_to_model.json) |
-| [Tripo3.0: Image to Model](catalog/3d-model/api_tripo3_0_image_to_model.md) | Tripo | 3d | API | 2025-12-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_0_image_to_model.json) |
-| [Tripo 2.5: Multiview to Model](catalog/3d-model/api_tripo_multiview_to_model.md) | Tripo | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_multiview_to_model.json) |
-| [Tripo P2: Text to Model](catalog/3d-model/api_tripo_p2_text_to_model.md) | Tripo, Tripo P2 | 3d | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_text_to_model.json) |
-| [Tripo P1: Image to Model](catalog/3d-model/api_tripo_p1_image_to_model.md) | Tripo P1 | 3d | API | 2026-05-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p1_image_to_model.json) |
-| [Tripo 2.5: Image to Model](catalog/3d-model/api_tripo_image_to_model.md) | Tripo | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_image_to_model.json) |
-| [Tripo P1: Multiview to Model](catalog/3d-model/api_tripo_p1_mv_to_model.md) | Tripo P1 | 3d | API | 2026-05-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p1_mv_to_model.json) |
-| [Tripo H3.1: Text to Model](catalog/3d-model/api_tripo3_1_text_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_text_to_model.json) |
-| [Tripo3.0: Text to Model](catalog/3d-model/api_tripo3_0_text_to_model.md) | Tripo | 3d | API | 2025-12-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_0_text_to_model.json) |
-| [Tripo 2.5: Text to Model](catalog/3d-model/api_tripo_text_to_model.md) | Tripo | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_text_to_model.json) |
-| [Tripo P1: Text to Model](catalog/3d-model/api_tripo_p1_text_to_model.md) | Tripo P1 | 3d | API | 2026-05-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p1_text_to_model.json) |
-| [SAM 3D Body: 3D Human Mesh Extraction From Video](catalog/3d-model/utility_sam3d_body.md) | SAM 3D Body | 3d | open source | 2026-08-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_sam3d_body.json) |
-| [HY 3D 2.1: Single View to Model](catalog/3d-model/3d_hunyuan3d-v2.1.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d-v2.1.json) |
-| [HY 3D 2.0 MV](catalog/3d-model/3d_hunyuan3d_multiview_to_model.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model.json) |
-| [HY 3D 2.0](catalog/3d-model/3d_hunyuan3d_image_to_model.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_image_to_model.json) |
-| [Hy3D: Image to Model](catalog/3d-model/api_hunyuan3d_image_to_model.md) | Hunyuan3D | 3d | API | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model.json) |
-| [Hy3D 3.6: Image to Model](catalog/3d-model/api_hunyuan3d_3_6_image_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model.json) |
-| [Hy3D 3.6: Multiview to Model](catalog/3d-model/api_hunyuan3d_3_6_multiview_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model.json) |
-| [Hy3D 3.6: Text to Model](catalog/3d-model/api_hunyuan3d_3_6_text_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_text_to_model.json) |
-| [HY 3D 2.0 MV Turbo](catalog/3d-model/3d_hunyuan3d_multiview_to_model_turbo.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model_turbo.json) |
-| [Hy3D: Smart Topology](catalog/3d-model/api_hunyuan3d_smart_topology.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology.json) |
-| [Hy3D: Model Retopology and UV Unwrapping](catalog/3d-model/api_hunyuan3d_retopo_uv.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_retopo_uv.json) |
-| [Hy3D: Text to Model](catalog/3d-model/api_hunyuan3d_text_to_model.md) | Hunyuan3D | 3d | API | 2026-01-26 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_text_to_model.json) |
-| [Hy3D: 3D Parts Decomposition](catalog/3d-model/api_hunyuan3d_part.md) | Hunyuan3D | 3d | API | 2026-02-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_part.json) |
-| [Hy3D: UV Unwrapping](catalog/3d-model/api_hunyuan3d_model2uv.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_model2uv.json) |
-| [Meshy 7.5: Text to Model](catalog/3d-model/api_meshy7_5_text_to_model.md) | Meshy | 3d | API | 2026-12-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_5_text_to_model.json) |
-| [Meshy 7.5: Image to Model](catalog/3d-model/api_meshy7_5_image_to_model.md) | Meshy | 3d | API | 2026-12-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_5_image_to_model.json) |
-| [Meshy 7.5: Multi-Image to Model](catalog/3d-model/api_meshy7_5_multi_image_to_model.md) | Meshy | 3d | API | 2026-12-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_5_multi_image_to_model.json) |
-| [Meshy 7.1: Image to 3D](catalog/3d-model/api_meshy7_1_image_to_model.md) | Meshy | 3d | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_1_image_to_model.json) |
-| [Meshy: Image to Relief](catalog/3d-model/api_meshy_image_to_relief.md) | Meshy | 3d | API | 2026-11-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_image_to_relief.json) |
-| [Meshy 7: Image to 3D](catalog/3d-model/api_meshy7_image_to_model.md) | Meshy | 3d | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_image_to_model.json) |
-| [Meshy T2.5: Image to Model (Smart Topology)](catalog/3d-model/api_meshy_t2_5_smart_topology_i2m.md) | Meshy | 3d | API | 2026-10-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_t2_5_smart_topology_i2m.json) |
-| [Meshy 6: Multi-Image to Model](catalog/3d-model/api_meshy_multi_image_to_model.md) | Meshy | 3d | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_multi_image_to_model.json) |
-| [Meshy 6: Text to Model](catalog/3d-model/api_meshy_text_to_model.md) | Meshy | 3d | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_text_to_model.json) |
-| [Meshy T2.5: Text to Model (Smart Topology)](catalog/3d-model/api_meshy_t2_5_smart_topology_t2m.md) | Meshy | 3d | API | 2026-10-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_t2_5_smart_topology_t2m.json) |
-| [Meshy 6: Image to Model](catalog/3d-model/api_meshy_image_to_model.md) | Meshy | 3d | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_image_to_model.json) |
-| [Meshy 7: Text to 3D](catalog/3d-model/api_meshy7_text_to_model.md) | Meshy | 3d | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_text_to_model.json) |
-| [Meshy 7.1: Text to Model](catalog/3d-model/api_meshy7_1_text_to_model.md) | Meshy | 3d | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_1_text_to_model.json) |
-| [MoGe: Perspective Geometry Estimation](catalog/3d-model/3d_moge_perspective_to_mesh.md) | MoGe | 3d | open source | 2026-05-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_moge_perspective_to_mesh.json) |
-| [MoGe: Panorama to Mesh](catalog/3d-model/3d_moge_panorama_to_mesh.md) | MoGe | 3d | open source | 2026-05-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_moge_panorama_to_mesh.json) |
-| [Rodin Gen2.5: Image to Model](catalog/3d-model/api_rodin3d_gen2_5_image_to_3d.md) | Rodin | 3d | API | 2026-05-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_gen2_5_image_to_3d.json) |
-| [Rodin: Multiview to Model](catalog/3d-model/api_rodin_multiview_to_model.md) | Rodin | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin_multiview_to_model.json) |
-| [Rodin: Gen-2 Image to Model](catalog/3d-model/api_rodin_gen2.md) | Rodin | 3d | API | 2025-09-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin_gen2.json) |
-| [Rodin: Image to Model](catalog/3d-model/api_rodin_image_to_model.md) | Rodin | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin_image_to_model.json) |
-| [Rodin Gen2.5: Text to Model](catalog/3d-model/api_rodin3d_gen2_5_text_to_3d.md) | Rodin | 3d | API | 2026-05-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_gen2_5_text_to_3d.json) |
-| [Single Image to 3D model](catalog/3d-model/templates_shane_single_image_to_3d_model.md) | Hunyuan3D, Qwen-Image-Edit | image | API | 2026-03-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_shane_single_image_to_3d_model.json) |
-| [Patina: Text to Material](catalog/3d-model/api_patina_material_t2m.md) | Patina | image | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_t2m.json) |
-| [Patina: Image to Material](catalog/3d-model/api_patina_material_i2m.md) | Patina | image | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_i2m.json) |
-| [Patina: PBR Maps](catalog/3d-model/api_patina_pbr_maps.md) | Patina | image | API | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_pbr_maps.json) |
-| [Patina: Material Extract](catalog/3d-model/api_patina_material_extract.md) | Patina | image | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_extract.json) |
-| [Generate 3D Model From Single Image](catalog/3d-model/templates_mjm_image_to_3d.md) | Meshy, Nano Banana 2 | 3d | API | 2026-03-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_mjm_image_to_3d.json) |
+| [Comfy Tatami: Text to Material](catalog/3d-textures/image_tatami_t2mat.md) | Comfy Tatami, Marigold v2, Qwen-Image-Edit, MiniMax H3 Image | 3d | open source | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_tatami_t2mat.json) |
+| [Comfy Tatami: Image to Material](catalog/3d-textures/image_tatami_i2mat.md) | Comfy Tatami, Marigold v2, Qwen-Image-Edit | 3d | open source | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_tatami_i2mat.json) |
+| [TripoSplat: Image to Gaussian Splat](catalog/3d-textures/3d_triposplat_image_to_gaussian_splat.md) | TripoSplat | 3d | open source | 2026-06-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_triposplat_image_to_gaussian_splat.json) |
+| [Pixal3D & TRELLIS.2: Image to Model](catalog/3d-textures/3d_pixal3d_trellis2_image_to_model.md) | Pixal3D, TRELLIS.2 | 3d | open source | 2026-08-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_trellis2_image_to_model.json) |
+| [Tripo H3.5: Image to Model](catalog/3d-textures/api_tripo3_5_image_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_image_to_model.json) |
+| [UltraTex: Texture a 3D Model](catalog/3d-textures/3d_ultratex_texture_3d_model.md) | UltraTex, FLUX.2 Klein | 3d | open source | 2026-11-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_ultratex_texture_3d_model.json) |
+| [Idol: Image to Gaussian Splat](catalog/3d-textures/3d_idol_image_to_gaussian_splat.md) | Idol, TripoSplat | 3d | open source | 2026-11-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_idol_image_to_gaussian_splat.json) |
+| [Pixal3D: Multi Views to 3D](catalog/3d-textures/3d_pixal3d_multi_views.md) | Pixal3D | 3d | open source | 2026-09-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_multi_views.json) |
+| [Hy3D 3.6: Image to Model](catalog/3d-textures/api_hunyuan3d_3_6_image_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model.json) |
+| [Tripo H3.5: Multiview to Model](catalog/3d-textures/api_tripo3_5_multiview_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_multiview_to_model.json) |
+| [Hy3D 3.6: Multiview to Model](catalog/3d-textures/api_hunyuan3d_3_6_multiview_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model.json) |
+| [Patina: Material Extract](catalog/3d-textures/api_patina_material_extract.md) | Patina | image | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_extract.json) |
+| [HY 3D 2.1: Single View to Model](catalog/3d-textures/3d_hunyuan3d-v2.1.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d-v2.1.json) |
+| [Patina: Text to Material](catalog/3d-textures/api_patina_material_t2m.md) | Patina | image | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_t2m.json) |
+| [Hi3D 3.0: Image to Model](catalog/3d-textures/api_hi3d_image_to_model.md) | Hi3D | 3d | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hi3d_image_to_model.json) |
+| [Patina: Image to Material](catalog/3d-textures/api_patina_material_i2m.md) | Patina | image | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_i2m.json) |
+| [Meshy 7.5: Text to Model](catalog/3d-textures/api_meshy7_5_text_to_model.md) | Meshy | 3d | API | 2026-12-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_5_text_to_model.json) |
+| [Seed3D 3.0: Image to 3D](catalog/3d-textures/3d_seed3d_3_0_image_to_model.md) | ByteDance, Seed3D | 3d | API | 2026-12-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_model.json) |
+| [Hi3D 3.0: Multi-View to Model](catalog/3d-textures/api_hi3d_multiview_to_model.md) | Hi3D | 3d | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hi3d_multiview_to_model.json) |
+| [Meshy 7.5: Image to Model](catalog/3d-textures/api_meshy7_5_image_to_model.md) | Meshy | 3d | API | 2026-12-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_5_image_to_model.json) |
+| [Seed3D 3.0: Image to Mesh](catalog/3d-textures/3d_seed3d_3_0_image_to_mesh.md) | ByteDance, Seed3D | 3d | API | 2026-12-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_seed3d_3_0_image_to_mesh.json) |
+| [Hi3D 3.0: Texture Model](catalog/3d-textures/api_hi3d_texture_model.md) | Hi3D | 3d | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hi3d_texture_model.json) |
+| [Meshy 7.5: Multi-Image to Model](catalog/3d-textures/api_meshy7_5_multi_image_to_model.md) | Meshy | 3d | API | 2026-12-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_5_multi_image_to_model.json) |
+| [Tripo H3.5: Text to Model](catalog/3d-textures/api_tripo3_5_text_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_text_to_model.json) |
+| [Hy3D 3.6: Text to Model](catalog/3d-textures/api_hunyuan3d_3_6_text_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_text_to_model.json) |
+| [Patina: PBR Maps](catalog/3d-textures/api_patina_pbr_maps.md) | Patina | image | API | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_pbr_maps.json) |
+| [Hi3D 3.0: Texture Model (Multi-View)](catalog/3d-textures/api_hi3d_texture_model_multiview.md) | Hi3D | 3d | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hi3d_texture_model_multiview.json) |
+| [SAM 3D Body: 3D Human Mesh Extraction From Video](catalog/3d-textures/utility_sam3d_body.md) | SAM 3D Body | 3d | open source | 2026-08-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_sam3d_body.json) |
+| [Hi3D 3.0: Image to Relief](catalog/3d-textures/api_hi3d_image_to_relief.md) | Hi3D | 3d | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hi3d_image_to_relief.json) |
+| [HY 3D 2.0 MV](catalog/3d-textures/3d_hunyuan3d_multiview_to_model.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model.json) |
+| [Hi3D 3.0: Split Model](catalog/3d-textures/api_hi3d_split_model.md) | Hi3D | 3d | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hi3d_split_model.json) |
+| [Meshy 7.1: Image to 3D](catalog/3d-textures/api_meshy7_1_image_to_model.md) | Meshy | 3d | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_1_image_to_model.json) |
+| [Hi3D 3.0: Multicolor Model](catalog/3d-textures/api_hi3d_multicolor_model.md) | Hi3D | 3d | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hi3d_multicolor_model.json) |
+| [MoGe: Perspective Geometry Estimation](catalog/3d-textures/3d_moge_perspective_to_mesh.md) | MoGe | 3d | open source | 2026-05-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_moge_perspective_to_mesh.json) |
+| [Tripo P2: Image to Model](catalog/3d-textures/api_tripo_p2_image_to_model.md) | Tripo P2 | 3d | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_image_to_model.json) |
+| [HY 3D 2.0 MV Turbo](catalog/3d-textures/3d_hunyuan3d_multiview_to_model_turbo.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_multiview_to_model_turbo.json) |
+| [Tripo P2: Multiview to Model](catalog/3d-textures/api_tripo_p2_multiview_to_model.md) | Tripo P2 | 3d | API | 2026-09-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_multiview_to_model.json) |
+| [Meshy 6: Multi-Image to Model](catalog/3d-textures/api_meshy_multi_image_to_model.md) | Meshy | 3d | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_multi_image_to_model.json) |
+| [Tripo H3.1: Image to Model](catalog/3d-textures/api_tripo3_1_image_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_image_to_model.json) |
+| [Meshy 7: Image to 3D](catalog/3d-textures/api_meshy7_image_to_model.md) | Meshy | 3d | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_image_to_model.json) |
+| [Tripo H3.1: Multiview to Model](catalog/3d-textures/api_tripo3_1_multiview_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_multiview_to_model.json) |
+| [Meshy T2.5: Image to Model (Smart Topology)](catalog/3d-textures/api_meshy_t2_5_smart_topology_i2m.md) | Meshy | 3d | API | 2026-10-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_t2_5_smart_topology_i2m.json) |
+| [Hy3D: Image to Model](catalog/3d-textures/api_hunyuan3d_image_to_model.md) | Hunyuan3D | 3d | API | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_image_to_model.json) |
+| [Single Image to 3D model](catalog/3d-textures/templates_shane_single_image_to_3d_model.md) | Hunyuan3D, Qwen-Image-Edit | image | API | 2026-03-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_shane_single_image_to_3d_model.json) |
+| [HY 3D 2.0](catalog/3d-textures/3d_hunyuan3d_image_to_model.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d_image_to_model.json) |
+| [Generate 3D Model From Single Image](catalog/3d-textures/templates_mjm_image_to_3d.md) | Meshy, Nano Banana 2 | 3d | API | 2026-03-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_mjm_image_to_3d.json) |
+| [Meshy: Image to Relief](catalog/3d-textures/api_meshy_image_to_relief.md) | Meshy | 3d | API | 2026-11-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_image_to_relief.json) |
+| [MoGe: Panorama to Mesh](catalog/3d-textures/3d_moge_panorama_to_mesh.md) | MoGe | 3d | open source | 2026-05-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_moge_panorama_to_mesh.json) |
+| [Meshy 6: Text to Model](catalog/3d-textures/api_meshy_text_to_model.md) | Meshy | 3d | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_text_to_model.json) |
+| [Rodin Gen2.5: Image to Model](catalog/3d-textures/api_rodin3d_gen2_5_image_to_3d.md) | Rodin | 3d | API | 2026-05-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_gen2_5_image_to_3d.json) |
+| [Meshy 7: Text to 3D](catalog/3d-textures/api_meshy7_text_to_model.md) | Meshy | 3d | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_text_to_model.json) |
+| [Tripo 2.5: Multiview to Model](catalog/3d-textures/api_tripo_multiview_to_model.md) | Tripo | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_multiview_to_model.json) |
+| [Hy3D: Smart Topology](catalog/3d-textures/api_hunyuan3d_smart_topology.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology.json) |
+| [Meshy 6: Image to Model](catalog/3d-textures/api_meshy_image_to_model.md) | Meshy | 3d | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_image_to_model.json) |
+| [Tripo P1: Image to Model](catalog/3d-textures/api_tripo_p1_image_to_model.md) | Tripo P1 | 3d | API | 2026-05-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p1_image_to_model.json) |
+| [Meshy 7.1: Text to Model](catalog/3d-textures/api_meshy7_1_text_to_model.md) | Meshy | 3d | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_1_text_to_model.json) |
+| [Tripo 2.5: Image to Model](catalog/3d-textures/api_tripo_image_to_model.md) | Tripo | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_image_to_model.json) |
+| [Rodin: Multiview to Model](catalog/3d-textures/api_rodin_multiview_to_model.md) | Rodin | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin_multiview_to_model.json) |
+| [Tripo P2: Text to Model](catalog/3d-textures/api_tripo_p2_text_to_model.md) | Tripo, Tripo P2 | 3d | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p2_text_to_model.json) |
+| [Meshy T2.5: Text to Model (Smart Topology)](catalog/3d-textures/api_meshy_t2_5_smart_topology_t2m.md) | Meshy | 3d | API | 2026-10-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_t2_5_smart_topology_t2m.json) |
+| [Tripo3.0: Image to Model](catalog/3d-textures/api_tripo3_0_image_to_model.md) | Tripo | 3d | API | 2025-12-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_0_image_to_model.json) |
+| [Hy3D: Model Retopology and UV Unwrapping](catalog/3d-textures/api_hunyuan3d_retopo_uv.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_retopo_uv.json) |
+| [Tripo P1: Multiview to Model](catalog/3d-textures/api_tripo_p1_mv_to_model.md) | Tripo P1 | 3d | API | 2026-05-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p1_mv_to_model.json) |
+| [Hy3D: Text to Model](catalog/3d-textures/api_hunyuan3d_text_to_model.md) | Hunyuan3D | 3d | API | 2026-01-26 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_text_to_model.json) |
+| [Rodin: Gen-2 Image to Model](catalog/3d-textures/api_rodin_gen2.md) | Rodin | 3d | API | 2025-09-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin_gen2.json) |
+| [Hy3D: 3D Parts Decomposition](catalog/3d-textures/api_hunyuan3d_part.md) | Hunyuan3D | 3d | API | 2026-02-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_part.json) |
+| [Tripo H3.1: Text to Model](catalog/3d-textures/api_tripo3_1_text_to_model.md) | Tripo | 3d | API | 2026-05-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_1_text_to_model.json) |
+| [Hy3D: UV Unwrapping](catalog/3d-textures/api_hunyuan3d_model2uv.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_model2uv.json) |
+| [Tripo3.0: Text to Model](catalog/3d-textures/api_tripo3_0_text_to_model.md) | Tripo | 3d | API | 2025-12-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_0_text_to_model.json) |
+| [Rodin: Image to Model](catalog/3d-textures/api_rodin_image_to_model.md) | Rodin | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin_image_to_model.json) |
+| [Tripo 2.5: Text to Model](catalog/3d-textures/api_tripo_text_to_model.md) | Tripo | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_text_to_model.json) |
+| [Rodin Gen2.5: Text to Model](catalog/3d-textures/api_rodin3d_gen2_5_text_to_3d.md) | Rodin | 3d | API | 2026-05-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_gen2_5_text_to_3d.json) |
+| [Tripo P1: Text to Model](catalog/3d-textures/api_tripo_p1_text_to_model.md) | Tripo P1 | 3d | API | 2026-05-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_p1_text_to_model.json) |
 
 [↑ Top](#categories)
 

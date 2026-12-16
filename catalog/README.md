@@ -1,6 +1,6 @@
 # ComfyUI workflow template catalog
 
-Generated from [`Comfy-Org/workflow_templates@d0e8a52`](https://github.com/Comfy-Org/workflow_templates/tree/d0e8a529073adb5397b1ce686a48d818b3cf90b5/templates) (upstream commit 2026-12-16).
+Generated from [`Comfy-Org/workflow_templates@1e877c8`](https://github.com/Comfy-Org/workflow_templates/tree/1e877c8e3544b1e499fcaeb6c03bcc7778ee4d4a/templates) (upstream commit 2026-12-17).
 
 ## Categories
 
@@ -12,7 +12,7 @@ Generated from [`Comfy-Org/workflow_templates@d0e8a52`](https://github.com/Comfy
 | Foundation | [Video Tools](video-tools/README.md) | 67 | video |
 | Foundation | [Speech & Voice](speech-voice/README.md) | 35 | audio |
 | Foundation | [Music & SFX](music-sfx/README.md) | 27 | audio |
-| Foundation | [3D Model](3d-model/README.md) | 62 | 3d |
+| Foundation | [3D & Textures](3d-textures/README.md) | 73 | 3d |
 | Foundation | [Vector](vector/README.md) | 10 | image |
 | Foundation | [LLM](llm/README.md) | 25 | llm |
 | Foundation | [Node Basics](node-basics/README.md) | 7 | image |
