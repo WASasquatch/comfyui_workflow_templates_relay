@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-840 templates.
+849 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -33,6 +33,7 @@
 | [AIrt MAchIne](video/templates_mjm_airt_machIne.md) | Video | video | Wan2.2, Z-Image-Turbo | FLF2V, Text to Image | 2026-03-03 | open source |
 | [AIrt MAchIne (API version)](video/templates_mjm_airt_machine_api.md) | Video | video | Google Gemini, Kling 3.0, Z-Image-Turbo | API, FLF2V, Video | 2026-03-03 | API |
 | [Albedo Estimation: Marigold V2](image-tools/image_marigold_v2_albedo_estimation.md) | Image Tools | image | Marigold v2 | Albedo Estimation, Int8 | 2026-09-14 | open source |
+| [AlphaGen: LTX VFX](video-tools/api_ltx_video_alpha_gen.md) | Video Tools | video | LTX-2.5 | API, Video | 2026-12-16 | API |
 | [Anima Anime Text-to-Image Generation](image/image_anima_preview.md) | Image | image | Anima | Anime, Text to Image | 2025-05-07 | open source |
 | [Anima Base v1: Text to Image](image/image_anima_base_v1.md) | Image | image | Anima | Anime, Text to Image | 2026-05-23 | open source |
 | [Anima Lllite: Any Control to Image](image/image_anima_lllite_any_control_to_image.md) | Image | image | Anima | Anime, ControlNet | 2026-07-20 | open source |
@@ -400,12 +401,13 @@
 | [Layer Decomposition: Qwen-Image-Layered](image-tools/image_qwen_image_layered.md) | Image Tools | image | Qwen-Image-Layered | Layer Decompose | 2025-12-22 | open source |
 | [Layer Decomposition: Qwen-Image-Layered Control](image-tools/image_qwen_image_layered_control.md) | Image Tools | image | Qwen-Image-Layered | Layer Decompose | 2026-01-15 | open source |
 | [Layer Decomposition: Seedream 5.0 Pro](image-tools/api_bytedance_seedream_5_0_layer_separation.md) | Image Tools | image | Seedream 5.0 Pro | API, Layer Decompose | 2026-08-07 | API |
+| [Layout to Render: LTX VFX](video-tools/api_ltx_video_layout_to_render.md) | Video Tools | video | LTX-2.5 | API, Video | 2026-12-16 | API |
 | [LED Billboard Message](brand-design/templates-led_billboard.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Kling, Nano Banana Pro | API, Brand Design | 2026-01-19 | API |
 | [Lens Turbo: Text to Image](image/image_lens_turbo_t2i.md) | Image | image | Lens | Text to Image | 2026-05-26 | open source |
 | [Lens: Text to Image](image/image_lens_t2i.md) | Image | image | Lens | Text to Image | 2026-05-26 | open source |
 | [Light Migration for Character Portrait](characters-avatars/templates-portrait_light_migration.md) | Characters & Avatars | image | Qwen, Qwen-Image-Edit | Relight, LoRA, Portrait | 2026-01-13 | open source |
 | [Lineart Map: LineArt Preprocessor](video-tools/utility-lineart-video.md) | Video Tools | video | None | ControlNet | 2026-01-12 | open source |
-| [Lip Sync: MiniMax H3 Max](video-tools/api_minimax_h3_max_lipsync.md) | Video Tools | video | MiniMax H3 | API, Lip Sync, Video | 2026-11-04 | API |
+| [Lip Sync: MiniMax H3 Max](characters-avatars/api_minimax_h3_max_lipsync.md) | Characters & Avatars | video | MiniMax H3 | API, Lip Sync, Video | 2026-11-04 | API |
 | [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) | Characters & Avatars | image | LivePortrait | Video, Lip Sync | 2026-03-06 | open source |
 | [LongCat Image Edit](image/image_longcat_image_edit.md) | Image | image | LongCat Image Edit | Image, Image Edit | 2026-03-23 | open source |
 | [LongCat Image: Text to Image](image/image_longcat_text_to_image.md) | Image | image | LongCat | Image, Text to Image | 2026-03-02 | open source |
@@ -463,6 +465,9 @@
 | [Meshy 6: Text to Model](3d-model/api_meshy_text_to_model.md) | 3D Model | 3d | Meshy | 3D, Text to 3D, API | 2026-01-19 | API |
 | [Meshy 7.1: Image to 3D](3d-model/api_meshy7_1_image_to_model.md) | 3D Model | 3d | Meshy | API, Image to 3D | 2026-09-23 | API |
 | [Meshy 7.1: Text to Model](3d-model/api_meshy7_1_text_to_model.md) | 3D Model | 3d | Meshy | API, Text to 3D | 2026-09-23 | API |
+| [Meshy 7.5: Image to Model](3d-model/api_meshy7_5_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-12-13 | API |
+| [Meshy 7.5: Multi-Image to Model](3d-model/api_meshy7_5_multi_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-12-13 | API |
+| [Meshy 7.5: Text to Model](3d-model/api_meshy7_5_text_to_model.md) | 3D Model | 3d | Meshy | API, Text to 3D | 2026-12-13 | API |
 | [Meshy 7: Image to 3D](3d-model/api_meshy7_image_to_model.md) | 3D Model | 3d | Meshy | API, Image to 3D | 2026-08-24 | API |
 | [Meshy 7: Text to 3D](3d-model/api_meshy7_text_to_model.md) | 3D Model | 3d | Meshy | API, 3D | 2026-08-24 | API |
 | [Meshy T2.5: Image to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_i2m.md) | 3D Model | 3d | Meshy | API, Image to 3D | 2026-10-23 | API |
@@ -512,6 +517,7 @@
 | [Nano Banana 2: Image Edit](image/api_google_nano_banana2_image_edit.md) | Image | image | Google, Nano Banana 2 | API, Image Edit | 2026-02-26 | API |
 | [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) | Image | image | Nano Banana 2 | API, Text to Image | 2026-06-16 | API |
 | [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana 3 | API, Image, Image Edit | 2026-12-08 | API |
+| [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) | Image Tools | image | Nano Banana 3 | API, Image Upscale | 2026-12-16 | API |
 | [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) | Image | image | Nano Banana 3 | API, Image, Text to Image | 2026-12-08 | API |
 | [Nano Banana Pro](image/api_nano_banana_pro.md) | Image | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Image, Image Edit | 2025-11-21 | API |
 | [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) | Image | image | OmniGen | Anime, Image, Text to Image | 2025-10-10 | open source |
@@ -601,6 +607,7 @@
 | [Qwen3.5: Text Generation](llm/llm_qwen3_5_text_gen.md) | LLM | llm | Qwen3.5 | Text Generation | 2026-03-27 | open source |
 | [Realistic 2k Images - Quick Variations](image/template_rob_realistic_2k_images_quick_variations.md) | Image | image | Grok, Z-Image-Turbo | API, Image Upscale, Text to Image | 2026-03-08 | API |
 | [Realistic Poster Redesign With Character Transformation](brand-design/templates_doc_workbox_poster_recreator.md) | Brand & Design | image | Nano Banana Pro | API, Image Edit | 2026-03-21 | API |
+| [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) | Video Tools | video | Fal Recast Pro | API, Character Replacement, Video, Video Edit | 2026-12-15 | API |
 | [Recraft 4.1 flash: Text to Image](image/api_recraft_v4_1_flash_t2i.md) | Image | image | Recraft | API | 2026-09-23 | API |
 | [Recraft 4.1: Text to Image](image/api_recraft_v4_1_t2i.md) | Image | image | Recraft | API, Image, Text to Image | 2026-07-28 | API |
 | [Recraft 4.1: Text to Vector](vector/api_recraft_v4_1_text_to_vector.md) | Vector | image | Recraft | Vector, API | 2026-07-28 | API |
@@ -749,6 +756,7 @@
 | [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) | Video Tools | video | VEED | API, Audio, Video Edit | 2026-10-22 | API |
 | [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) | Video Tools | video | VEED | API, Video | 2026-10-28 | API |
 | [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) | Video | video | VEED | API, Image to Video, Lip Sync | 2026-10-22 | API |
+| [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-16 | API |
 | [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-01 | API |
 | [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) | Video | video | VEED | API, Lip Sync, Video Edit | 2026-10-22 | API |
 | [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) | Video Tools | video | VEED | API, Remove Background, Video | 2026-10-22 | API |
@@ -760,6 +768,7 @@
 | [Video Extend: Seedance 2.5](video-tools/api_seedance2_5_video_extend.md) | Video Tools | video | Seedance 2.5 | Video Extend | 2026-08-17 | API |
 | [Video Extend: Vidu Q2](video-tools/api_vidu_video_extension.md) | Video Tools | video | Vidu Q2, Vidu | Video, Video Extend, API | 2026-02-01 | API |
 | [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) | Video Tools | video | VOID | Video Edit, Inpainting | 2026-05-14 | open source |
+| [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) | Video Tools | video | Viggle | API, Video Edit | 2026-12-07 | API |
 | [Video Restyle](video/templates_shane_video_restyle.md) | Video | video | Wan2.1 VACE | Video, Video to Video | 2026-03-03 | open source |
 | [Video Segmentation: SAM3](video-tools/utility_video_segment_sam3.md) | Video Tools | video | SAM3 | Element Segmentation | 2026-04-27 | open source |
 | [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) | Video Tools | video | Wan2.1 VACE | API, Video Edit | 2026-03-08 | API |

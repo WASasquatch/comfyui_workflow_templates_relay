@@ -20,6 +20,8 @@ Model families as declared in `index.json`.
 | [LTX-2.3](#ltx-2-3) | 15 |
 | [Hunyuan3D](#hunyuan3d) | 14 |
 | [Ideogram](#ideogram) | 14 |
+| [LTX-2.5](#ltx-2-5) | 14 |
+| [Meshy](#meshy) | 14 |
 | [Nano Banana 2](#nano-banana-2) | 14 |
 | [Seedance 2.5](#seedance-2-5) | 14 |
 | [FLUX.1](#flux-1) | 13 |
@@ -28,11 +30,9 @@ Model families as declared in `index.json`.
 | [Recraft](#recraft) | 13 |
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
 | [ByteDance](#bytedance) | 12 |
-| [LTX-2.5](#ltx-2-5) | 12 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
 | [Tripo](#tripo) | 12 |
 | [Google Gemini](#google-gemini) | 11 |
-| [Meshy](#meshy) | 11 |
 | [PixVerse](#pixverse) | 11 |
 | [Stability](#stability) | 11 |
 | [ACE-Step](#ace-step) | 10 |
@@ -45,6 +45,7 @@ Model families as declared in `index.json`.
 | [LTX-2](#ltx-2) | 9 |
 | [Topaz](#topaz) | 9 |
 | [Kling 3.0](#kling-3-0) | 8 |
+| [VEED](#veed) | 8 |
 | [Fish Audio](#fish-audio) | 7 |
 | [FLUX 3 Image](#flux-3-image) | 7 |
 | [GPT Image 2.6](#gpt-image-2-6) | 7 |
@@ -52,7 +53,6 @@ Model families as declared in `index.json`.
 | [Kling 4.0](#kling-4-0) | 7 |
 | [Kling O3](#kling-o3) | 7 |
 | [SeedVR2](#seedvr2) | 7 |
-| [VEED](#veed) | 7 |
 | [Claude](#claude) | 6 |
 | [Google Gemini Image](#google-gemini-image) | 6 |
 | [MOSS-Image](#moss-image) | 6 |
@@ -85,6 +85,7 @@ Model families as declared in `index.json`.
 | [Mage-Flow](#mage-flow) | 4 |
 | [Mai Image 2.6](#mai-image-2-6) | 4 |
 | [MoGe](#moge) | 4 |
+| [Nano Banana 3](#nano-banana-3) | 4 |
 | [P-Video-2](#p-video-2) | 4 |
 | [Patina](#patina) | 4 |
 | [Quiver](#quiver) | 4 |
@@ -105,7 +106,6 @@ Model families as declared in `index.json`.
 | [Kandinsky](#kandinsky) | 3 |
 | [MAGI-2](#magi-2) | 3 |
 | [Marigold v2](#marigold-v2) | 3 |
-| [Nano Banana 3](#nano-banana-3) | 3 |
 | [OmniGen](#omnigen) | 3 |
 | [Qwen-Image 2512](#qwen-image-2512) | 3 |
 | [SAM3](#sam3) | 3 |
@@ -175,6 +175,7 @@ Model families as declared in `index.json`.
 | [Creatify Aurora 2.0](#creatify-aurora-2-0) | 1 |
 | [Depth Anything v2](#depth-anything-v2) | 1 |
 | [DWPose](#dwpose) | 1 |
+| [Fal Recast Pro](#fal-recast-pro) | 1 |
 | [FILM](#film) | 1 |
 | [FireRed Image Edit 1.1](#firered-image-edit-1-1) | 1 |
 | [FlashVSR](#flashvsr) | 1 |
@@ -224,6 +225,7 @@ Model families as declared in `index.json`.
 | [TRELLIS.2](#trellis-2) | 1 |
 | [TypeSafe Jev](#typesafe-jev) | 1 |
 | [UltraTex](#ultratex) | 1 |
+| [Viggle](#viggle) | 1 |
 | [VOID](#void) | 1 |
 | [Wan ATI](#wan-ati) | 1 |
 | [Wan2.1 SCAIL](#wan2-1-scail) | 1 |
@@ -402,7 +404,7 @@ Model families as declared in `index.json`.
 - [FastVideo FastH3: Image to Video](video/video_fastvideo_fasth3_i2v.md) — Video
 - [FastVideo FastH3: Text to Video](video/video_fastvideo_fasth3_t2v.md) — Video
 - [Image to Video](video/video_minimax_h3_i2v_continuation.md) — Video
-- [Lip Sync: MiniMax H3 Max](video-tools/api_minimax_h3_max_lipsync.md) — Video Tools
+- [Lip Sync: MiniMax H3 Max](characters-avatars/api_minimax_h3_max_lipsync.md) — Characters & Avatars
 - [MiniMax H3 Fun ControlNet Union](video/video_minimax_h3_fun_controlnet_union.md) — Video
 - [MiniMax H3 Max Turbo: Image to Video](video/api_minimax_h3_max_turbo_i2v.md) — Video
 - [MiniMax H3 Max: FLF2V](video/api_minimax_h3_max_flf2v.md) — Video
@@ -613,6 +615,44 @@ Model families as declared in `index.json`.
 - [Ideogram Vector 1: Image to SVG](vector/api_ideogram_vector_1_image_to_svg.md) — Vector
 - [Ideogram Vector 1: Text to SVG](vector/api_ideogram_vector_1_text_to_svg.md) — Vector
 
+<a id="ltx-2-5"></a>
+
+## LTX-2.5
+
+- [AlphaGen: LTX VFX](video-tools/api_ltx_video_alpha_gen.md) — Video Tools
+- [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
+- [Layout to Render: LTX VFX](video-tools/api_ltx_video_layout_to_render.md) — Video Tools
+- [LTX-2.5 (Pro): FLF2V](video/api_ltx2_5_flf2v.md) — Video
+- [LTX-2.5 (Pro): Image to Video](video/api_ltx2_5_i2v.md) — Video
+- [LTX-2.5 (Pro): Text to Video](video/api_ltx2_5_t2v.md) — Video
+- [LTX-2.5 DFR: Image to Video](video/video_ltx2_5_dfr_i2v.md) — Video
+- [LTX-2.5: FLF2V](video/video_ltx2_5_flf2v.md) — Video
+- [LTX-2.5: Image to Video](video/video_ltx2_5_i2v.md) — Video
+- [LTX-2.5: Text to Video](video/video_ltx2_5_t2v.md) — Video
+- [Reframe: LTX VFX](video-tools/api_ltx_video_reframe.md) — Video Tools
+- [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) — Video Tools
+- [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
+- [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) — Video Tools
+
+<a id="meshy"></a>
+
+## Meshy
+
+- [Generate 3D Model From Single Image](3d-model/templates_mjm_image_to_3d.md) — 3D Model
+- [Meshy 6: Image to Model](3d-model/api_meshy_image_to_model.md) — 3D Model
+- [Meshy 6: Multi-Image to Model](3d-model/api_meshy_multi_image_to_model.md) — 3D Model
+- [Meshy 6: Text to Model](3d-model/api_meshy_text_to_model.md) — 3D Model
+- [Meshy 7.1: Image to 3D](3d-model/api_meshy7_1_image_to_model.md) — 3D Model
+- [Meshy 7.1: Text to Model](3d-model/api_meshy7_1_text_to_model.md) — 3D Model
+- [Meshy 7.5: Image to Model](3d-model/api_meshy7_5_image_to_model.md) — 3D Model
+- [Meshy 7.5: Multi-Image to Model](3d-model/api_meshy7_5_multi_image_to_model.md) — 3D Model
+- [Meshy 7.5: Text to Model](3d-model/api_meshy7_5_text_to_model.md) — 3D Model
+- [Meshy 7: Image to 3D](3d-model/api_meshy7_image_to_model.md) — 3D Model
+- [Meshy 7: Text to 3D](3d-model/api_meshy7_text_to_model.md) — 3D Model
+- [Meshy T2.5: Image to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_i2m.md) — 3D Model
+- [Meshy T2.5: Text to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_t2m.md) — 3D Model
+- [Meshy: Image to Relief](3d-model/api_meshy_image_to_relief.md) — 3D Model
+
 <a id="nano-banana-2"></a>
 
 ## Nano Banana 2
@@ -758,23 +798,6 @@ Model families as declared in `index.json`.
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
 - [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
 
-<a id="ltx-2-5"></a>
-
-## LTX-2.5
-
-- [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
-- [LTX-2.5 (Pro): FLF2V](video/api_ltx2_5_flf2v.md) — Video
-- [LTX-2.5 (Pro): Image to Video](video/api_ltx2_5_i2v.md) — Video
-- [LTX-2.5 (Pro): Text to Video](video/api_ltx2_5_t2v.md) — Video
-- [LTX-2.5 DFR: Image to Video](video/video_ltx2_5_dfr_i2v.md) — Video
-- [LTX-2.5: FLF2V](video/video_ltx2_5_flf2v.md) — Video
-- [LTX-2.5: Image to Video](video/video_ltx2_5_i2v.md) — Video
-- [LTX-2.5: Text to Video](video/video_ltx2_5_t2v.md) — Video
-- [Reframe: LTX VFX](video-tools/api_ltx_video_reframe.md) — Video Tools
-- [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) — Video Tools
-- [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
-- [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) — Video Tools
-
 <a id="seedance-2-0"></a>
 
 ## Seedance 2.0
@@ -824,22 +847,6 @@ Model families as declared in `index.json`.
 - [Image to Script to Kling Video Generation](video/template_sirolim_image_script_video.md) — Video
 - [Looped Restyler](video/templates_mjm_looped_restyler.md) — Video
 - [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
-
-<a id="meshy"></a>
-
-## Meshy
-
-- [Generate 3D Model From Single Image](3d-model/templates_mjm_image_to_3d.md) — 3D Model
-- [Meshy 6: Image to Model](3d-model/api_meshy_image_to_model.md) — 3D Model
-- [Meshy 6: Multi-Image to Model](3d-model/api_meshy_multi_image_to_model.md) — 3D Model
-- [Meshy 6: Text to Model](3d-model/api_meshy_text_to_model.md) — 3D Model
-- [Meshy 7.1: Image to 3D](3d-model/api_meshy7_1_image_to_model.md) — 3D Model
-- [Meshy 7.1: Text to Model](3d-model/api_meshy7_1_text_to_model.md) — 3D Model
-- [Meshy 7: Image to 3D](3d-model/api_meshy7_image_to_model.md) — 3D Model
-- [Meshy 7: Text to 3D](3d-model/api_meshy7_text_to_model.md) — 3D Model
-- [Meshy T2.5: Image to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_i2m.md) — 3D Model
-- [Meshy T2.5: Text to Model (Smart Topology)](3d-model/api_meshy_t2_5_smart_topology_t2m.md) — 3D Model
-- [Meshy: Image to Relief](3d-model/api_meshy_image_to_relief.md) — 3D Model
 
 <a id="pixverse"></a>
 
@@ -1016,6 +1023,19 @@ Model families as declared in `index.json`.
 - [Product Placement](product-ads/template_product_placement.md) — Product & Ads
 - [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) — Characters & Avatars
 
+<a id="veed"></a>
+
+## VEED
+
+- [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
+- [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
+- [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) — Video Tools
+- [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
+- [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) — Characters & Avatars
+- [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) — Characters & Avatars
+- [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
+- [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) — Video Tools
+
 <a id="fish-audio"></a>
 
 ## Fish Audio
@@ -1099,18 +1119,6 @@ Model families as declared in `index.json`.
 - [Image Upscale: WaveSpeed SeedVR2](image-tools/api_wavespeed_seedvr2_ai_image_fix.md) — Image Tools
 - [Video Upscale: SeedVR2](video-tools/utility_seedvr2_video_upscale.md) — Video Tools
 - [Video Upscale: SeedVR2 3B Int8](video-tools/utility_seedvr2_3b_int8_upscale_video.md) — Video Tools
-
-<a id="veed"></a>
-
-## VEED
-
-- [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
-- [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
-- [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) — Video Tools
-- [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
-- [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) — Characters & Avatars
-- [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
-- [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) — Video Tools
 
 <a id="claude"></a>
 
@@ -1426,6 +1434,15 @@ Model families as declared in `index.json`.
 - [MoGe: Panorama to Mesh](3d-model/3d_moge_panorama_to_mesh.md) — 3D Model
 - [MoGe: Perspective Geometry Estimation](3d-model/3d_moge_perspective_to_mesh.md) — 3D Model
 
+<a id="nano-banana-3"></a>
+
+## Nano Banana 3
+
+- [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
+- [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
+- [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) — Image Tools
+- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
+
 <a id="p-video-2"></a>
 
 ## P-Video-2
@@ -1595,14 +1612,6 @@ Model families as declared in `index.json`.
 - [Albedo Estimation: Marigold V2](image-tools/image_marigold_v2_albedo_estimation.md) — Image Tools
 - [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) — Image Tools
 - [Surface Normal Estimation: Marigold V2](image-tools/image_marigold_v2_surface_normal_estimation.md) — Image Tools
-
-<a id="nano-banana-3"></a>
-
-## Nano Banana 3
-
-- [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
-- [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
-- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 
 <a id="omnigen"></a>
 
@@ -2096,6 +2105,12 @@ Model families as declared in `index.json`.
 
 - [Pose Map: DWPose OpenPose](video-tools/utility-openpose-video.md) — Video Tools
 
+<a id="fal-recast-pro"></a>
+
+## Fal Recast Pro
+
+- [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) — Video Tools
+
 <a id="film"></a>
 
 ## FILM
@@ -2389,6 +2404,12 @@ Model families as declared in `index.json`.
 ## UltraTex
 
 - [UltraTex: Texture a 3D Model](3d-model/3d_ultratex_texture_3d_model.md) — 3D Model
+
+<a id="viggle"></a>
+
+## Viggle
+
+- [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) — Video Tools
 
 <a id="void"></a>
 

@@ -2,15 +2,23 @@
 
 [← Catalog](README.md)
 
-840 templates.
+849 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-16 | API |
+| [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) | Image Tools | image | Nano Banana 3 | API, Image Upscale | 2026-12-16 | API |
+| [Layout to Render: LTX VFX](video-tools/api_ltx_video_layout_to_render.md) | Video Tools | video | LTX-2.5 | API, Video | 2026-12-16 | API |
+| [AlphaGen: LTX VFX](video-tools/api_ltx_video_alpha_gen.md) | Video Tools | video | LTX-2.5 | API, Video | 2026-12-16 | API |
 | [PixVerse V7: Text to Video](video/api_pixverse_v7_t2v.md) | Video | video | PixVerse | API, Text to Video | 2026-12-15 | API |
 | [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) | Video | video | PixVerse | API, Reference to Video | 2026-12-15 | API |
 | [PixVerse V7: Image to Video](video/api_pixverse_v7_i2v.md) | Video | video | PixVerse | API, Image to Video | 2026-12-15 | API |
+| [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) | Video Tools | video | Fal Recast Pro | API, Character Replacement, Video, Video Edit | 2026-12-15 | API |
 | [Kling 4.5 Preview: Text to Video](video/api_kling45_preview_t2v.md) | Video | video | Kling 4.5 Preview | API, Text to Video | 2026-12-14 | API |
 | [Kling 4.5 Preview: Image to Video](video/api_kling45_preview_i2v.md) | Video | video | Kling 4.5 Preview | API, Image to Video | 2026-12-14 | API |
+| [Meshy 7.5: Text to Model](3d-model/api_meshy7_5_text_to_model.md) | 3D Model | 3d | Meshy | API, Text to 3D | 2026-12-13 | API |
+| [Meshy 7.5: Multi-Image to Model](3d-model/api_meshy7_5_multi_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-12-13 | API |
+| [Meshy 7.5: Image to Model](3d-model/api_meshy7_5_image_to_model.md) | 3D Model | 3d | Meshy | 3D, API, Image to 3D | 2026-12-13 | API |
 | [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) | Music & SFX | audio | ACE Music | Music, Text to Music | 2026-12-11 | open source |
 | [FLUX 3.1 Video: Text to Video](video/api_bfl_flux3_1_t2v.md) | Video | video | FLUX 3.1 Video | API, Text to Video | 2026-12-10 | API |
 | [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) | Video | video | FLUX 3.1 Video | API, Reference to Video | 2026-12-10 | API |
@@ -23,6 +31,7 @@
 | [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) | Image Tools | image | Nano Banana 3 | API, Layer Decompose | 2026-12-08 | API |
 | [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana 3 | API, Image, Image Edit | 2026-12-08 | API |
 | [HappyWan: Video Extension](video-tools/api_happywan_video_extend.md) | Video Tools | video | HappyWan | API, Video Extension | 2026-12-08 | API |
+| [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) | Video Tools | video | Viggle | API, Video Edit | 2026-12-07 | API |
 | [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) | Video Tools | video | HappyWan | API, Video Edit | 2026-12-07 | API |
 | [HappyWan: Text to Video](video/api_happywan_t2v.md) | Video | video | HappyWan | API, Text to Video | 2026-12-07 | API |
 | [HappyWan: Reference to Video](video/api_happywan_r2v.md) | Video | video | HappyWan | API, Reference to Video | 2026-12-07 | API |
@@ -110,7 +119,7 @@
 | [GPT Image 2.6 Flare: Image Edit](image/api_openai_gpt_image_26_flare_image_edit.md) | Image | image | GPT Image 2.6 | API, Image Edit | 2026-11-05 | API |
 | [Video Upscale: Pruna P-Video](video-tools/api_pruna_p_video_upscale.md) | Video Tools | video | Pruna P-Video | API, Upscaling, Video | 2026-11-04 | API |
 | [Pika H3 Flex: Text to Video (API)](video-tools/api_pika_h3_flex_t2v.md) | Video Tools | video | Pika H3 Flex, MiniMax H3 | API, Text to Video, Video | 2026-11-04 | API |
-| [Lip Sync: MiniMax H3 Max](video-tools/api_minimax_h3_max_lipsync.md) | Video Tools | video | MiniMax H3 | API, Lip Sync, Video | 2026-11-04 | API |
+| [Lip Sync: MiniMax H3 Max](characters-avatars/api_minimax_h3_max_lipsync.md) | Characters & Avatars | video | MiniMax H3 | API, Lip Sync, Video | 2026-11-04 | API |
 | [Camera Control: MiniMax H3 Max](video-tools/api_minimax_h3_max_camera_control.md) | Video Tools | video | MiniMax H3 | API, Camera, Video | 2026-11-04 | API |
 | [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) | Image | image | P-H3-Image, MiniMax H3 | Text to Image, Int8 | 2026-11-03 | open source |
 | [P-H3-Image: Image Edit](image/image_p_h3_image_edit.md) | Image | image | P-H3-Image, MiniMax H3 | Image Edit, Int8 | 2026-11-03 | open source |

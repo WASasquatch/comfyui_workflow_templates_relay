@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_layered_control-1.webp" width="360" alt="Layer Decomposition: Qwen-Image-Layered Control image_qwen_image_layered_control-1.webp">
 
-> Describe the elements you want in the image and decompose it precisely from the image.
+> Describe the elements you want in the image and decompose them precisely from the image.
 
 ## Get the workflow
 
