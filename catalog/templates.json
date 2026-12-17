@@ -1,7 +1,7 @@
 {
  "source": {
-  "commit": "1e877c8e3544b1e499fcaeb6c03bcc7778ee4d4a",
-  "commitDate": "2026-12-17T01:08:23+08:00",
+  "commit": "95f12929acee07b33f5a2fe67c2d1b810a836e2e",
+  "commitDate": "2026-12-18T02:36:14+08:00",
   "ref": "main",
   "repo": "Comfy-Org/workflow_templates"
  },
@@ -2287,8 +2287,8 @@
     },
     {
      "directory": "text_encoders",
-     "name": "qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors",
-     "url": "https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors"
+     "name": "qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors",
+     "url": "https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/text_encoders/qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors"
     }
    ],
    "models": [
@@ -2300,26 +2300,33 @@
     "CLIPTextEncode": 2,
     "CheckpointLoaderSimple": 1,
     "ComfyMathExpression": 1,
-    "ComfySwitchNode": 7,
-    "CreateList": 2,
+    "ComfyNumberConvert": 1,
+    "ComfySwitchNode": 11,
+    "CreateList": 3,
     "EmptyHiDreamO1LatentImage": 1,
     "EndLoop": 1,
-    "GetItemFromList": 5,
+    "GetItemFromList": 6,
     "HiDreamO1ReferenceImages": 1,
     "KSampler": 2,
     "LoraLoaderModelOnly": 1,
-    "MarkdownNote": 2,
+    "MarkdownNote": 3,
     "PreviewAny": 2,
-    "PrimitiveBoolean": 3,
+    "PrimitiveBoolean": 4,
     "PrimitiveFloat": 2,
     "PrimitiveInt": 3,
-    "PrimitiveStringMultiline": 2,
+    "PrimitiveString": 2,
+    "PrimitiveStringMultiline": 8,
+    "RegexExtract": 1,
+    "RegexMatch": 1,
+    "RegexReplace": 1,
     "ResolutionSelector": 1,
     "SaveImage": 1,
     "SenseNovaConditioning": 1,
     "SenseNovaInterleaveDecode": 1,
     "StartLoop": 1,
-    "TextGenerateV2": 1,
+    "StringConcatenate": 2,
+    "StringFormat": 1,
+    "TextGenerateV2": 2,
     "VAEDecode": 1
    },
    "openSource": true,

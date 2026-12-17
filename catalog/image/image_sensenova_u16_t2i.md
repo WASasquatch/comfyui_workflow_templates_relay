@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Min ComfyUI version | 0.46.0 |
 | Usage | 505 |
-| Nodes | 46 |
+| Nodes | 70 |
 
 ## Inputs & outputs
 
@@ -39,46 +39,62 @@
 |---|---|---|
 | `sensenova_u1.6_8b_mot_int8_convrot.safetensors` | `checkpoints` | [link](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors) |
 | `sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors` | `loras` | [link](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors) |
-| `qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors` | `text_encoders` | [link](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors) |
+| `qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors` | `text_encoders` | [link](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/text_encoders/qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors) |
+
+## Subgraphs
+
+- **Prompt Enhancement (SenseNova U1.6)** (27 nodes)
 
 ## Nodes used
 
 | Node | Count | Pack |
 |---|---|---|
-| `ComfySwitchNode` | 7 |  |
-| `GetItemFromList` | 5 |  |
-| `PrimitiveBoolean` | 3 |  |
+| `ComfySwitchNode` | 11 |  |
+| `PrimitiveStringMultiline` | 8 |  |
+| `GetItemFromList` | 6 |  |
+| `PrimitiveBoolean` | 4 |  |
+| `CreateList` | 3 |  |
+| `MarkdownNote` | 3 |  |
 | `PrimitiveInt` | 3 |  |
 | `CLIPTextEncode` | 2 |  |
-| `CreateList` | 2 |  |
 | `KSampler` | 2 |  |
-| `MarkdownNote` | 2 |  |
 | `PreviewAny` | 2 |  |
 | `PrimitiveFloat` | 2 |  |
-| `PrimitiveStringMultiline` | 2 |  |
+| `PrimitiveString` | 2 |  |
+| `StringConcatenate` | 2 |  |
+| `TextGenerateV2` | 2 |  |
 | `CheckpointLoaderSimple` | 1 |  |
 | `CLIPLoader` | 1 |  |
 | `ComfyMathExpression` | 1 |  |
+| `ComfyNumberConvert` | 1 |  |
 | `EmptyHiDreamO1LatentImage` | 1 |  |
 | `EndLoop` | 1 |  |
 | `HiDreamO1ReferenceImages` | 1 |  |
 | `LoraLoaderModelOnly` | 1 |  |
+| `RegexExtract` | 1 |  |
+| `RegexMatch` | 1 |  |
+| `RegexReplace` | 1 |  |
 | `ResolutionSelector` | 1 |  |
 | `SaveImage` | 1 |  |
 | `SenseNovaConditioning` | 1 |  |
 | `SenseNovaInterleaveDecode` | 1 |  |
 | `StartLoop` | 1 |  |
-| `TextGenerateV2` | 1 |  |
+| `StringFormat` | 1 |  |
 | `VAEDecode` | 1 |  |
 
 ## Notes embedded in the workflow
+
+<details><summary>Portraits</summary>
+
+Turbo may oversaturate some portraits.
+
+</details>
 
 <details><summary>MarkdownNote</summary>
 
 ## Model Links
 
 - [Hugging Face:Comfy-Org/SenseNova-U1](https://huggingface.co/Comfy-Org/SenseNova-U1)
-- [Hugging Face:Comfy-Org/Qwen-Image-2.1](https://huggingface.co/Comfy-Org/Qwen-Image-2.1) PE Model
 
 **checkpoints**
 
@@ -90,7 +106,7 @@
 
 **text_encoders**
 
-- PE Model: [qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-2.1/resolve/main/text_encoders/qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors) (8.82 GB)
+- PE Model: [qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/text_encoders/qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors) (9.09 GB)
 
 
 ## Model Storage Location
@@ -103,7 +119,7 @@
 │   ├── 📂 loras/
 │   │   └── sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors
 │   └── 📂 text_encoders/
-│       └── qwen3.5_9b_qwen_image_2.1_pe_t2i.int8_convrot.safetensors
+│       └── qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors
 ```
 
 ## Report Issue
