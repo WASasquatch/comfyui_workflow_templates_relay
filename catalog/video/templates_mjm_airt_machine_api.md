@@ -120,7 +120,7 @@
 
 **upscale_model**
 
-- [4x-UltraSharp.pth](https://huggingface.co/lokCX/4x-Ultrasharp/blob/main/4x-UltraSharp.pth)
+- [4x-UltraSharp.safetensors](https://huggingface.co/Kim2091/UltraSharp/resolve/main/4x-UltraSharp.safetensors) (63.8 MB)
 
 Model Storage Location
 
@@ -134,8 +134,13 @@ Model Storage Location
 │   └── 📂 vae/
 │   │      └── ae.safetensors
 │   └── 📂 upscale_models/
-│          └── 4x-UltraSharp.pth
+│          └── 4x-UltraSharp.safetensors
 ```
+
+**Optional LoRAs** (bypassed in this template — local files, no public download link)
+
+- Z-Image/Z-Image_Turbo_MJM_Cartoon_Red_Background.safetensors
+- Z-Image/Z-Image_Turbo_MJM_Colorful_Samurai_Reg_mjmclrsmr.safetensors
 
 </details>
 

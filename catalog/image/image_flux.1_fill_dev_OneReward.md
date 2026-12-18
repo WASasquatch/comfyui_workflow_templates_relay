@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 20.8 GB |
 | Min ComfyUI version | 0.3.42 |
-| Usage | 17 |
+| Usage | 14 |
 | Nodes | 30 |
 
 ## Inputs & outputs
@@ -99,7 +99,6 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 
 - [clip_l.safetensors](https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/clip_l.safetensors?download=true) (234.7 MB)
 - [t5xxl_fp16.safetensors](https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/t5xxl_fp16.safetensors?download=true) (9.12 GB)
-- [t5xxl_fp16.safetensors](https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/t5xxl_fp16.safetensors) (9.12 GB)
 
 **loras**
 
@@ -120,7 +119,6 @@ Model Storage Location
 ├── 📂 models/
 │   ├── 📂 text_encoders/
 │   │      ├── clip_l.safetensors
-│   │      ├── t5xxl_fp16.safetensors
 │   │      └── t5xxl_fp16.safetensors
 │   ├── 📂 loras/
 │   │      └── removal_timestep_alpha-2-1740.safetensors

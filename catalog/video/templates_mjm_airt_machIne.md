@@ -130,7 +130,7 @@
 
 **upscale_model**
 
-- [4x-UltraSharp.pth](https://huggingface.co/lokCX/4x-Ultrasharp/blob/main/4x-UltraSharp.pth)
+- [4x-UltraSharp.safetensors](https://huggingface.co/Kim2091/UltraSharp/resolve/main/4x-UltraSharp.safetensors) (63.8 MB)
 
 Model Storage Location
 
@@ -144,8 +144,13 @@ Model Storage Location
 │   └── 📂 vae/
 │   │      └── ae.safetensors
 │   └── 📂 upscale_models/
-│          └── 4x-UltraSharp.pth
+│          └── 4x-UltraSharp.safetensors
 ```
+
+**Optional LoRAs** (bypassed in this template — local files, no public download link)
+
+- Z-Image/Z-Image_Turbo_MJM_Cartoon_Red_Background.safetensors
+- Z-Image/Z-Image_Turbo_MJM_Colorful_Samurai_Reg_mjmclrsmr.safetensors
 
 </details>
 
@@ -181,8 +186,8 @@ Julien | MJM
 
 **loras**
 
-- [wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors) (1.14 GB)
-- [wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors) (1.14 GB)
+- [wan2.2_i2v_A14b_low_noise_lora_rank64_lightx2v_4step_1022.safetensors](https://huggingface.co/lightx2v/Wan2.2-Distill-Loras/resolve/main/wan2.2_i2v_A14b_low_noise_lora_rank64_lightx2v_4step_1022.safetensors) (705.2 MB)
+- [wan2.2_i2v_A14b_high_noise_lora_rank64_lightx2v_4step_1022.safetensors](https://huggingface.co/lightx2v/Wan2.2-Distill-Loras/resolve/main/wan2.2_i2v_A14b_high_noise_lora_rank64_lightx2v_4step_1022.safetensors) (605.2 MB)
 
 **diffusion_models**
 
@@ -202,8 +207,8 @@ Model Storage Location
 │   ├── 📂 text_encoders/
 │   │      └── umt5_xxl_fp8_e4m3fn_scaled.safetensors
 │   ├── 📂 loras/
-│   │      ├── wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors
-│   │      └── wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors
+│   │      ├── wan2.2_i2v_A14b_low_noise_lora_rank64_lightx2v_4step_1022.safetensors
+│   │      └── wan2.2_i2v_A14b_high_noise_lora_rank64_lightx2v_4step_1022.safetensors
 │   ├── 📂 diffusion_models/
 │   │      ├── wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors
 │   │      └── wan2.2_i2v_low_noise_14B_fp8_scaled.safetensors

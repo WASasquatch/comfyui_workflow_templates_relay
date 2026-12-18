@@ -6,20 +6,20 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 521 |
+| [API](#api) | 528 |
 | [Video](#video) | 161 |
 | [Image Edit](#image-edit) | 132 |
 | [Image](#image) | 123 |
 | [Text to Image](#text-to-image) | 123 |
-| [Image to Video](#image-to-video) | 100 |
+| [Image to Video](#image-to-video) | 101 |
 | [3D](#3d) | 66 |
-| [Text to Video](#text-to-video) | 65 |
+| [Text to Video](#text-to-video) | 66 |
 | [Int8](#int8) | 53 |
 | [Image to 3D](#image-to-3d) | 42 |
 | [Audio](#audio) | 38 |
-| [Video Edit](#video-edit) | 36 |
+| [Video Edit](#video-edit) | 37 |
 | [Image Upscale](#image-upscale) | 31 |
-| [Reference to Video](#reference-to-video) | 30 |
+| [Reference to Video](#reference-to-video) | 31 |
 | [FLF2V](#flf2v) | 29 |
 | [ControlNet](#controlnet) | 26 |
 | [Lip Sync](#lip-sync) | 20 |
@@ -30,13 +30,13 @@ Tags as declared in `index.json`.
 | [Outpainting](#outpainting) | 13 |
 | [Remove Background](#remove-background) | 13 |
 | [Text to 3D](#text-to-3d) | 13 |
+| [Vector](#vector) | 13 |
 | [Text to Speech](#text-to-speech) | 12 |
 | [Inpainting](#inpainting) | 11 |
 | [Voice Cloning](#voice-cloning) | 11 |
 | [Character Reference](#character-reference) | 10 |
 | [Motion Control](#motion-control) | 10 |
 | [Style Reference](#style-reference) | 10 |
-| [Vector](#vector) | 10 |
 | [Audio Editing](#audio-editing) | 9 |
 | [Text to Music](#text-to-music) | 9 |
 | [Character Replacement](#character-replacement) | 8 |
@@ -101,6 +101,9 @@ Tags as declared in `index.json`.
 - [Any Image → Any Aspect Ratio](image-tools/template_sirolim_any_aspect_ratio_nb2.md) — Image Tools
 - [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
 - [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
+- [Arrow 2.5: Icon Set](vector/api_quiver_icon_set.md) — Vector
+- [Arrow 2.5: Image to SVG](vector/api_quiver_arrow25_image_to_svg.md) — Vector
+- [Arrow 2.5: Text to SVG](vector/api_quiver_arrow25_text_to_svg.md) — Vector
 - [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) — Vector
 - [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) — Vector
 - [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) — Vector
@@ -495,6 +498,10 @@ Tags as declared in `index.json`.
 - [Seedance 2.5: FLF2V](video/api_seedance2_5_flf2v.md) — Video
 - [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
 - [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) — Video
+- [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) — Video
+- [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) — Video
+- [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) — Video
+- [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
 - [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
 - [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
 - [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
@@ -1241,6 +1248,7 @@ Tags as declared in `index.json`.
 - [Seedance 2.0: Reference to Video](video/api_seedance2_0_r2v.md) — Video
 - [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
 - [Seedance 2.5 Flash: Image to Video](video/api_bytedance_seedance2_5_flash_i2v.md) — Video
+- [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) — Video
 - [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
 - [Seedance2.5 1080P: Image to Video](video/api_seedance2_5_i2v_1080p.md) — Video
 - [Seedance2.5 Draft: Image to Video](video/api_seedance2_5_draft_i2v.md) — Video
@@ -1393,6 +1401,7 @@ Tags as declared in `index.json`.
 - [Seedance 2.0: Text to Video](video/api_seedance2_0_t2v.md) — Video
 - [Seedance 2.5 Flash: Text to Video](video/api_bytedance_seedance2_5_flash_t2v.md) — Video
 - [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) — Video
+- [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) — Video
 - [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
 - [Seedance2.5 1080P: Text to Video](video/api_seedance2_5_t2v_1080p.md) — Video
 - [SVD Text to Image to Video](video/txt_to_image_to_video.md) — Video
@@ -1588,6 +1597,7 @@ Tags as declared in `index.json`.
 - [Replace Background: Bria](video-tools/api_bria_video_replace_background.md) — Video Tools
 - [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
 - [Runway Aleph2: Video Edit](video/api_runway_aleph2_video_edit.md) — Video
+- [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
 - [Seedance2.5: Video Editing](video/api_seedance2_5_video_editing.md) — Video
 - [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
@@ -1664,6 +1674,7 @@ Tags as declared in `index.json`.
 - [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) — Video
 - [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) — Video
 - [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
+- [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) — Video
 - [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
 - [Seedance2.0 Real Human: Reference to Video](video/api_seedance2_0_r2v_real_human.md) — Video
 - [Seedance2.5 Draft: Reference to Video](video/api_seedance2_5_draft_r2v.md) — Video
@@ -1901,6 +1912,24 @@ Tags as declared in `index.json`.
 - [Tripo P2: Text to Model](3d-textures/api_tripo_p2_text_to_model.md) — 3D & Textures
 - [Tripo3.0: Text to Model](3d-textures/api_tripo3_0_text_to_model.md) — 3D & Textures
 
+<a id="vector"></a>
+
+## Vector
+
+- [Arrow 2.5: Icon Set](vector/api_quiver_icon_set.md) — Vector
+- [Arrow 2.5: Image to SVG](vector/api_quiver_arrow25_image_to_svg.md) — Vector
+- [Arrow 2.5: Text to SVG](vector/api_quiver_arrow25_text_to_svg.md) — Vector
+- [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) — Vector
+- [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) — Vector
+- [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) — Vector
+- [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) — Vector
+- [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) — Vector
+- [Ideogram Vector 1: Image to SVG](vector/api_ideogram_vector_1_image_to_svg.md) — Vector
+- [Ideogram Vector 1: Text to SVG](vector/api_ideogram_vector_1_text_to_svg.md) — Vector
+- [Recraft 4.1: Text to Vector](vector/api_recraft_v4_1_text_to_vector.md) — Vector
+- [Recraft v4: Text to Vector](vector/api_recraft_v4_text_to_vector.md) — Vector
+- [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
+
 <a id="text-to-speech"></a>
 
 ## Text to Speech
@@ -1994,21 +2023,6 @@ Tags as declared in `index.json`.
 - [Recraft V4: Style-Reference Image Generation](image/api_recraft_v4_style_reference.md) — Image
 - [Runway: Reference to Image](image/api_runway_reference_to_image.md) — Image
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
-
-<a id="vector"></a>
-
-## Vector
-
-- [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) — Vector
-- [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) — Vector
-- [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) — Vector
-- [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) — Vector
-- [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) — Vector
-- [Ideogram Vector 1: Image to SVG](vector/api_ideogram_vector_1_image_to_svg.md) — Vector
-- [Ideogram Vector 1: Text to SVG](vector/api_ideogram_vector_1_text_to_svg.md) — Vector
-- [Recraft 4.1: Text to Vector](vector/api_recraft_v4_1_text_to_vector.md) — Vector
-- [Recraft v4: Text to Vector](vector/api_recraft_v4_text_to_vector.md) — Vector
-- [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
 
 <a id="audio-editing"></a>
 

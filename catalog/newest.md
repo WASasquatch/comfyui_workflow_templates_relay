@@ -2,10 +2,17 @@
 
 [← Catalog](README.md)
 
-860 templates.
+867 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) | Video | video | Seedance 2.6 | API, Video Edit | 2026-12-18 | API |
+| [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) | Video | video | Seedance 2.6 | API, Text to Video | 2026-12-18 | API |
+| [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) | Video | video | Seedance 2.6 | API, Reference to Video | 2026-12-18 | API |
+| [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) | Video | video | Seedance 2.6 | API, Image to Video | 2026-12-18 | API |
+| [Arrow 2.5: Icon Set](vector/api_quiver_icon_set.md) | Vector | image | Quiver | API, Vector | 2026-12-17 | API |
+| [Arrow 2.5: Text to SVG](vector/api_quiver_arrow25_text_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-12-17 | API |
+| [Arrow 2.5: Image to SVG](vector/api_quiver_arrow25_image_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-12-17 | API |
 | [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) | 3D & Textures | 3d | Comfy Tatami, Marigold v2, Qwen-Image-Edit, MiniMax H3 Image | Image, Text to Image, 3D Texturing | 2026-12-16 | open source |
 | [Comfy Tatami: Image to Material](3d-textures/image_tatami_i2mat.md) | 3D & Textures | 3d | Comfy Tatami, Marigold v2, Qwen-Image-Edit | Image, Image Edit, 3D Texturing | 2026-12-16 | open source |
 | [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-16 | API |

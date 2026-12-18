@@ -25,7 +25,7 @@
 | Author | enigmatic_e |
 | Min ComfyUI version | 0.26.2 |
 | Usage | 16 |
-| Nodes | 16 |
+| Nodes | 21 |
 
 ## Inputs & outputs
 
@@ -44,8 +44,13 @@
 | `GetVideoComponents` | 2 | comfy-core |
 | `Note` | 2 |  |
 | `SaveImage` | 2 | comfy-core |
+| `AudioConcat` | 1 | comfy-core |
+| `AudioMerge` | 1 | comfy-core |
 | `BatchImagesNode` | 1 | comfy-core |
+| `ComfyMathExpression` | 1 | comfy-core |
 | `CreateVideo` | 1 | comfy-core |
+| `EmptyAudio` | 1 | comfy-core |
+| `GetImageSize` | 1 | comfy-core |
 | `LoadImage` | 1 | comfy-core |
 
 ## Notes embedded in the workflow

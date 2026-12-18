@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Download size | 23.2 GB |
 | Min ComfyUI version | 0.31.0 |
-| Usage | 88 |
+| Usage | 93 |
 | Nodes | 83 |
 
 ## Inputs & outputs
@@ -179,11 +179,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 
 **diffusion_models**
 
-- [wan_animate_2_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Wan-Animate-2/resolve/main/diffusion_models/wan_animate_2_int8_convrot.safetensors) (15.51 GB)
-
-**loras**
-
-- [lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors](https://huggingface.co/Comfy-Org/Wan-Animate-2/resolve/main/loras/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors) (703.8 MB)
+- [wan_animate_2_distill_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/Wan-Animate-2/resolve/main/diffusion_models/wan_animate_2_distill_int8_convrot.safetensors) (15.51 GB)
 
 **text_encoders**
 
@@ -203,9 +199,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 📂 ComfyUI/
 ├── 📂 models/
 │   ├── 📂 diffusion_models/
-│   │   └── wan_animate_2_int8_convrot.safetensors
-│   ├── 📂 loras/
-│   │   └── lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors
+│   │   └── wan_animate_2_distill_int8_convrot.safetensors
 │   ├── 📂 text_encoders/
 │   │   └── umt5_xxl_fp8_e4m3fn_scaled.safetensors
 │   ├── 📂 clip_vision/

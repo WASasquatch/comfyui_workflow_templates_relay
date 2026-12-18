@@ -25,7 +25,7 @@
 | Author | hellorob |
 | Download size | 29.0 GB |
 | Min ComfyUI version | 0.4.0 |
-| Usage | 23 |
+| Usage | 14 |
 | Nodes | 27 |
 
 ## Inputs & outputs
@@ -105,7 +105,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 **loras**
 
 - [Qwen-Image-Edit-2509-Light-Migration.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/loras/Qwen-Image-Edit-2509-Light-Migration.safetensors) (225.2 MB)
-- [Qwen-Image-Edit-2509-Lightning-8steps-V1.0-bf16.safetensors](https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Edit-2509/Qwen-Image-Edit-2509-Lightning-8steps-V1.0-bf16.safetensors) (810.2 MB)
+- [Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors](https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Edit-2509/Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors) (810.2 MB)
 
 **diffusion_models**
 
@@ -124,7 +124,7 @@ Model Storage Location
 │   │      └── qwen_2.5_vl_7b_fp8_scaled.safetensors
 │   ├── 📂 loras/
 │   │      ├── Qwen-Image-Edit-2509-Light-Migration.safetensors
-│   │      └── Qwen-Image-Edit-2509-Lightning-8steps-V1.0-bf16.safetensors
+│   │      └── Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors
 │   ├── 📂 diffusion_models/
 │   │      └── qwen_image_edit_2509_fp8_e4m3fn.safetensors
 │   └── 📂 vae/

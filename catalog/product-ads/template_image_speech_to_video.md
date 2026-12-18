@@ -25,7 +25,7 @@
 | Author | sirolim |
 | Download size | 45.6 GB |
 | Min ComfyUI version | 0.36.0 |
-| Usage | 52 |
+| Usage | 55 |
 | Nodes | 68 |
 
 ## Inputs & outputs

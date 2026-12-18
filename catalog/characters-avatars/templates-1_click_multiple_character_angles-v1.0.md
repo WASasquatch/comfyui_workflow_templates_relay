@@ -25,7 +25,7 @@
 | Author | hellorob |
 | Download size | 29.1 GB |
 | Min ComfyUI version | 0.5.0 |
-| Usage | 209 |
+| Usage | 206 |
 | Nodes | 202 |
 
 ## Inputs & outputs
@@ -105,12 +105,12 @@ If you found any issues when running this workflow, [report template issue here]
 
 **loras**
 
-- [Qwen-Edit-2509-Multiple-angles.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/loras/Qwen-Edit-2509-Multiple-angles.safetensors) (225.2 MB)
-- [Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors](https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Edit-2509/Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors) (810.2 MB)
+- [qwen-image-edit-2511-multiple-angles-lora.safetensors](https://huggingface.co/fal/Qwen-Image-Edit-2511-Multiple-Angles-LoRA/resolve/main/qwen-image-edit-2511-multiple-angles-lora.safetensors) (281.5 MB)
+- [Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors](https://huggingface.co/lightx2v/Qwen-Image-Edit-2511-Lightning/resolve/main/Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors) (810.2 MB)
 
 **diffusion_models**
 
-- [qwen_image_edit_2509_fp8_e4m3fn.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_2509_fp8_e4m3fn.safetensors) (19.03 GB)
+- [qwen_image_edit_2511_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_2511_bf16.safetensors) (38.05 GB)
 
 **vae**
 
@@ -124,10 +124,10 @@ Model Storage Location
 │   ├── 📂 text_encoders/
 │   │      └── qwen_2.5_vl_7b_fp8_scaled.safetensors
 │   ├── 📂 loras/
-│   │      ├── Qwen-Edit-2509-Multiple-angles.safetensors
-│   │      └── Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors
+│   │      ├── qwen-image-edit-2511-multiple-angles-lora.safetensors
+│   │      └── Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors
 │   ├── 📂 diffusion_models/
-│   │      └── qwen_image_edit_2509_fp8_e4m3fn.safetensors
+│   │      └── qwen_image_edit_2511_bf16.safetensors
 │   └── 📂 vae/
 │          └── qwen_image_vae.safetensors
 ```

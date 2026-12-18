@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 33.5 GB |
 | Min ComfyUI version | 0.3.57 |
-| Usage | 44 |
+| Usage | 46 |
 | Nodes | 58 |
 
 ## Inputs & outputs
@@ -159,7 +159,7 @@ Model Storage Location
 │   │   ├── qwen_image_fp8_e4m3fn.safetensors
 │   │   └── qwen_image_distill_full_fp8_e4m3fn.safetensors
 │   ├── 📂 loras/
-│   │   └── Qwen-Image-Lightning-8steps-V1.0.safetensors
+│   │   └── Qwen-Image-Lightning-4steps-V1.0.safetensors
 │   ├── 📂 controlnet/ 
 │   │   └── Qwen-Image-InstantX-ControlNet-Inpainting.safetensors
 │   ├── 📂 vae/

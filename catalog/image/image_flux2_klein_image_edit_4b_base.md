@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 15.9 GB |
 | Min ComfyUI version | 0.9.2 |
-| Usage | 107 |
+| Usage | 95 |
 | Nodes | 43 |
 
 ## Inputs & outputs
@@ -47,7 +47,7 @@
 ## Subgraphs
 
 - **Image Edit (FLUX.2 Klein 4B)** (17 nodes)
-- **Image Edit (FLUX.2 Klein 9B)** (21 nodes)
+- **Image Edit (FLUX.2 Klein 4B)** (21 nodes)
 
 ## Nodes used
 

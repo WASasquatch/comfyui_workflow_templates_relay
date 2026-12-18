@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-431 distinct model files referenced by template workflows (from node `properties.models`). Place each file in `ComfyUI/models/<folder>/`.
+432 distinct model files referenced by template workflows (from node `properties.models`). Place each file in `ComfyUI/models/<folder>/`.
 
 | File | Folder | Download | Used by |
 |---|---|---|---|
@@ -295,12 +295,13 @@
 | `Qwen-Image-Lightning-8steps-V1.0.safetensors` | `loras` | [link](https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Lightning-8steps-V1.0.safetensors) | [Qwen-Image: Text to Image](image/image_qwen_image.md) |
 | `qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors` | `loras` | [link](https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy/resolve/main/loras/qwen3vl_8b_ideogram_4.6_magic_prompt_lora_bf16.safetensors) | [Ideogram 4.6 Dev: Image Edit](image/image_ideogram_4_6_image_edit.md), [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) |
 | `QWEN_EDIT_ACTION_V1.safetensors` | `loras` | [link](https://huggingface.co/systms/SYSTMS-ACTION-LoRA-Qwen-Image-Edit-2511/resolve/main/QWEN_EDIT_ACTION_V1.safetensors) | [Qwen Image Edit 2511: SYSTMS ACTION LoRA](image/template_qwen_image_edit_2511_systms_action.md) |
-| `Qwen_Image_Edit_2511-SYSTMS_INFL8.safetensors` | `loras` | [link](https://huggingface.co/systms/SYSTMS-INFL8-LoRA-Qwen-Image-Edit-2511/resolve/main/SYSTMS_INFL8_LoRA_Qwen_Image_Edit_2511.safetensors) | [Image Inflation Effect with INFL8 LoRA](image/image-qwen_image_edit_2511_lora_inflation.md), [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) |
+| `Qwen_Image_Edit_2511-SYSTMS_INFL8.safetensors` | `loras` | [link](https://huggingface.co/systms/SYSTMS-INFL8-LoRA-Qwen-Image-Edit-2511/resolve/main/SYSTMS_INFL8_LoRA_Qwen_Image_Edit_2511.safetensors) | [Image Inflation Effect with INFL8 LoRA](image/image-qwen_image_edit_2511_lora_inflation.md) |
 | `qwen_image_union_diffsynth_lora.safetensors` | `loras` | [link](https://huggingface.co/Comfy-Org/Qwen-Image-DiffSynth-ControlNets/resolve/main/split_files/loras/qwen_image_union_diffsynth_lora.safetensors) | [Qwen-Image Union Control](image/image_qwen_image_union_control_lora.md) |
 | `removal_timestep_alpha-2-1740.safetensors` | `loras` | [link](https://huggingface.co/lrzjason/ObjectRemovalFluxFill/resolve/main/removal_timestep_alpha-2-1740.safetensors) | [Flux.1 Dev OneReward](image/image_flux.1_fill_dev_OneReward.md) |
 | `sdxl-better_freckles.safetensors` | `loras` | [link](https://civitai.com/api/download/models/588715) | [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) |
 | `sdxl-skin_realism_acne_skin_details_imperfections.safetensors` | `loras` | [link](https://civitai.com/api/download/models/340833) | [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) |
 | `sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors` | `loras` | [link](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/loras/sensenova_u1.6_8b_mot_8step_lora_bf16.safetensors) | [SenseNova U1.6: Image Edit](image/image_sensenova_u16_image_edit.md), [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) |
+| `SYSTMS_INFL8_LoRA_Qwen_Image_Edit_2511.safetensors` | `loras` | [link](https://huggingface.co/systms/SYSTMS-INFL8-LoRA-Qwen-Image-Edit-2511/resolve/main/SYSTMS_INFL8_LoRA_Qwen_Image_Edit_2511.safetensors) | [Inflation Lora Character Expansion Effect Video](video/templates_ingi_infl8.md) |
 | `ultratex_flux2_klein_9b_albedo_lora_bf16.safetensors` | `loras` | [link](https://huggingface.co/Comfy-Org/UltraTex/resolve/main/loras/ultratex_flux2_klein_9b_albedo_lora_bf16.safetensors) | [UltraTex: Texture a 3D Model](3d-textures/3d_ultratex_texture_3d_model.md) |
 | `ultratex_flux2_klein_9b_metallic_roughness_lora_bf16.safetensors` | `loras` | [link](https://huggingface.co/Comfy-Org/UltraTex/resolve/main/loras/ultratex_flux2_klein_9b_metallic_roughness_lora_bf16.safetensors) | [UltraTex: Texture a 3D Model](3d-textures/3d_ultratex_texture_3d_model.md) |
 | `uso-flux1-dit-lora-v1.safetensors` | `loras` | [link](https://huggingface.co/Comfy-Org/USO_1.0_Repackaged/resolve/main/split_files/loras/uso-flux1-dit-lora-v1.safetensors) | [Flux.1 Dev USO Reference Image Generation](image/flux1_dev_uso_reference_image_gen.md) |

@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Download size | 42.3 GB |
 | Min ComfyUI version | 0.3.71 |
-| Usage | 59 |
+| Usage | 60 |
 | Nodes | 45 |
 
 ## Inputs & outputs
@@ -109,6 +109,11 @@ If you found any issues when running this workflow, [report template issue here]
 **diffusion_models**
 
 - [hunyuanvideo1.5_720p_i2v_fp16.safetensors](https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/diffusion_models/hunyuanvideo1.5_720p_i2v_fp16.safetensors) (15.51 GB)
+- [hunyuanvideo1.5_1080p_sr_distilled_fp16.safetensors](https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/diffusion_models/hunyuanvideo1.5_1080p_sr_distilled_fp16.safetensors) (15.52 GB)
+
+**latent_upscale_models**
+
+- [hunyuanvideo15_latent_upsampler_1080p.safetensors](https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/latent_upscale_models/hunyuanvideo15_latent_upsampler_1080p.safetensors) (192.1 MB)
 
 **vae**
 
@@ -125,7 +130,10 @@ Model Storage Location
 │   ├── 📂 clip_vision/
 │   │      └── sigclip_vision_patch14_384.safetensors
 │   ├── 📂 diffusion_models/
-│   │      └── hunyuanvideo1.5_720p_i2v_fp16.safetensors
+│   │      ├── hunyuanvideo1.5_720p_i2v_fp16.safetensors
+│   │      └── hunyuanvideo1.5_1080p_sr_distilled_fp16.safetensors
+│   ├── 📂 latent_upscale_models/
+│   │      └── hunyuanvideo15_latent_upsampler_1080p.safetensors
 │   └── 📂 vae/
 │          └── hunyuanvideo15_vae_fp16.safetensors
 ```

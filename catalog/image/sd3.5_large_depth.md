@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 22.0 GB |
 | Min ComfyUI version | 0.3.42 |
-| Usage | 29 |
+| Usage | 16 |
 | Nodes | 28 |
 
 ## Inputs & outputs
@@ -137,7 +137,7 @@ ComfyUI/
 │   ├── diffusion_models/
 │   │   └─── lotus-depth-d-v1-1.safetensors
 │   └── vae/
-│       └──  lvae-ft-mse-840000-ema-pruned.safetensors
+│       └──  vae-ft-mse-840000-ema-pruned.safetensors
 ```
 
 </details>

@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 37.3 GB |
 | Min ComfyUI version | 0.3.51 |
-| Usage | 16 |
+| Usage | 19 |
 | Nodes | 37 |
 
 ## Inputs & outputs
@@ -116,7 +116,7 @@ ComfyUI/
 │   │   └─── wan2.2_fun_camera_low_noise_14B_fp8_scaled.safetensors
 │   ├───📂 loras/
 │   │   ├─── wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors
-│   │   └─── wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors
+│   │   └─── wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors
 │   ├───📂 text_encoders/
 │   │   └─── umt5_xxl_fp8_e4m3fn_scaled.safetensors 
 │   └───📂 vae/
@@ -125,10 +125,12 @@ ComfyUI/
 
 </details>
 
-<details><summary>About 4 Steps LoRA</summary>
+<details><summary>Camera motion and the 4-step option</summary>
 
 ```text
-Using the Wan2.2 Lighting LoRA will result in the loss of video dynamics, but it will reduce the generation time. This template provides two workflows, and you can enable one as needed.
+Start with a still image. In Step 4 of the enabled workflow, set camera_pose and speed together. Try Pan Left at 0.5 for a slow pan. Static keeps the camera still at any speed.
+
+Keep camera_conditions connected alongside width, height and length. Use one workflow at a time. The 4-step LightX2V LoRAs speed up generation but can reduce motion.
 ```
 
 </details>

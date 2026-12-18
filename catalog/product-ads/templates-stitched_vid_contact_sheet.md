@@ -25,7 +25,7 @@
 | Author | hellorob |
 | Min ComfyUI version | 0.36.0 |
 | Usage | 9 |
-| Nodes | 249 |
+| Nodes | 270 |
 
 ## Inputs & outputs
 
@@ -49,19 +49,19 @@
 - **Crop Images** (25 nodes)
 - **Generate Video (Kling)** (8 nodes)
 - **Generate Video (Kling)** (8 nodes)
-- **Merge Videos** (12 nodes)
+- **Merge Videos** (15 nodes)
 - **Generate Video (Kling)** (8 nodes)
 - **Generate Video (Kling)** (8 nodes)
 - **Generate Video (Kling)** (8 nodes)
 - **Generate Video (Kling)** (8 nodes)
 - **Generate Video (Kling)** (8 nodes)
 - **Generate Video (Kling)** (8 nodes)
-- **Merge Videos** (12 nodes)
-- **Merge Videos** (12 nodes)
-- **Merge Videos** (12 nodes)
-- **Merge Videos** (12 nodes)
-- **Merge Videos** (12 nodes)
-- **Merge Videos** (12 nodes)
+- **Merge Videos** (15 nodes)
+- **Merge Videos** (15 nodes)
+- **Merge Videos** (15 nodes)
+- **Merge Videos** (15 nodes)
+- **Merge Videos** (15 nodes)
+- **Merge Videos** (15 nodes)
 
 ## Nodes used
 
@@ -70,7 +70,9 @@
 | `BatchImagesNode` | 21 | comfy-core |
 | `ImageFromBatch` | 16 | comfy-core |
 | `SimpleMath+` | 16 | comfyui_essentials |
+| `ComfyMathExpression` | 15 | comfy-core |
 | `ComfySwitchNode` | 14 | comfy-core |
+| `EmptyAudio` | 14 | comfy-core |
 | `GetVideoComponents` | 14 | comfy-core |
 | `PrimitiveBoolean` | 14 | comfy-core |
 | `ResizeAndPadImage` | 13 | comfy-core |
@@ -79,15 +81,14 @@
 | `SaveImage` | 11 | comfy-core |
 | `PrimitiveInt` | 10 | comfy-core |
 | `SaveVideo` | 9 | comfy-core |
-| `ComfyMathExpression` | 8 | comfy-core |
 | `GeminiNodeV3` | 8 | comfy-core |
 | `ImageCropV2` | 8 | comfy-core |
 | `KlingStartEndFrameNode` | 8 | comfy-core |
 | `PreviewAny` | 8 | comfy-core |
 | `PrimitiveBoundingBox` | 8 |  |
+| `AudioConcat` | 7 | comfy-core |
 | `AudioMerge` | 7 | comfy-core |
 | `CreateVideo` | 7 | comfy-core |
-| `EmptyAudio` | 7 | comfy-core |
 | `PrimitiveStringMultiline` | 4 | comfy-core |
 | `GeminiImage2Node` | 3 | comfy-core |
 | `LoadImage` | 3 | comfy-core |

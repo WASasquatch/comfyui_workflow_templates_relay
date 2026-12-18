@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 35.4 GB |
 | Min ComfyUI version | 0.16.4 |
-| Usage | 8091 |
+| Usage | 8186 |
 | Nodes | 34 |
 
 ## Inputs & outputs
@@ -126,7 +126,7 @@ ComfyUI/
 │   │   └─── wan2.2_i2v_high_noise_14B_fp8_scaled.safetensors
 │   ├───📂 loras/
 │   │   ├─── wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors
-│   │   └─── wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors
+│   │   └─── wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors
 │   ├───📂 text_encoders/
 │   │   └─── umt5_xxl_fp8_e4m3fn_scaled.safetensors 
 │   └───📂 vae/

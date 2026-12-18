@@ -49,7 +49,7 @@
 
 ## Subgraphs
 
-- **Image Edit (FLUX.2 Klein 9B)** (15 nodes)
+- **Image Edit (FLUX.2 Klein 4B)** (15 nodes)
 - **Reference Conditioning** (3 nodes)
 - **Image Edit (FLUX.2 Dev)** (16 nodes)
 - **Image Edit (Qwen 2511)** (15 nodes)

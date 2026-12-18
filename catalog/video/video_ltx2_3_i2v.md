@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Download size | 44.0 GB |
 | Min ComfyUI version | 0.21.0 |
-| Usage | 13085 |
+| Usage | 12357 |
 | Nodes | 53 |
 
 ## Inputs & outputs
@@ -121,6 +121,10 @@ To report any issues when running this workflow, [go to GitHub](https://github.c
 - [ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors](https://huggingface.co/Comfy-Org/ltx-2.3/resolve/main/split_files/loras/ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors) (2.55 GB)
 - [gemma-3-12b-it-abliterated_lora_rank64_bf16.safetensors](https://huggingface.co/Comfy-Org/ltx-2/resolve/main/split_files/loras/gemma-3-12b-it-abliterated_lora_rank64_bf16.safetensors) (599.1 MB)
 
+**text_encoders**
+
+- [gemma_3_12B_it_fp4_mixed.safetensors](https://huggingface.co/Comfy-Org/ltx-2/resolve/main/split_files/text_encoders/gemma_3_12B_it_fp4_mixed.safetensors) (8.8 GB)
+
 **latent_upscale_models**
 
 - [ltx-2.3-spatial-upscaler-x2-1.1.safetensors](https://huggingface.co/Lightricks/LTX-2.3/resolve/main/ltx-2.3-spatial-upscaler-x2-1.1.safetensors) (949.6 MB)
@@ -136,6 +140,8 @@ To report any issues when running this workflow, [go to GitHub](https://github.c
 │   ├── 📂 loras/
 │   │   ├── ltx_2.3_22b_distilled_1.1_lora_dynamic_fro09_avg_rank_111_bf16.safetensors
 │   │   └── gemma-3-12b-it-abliterated_lora_rank64_bf16.safetensors
+│   ├── 📂 text_encoders/
+│   │   └── gemma_3_12B_it_fp4_mixed.safetensors
 │   └── 📂 latent_upscale_models/
 │       └── ltx-2.3-spatial-upscaler-x2-1.1.safetensors
 ```

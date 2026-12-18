@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Download size | 96.7 GB |
 | Min ComfyUI version | 0.8.0 |
-| Usage | 11 |
+| Usage | 14 |
 | Nodes | 48 |
 
 ## Inputs & outputs
@@ -132,6 +132,10 @@ To report any issues when running this workflow, [go to GitHub](https://github.c
 - [ltx-2-19b-distilled-lora-384.safetensors](https://huggingface.co/Lightricks/LTX-2/resolve/main/ltx-2-19b-distilled-lora-384.safetensors) (7.15 GB)
 - [ltx2-squish.safetensors](https://huggingface.co/Comfy-Org/ltx-2/resolve/main/split_files/loras/ltx2-squish.safetensors) (408.3 MB)
 
+**text_encoders**
+
+- [gemma_3_12B_it.safetensors](https://huggingface.co/Comfy-Org/ltx-2/resolve/main/split_files/text_encoders/gemma_3_12B_it.safetensors) (22.71 GB)
+
 **latent_upscale_models**
 
 - [ltx-2-spatial-upscaler-x2-1.0.safetensors](https://huggingface.co/Lightricks/LTX-2/resolve/main/ltx-2-spatial-upscaler-x2-1.0.safetensors) (949.6 MB)
@@ -146,6 +150,8 @@ To report any issues when running this workflow, [go to GitHub](https://github.c
 │   ├── 📂 loras/
 │   │   ├── ltx-2-19b-distilled-lora-384.safetensors
 │   │   └── ltx2-squish.safetensors
+│   ├── 📂 text_encoders/
+│   │   └── gemma_3_12B_it.safetensors
 │   └── 📂 latent_upscale_models/
 │       └── ltx-2-spatial-upscaler-x2-1.0.safetensors
 ```

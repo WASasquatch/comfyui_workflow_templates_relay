@@ -24,7 +24,7 @@
 | Date | 2026-03-30 |
 | Author | Julien \| MJM |
 | Min ComfyUI version | 0.36.0 |
-| Usage | 38 |
+| Usage | 44 |
 | Nodes | 10 |
 
 ## Inputs & outputs

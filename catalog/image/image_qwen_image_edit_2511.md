@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 47.8 GB |
 | Min ComfyUI version | 0.5.0 |
-| Usage | 421 |
+| Usage | 355 |
 | Nodes | 28 |
 
 ## Inputs & outputs
@@ -103,7 +103,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 
 **diffusion_models**
 
-- [qwen_image_edit_2511_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_2511_bf16.safetensors) (38.05 GB)
+- [qwen_image_edit_2511_fp8mixed.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_2511_fp8mixed.safetensors) (19.12 GB)
 
 **text_encoders**
 
@@ -119,7 +119,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 │   ├── 📂 loras/
 │   │   └── Qwen-Image-Edit-2511-Lightning-4steps-V1.0-bf16.safetensors
 │   ├── 📂 diffusion_models/
-│   │   └── qwen_image_edit_2511_bf16.safetensors
+│   │   └── qwen_image_edit_2511_fp8mixed.safetensors
 │   └── 📂 text_encoders/
 │       └── qwen_2.5_vl_7b_fp8_scaled.safetensors
 ```

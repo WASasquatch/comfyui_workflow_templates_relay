@@ -25,7 +25,7 @@
 | Author | hellorob |
 | Min ComfyUI version | 0.15.0 |
 | Distributions | cloud |
-| Usage | 39 |
+| Usage | 43 |
 | Nodes | 32 |
 
 ## Inputs & outputs

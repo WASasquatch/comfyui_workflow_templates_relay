@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 30.5 GB |
 | Min ComfyUI version | 0.4.0 |
-| Usage | 33 |
+| Usage | 25 |
 | Nodes | 29 |
 
 ## Inputs & outputs
@@ -101,7 +101,7 @@ You can find all the models on [Huggingface](https://huggingface.co/Comfy-Org/Qw
 
 **LoRA**
 
-- [Qwen-Image-Lightning-8steps-V1.0.safetensors](https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Lightning-8steps-V1.0.safetensors) (1.58 GB)
+- [Qwen-Image-Lightning-4steps-V1.0.safetensors](https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Lightning-4steps-V1.0.safetensors) (1.58 GB)
 - [qwen_image_union_diffsynth_lora.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-DiffSynth-ControlNets/resolve/main/split_files/loras/qwen_image_union_diffsynth_lora.safetensors) (900.2 MB)
 
 **Text encoder**
@@ -122,7 +122,7 @@ Model Storage Location
 │   │   └── qwen_image_distill_full_fp8_e4m3fn.safetensors
 │   ├── 📂 loras/
 │   │   ├── qwen_image_union_diffsynth_lora.safetensors
-│   │   └── Qwen-Image-Lightning-8steps-V1.0.safetensors
+│   │   └── Qwen-Image-Lightning-4steps-V1.0.safetensors
 │   ├── 📂 vae/
 │   │   └── qwen_image_vae.safetensors
 │   └── 📂 text_encoders/

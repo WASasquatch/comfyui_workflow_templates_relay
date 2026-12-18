@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 23.5 GB |
 | Min ComfyUI version | 0.3.55 |
-| Usage | 127 |
+| Usage | 123 |
 | Nodes | 74 |
 
 ## Inputs & outputs
@@ -215,6 +215,9 @@ This template is using wan2.2_s2v_14B_fp8_scaled.safetensors, which requires les
 - [wan2.2_s2v_14B_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_s2v_14B_fp8_scaled.safetensors) (15.27 GB)
 - [wan2.2_s2v_14B_bf16.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/diffusion_models/wan2.2_s2v_14B_bf16.safetensors) (30.35 GB)
 
+**loras**
+- [wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/loras/wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors) (1.14 GB)
+
 **audio_encoders**
 - [wav2vec2_large_english_fp16.safetensors](https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged/resolve/main/split_files/audio_encoders/wav2vec2_large_english_fp16.safetensors) (601.8 MB)
 
@@ -231,6 +234,8 @@ ComfyUI/
 │   ├───📂 diffusion_models/
 │   │   ├─── wan2.2_s2v_14B_fp8_scaled.safetensors
 │   │   └─── wan2.2_s2v_14B_bf16.safetensors #  The bf16 model will cause less degradation
+│   ├───📂 loras/
+│   │   └─── wan2.2_t2v_lightx2v_4steps_lora_v1.1_high_noise.safetensors
 │   ├───📂 text_encoders/
 │   │   └─── umt5_xxl_fp8_e4m3fn_scaled.safetensors 
 │   ├───📂 audio_encoders/ # Create one if you can't find this folder

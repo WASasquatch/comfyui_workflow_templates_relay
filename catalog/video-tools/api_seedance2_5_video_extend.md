@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Min ComfyUI version | 0.33.2 |
 | Usage | 43 |
-| Nodes | 18 |
+| Nodes | 21 |
 
 ## Inputs & outputs
 
@@ -35,21 +35,23 @@
 
 ## Subgraphs
 
-- **Merge Videos** (12 nodes)
+- **Merge Videos** (15 nodes)
 
 ## Nodes used
 
 | Node | Count | Pack |
 |---|---|---|
 | `ComfySwitchNode` | 2 | comfy-core |
+| `EmptyAudio` | 2 | comfy-core |
 | `GetVideoComponents` | 2 | comfy-core |
 | `PrimitiveBoolean` | 2 | comfy-core |
 | `SaveVideo` | 2 |  |
 | `AudioConcat` | 1 |  |
+| `AudioMerge` | 1 | comfy-core |
 | `BatchImagesNode` | 1 | comfy-core |
 | `ByteDance2ReferenceNodeV2` | 1 |  |
+| `ComfyMathExpression` | 1 | comfy-core |
 | `CreateVideo` | 1 | comfy-core |
-| `EmptyAudio` | 1 | comfy-core |
 | `GetImageSize` | 1 | comfy-core |
 | `LoadVideo` | 1 |  |
 | `MarkdownNote` | 1 |  |

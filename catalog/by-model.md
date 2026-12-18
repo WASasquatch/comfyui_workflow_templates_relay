@@ -53,6 +53,7 @@ Model families as declared in `index.json`.
 | [HiDream](#hidream) | 7 |
 | [Kling 4.0](#kling-4-0) | 7 |
 | [Kling O3](#kling-o3) | 7 |
+| [Quiver](#quiver) | 7 |
 | [SeedVR2](#seedvr2) | 7 |
 | [Claude](#claude) | 6 |
 | [Google Gemini Image](#google-gemini-image) | 6 |
@@ -90,10 +91,10 @@ Model families as declared in `index.json`.
 | [Nano Banana 3](#nano-banana-3) | 4 |
 | [P-Video-2](#p-video-2) | 4 |
 | [Patina](#patina) | 4 |
-| [Quiver](#quiver) | 4 |
 | [Runway](#runway) | 4 |
 | [SD3.5](#sd3-5) | 4 |
 | [SDPose-OOD](#sdpose-ood) | 4 |
+| [Seedance 2.6](#seedance-2-6) | 4 |
 | [Seedream 5.0](#seedream-5-0) | 4 |
 | [Vidu Q1](#vidu-q1) | 4 |
 | [wan2.2 Animate](#wan2-2-animate) | 4 |
@@ -1127,6 +1128,18 @@ Model families as declared in `index.json`.
 - [Kling O3: Text to Video](video/api_kling_o3_t2v.md) — Video
 - [Kling O3: Video Edit](video/api_kling_o3_video_edit.md) — Video
 
+<a id="quiver"></a>
+
+## Quiver
+
+- [Arrow 2.5: Icon Set](vector/api_quiver_icon_set.md) — Vector
+- [Arrow 2.5: Image to SVG](vector/api_quiver_arrow25_image_to_svg.md) — Vector
+- [Arrow 2.5: Text to SVG](vector/api_quiver_arrow25_text_to_svg.md) — Vector
+- [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) — Vector
+- [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) — Vector
+- [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) — Vector
+- [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) — Vector
+
 <a id="seedvr2"></a>
 
 ## SeedVR2
@@ -1491,15 +1504,6 @@ Model families as declared in `index.json`.
 - [Patina: PBR Maps](3d-textures/api_patina_pbr_maps.md) — 3D & Textures
 - [Patina: Text to Material](3d-textures/api_patina_material_t2m.md) — 3D & Textures
 
-<a id="quiver"></a>
-
-## Quiver
-
-- [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) — Vector
-- [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) — Vector
-- [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) — Vector
-- [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) — Vector
-
 <a id="runway"></a>
 
 ## Runway
@@ -1526,6 +1530,15 @@ Model families as declared in `index.json`.
 - [Pose Detection: SDPose Multi-Person](video-tools/utility_sdpose_multi_person_video.md) — Video Tools
 - [Pose Map: SDPose-OOD](image-tools/utility_sdpose_ood_image_to_pose.md) — Image Tools
 - [Pose Map: SDPose-OOD](video-tools/utility_sdpose_ood_video_to_pose_map.md) — Video Tools
+
+<a id="seedance-2-6"></a>
+
+## Seedance 2.6
+
+- [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) — Video
+- [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) — Video
+- [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) — Video
+- [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
 
 <a id="seedream-5-0"></a>
 

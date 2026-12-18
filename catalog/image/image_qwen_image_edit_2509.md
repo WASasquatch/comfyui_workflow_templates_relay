@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 29.6 GB |
 | Min ComfyUI version | 0.23.0 |
-| Usage | 1007 |
+| Usage | 1035 |
 | Nodes | 24 |
 
 ## Inputs & outputs
@@ -116,7 +116,7 @@ Model Storage Location
 │   ├── 📂 diffusion_models/
 │   │   └── qwen_image_edit_2509_fp8_e4m3fn.safetensors
 │   ├── 📂 loras/
-│   │   └── Qwen-Image-Lightning-4steps-V1.0.safetensors
+│   │   └── Qwen-Image-Edit-2509-Lightning-4steps-V1.0-bf16.safetensors
 │   ├── 📂 vae/
 │   │   └── qwen_image_vae.safetensors
 │   └── 📂 text_encoders/

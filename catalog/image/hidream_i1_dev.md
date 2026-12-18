@@ -111,7 +111,7 @@ Provided for reference, my workflows may have slightly different settings.
 [Tutorial](https://docs.comfy.org/tutorials/image/hidream/hidream-i1) 
 
 **diffusion models**
-- [hidream_i1_full_fp8.safetensors](https://huggingface.co/Comfy-Org/HiDream-I1_ComfyUI/resolve/main/split_files/diffusion_models/hidream_i1_full_fp8.safetensors) (15.93 GB)
+- [hidream_i1_dev_fp8.safetensors](https://huggingface.co/Comfy-Org/HiDream-I1_ComfyUI/resolve/main/split_files/diffusion_models/hidream_i1_dev_fp8.safetensors) (15.93 GB)
 
 **text_encoders**：
 
@@ -127,7 +127,7 @@ Provided for reference, my workflows may have slightly different settings.
 📂 ComfyUI/
 ├── 📂 models/
 │   ├── 📂 diffusion_models/
-│   │   └── hidream_i1_full_fp8.safetensors   
+│   │   └── hidream_i1_dev_fp8.safetensors   
 │   ├── 📂 text_encoders/
 │   │   ├─── clip_l_hidream.safetensors
 │   │   ├─── clip_g_hidream.safetensors

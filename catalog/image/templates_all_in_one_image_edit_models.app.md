@@ -54,7 +54,7 @@
 
 - **Image Edit (FLUX.2 Dev)** (16 nodes)
 - **Image Edit (Qwen 2511)** (15 nodes)
-- **Image Edit (FLUX.2 Klein 9B)** (15 nodes)
+- **Image Edit (FLUX.2 Klein 4B)** (15 nodes)
 - **Image Edit (FLUX.2 Klein 9B)** (15 nodes)
 - **Reference Conditioning** (3 nodes)
 - **Reference Conditioning** (3 nodes)
@@ -121,6 +121,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 **diffusion_models**
 
 - [flux-2-klein-base-4b-fp8.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-4b-fp8/resolve/main/flux-2-klein-base-4b-fp8.safetensors) (3.81 GB)
+- [flux-2-klein-base-9b-fp8.safetensors](https://huggingface.co/black-forest-labs/FLUX.2-klein-base-9b-fp8/resolve/main/flux-2-klein-base-9b-fp8.safetensors) (8.91 GB)
 - [flux2_dev_fp8mixed.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/diffusion_models/flux2_dev_fp8mixed.safetensors) (33.02 GB)
 - [qwen_image_edit_2511_bf16.safetensors](https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_2511_bf16.safetensors) (38.05 GB)
 
@@ -132,6 +133,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 **text_encoders**
 
 - [qwen_3_4b.safetensors](https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors) (7.49 GB)
+- [qwen_3_8b_fp8mixed.safetensors](https://huggingface.co/Comfy-Org/flux2-klein-9B/resolve/main/split_files/text_encoders/qwen_3_8b_fp8mixed.safetensors) (8.07 GB)
 - [mistral_3_small_flux2_bf16.safetensors](https://huggingface.co/Comfy-Org/flux2-dev/resolve/main/split_files/text_encoders/mistral_3_small_flux2_bf16.safetensors) (33.14 GB)
 - [qwen_2.5_vl_7b_fp8_scaled.safetensors](https://huggingface.co/Comfy-Org/HunyuanVideo_1.5_repackaged/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors) (8.74 GB)
 
@@ -142,6 +144,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 ├── 📂 models/
 │   ├── 📂 diffusion_models/
 │   │   ├── flux-2-klein-base-4b-fp8.safetensors
+│   │   ├── flux-2-klein-base-9b-fp8.safetensors
 │   │   ├── flux2_dev_fp8mixed.safetensors
 │   │   └── qwen_image_edit_2511_bf16.safetensors
 │   ├── 📂 vae/
@@ -149,6 +152,7 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 │   │   └── qwen_image_vae.safetensors
 │   └── 📂 text_encoders/
 │       ├── qwen_3_4b.safetensors
+│       ├── qwen_3_8b_fp8mixed.safetensors
 │       ├── mistral_3_small_flux2_bf16.safetensors
 │       └── qwen_2.5_vl_7b_fp8_scaled.safetensors
 ```

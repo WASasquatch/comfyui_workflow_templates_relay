@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 25.5 GB |
 | Min ComfyUI version | 0.8.0 |
-| Usage | 122 |
+| Usage | 134 |
 | Nodes | 57 |
 
 ## Inputs & outputs
@@ -184,7 +184,7 @@ In this template, we have used three custom nodes. For users who don't know how 
 - [lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors](https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Lightx2v/lightx2v_I2V_14B_480p_cfg_step_distill_rank64_bf16.safetensors) (703.8 MB)
 - [WanAnimate_relight_lora_fp16.safetensors](https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/LoRAs/Wan22_relight/WanAnimate_relight_lora_fp16.safetensors) (1.34 GB)
 
-**clip_visions**
+**clip_vision**
 - [clip_vision_h.safetensors](https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/clip_vision/clip_vision_h.safetensors) (1.18 GB)
 
 **vae**
@@ -204,7 +204,7 @@ ComfyUI/
 │   │   └─── WanAnimate_relight_lora_fp16.safetensors
 │   ├───📂 text_encoders/
 │   │   └─── umt5_xxl_fp8_e4m3fn_scaled.safetensors 
-│   ├───📂 clip_visions/ 
+│   ├───📂 clip_vision/ 
 │   │   └─── clip_vision_h.safetensors
 │   └───📂 vae/
 │       └── wan_2.1_vae.safetensors

@@ -129,7 +129,7 @@ Model Storage Location
 │   │   ├── qwen_image_fp8_e4m3fn.safetensors
 │   │   └── qwen_image_distill_full_fp8_e4m3fn.safetensors
 │   ├── 📂 loras/
-│   │   └── Qwen-Image-Lightning-8steps-V1.0.safetensors
+│   │   └── Qwen-Image-Lightning-4steps-V1.0.safetensors
 │   ├── 📂 controlnet/ 
 │   │   └── Qwen-Image-InstantX-ControlNet-Union.safetensors
 │   ├── 📂 vae/
@@ -165,7 +165,7 @@ ComfyUI/
 │   ├── diffusion_models/
 │   │   └─── lotus-depth-d-v1-1.safetensors
 │   └── vae/
-│       └──  lvae-ft-mse-840000-ema-pruned.safetensors
+│       └──  vae-ft-mse-840000-ema-pruned.safetensors
 ```
 
 </details>

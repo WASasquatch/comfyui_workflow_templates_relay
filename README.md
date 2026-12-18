@@ -2,15 +2,15 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@e52633b`](https://github.com/Comfy-Org/workflow_templates/tree/e52633be89a8079ed74e1bfe9b5226accfa2e00f/templates) (upstream commit 2026-12-18).
+Generated from [`Comfy-Org/workflow_templates@b6cb76f`](https://github.com/Comfy-Org/workflow_templates/tree/b6cb76fd3a58c9ef8d7e8884cb8b32e3507623b9/templates) (upstream commit 2026-12-19).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**860 templates** in 13 categories (335 open source, 525 API).
+**867 templates** in 13 categories (335 open source, 532 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 1986 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 860 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 2002 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 867 workflow JSONs in that folder.
 
 ## Categories
 
@@ -18,12 +18,12 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 |---|---|---|---|---|
 | Foundation | [Image](#dir-image) | 241 | image | [thumbnails](catalog/image/README.md) |
 | Foundation | [Image Tools](#dir-image-tools) | 62 | image | [thumbnails](catalog/image-tools/README.md) |
-| Foundation | [Video](#dir-video) | 240 | video | [thumbnails](catalog/video/README.md) |
+| Foundation | [Video](#dir-video) | 244 | video | [thumbnails](catalog/video/README.md) |
 | Foundation | [Video Tools](#dir-video-tools) | 67 | video | [thumbnails](catalog/video-tools/README.md) |
 | Foundation | [Speech & Voice](#dir-speech-voice) | 35 | audio | [thumbnails](catalog/speech-voice/README.md) |
 | Foundation | [Music & SFX](#dir-music-sfx) | 27 | audio | [thumbnails](catalog/music-sfx/README.md) |
 | Foundation | [3D & Textures](#dir-3d-textures) | 73 | 3d | [thumbnails](catalog/3d-textures/README.md) |
-| Foundation | [Vector](#dir-vector) | 10 | image | [thumbnails](catalog/vector/README.md) |
+| Foundation | [Vector](#dir-vector) | 13 | image | [thumbnails](catalog/vector/README.md) |
 | Foundation | [LLM](#dir-llm) | 25 | llm | [thumbnails](catalog/llm/README.md) |
 | Foundation | [Node Basics](#dir-node-basics) | 7 | image | [thumbnails](catalog/node-basics/README.md) |
 | Applied | [Product & Ads](#dir-product-ads) | 24 | image | [thumbnails](catalog/product-ads/README.md) |
@@ -59,21 +59,21 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Ideogram 4.6 Dev: Image Edit](catalog/image/image_ideogram_4_6_image_edit.md) | Ideogram | image | open source | 2026-12-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram_4_6_image_edit.json) |
 | [MiniMax-H3-Image: Image Edit](catalog/image/image_minimax_h3_image_edit.md) | MiniMax H3 Image | image | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_edit.json) |
 | [MOSS-Image: Text to Image](catalog/image/image_moss_image_t2i.md) | MOSS-Image | image | open source | 2026-10-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_t2i.json) |
-| [Seedream 5.5: Image Edit](catalog/image/api_bytedance_seedream_5_5_image_edit.md) | Seedream 5.5 | image | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_image_edit.json) |
+| [Seedream 5.5: Text to Image](catalog/image/api_bytedance_seedream_5_5_t2i.md) | Seedream 5.5 | image | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_t2i.json) |
 | [MiniMax-H3-Image: Text to Image](catalog/image/image_minimax_h3_image_t2i.md) | MiniMax H3 Image | image | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_t2i.json) |
+| [Seedream 5.5: Image Edit](catalog/image/api_bytedance_seedream_5_5_image_edit.md) | Seedream 5.5 | image | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_image_edit.json) |
+| [Grok: Image Edit](catalog/image/api_grok_image_edit.md) | Grok | image | API | 2026-01-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_image_edit.json) |
+| [Qwen Image 2.1 Turbo: Image edit](catalog/image/image_qwen_image_2_1_turbo_image_edit.md) | Qwen Image 2.1 | image | open source | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_turbo_image_edit.json) |
 | [Seedream 5.0 Pro: Image Edit](catalog/image/api_bytedance_seedream_5_0_pro_image_edit.md) | Seedream 5.0 Pro | image | API | 2026-07-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_pro_image_edit.json) |
 | [Nano Banana 2.1: Text to Image](catalog/image/api_nano_banana_2_1_t2i.md) | Nano Banana | image | API | 2026-10-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_2_1_t2i.json) |
-| [Qwen Image 2.1 Turbo: Image edit](catalog/image/image_qwen_image_2_1_turbo_image_edit.md) | Qwen Image 2.1 | image | open source | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_turbo_image_edit.json) |
 | [Nano Banana Pro](catalog/image/api_nano_banana_pro.md) | Gemini3 Pro Image Preview, Google, Nano Banana Pro | image | API | 2025-11-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro.json) |
 | [FLUX 3.1 Image: Text to Image](catalog/image/api_bfl_flux3_1_t2i.md) | FLUX 3.1 Image | image | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_t2i.json) |
 | [FLUX 3.1 Image: Image Edit](catalog/image/api_bfl_flux3_1_image_edit.md) | FLUX 3.1 Image | image | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_image_edit.json) |
 | [GPT Image 2.6 Flare: Text to Image](catalog/image/api_openai_gpt_image_26_flare_t2i.md) | GPT Image 2.6 | image | API | 2026-11-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_flare_t2i.json) |
-| [MiniMax-H3-Image: Text to Image (API)](catalog/image/api_minimax_h3_image_t2i.md) | MiniMax H3 Image | image | API | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_image_t2i.json) |
-| [FLUX 3.1 Image: Bounding Box Edit](catalog/image/api_bfl_flux3_1_image_bboxes.md) | FLUX 3.1 Image | image | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_image_bboxes.json) |
 | [Qwen Image Edit 2509](catalog/image/image_qwen_image_edit_2509.md) | Qwen-Image | image | open source | 2025-09-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_edit_2509.json) |
 | [Qwen Image 2.1: Text to Image](catalog/image/image_qwen_image_2_1_t2i.md) | Qwen Image 2.1 | image | open source | 2026-09-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_image_2_1_t2i.json) |
-| [Seedream 5.5: Text to Image](catalog/image/api_bytedance_seedream_5_5_t2i.md) | Seedream 5.5 | image | API | 2026-11-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_5_t2i.json) |
-| [Grok: Image Edit](catalog/image/api_grok_image_edit.md) | Grok | image | API | 2026-01-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_image_edit.json) |
+| [MiniMax-H3-Image: Text to Image (API)](catalog/image/api_minimax_h3_image_t2i.md) | MiniMax H3 Image | image | API | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_image_t2i.json) |
+| [FLUX 3.1 Image: Bounding Box Edit](catalog/image/api_bfl_flux3_1_image_bboxes.md) | FLUX 3.1 Image | image | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_image_bboxes.json) |
 | [MOSS-Image Base: Text to Image](catalog/image/image_moss_image_base_t2i.md) | MOSS-Image | image | open source | 2026-10-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_base_t2i.json) |
 | [Nano Banana 2.1: Image Edit](catalog/image/api_nano_banana_2_1_image_edit.md) | Nano Banana | image | API | 2026-10-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_2_1_image_edit.json) |
 | [Seedream 5.0 Pro: Text to Image](catalog/image/api_bytedance_seedream_5_0_pro_t2i.md) | Seedream 5.0 Pro | image | API | 2026-07-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedream_5_0_pro_t2i.json) |
@@ -369,7 +369,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-video"></a>
 
-### Video (240)
+### Video (244)
 
 [Gallery with thumbnails](catalog/video/README.md)
 
@@ -380,40 +380,44 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [LTX-2.3: Image to Video](catalog/video/video_ltx2_3_i2v.md) | LTX-2.3, Lightricks | video | open source | 2026-03-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_i2v.json) |
 | [LTX-2.5: Image to Video](catalog/video/video_ltx2_5_i2v.md) | LTX-2.5 | video | open source | 2026-08-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_i2v.json) |
 | [Wan 2.2 14B Image to Video](catalog/video/video_wan2_2_14B_i2v.md) | Wan, Wan2.2 | video | open source | 2025-07-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v.json) |
+| [Seedance 2.6: Text to Video](catalog/video/api_seedance2_6_t2v.md) | Seedance 2.6 | video | API | 2026-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_6_t2v.json) |
+| [Seedance 2.6: Image to Video](catalog/video/api_seedance2_6_i2v.md) | Seedance 2.6 | video | API | 2026-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_6_i2v.json) |
+| [Seedance 2.6: Reference to Video](catalog/video/api_seedance2_6_r2v.md) | Seedance 2.6 | video | API | 2026-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_6_r2v.json) |
+| [Seedance 2.6: Video Editing](catalog/video/api_seedance2_6_video_editing.md) | Seedance 2.6 | video | API | 2026-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_6_video_editing.json) |
+| [FastPAN2: World Model](catalog/video/video_fastpan2.md) | PAN2 | video | open source | 2026-12-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastpan2.json) |
+| [Seedance 2.5: Reference to Video](catalog/video/api_seedance2_5_r2v.md) | Seedance 2.5 | video | API | 2026-08-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_r2v.json) |
 | [HappyWan: Reference to Video](catalog/video/api_happywan_r2v.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_r2v.json) |
 | [HappyWan: Image to Video](catalog/video/api_happywan_i2v.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_i2v.json) |
+| [Seedance2.5 1080P: Image to Video](catalog/video/api_seedance2_5_i2v_1080p.md) | Seedance 2.5 | video | API | 2026-08-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_i2v_1080p.json) |
 | [Grok: Video generation](catalog/video/api_grok_video.md) | Grok | video | API | 2026-01-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_grok_video.json) |
-| [Kling 4.0: Image to Video](catalog/video/api_kling4_i2v.md) | Kling 4.0 | video | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_i2v.json) |
-| [FastPAN2: World Model](catalog/video/video_fastpan2.md) | PAN2 | video | open source | 2026-12-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastpan2.json) |
-| [HappyWan: Text to Video](catalog/video/api_happywan_t2v.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_t2v.json) |
-| [Seedance 2.5: Reference to Video](catalog/video/api_seedance2_5_r2v.md) | Seedance 2.5 | video | API | 2026-08-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_r2v.json) |
-| [Kling 4.0: Video Edit](catalog/video/api_kling4_video_edit.md) | Kling 4.0 | video | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_video_edit.json) |
-| [MiniMax H3 Max Turbo: Image to Video](catalog/video/api_minimax_h3_max_turbo_i2v.md) | MiniMax H3 | video | API | 2026-09-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_turbo_i2v.json) |
+| [MAGI-2: Reference to Video](catalog/video/api_magi2_r2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_r2v.json) |
+| [Seedance 2.5 Flash: Image to Video](catalog/video/api_bytedance_seedance2_5_flash_i2v.md) | Seedance 2.5 | video | API | 2026-11-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_i2v.json) |
+| [Seedance2.5 Draft: Reference to Video](catalog/video/api_seedance2_5_draft_r2v.md) | Seedance 2.5 | video | API | 2026-09-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_r2v.json) |
 | [Wan2.1 VACE Control Video](catalog/video/video_wan_vace_14B_v2v.md) | Wan2.1, Wan | video | open source | 2025-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_vace_14B_v2v.json) |
-| [Higgsfield Genjutsu: Motion Transfer](catalog/video/api_higgsfield_genjutsu_motion_transfer.md) | Genjutsu 1.0 | video | API | 2026-10-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_higgsfield_genjutsu_motion_transfer.json) |
-| [Vidu Q2: FLF2V](catalog/video/api_vidu_q2_flf2v.md) | Vidu Q2 | video | API | 2026-01-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_vidu_q2_flf2v.json) |
+| [MAGI-2: Image to Video](catalog/video/api_magi2_i2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_i2v.json) |
+| [Kling 4.0: Image to Video](catalog/video/api_kling4_i2v.md) | Kling 4.0 | video | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_i2v.json) |
 | [LTX 2.3 IC-LoRA Union Control](catalog/video/video_ltx2_3_ic_lora.md) | LTX-2.3 | video | open source | 2026-04-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_ic_lora.json) |
 | [Wan2.2-S2V Audio-Driven Video Generation](catalog/video/video_wan2_2_14B_s2v.md) | Wan2.2, Wan | video | open source | 2025-08-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_s2v.json) |
 | [Wan2.2 Animate, Character Animation and Replacement](catalog/video/video_wan2_2_14B_animate.md) | Wan, wan2.2 Animate | video | open source | 2025-09-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_animate.json) |
+| [HappyWan: Text to Video](catalog/video/api_happywan_t2v.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_t2v.json) |
+| [Kling 4.0: Video Edit](catalog/video/api_kling4_video_edit.md) | Kling 4.0 | video | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_video_edit.json) |
+| [MiniMax H3 Max Turbo: Image to Video](catalog/video/api_minimax_h3_max_turbo_i2v.md) | MiniMax H3 | video | API | 2026-09-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_turbo_i2v.json) |
+| [Higgsfield Genjutsu: Motion Transfer](catalog/video/api_higgsfield_genjutsu_motion_transfer.md) | Genjutsu 1.0 | video | API | 2026-10-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_higgsfield_genjutsu_motion_transfer.json) |
+| [Vidu Q2: FLF2V](catalog/video/api_vidu_q2_flf2v.md) | Vidu Q2 | video | API | 2026-01-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_vidu_q2_flf2v.json) |
 | [Kling 4.5 Preview: Image to Video](catalog/video/api_kling45_preview_i2v.md) | Kling 4.5 Preview | video | API | 2026-12-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling45_preview_i2v.json) |
+| [MiniMax H3: Text to Video](catalog/video/video_minimax_h3_t2v.md) | MiniMax H3 | video | open source | 2026-08-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_t2v.json) |
 | [Kling 4.5 Preview: Text to Video](catalog/video/api_kling45_preview_t2v.md) | Kling 4.5 Preview | video | API | 2026-12-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling45_preview_t2v.json) |
 | [PixVerse V7: Text to Video](catalog/video/api_pixverse_v7_t2v.md) | PixVerse | video | API | 2026-12-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pixverse_v7_t2v.json) |
 | [PixVerse V7: Image to Video](catalog/video/api_pixverse_v7_i2v.md) | PixVerse | video | API | 2026-12-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pixverse_v7_i2v.json) |
 | [PixVerse V7: Reference to Video](catalog/video/api_pixverse_v7_r2v.md) | PixVerse | video | API | 2026-12-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pixverse_v7_r2v.json) |
 | [FLUX 3.1 Video: Image to Video](catalog/video/api_bfl_flux3_1_i2v.md) | FLUX 3.1 Video | video | API | 2026-12-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_i2v.json) |
-| [MiniMax H3: Text to Video](catalog/video/video_minimax_h3_t2v.md) | MiniMax H3 | video | open source | 2026-08-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_t2v.json) |
 | [FLUX 3.1 Video: Reference to Video](catalog/video/api_bfl_flux3_1_r2v.md) | FLUX 3.1 Video | video | API | 2026-12-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_r2v.json) |
-| [MAGI-2: Image to Video](catalog/video/api_magi2_i2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_i2v.json) |
 | [MAGI-2: Text to Video](catalog/video/api_magi2_t2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_t2v.json) |
-| [MAGI-2: Reference to Video](catalog/video/api_magi2_r2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_r2v.json) |
+| [Pika H3 Flex: Reference to Video](catalog/video/video_pika_h3_flex_ref2va.md) | MiniMax H3 | video | open source | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_ref2va.json) |
+| [Pika H3 Flex: Text to Video](catalog/video/video_pika_h3_flex_t2v.md) | MiniMax H3 | video | open source | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_t2v.json) |
 | [FLUX 3.1 Video: Text to Video](catalog/video/api_bfl_flux3_1_t2v.md) | FLUX 3.1 Video | video | API | 2026-12-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bfl_flux3_1_t2v.json) |
 | [Wan3.0: Reference to Video](catalog/video/api_wan3_0_r2v.md) | Wan3.0 | video | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan3_0_r2v.json) |
 | [Wan3.0: Image to Video](catalog/video/api_wan3_0_i2v.md) | Wan3.0 | video | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_wan3_0_i2v.json) |
-| [Pika H3 Flex: Reference to Video](catalog/video/video_pika_h3_flex_ref2va.md) | MiniMax H3 | video | open source | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_ref2va.json) |
-| [Pika H3 Flex: Text to Video](catalog/video/video_pika_h3_flex_t2v.md) | MiniMax H3 | video | open source | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_t2v.json) |
-| [Seedance 2.5: 3D Blockout to Video](catalog/video/api_seedance2_5_blockout_to_video.md) | Seedance 2.5 | video | API | 2026-12-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_blockout_to_video.json) |
-| [Seedance2.5 1080P: Image to Video](catalog/video/api_seedance2_5_i2v_1080p.md) | Seedance 2.5 | video | API | 2026-08-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_i2v_1080p.json) |
-| [Seedance2.5 Draft: Reference to Video](catalog/video/api_seedance2_5_draft_r2v.md) | Seedance 2.5 | video | API | 2026-09-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_r2v.json) |
 | [FastVideo FastH3: Image to Video](catalog/video/video_fastvideo_fasth3_i2v.md) | MiniMax H3 | video | open source | 2026-09-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fastvideo_fasth3_i2v.json) |
 | [FastH3 OmniRef: Reference to Video](catalog/video/video_fasth3_ominiref_r2v.md) | MiniMax H3 | video | open source | 2026-10-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_fasth3_ominiref_r2v.json) |
 | [Wan Animate 2: Motion Transfer](catalog/video/video_wan_animate2.md) | Wan Animate | video | open source | 2026-08-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_animate2.json) |
@@ -423,13 +427,13 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [LTX-2.3: Image Audio to Video](catalog/video/video_ltx2_3_ia2v.md) | LTX-2.3 | video | open source | 2026-03-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_ia2v.json) |
 | [LTX-2.5: FLF2V](catalog/video/video_ltx2_5_flf2v.md) | LTX-2.5 | video | open source | 2026-08-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_flf2v.json) |
 | [Pika H3 Flex: FL2VA](catalog/video/video_pika_h3_flex_fl2va.md) | MiniMax H3 | video | open source | 2026-10-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_pika_h3_flex_fl2va.json) |
+| [Seedance 2.5: 3D Blockout to Video](catalog/video/api_seedance2_5_blockout_to_video.md) | Seedance 2.5 | video | API | 2026-12-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_blockout_to_video.json) |
 | [Seedance2.5: Video Editing](catalog/video/api_seedance2_5_video_editing.md) | Seedance 2.5 | video | API | 2026-08-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_video_editing.json) |
 | [Seedance 1.0 Pro: Image to Video](catalog/video/api_bytedance_image_to_video.md) | Seedance1.0 Pro, ByteDance | video | API | 2025-10-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_image_to_video.json) |
 | [ByteDance OmniHuman 2.0: Talking Avatar](catalog/video/api_bytedance_omnihuman_2_0.md) | OmniHuman 2.0, ByteDance | video | API | 2026-12-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_omnihuman_2_0.json) |
 | [Seedance 2.0: Reference to Video](catalog/video/api_seedance2_0_r2v.md) | Seedance 2.0 | video | API | 2026-05-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_0_r2v.json) |
 | [Seedance 2.5: Text to Video](catalog/video/api_seedance2_5_t2v.md) | Seedance 2.5 | video | API | 2026-08-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_t2v.json) |
 | [Seedance 2.5 Flash: Text to Video](catalog/video/api_bytedance_seedance2_5_flash_t2v.md) | Seedance 2.5 | video | API | 2026-11-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_t2v.json) |
-| [Seedance 2.5 Flash: Image to Video](catalog/video/api_bytedance_seedance2_5_flash_i2v.md) | Seedance 2.5 | video | API | 2026-11-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_i2v.json) |
 | [Seedance 2.5 Flash: Reference to Video](catalog/video/api_bytedance_seedance2_5_flash_r2v.md) | Seedance 2.5 | video | API | 2026-11-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_r2v.json) |
 | [Wan 2.2 14B First-Last Frame to Video](catalog/video/video_wan2_2_14B_flf2v.md) | Wan2.2, Wan | video | open source | 2025-08-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_flf2v.json) |
 | [Wan 2.2 5B Video Generation](catalog/video/video_wan2_2_5B_ti2v.md) | Wan2.2, Wan | video | open source | 2025-07-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_5B_ti2v.json) |
@@ -629,23 +633,23 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [RTX Video Enhance: HDR](catalog/video-tools/utility_nvidia_rtx_video_enhance.md) | None | video | open source | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_nvidia_rtx_video_enhance.json) |
 | [Video Upscale: SeedVR2 3B Int8](catalog/video-tools/utility_seedvr2_3b_int8_upscale_video.md) | SeedVR2 | video | open source | 2026-07-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_3b_int8_upscale_video.json) |
 | [Video Upscale: SeedVR2](catalog/video-tools/utility_seedvr2_video_upscale.md) | SeedVR2 | video | open source | 2026-02-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_video_upscale.json) |
-| [Cast Swap: MiniMax H3 Max](catalog/video-tools/api_minimax_h3_max_recast.md) | MiniMax H3 | video | API | 2026-11-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_recast.json) |
+| [Shot Edit: LTX VFX](catalog/video-tools/api_ltx_video_shot_edit.md) | LTX-2.5 | video | API | 2026-12-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_shot_edit.json) |
 | [LTX2.3 LoRA: Video Outpainting](catalog/video-tools/template_ltx2_3_lora_video_outpainting.md) | LTX-2.3 | video | open source | 2026-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_ltx2_3_lora_video_outpainting.json) |
+| [Cast Swap: MiniMax H3 Max](catalog/video-tools/api_minimax_h3_max_recast.md) | MiniMax H3 | video | API | 2026-11-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_recast.json) |
+| [HappyWan: Video Edit](catalog/video-tools/api_happywan_video_edit.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_video_edit.json) |
 | [Recast Pro: Character Replacement](catalog/video-tools/api_fal_recast_pro.md) | Fal Recast Pro | video | API | 2026-12-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fal_recast_pro.json) |
 | [Video Remake: Viggle](catalog/video-tools/api_viggle_video_remake.md) | Viggle | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_viggle_video_remake.json) |
+| [Depth Map: Depth Anything 3](catalog/video-tools/utility_depth_anything3_video_depth_estimation.md) | Depth Anything v3 | video | open source | 2026-06-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_depth_anything3_video_depth_estimation.json) |
 | [Video Upscale: Topaz Starlight Precise 2.5](catalog/video-tools/api_topaz_starlight_precise25.md) | Topaz | video | API | 2026-03-26 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_starlight_precise25.json) |
 | [Video Upscale: Topaz Astra 2 Creative](catalog/video-tools/api_topaz_astra2.md) | Topaz | video | API | 2026-05-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_astra2.json) |
-| [Depth Map: Depth Anything 3](catalog/video-tools/utility_depth_anything3_video_depth_estimation.md) | Depth Anything v3 | video | open source | 2026-06-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_depth_anything3_video_depth_estimation.json) |
 | [Upscale: LTX VFX](catalog/video-tools/api_ltx_video_upscale.md) | LTX-2.5 | video | API | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_upscale.json) |
 | [Compositing: LTX VFX](catalog/video-tools/api_ltx_video_compositing.md) | LTX-2.5 | video | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_compositing.json) |
-| [Shot Edit: LTX VFX](catalog/video-tools/api_ltx_video_shot_edit.md) | LTX-2.5 | video | API | 2026-12-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_shot_edit.json) |
 | [Layout to Render: LTX VFX](catalog/video-tools/api_ltx_video_layout_to_render.md) | LTX-2.5 | video | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_layout_to_render.json) |
 | [AlphaGen: LTX VFX](catalog/video-tools/api_ltx_video_alpha_gen.md) | LTX-2.5 | video | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx_video_alpha_gen.json) |
-| [Flux Video Upscale](catalog/video-tools/api_flux_video_upscale.md) | FLUX | video | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_video_upscale.json) |
 | [Video Upscale: RelayVSR 2x](catalog/video-tools/utility_relayvsr_video_x2_upscale.md) | RelayVSR | video | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x2_upscale.json) |
 | [Video Upscale: RelayVSR 4x](catalog/video-tools/utility_relayvsr_video_x4_upscale.md) | RelayVSR | video | open source | 2026-11-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_relayvsr_video_x4_upscale.json) |
+| [Flux Video Upscale](catalog/video-tools/api_flux_video_upscale.md) | FLUX | video | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_flux_video_upscale.json) |
 | [HappyWan: Video Extension](catalog/video-tools/api_happywan_video_extend.md) | HappyWan | video | API | 2026-12-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_video_extend.json) |
-| [HappyWan: Video Edit](catalog/video-tools/api_happywan_video_edit.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_video_edit.json) |
 | [Video Upscale: Wan 2.2 Creative](catalog/video-tools/utility_video_upscale.md) | Wan2.2 | video | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_video_upscale.json) |
 | [Video Inpainting: VOID](catalog/video-tools/utility_void_video_inpainting.md) | VOID | video | open source | 2026-05-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_void_video_inpainting.json) |
 | [Video Segmentation: SAM3](catalog/video-tools/utility_video_segment_sam3.md) | SAM3 | video | open source | 2026-04-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_video_segment_sam3.json) |
@@ -705,7 +709,9 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | Template | Models | Output | Type | Date | JSON |
 |---|---|---|---|---|---|
 | [Fish Audio: Text to Speech](catalog/speech-voice/api_fishaudio_text_to_speech.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_text_to_speech.json) |
+| [Gemini 3.8 Flash: Text to Speech](catalog/speech-voice/api_gemini_38_flash_text_to_speech.md) | Google Gemini | audio | API | 2026-12-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_speech.json) |
 | [Fish Audio: Voice Clone to Speech](catalog/speech-voice/api_fishaudio_voice_clone_tts.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_voice_clone_tts.json) |
+| [Fish Audio Drama 3: Directed Performance](catalog/speech-voice/api_fishaudio_drama3_directed.md) | Fish Audio | audio | API | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed.json) |
 | [Eleven v4: Text to Speech](catalog/speech-voice/api_elevenlabs_v4_text_to_speech.md) | ElevenLabs | audio | API | 2026-10-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_speech.json) |
 | [Eleven v4: Text to Dialogue](catalog/speech-voice/api_elevenlabs_v4_text_to_dialogue.md) | ElevenLabs | audio | API | 2026-10-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_v4_text_to_dialogue.json) |
 | [Breeze TTS 2: Text to Speech](catalog/speech-voice/breeze_tts2_tts.md) | Breeze Blue | audio | API | 2026-11-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/breeze_tts2_tts.json) |
@@ -714,24 +720,22 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [HeyGen Voice 1.0: Voice Clone to Speech](catalog/speech-voice/api_heygen_voice_1.md) | HeyGen | audio | API | 2026-10-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1.json) |
 | [HeyGen Voice 1.0 Turbo: Voice Clone to Speech](catalog/speech-voice/api_heygen_voice_1_turbo.md) | HeyGen | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_turbo.json) |
 | [ElevenLabs: Text to Speech](catalog/speech-voice/api_elevenlabs_text_to_speech.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_speech.json) |
-| [Fish Audio S3 Pro: Text to Speech](catalog/speech-voice/api_fishaudio_s3_pro_text_to_speech.md) | Fish Audio | audio | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech.json) |
-| [Fish Audio Transcribe 2 Pro: Speech to Text](catalog/speech-voice/api_fishaudio_transcribe_2_pro.md) | Fish Audio | audio | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_transcribe_2_pro.json) |
 | [Chatter Box: Multilingual Text-to-Speech with Voice Cloning](catalog/speech-voice/audio-chatterbox_tts_multilingual.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual.json) |
 | [Chatter Box: Voice Cloning with TTS](catalog/speech-voice/audio-chatterbox_tts.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts.json) |
+| [Fish Audio S3 Pro: Text to Speech](catalog/speech-voice/api_fishaudio_s3_pro_text_to_speech.md) | Fish Audio | audio | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_s3_pro_text_to_speech.json) |
+| [Fish Audio Transcribe 2 Pro: Speech to Text](catalog/speech-voice/api_fishaudio_transcribe_2_pro.md) | Fish Audio | audio | API | 2026-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_transcribe_2_pro.json) |
 | [ElevenLabs: Text to Dialogue](catalog/speech-voice/api_elevenlabs_text_to_dialogue.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_text_to_dialogue.json) |
 | [ElevenLabs: Speech to Speech](catalog/speech-voice/api_elevenlabs_speech_to_speech.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_speech_to_speech.json) |
 | [HeyGen Voice 1.0: Instant Clone TTS](catalog/speech-voice/api_heygen_voice_1_instant_clone.md) | HeyGen Voice 1.0 | audio | API | 2026-11-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_voice_1_instant_clone.json) |
 | [ElevenLabs: Voice Isolation](catalog/speech-voice/api_elevenlabs_voice_isolation.md) | ElevenLabs | audio | API | 2026-02-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenlabs_voice_isolation.json) |
-| [VEED Clean Audio: Speech Cleanup](catalog/speech-voice/api_veed_clean_audio.md) | VEED | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio.json) |
-| [HeyGen: Text to Speech](catalog/speech-voice/api_heygen_text_to_speech.md) | HeyGen | audio | API | 2026-07-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_text_to_speech.json) |
 | [Chatter Box: Multi-Speaker Conversation with Cloned Voices](catalog/speech-voice/audio-chatterbox_tts_dialog.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_dialog.json) |
 | [Chatter Box: Voice Cloning Audio Conversion](catalog/speech-voice/audio-chatterbox_vc.md) | Chatter Box | audio | open source | 2026-01-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc.json) |
+| [VEED Clean Audio: Speech Cleanup](catalog/speech-voice/api_veed_clean_audio.md) | VEED | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_clean_audio.json) |
+| [HeyGen: Text to Speech](catalog/speech-voice/api_heygen_text_to_speech.md) | HeyGen | audio | API | 2026-07-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_heygen_text_to_speech.json) |
 | [Fish Audio Drama 3: Two-Speaker Dialogue](catalog/speech-voice/api_fishaudio_drama3_dialogue.md) | Fish Audio | audio | API | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_dialogue.json) |
 | [Fish Audio: Speech to Text](catalog/speech-voice/api_fishaudio_speech_to_text.md) | Fish Audio | audio | API | 2026-08-31 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_speech_to_text.json) |
 | [ElevenLabs: Speech to text](catalog/speech-voice/api_elevenLabs_speech_to_text.md) | ElevenLabs | audio | API | 2026-02-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_elevenLabs_speech_to_text.json) |
-| [Gemini 3.8 Flash: Text to Speech](catalog/speech-voice/api_gemini_38_flash_text_to_speech.md) | Google Gemini | audio | API | 2026-12-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_speech.json) |
 | [Gemini 3.8 Flash: Text to Dialog](catalog/speech-voice/api_gemini_38_flash_text_to_dialog.md) | Google Gemini | audio | API | 2026-12-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_38_flash_text_to_dialog.json) |
-| [Fish Audio Drama 3: Directed Performance](catalog/speech-voice/api_fishaudio_drama3_directed.md) | Fish Audio | audio | API | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fishaudio_drama3_directed.json) |
 | [Seed Audio 1.5: Text + Audio to Audio](catalog/speech-voice/api_bytedance_seed_audio1_5_ta2a.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_ta2a.json) |
 | [Seed Audio 1.0: Text + Audio to Audio](catalog/speech-voice/api_bytedance_seed_audio1_0_ta2a.md) | Seed Audio 1.0 | audio | API | 2026-07-06 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_0_ta2a.json) |
 | [Seed Audio 1.5: Text to Audio](catalog/speech-voice/api_bytedance_seed_audio1_5_t2a.md) | Seed Audio 1.5 | audio | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seed_audio1_5_t2a.json) |
@@ -866,22 +870,25 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-vector"></a>
 
-### Vector (10)
+### Vector (13)
 
 [Gallery with thumbnails](catalog/vector/README.md)
 
 | Template | Models | Output | Type | Date | JSON |
 |---|---|---|---|---|---|
 | [Ideogram Vector 1: Image to SVG](catalog/vector/api_ideogram_vector_1_image_to_svg.md) | Ideogram | image | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_image_to_svg.json) |
-| [GPT Image 2.6 Sunburst: Vector SVG](catalog/vector/api_openai_gpt_image_26_sunburst_svg.md) | GPT Image 2.6 | image | API | 2026-11-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_svg.json) |
+| [Ideogram Vector 1: Text to SVG](catalog/vector/api_ideogram_vector_1_text_to_svg.md) | Ideogram | image | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_text_to_svg.json) |
 | [Recraft 4.1: Text to Vector](catalog/vector/api_recraft_v4_1_text_to_vector.md) | Recraft | image | API | 2026-07-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_v4_1_text_to_vector.json) |
 | [Recraft: Vector Generation](catalog/vector/api_recraft_vector_gen.md) | Recraft | image | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_vector_gen.json) |
 | [Recraft v4: Text to Vector](catalog/vector/api_recraft_v4_text_to_vector.md) | Recraft | image | API | 2026-02-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_v4_text_to_vector.json) |
-| [Arrow2: Image to SVG](catalog/vector/api_quiver_arrow2_image_to_svg.md) | Quiver | image | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow2_image_to_svg.json) |
+| [Arrow 2.5: Image to SVG](catalog/vector/api_quiver_arrow25_image_to_svg.md) | Quiver | image | API | 2026-12-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow25_image_to_svg.json) |
+| [Arrow 2.5: Text to SVG](catalog/vector/api_quiver_arrow25_text_to_svg.md) | Quiver | image | API | 2026-12-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow25_text_to_svg.json) |
+| [Arrow 2.5: Icon Set](catalog/vector/api_quiver_icon_set.md) | Quiver | image | API | 2026-12-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_icon_set.json) |
 | [Arrow 2: Image to SVG](catalog/vector/api_quiver_image_to_svg.md) | Quiver | image | API | 2026-03-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_image_to_svg.json) |
-| [Arrow2: Text to SVG](catalog/vector/api_quiver_arrow2_text_to_svg.md) | Quiver | image | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow2_text_to_svg.json) |
 | [Arrow 2: Text to SVG](catalog/vector/api_quiver_text_to_svg.md) | Quiver | image | API | 2026-03-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_text_to_svg.json) |
-| [Ideogram Vector 1: Text to SVG](catalog/vector/api_ideogram_vector_1_text_to_svg.md) | Ideogram | image | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_vector_1_text_to_svg.json) |
+| [Arrow2: Image to SVG](catalog/vector/api_quiver_arrow2_image_to_svg.md) | Quiver | image | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow2_image_to_svg.json) |
+| [Arrow2: Text to SVG](catalog/vector/api_quiver_arrow2_text_to_svg.md) | Quiver | image | API | 2026-09-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow2_text_to_svg.json) |
+| [GPT Image 2.6 Sunburst: Vector SVG](catalog/vector/api_openai_gpt_image_26_sunburst_svg.md) | GPT Image 2.6 | image | API | 2026-11-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_26_sunburst_svg.json) |
 
 [↑ Top](#categories)
 

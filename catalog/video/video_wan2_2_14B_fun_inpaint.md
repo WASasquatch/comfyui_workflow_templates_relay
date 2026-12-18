@@ -130,7 +130,7 @@ ComfyUI/
 │   │   └─── wan2.2_fun_inpaint_low_noise_14B_fp8_scaled.safetensors
 │   ├───📂 loras/
 │   │   ├─── wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors
-│   │   └─── wan2.2_i2v_lightx2v_4steps_lora_v1_low_noise.safetensors
+│   │   └─── wan2.2_i2v_lightx2v_4steps_lora_v1_high_noise.safetensors
 │   ├───📂 text_encoders/
 │   │   └─── umt5_xxl_fp8_e4m3fn_scaled.safetensors 
 │   └───📂 vae/

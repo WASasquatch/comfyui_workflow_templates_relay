@@ -108,7 +108,7 @@ ComfyUI/
 │   ├── diffusion_models/
 │   │   └─── lotus-depth-d-v1-1.safetensors
 │   └── vae/
-│       └──  lvae-ft-mse-840000-ema-pruned.safetensors
+│       └──  vae-ft-mse-840000-ema-pruned.safetensors
 ```
 
 </details>

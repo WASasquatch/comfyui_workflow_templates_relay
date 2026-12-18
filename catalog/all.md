@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-860 templates.
+867 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -47,6 +47,9 @@
 | [Apply Glitch And Distortion Effects](image/templates_purz_image_glitch.md) | Image | image | None | Image, Image Edit | 2026-03-19 | open source |
 | [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) | Brand & Design | image | Gemini3 Pro Image Preview, Nano Banana Pro, Google, ByteDance, Seedance | API, Brand Design, Image to Video | 2025-12-11 | API |
 | [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) | Brand & Design | image | Gemini3 Pro Image Preview, Nano Banana Pro, Google, ByteDance, Seedance | API, Brand Design, Image to Video, FLF2V | 2025-12-03 | API |
+| [Arrow 2.5: Icon Set](vector/api_quiver_icon_set.md) | Vector | image | Quiver | API, Vector | 2026-12-17 | API |
+| [Arrow 2.5: Image to SVG](vector/api_quiver_arrow25_image_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-12-17 | API |
+| [Arrow 2.5: Text to SVG](vector/api_quiver_arrow25_text_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-12-17 | API |
 | [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-03-23 | API |
 | [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-03-23 | API |
 | [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) | Vector | image | Quiver | API, Vector | 2026-09-23 | API |
@@ -692,6 +695,10 @@
 | [Seedance 2.5: FLF2V](video/api_seedance2_5_flf2v.md) | Video | video | Seedance 2.5 | API, FLF2V | 2026-08-07 | API |
 | [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-08-07 | API |
 | [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) | Video | video | Seedance 2.5 | API, Text to Video | 2026-08-07 | API |
+| [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) | Video | video | Seedance 2.6 | API, Image to Video | 2026-12-18 | API |
+| [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) | Video | video | Seedance 2.6 | API, Reference to Video | 2026-12-18 | API |
+| [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) | Video | video | Seedance 2.6 | API, Text to Video | 2026-12-18 | API |
+| [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) | Video | video | Seedance 2.6 | API, Video Edit | 2026-12-18 | API |
 | [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) | Video | video | Seedance1.0 Pro, ByteDance | API, FLF2V, Video | 2025-10-06 | API |
 | [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) | Video | video | Seedance1.0 Pro, ByteDance | Video, API, Text to Video | 2025-10-06 | API |
 | [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) | Video | video | Seedance 2.0 | API, Image to Video, Reference to Video | 2026-06-30 | API |

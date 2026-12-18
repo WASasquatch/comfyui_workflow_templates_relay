@@ -1,6 +1,6 @@
 # ComfyUI workflow template catalog
 
-Generated from [`Comfy-Org/workflow_templates@e52633b`](https://github.com/Comfy-Org/workflow_templates/tree/e52633be89a8079ed74e1bfe9b5226accfa2e00f/templates) (upstream commit 2026-12-18).
+Generated from [`Comfy-Org/workflow_templates@b6cb76f`](https://github.com/Comfy-Org/workflow_templates/tree/b6cb76fd3a58c9ef8d7e8884cb8b32e3507623b9/templates) (upstream commit 2026-12-19).
 
 ## Categories
 
@@ -8,12 +8,12 @@ Generated from [`Comfy-Org/workflow_templates@e52633b`](https://github.com/Comfy
 |---|---|---|---|
 | Foundation | [Image](image/README.md) | 241 | image |
 | Foundation | [Image Tools](image-tools/README.md) | 62 | image |
-| Foundation | [Video](video/README.md) | 240 | video |
+| Foundation | [Video](video/README.md) | 244 | video |
 | Foundation | [Video Tools](video-tools/README.md) | 67 | video |
 | Foundation | [Speech & Voice](speech-voice/README.md) | 35 | audio |
 | Foundation | [Music & SFX](music-sfx/README.md) | 27 | audio |
 | Foundation | [3D & Textures](3d-textures/README.md) | 73 | 3d |
-| Foundation | [Vector](vector/README.md) | 10 | image |
+| Foundation | [Vector](vector/README.md) | 13 | image |
 | Foundation | [LLM](llm/README.md) | 25 | llm |
 | Foundation | [Node Basics](node-basics/README.md) | 7 | image |
 | Applied | [Product & Ads](product-ads/README.md) | 24 | image |
