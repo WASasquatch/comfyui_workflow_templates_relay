@@ -63,7 +63,7 @@
 **Input Assets** 
 - [sloth_bullfight.mp4](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/sloth_bullfight.mp4)
 
-This template extends an existing video forward or backward for a new segment (default 5 seconds). The model keeps the character, scene, aspect ratio, and overall style consistent with your source footage. Only the new segment is generated; the source video is not included in the output.
+For a forward extension, Trim Video starts at -5 seconds so Seedance sees the end of your clip. One save gives the new segment, the other appends it to the full source. To extend backward, set the start to 0, ask to extend backward and put the new segment first in both picture and audio joins.
 
 **How to write the prompt:**
 
