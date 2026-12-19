@@ -96,6 +96,10 @@ Turbo may oversaturate some portraits.
 
 - [Hugging Face:Comfy-Org/SenseNova-U1](https://huggingface.co/Comfy-Org/SenseNova-U1)
 
+### Alternative Repos
+
+- [ModelScope:Comfy-Org/SenseNova-U1](https://modelscope.cn/models/Comfy-Org/SenseNova-U1)
+
 **checkpoints**
 
 - [sensenova_u1.6_8b_mot_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/checkpoints/sensenova_u1.6_8b_mot_int8_convrot.safetensors)
@@ -107,7 +111,6 @@ Turbo may oversaturate some portraits.
 **text_encoders**
 
 - PE Model: [qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/SenseNova-U1/resolve/main/text_encoders/qwen3.5_9b_sensenova_u1.6_pe_t2i_int8_convrot.safetensors) (9.09 GB)
-
 
 ## Model Storage Location
 

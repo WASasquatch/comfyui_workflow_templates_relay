@@ -57,11 +57,12 @@
 | `ComfySwitchNode` | 3 | comfy-core |
 | `MoGeRender` | 3 | comfy-core |
 | `PrimitiveInt` | 3 | comfy-core |
-| `CLIPTextEncode` | 2 | comfy-core |
 | `ComfyMathExpression` | 2 | comfy-core |
 | `GetImageSize` | 2 | comfy-core |
 | `MarkdownNote` | 2 |  |
 | `CheckpointLoaderSimple` | 1 | comfy-core |
+| `CLIPTextEncode` | 1 | comfy-core |
+| `ConditioningZeroOut` | 1 | comfy-core |
 | `CreateVideo` | 1 | comfy-core |
 | `EmptyLTXVLatentVideo` | 1 | comfy-core |
 | `GetICLoRAParameters` | 1 | comfy-core |

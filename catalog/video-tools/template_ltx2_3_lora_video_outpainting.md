@@ -62,13 +62,14 @@
 | `ComfyMathExpression` | 3 |  |
 | `ResizeImageMaskNode` | 3 | comfy-core |
 | `VHS_VideoCombine` | 3 | comfyui-videohelpersuite |
-| `CLIPTextEncode` | 2 | comfy-core |
 | `Float32ColorCorrect` | 2 |  |
 | `LoraLoaderModelOnly` | 2 | comfy-core |
 | `PrimitiveInt` | 2 |  |
 | `CFGGuider` | 1 | comfy-core |
 | `CheckpointLoaderSimple` | 1 | comfy-core |
+| `CLIPTextEncode` | 1 | comfy-core |
 | `CM_FloatToInt` | 1 | ComfyMath |
+| `ConditioningZeroOut` | 1 | comfy-core |
 | `EmptyLTXVLatentVideo` | 1 | comfy-core |
 | `GetImageSize` | 1 | comfy-core |
 | `ImageConcanate` | 1 | comfyui-kjnodes |

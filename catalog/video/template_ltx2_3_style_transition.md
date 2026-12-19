@@ -53,7 +53,6 @@
 | Node | Count | Pack |
 |---|---|---|
 | `PrimitiveInt` | 4 | comfy-core |
-| `CLIPTextEncode` | 2 | comfy-core |
 | `ComfyMathExpression` | 2 | comfy-core |
 | `LoadImage` | 2 | comfy-core |
 | `LTXVAddGuide` | 2 | comfy-core |
@@ -62,6 +61,8 @@
 | `ResizeImageMaskNode` | 2 | comfy-core |
 | `CFGGuider` | 1 | comfy-core |
 | `CheckpointLoaderSimple` | 1 | comfy-core |
+| `CLIPTextEncode` | 1 | comfy-core |
+| `ConditioningZeroOut` | 1 | comfy-core |
 | `CreateVideo` | 1 | comfy-core |
 | `EmptyLTXVLatentVideo` | 1 | comfy-core |
 | `GetImageSize` | 1 | comfy-core |

@@ -59,7 +59,6 @@
 | `GetVideoComponents` | 4 | comfy-core |
 | `ComfyMathExpression` | 3 | comfy-core |
 | `CFGGuider` | 2 | comfy-core |
-| `CLIPTextEncode` | 2 | comfy-core |
 | `CreateVideo` | 2 | comfy-core |
 | `KSamplerSelect` | 2 | comfy-core |
 | `LTXAddVideoICLoRAGuide` | 2 | ComfyUI-LTXVideo |
@@ -73,6 +72,8 @@
 | `SamplerCustomAdvanced` | 2 | comfy-core |
 | `SaveVideo` | 2 | comfy-core |
 | `CheckpointLoaderSimple` | 1 | comfy-core |
+| `CLIPTextEncode` | 1 | comfy-core |
+| `ConditioningZeroOut` | 1 | comfy-core |
 | `EmptyLTXVLatentVideo` | 1 | comfy-core |
 | `GetImageSize` | 1 |  |
 | `GetImageSizeAndCount` | 1 | comfyui-kjnodes |

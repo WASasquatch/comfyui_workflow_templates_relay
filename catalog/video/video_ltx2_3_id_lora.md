@@ -58,7 +58,6 @@
 | `MarkdownNote` | 3 |  |
 | `PrimitiveInt` | 3 | comfy-core |
 | `CFGGuider` | 2 | comfy-core |
-| `CLIPTextEncode` | 2 | comfy-core |
 | `KSamplerSelect` | 2 | comfy-core |
 | `LoraLoaderModelOnly` | 2 | comfy-core |
 | `LTXVConcatAVLatent` | 2 | comfy-core |
@@ -69,6 +68,8 @@
 | `ResizeImageMaskNode` | 2 | comfy-core |
 | `SamplerCustomAdvanced` | 2 | comfy-core |
 | `CheckpointLoaderSimple` | 1 | comfy-core |
+| `CLIPTextEncode` | 1 | comfy-core |
+| `ConditioningZeroOut` | 1 | comfy-core |
 | `CreateVideo` | 1 | comfy-core |
 | `EmptyLTXVLatentVideo` | 1 | comfy-core |
 | `LatentUpscaleModelLoader` | 1 | comfy-core |

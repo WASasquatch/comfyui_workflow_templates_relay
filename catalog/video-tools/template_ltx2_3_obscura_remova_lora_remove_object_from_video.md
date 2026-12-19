@@ -59,13 +59,14 @@
 
 | Node | Count | Pack |
 |---|---|---|
-| `CLIPTextEncode` | 2 | comfy-core |
 | `CreateVideo` | 2 | comfy-core |
 | `LoraLoaderModelOnly` | 2 | comfy-core |
 | `SaveVideo` | 2 | comfy-core |
 | `VAELoaderKJ` | 2 | comfyui-kjnodes |
+| `CLIPTextEncode` | 1 | comfy-core |
 | `ComfyMathExpression` | 1 | comfy-core |
 | `ComfyNumberConvert` | 1 | comfy-core |
+| `ConditioningZeroOut` | 1 | comfy-core |
 | `DualCLIPLoader` | 1 | comfy-core |
 | `EmptyLTXVLatentVideo` | 1 | comfy-core |
 | `GetImageSize` | 1 | comfy-core |

@@ -53,13 +53,14 @@
 | Node | Count | Pack |
 |---|---|---|
 | `PrimitiveInt` | 5 | comfy-core |
-| `CLIPTextEncode` | 2 | comfy-core |
 | `ComfyMathExpression` | 2 | comfy-core |
 | `GetImageSize` | 2 |  |
 | `MarkdownNote` | 2 |  |
 | `PrimitiveBoolean` | 2 | comfy-core |
 | `CheckpointLoaderSimple` | 1 | comfy-core |
+| `CLIPTextEncode` | 1 | comfy-core |
 | `ComfySwitchNode` | 1 | comfy-core |
+| `ConditioningZeroOut` | 1 | comfy-core |
 | `CreateVideo` | 1 | comfy-core |
 | `EmptyImage` | 1 |  |
 | `EmptyLTXVLatentVideo` | 1 | comfy-core |
@@ -193,7 +194,6 @@ From the model card:
 - Guidance scale: **4.0**
 - Resolution & frames: **768×448**, **121 frames**, **24 fps** (the trained bucket — best results here)
 - Prompting: use the two-part `Reference sheet: … / Generated video: …` structure. The `Reference sheet:` text should describe the panels present; the `Generated video:` text drives the action.
-- Suggested negative prompt: `worst quality, inconsistent motion, blurry, jittery, distorted`
 - Validation used spatiotemporal guidance (STG, mode `stg_v`, block 29, scale 1.0), which can help motion stability.
 
 ### Tips & Troubleshooting
