@@ -6,28 +6,28 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 547 |
+| [API](#api) | 556 |
 | [Video](#video) | 162 |
 | [Image Edit](#image-edit) | 133 |
 | [Text to Image](#text-to-image) | 126 |
 | [Image](#image) | 123 |
-| [Image to Video](#image-to-video) | 103 |
+| [Image to Video](#image-to-video) | 104 |
 | [3D](#3d) | 71 |
-| [Text to Video](#text-to-video) | 68 |
-| [Int8](#int8) | 58 |
+| [Text to Video](#text-to-video) | 69 |
+| [Int8](#int8) | 59 |
 | [Image to 3D](#image-to-3d) | 44 |
-| [Video Edit](#video-edit) | 40 |
+| [Video Edit](#video-edit) | 42 |
 | [Audio](#audio) | 38 |
+| [Reference to Video](#reference-to-video) | 33 |
 | [Image Upscale](#image-upscale) | 32 |
-| [Reference to Video](#reference-to-video) | 32 |
 | [FLF2V](#flf2v) | 29 |
 | [ControlNet](#controlnet) | 26 |
 | [Lip Sync](#lip-sync) | 20 |
 | [Text Generation](#text-generation) | 19 |
 | [LoRA](#lora) | 17 |
 | [Text to Audio](#text-to-audio) | 16 |
+| [Video Upscale](#video-upscale) | 16 |
 | [Vector](#vector) | 14 |
-| [Video Upscale](#video-upscale) | 14 |
 | [Outpainting](#outpainting) | 13 |
 | [Remove Background](#remove-background) | 13 |
 | [Text to 3D](#text-to-3d) | 13 |
@@ -37,18 +37,18 @@ Tags as declared in `index.json`.
 | [Voice Cloning](#voice-cloning) | 11 |
 | [Audio Editing](#audio-editing) | 10 |
 | [Character Reference](#character-reference) | 10 |
+| [Character Replacement](#character-replacement) | 10 |
 | [Style Reference](#style-reference) | 10 |
 | [Text to Music](#text-to-music) | 10 |
-| [Character Replacement](#character-replacement) | 9 |
 | [Music](#music) | 9 |
+| [Video to Video](#video-to-video) | 9 |
 | [Relight](#relight) | 8 |
 | [Anime](#anime) | 7 |
 | [Brand Design](#brand-design) | 7 |
 | [Style Transfer](#style-transfer) | 7 |
 | [TTS](#tts) | 7 |
+| [Video Extend](#video-extend) | 7 |
 | [LLM](#llm) | 6 |
-| [Video Extend](#video-extend) | 6 |
-| [Video to Video](#video-to-video) | 6 |
 | [3D Texturing](#3d-texturing) | 5 |
 | [Audio to Video](#audio-to-video) | 5 |
 | [Portrait](#portrait) | 5 |
@@ -94,12 +94,12 @@ Tags as declared in `index.json`.
 - [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) — Brand & Design
 - [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) — Characters & Avatars
 - [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) — Product & Ads
+- [8-bit → 10-bit SDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_10bit.md) — Video Tools
 - [ACE-Step 1.5 AI Lyric Song Generation](music-sfx/audio_ace_step_1_5_split_llm.md) — Music & SFX
 - [Add Color to Line Art Illustration](image/templates-color_illustration.md) — Image
 - [Add Product to Character’s Hand, AI UGC](product-ads/templates-subject_holding_product.app.md) — Product & Ads
 - [AIrt MAchIne (API version)](video/templates_mjm_airt_machine_api.md) — Video
 - [AlphaGen: LTX VFX](video-tools/api_ltx_video_alpha_gen.md) — Video Tools
-- [Anthropic Claude](llm/api_anthropic_claude.md) — LLM
 - [Any Image → Any Aspect Ratio](image-tools/template_sirolim_any_aspect_ratio_nb2.md) — Image Tools
 - [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) — Brand & Design
 - [Apply Texture to Logo](brand-design/templates-textured_logotype-v2.1.md) — Brand & Design
@@ -129,11 +129,12 @@ Tags as declared in `index.json`.
 - [Character Turnaround Sheet Generator](image/api_google_nano_banana_create_turnaround_sheet.md) — Image
 - [Character × 4 Scene Explorer](characters-avatars/templates-split_stack.md) — Characters & Avatars
 - [Clarity AI: Crystal Video Upscaler](video-tools/api_clarity_ai_crystal_video_upscale.md) — Video Tools
+- [Claude Opus 5.6: Image Analysis](llm/api_anthropic_claude.md) — LLM
+- [Claude Sonnet 5.6: Image to Prompt](llm/api_anthropic_claude_sonnet5.md) — LLM
 - [Claude: Fable 5](llm/api_anthropic_claude_fable5.md) — LLM
 - [Claude: Fable 5.1](llm/api_anthropic_claude_fable5_1.md) — LLM
 - [Claude: Opus 5](llm/api_anthropic_claude_opus_5.md) — LLM
 - [Claude: Opus 5.5](llm/api_anthropic_claude_opus_5_5.md) — LLM
-- [Claude: Sonnet 5](llm/api_anthropic_claude_sonnet5.md) — LLM
 - [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
 - [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
 - [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) — Characters & Avatars
@@ -183,7 +184,8 @@ Tags as declared in `index.json`.
 - [Game Asset Style Transfer Sprite Generator](brand-design/templates_3d_match_game_art_style.app.md) — Brand & Design
 - [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) — Speech & Voice
 - [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) — Speech & Voice
-- [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
+- [Gemini Decision 2: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
+- [Gemini Helium: Video and Audio Analysis](llm/api_google_gemini.md) — LLM
 - [Gemini Omni 1.1 Flash: Image to Video](video/api_google_gemini_omni_flash_1_1_i2v.md) — Video
 - [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) — Video
 - [Gemini Omni 1.1 Flash: Text to Video](video/api_google_gemini_omni_flash_1_1_t2v.md) — Video
@@ -200,7 +202,6 @@ Tags as declared in `index.json`.
 - [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
 - [Generate Realistic Variations](image/templates_rob_realistic_2k_images_quick_variations.app.md) — Image
 - [Generate UGC Video With Voice Clone](product-ads/template_image_speech_to_video.md) — Product & Ads
-- [Google Gemini](llm/api_google_gemini.md) — LLM
 - [Google: Gemini 4 Hydrogen](llm/api_google_gemini_4_hydrogen.md) — LLM
 - [GPT Image 2.5 Flare: Image Edit](image/api_openai_gpt_image_25_flare_image_edit.md) — Image
 - [GPT Image 2.5 Flare: Text to Image](image/api_openai_gpt_image_25_flare_t2i.md) — Image
@@ -218,6 +219,7 @@ Tags as declared in `index.json`.
 - [GPT-5.6 Terra](llm/api_openrouter_gpt5_6_terra.md) — LLM
 - [GPT-5.6: Sol](llm/api_openrouter_gpt5_6_sol.md) — LLM
 - [GPT-6 Astra](llm/api_openai_gpt6_astra.md) — LLM
+- [GPT-6.3 Astra: Prompt Enhancement](llm/api_openai_chat.md) — LLM
 - [Graphic Design Recomposer](brand-design/template_graphic_color_remixer.md) — Brand & Design
 - [Graphic Design Recomposer](brand-design/templates_graphic_design_recomposer.md) — Brand & Design
 - [Green Screen: Bria](video-tools/api_bria_video_green_screen.md) — Video Tools
@@ -422,7 +424,6 @@ Tags as declared in `index.json`.
 - [Nano Banana Pro](image/api_nano_banana_pro.md) — Image
 - [Object Removal: Bria Eraser](image-tools/api_bria_eraser.md) — Image Tools
 - [Object Removal: Flux](image-tools/api_flux_erase_image.md) — Image Tools
-- [OpenAI: ChatGPT](llm/api_openai_chat.md) — LLM
 - [OpenRouter LLM](llm/api_openrouter_llm.md) — LLM
 - [Outfit Application for Character Portraits](product-ads/template_eric_seedance_5_subject_and_outfit_combine.md) — Product & Ads
 - [Outpaint to Any Aspect Ratio - Nano Banana Pro](image-tools/template_outpaint_to_any_aspect_ratio_nano_banana_pro.md) — Image Tools
@@ -492,6 +493,7 @@ Tags as declared in `index.json`.
 - [Runway: Reference to Image](image/api_runway_reference_to_image.md) — Image
 - [Runway: Text to Image](image/api_runway_text_to_image.md) — Image
 - [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) — Video Tools
+- [SDR → HDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_hdr.md) — Video Tools
 - [Seed Audio 1.0: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_0_ta2a.md) — Speech & Voice
 - [Seed Audio 1.0: Text + Image to Audio](speech-voice/api_bytedance_seed_audio1_0_ti2a.md) — Speech & Voice
 - [Seed Audio 1.0: Text to Audio](speech-voice/api_bytedance_seed_audio1_0_t2a.md) — Speech & Voice
@@ -517,10 +519,15 @@ Tags as declared in `index.json`.
 - [Seedance 2.5: FLF2V](video/api_seedance2_5_flf2v.md) — Video
 - [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
 - [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) — Video
+- [Seedance 2.6 Flash: Image to Video](video/api_seedance2_6_flash_i2v.md) — Video
+- [Seedance 2.6 Flash: Reference to Video](video/api_seedance2_6_flash_r2v.md) — Video
+- [Seedance 2.6 Flash: Text to Video](video/api_seedance2_6_flash_t2v.md) — Video
+- [Seedance 2.6 Flash: Video Editing](video-tools/api_seedance2_6_flash_video_editing.md) — Video Tools
 - [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) — Video
 - [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) — Video
 - [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) — Video
 - [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
+- [Seedance 2.6: Video Extend](video-tools/api_seedance2_6_video_extend.md) — Video Tools
 - [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) — Video
 - [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
 - [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
@@ -601,8 +608,10 @@ Tags as declared in `index.json`.
 - [Video Upscale: Pruna P-Video](video-tools/api_pruna_p_video_upscale.md) — Video Tools
 - [Video Upscale: Real-ESRGAN](video-tools/utility-gan_upscaler.md) — Video Tools
 - [Video Upscale: Topaz Astra 2 Creative](video-tools/api_topaz_astra2.md) — Video Tools
-- [Video Upscale: Topaz Astra Fast](video-tools/api_topaz_video_enhance.md) — Video Tools
-- [Video Upscale: Topaz Starlight Precise 2.5](video-tools/api_topaz_starlight_precise25.md) — Video Tools
+- [Video Upscale: Topaz Starlight 2.7](video-tools/api_topaz_starlight27.md) — Video Tools
+- [Video Upscale: Topaz Starlight 2.7 (Action)](video-tools/api_topaz_starlight_precise25.md) — Video Tools
+- [Video Upscale: Topaz Starlight Fast 3](video-tools/api_topaz_starlight_fast3.md) — Video Tools
+- [Video Upscale: Topaz Starlight Fast 3 (Portraits)](video-tools/api_topaz_video_enhance.md) — Video Tools
 - [Video Upscale: WaveSpeed FlashVSR](video-tools/api_wavespeed_flshvsr_video_upscale.md) — Video Tools
 - [Vidu Q1: Image to Video](video/api_vidu_image_to_video.md) — Video
 - [Vidu Q1: Reference to Video](video/api_vidu_reference_to_video.md) — Video
@@ -1115,7 +1124,7 @@ Tags as declared in `index.json`.
 - [FLUX.2 Dev Text to Image](image/image_flux2_text_to_image.md) — Image
 - [FLUX.2 Klein KV: Image Edit](image/image_flux2_klein_9b_kv_image_edit.md) — Image
 - [FLUX.2 Pro](image/api_flux2.md) — Image
-- [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
+- [Gemini Decision 2: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
 - [Generate Realistic Variations](image/templates_rob_realistic_2k_images_quick_variations.app.md) — Image
 - [GPT Image 2.6 Flare: Animated GIF Loop](image/api_openai_gpt_image_26_flare_gif.md) — Image
 - [Graphic Design Recomposer](brand-design/template_graphic_color_remixer.md) — Brand & Design
@@ -1276,6 +1285,7 @@ Tags as declared in `index.json`.
 - [Seedance 2.0: Reference to Video](video/api_seedance2_0_r2v.md) — Video
 - [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
 - [Seedance 2.5 Flash: Image to Video](video/api_bytedance_seedance2_5_flash_i2v.md) — Video
+- [Seedance 2.6 Flash: Image to Video](video/api_seedance2_6_flash_i2v.md) — Video
 - [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) — Video
 - [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
 - [Seedance2.5 1080P: Image to Video](video/api_seedance2_5_i2v_1080p.md) — Video
@@ -1436,6 +1446,7 @@ Tags as declared in `index.json`.
 - [Seedance 2.0: Text to Video](video/api_seedance2_0_t2v.md) — Video
 - [Seedance 2.5 Flash: Text to Video](video/api_bytedance_seedance2_5_flash_t2v.md) — Video
 - [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) — Video
+- [Seedance 2.6 Flash: Text to Video](video/api_seedance2_6_flash_t2v.md) — Video
 - [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) — Video
 - [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) — Video
 - [Seedance2.5 1080P: Text to Video](video/api_seedance2_5_t2v_1080p.md) — Video
@@ -1495,6 +1506,7 @@ Tags as declared in `index.json`.
 - [MiniMax H3: Reference to Video](video/video_minimax_h3_r2v.md) — Video
 - [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) — Image
 - [MiniMax H3: Text to Video](video/video_minimax_h3_t2v.md) — Video
+- [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) — Characters & Avatars
 - [P-H3-Image: Image Edit](image/image_p_h3_image_edit.md) — Image
 - [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) — Image
 - [Pixal3D & TRELLIS.2: Image to Model](3d-textures/3d_pixal3d_trellis2_image_to_model.md) — 3D & Textures
@@ -1589,6 +1601,7 @@ Tags as declared in `index.json`.
 - [Kling O1: Video Edit](video/api_kling_omni_edit_video.md) — Video
 - [Kling O3: Video Edit](video/api_kling_o3_video_edit.md) — Video
 - [Luma Ray 3.2: Video Edit](video/api_luma_ray3_2_video_edit.md) — Video
+- [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) — Characters & Avatars
 - [Muse Video 2.0: Video Editing](video/api_meta_muse_video_2_edit.md) — Video
 - [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) — Video Tools
 - [Remove Object from Video - LTX 2.3 Obscura Remova LoRA](video-tools/template_ltx2_3_obscura_remova_lora_remove_object_from_video.md) — Video Tools
@@ -1597,6 +1610,7 @@ Tags as declared in `index.json`.
 - [Replace Background: Bria](video-tools/api_bria_video_replace_background.md) — Video Tools
 - [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
 - [Runway Aleph2: Video Edit](video/api_runway_aleph2_video_edit.md) — Video
+- [Seedance 2.6 Flash: Video Editing](video-tools/api_seedance2_6_flash_video_editing.md) — Video Tools
 - [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
 - [Seedance2.5: Video Editing](video/api_seedance2_5_video_editing.md) — Video
 - [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
@@ -1655,6 +1669,44 @@ Tags as declared in `index.json`.
 - [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
 
+<a id="reference-to-video"></a>
+
+## Reference to Video
+
+- [Creatify Boreal-H3: Reference to Video](video/api_creatify_boreal_h3_reference_to_video.md) — Video
+- [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) — Video
+- [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) — Video
+- [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) — Video
+- [Gemini Omni 1.2 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_2_r2v.md) — Video
+- [HappyHorse 1.1: Reference to Video](video/api_happyhorse1_1_r2v.md) — Video
+- [HappyHorse: Reference to Video](video/api_happyhorse1_0_r2v.md) — Video
+- [HappyWan: Reference to Video](video/api_happywan_r2v.md) — Video
+- [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) — Characters & Avatars
+- [Kling 4.0: Reference to Video](video/api_kling4_r2v.md) — Video
+- [LTX-2.3 IC-LoRA: Reference Sheet Control](characters-avatars/template_ltx2_3_ic_lora_ingredients.md) — Characters & Avatars
+- [MAGI-2: Reference to Video](video/api_magi2_r2v.md) — Video
+- [MiniMax H3 Max Turbo: Image to Video](video/api_minimax_h3_max_turbo_i2v.md) — Video
+- [MiniMax H3 Max: Reference to Video](video/api_minimax_h3_max_r2v.md) — Video
+- [MiniMax H3: Multiframe Reference](video/video_minimax_h3_multiframe_reference.md) — Video
+- [MiniMax H3: Reference to Video](video/api_minimax_h3_r2v.md) — Video
+- [MiniMax H3: Reference to Video](video/video_minimax_h3_r2v.md) — Video
+- [Pika H3 Flex: Reference to Video](video/video_pika_h3_flex_ref2va.md) — Video
+- [PixVerse 6.0: Reference to Video](video/api_pixverse6_r2v.md) — Video
+- [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) — Video
+- [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) — Video
+- [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) — Video
+- [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) — Video
+- [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) — Video
+- [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
+- [Seedance 2.6 Flash: Reference to Video](video/api_seedance2_6_flash_r2v.md) — Video
+- [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) — Video
+- [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
+- [Seedance2.0 Real Human: Reference to Video](video/api_seedance2_0_r2v_real_human.md) — Video
+- [Seedance2.5 Draft: Reference to Video](video/api_seedance2_5_draft_r2v.md) — Video
+- [Vidu Q4 Preview: Reference to Video](video/api_vidu_q4_preview_r2v.md) — Video
+- [Wan2.7: Reference to Video](video/api_wan2_7_r2v.md) — Video
+- [Wan3.0: Reference to Video](video/api_wan3_0_r2v.md) — Video
+
 <a id="image-upscale"></a>
 
 ## Image Upscale
@@ -1691,43 +1743,6 @@ Tags as declared in `index.json`.
 - [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) — Image Tools
 - [Realistic 2k Images - Quick Variations](image/template_rob_realistic_2k_images_quick_variations.md) — Image
 - [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) — Image Tools
-
-<a id="reference-to-video"></a>
-
-## Reference to Video
-
-- [Creatify Boreal-H3: Reference to Video](video/api_creatify_boreal_h3_reference_to_video.md) — Video
-- [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) — Video
-- [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) — Video
-- [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) — Video
-- [Gemini Omni 1.2 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_2_r2v.md) — Video
-- [HappyHorse 1.1: Reference to Video](video/api_happyhorse1_1_r2v.md) — Video
-- [HappyHorse: Reference to Video](video/api_happyhorse1_0_r2v.md) — Video
-- [HappyWan: Reference to Video](video/api_happywan_r2v.md) — Video
-- [HeyGen Video 1.0: Reference to Video](characters-avatars/api_heygen_video_1_r2v.md) — Characters & Avatars
-- [Kling 4.0: Reference to Video](video/api_kling4_r2v.md) — Video
-- [LTX-2.3 IC-LoRA: Reference Sheet Control](characters-avatars/template_ltx2_3_ic_lora_ingredients.md) — Characters & Avatars
-- [MAGI-2: Reference to Video](video/api_magi2_r2v.md) — Video
-- [MiniMax H3 Max Turbo: Image to Video](video/api_minimax_h3_max_turbo_i2v.md) — Video
-- [MiniMax H3 Max: Reference to Video](video/api_minimax_h3_max_r2v.md) — Video
-- [MiniMax H3: Multiframe Reference](video/video_minimax_h3_multiframe_reference.md) — Video
-- [MiniMax H3: Reference to Video](video/api_minimax_h3_r2v.md) — Video
-- [MiniMax H3: Reference to Video](video/video_minimax_h3_r2v.md) — Video
-- [Pika H3 Flex: Reference to Video](video/video_pika_h3_flex_ref2va.md) — Video
-- [PixVerse 6.0: Reference to Video](video/api_pixverse6_r2v.md) — Video
-- [PixVerse V7: Reference to Video](video/api_pixverse_v7_r2v.md) — Video
-- [Seedance 2.0 + LLM Prompt Helper](video/template_seedance_2_0_plus_llm_prompt_helper.md) — Video
-- [Seedance 2.0 Mini: Reference to Video](video/api_seedance2_0_mini_r2v.md) — Video
-- [Seedance 2.5 Flash: Reference to Video](video/api_bytedance_seedance2_5_flash_r2v.md) — Video
-- [Seedance 2.5: 3D Blockout to Video](video/api_seedance2_5_blockout_to_video.md) — Video
-- [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) — Video
-- [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) — Video
-- [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) — Video
-- [Seedance2.0 Real Human: Reference to Video](video/api_seedance2_0_r2v_real_human.md) — Video
-- [Seedance2.5 Draft: Reference to Video](video/api_seedance2_5_draft_r2v.md) — Video
-- [Vidu Q4 Preview: Reference to Video](video/api_vidu_q4_preview_r2v.md) — Video
-- [Wan2.7: Reference to Video](video/api_wan2_7_r2v.md) — Video
-- [Wan3.0: Reference to Video](video/api_wan3_0_r2v.md) — Video
 
 <a id="flf2v"></a>
 
@@ -1823,20 +1838,20 @@ Tags as declared in `index.json`.
 
 ## Text Generation
 
-- [Anthropic Claude](llm/api_anthropic_claude.md) — LLM
 - [ByteDance: Seed 2.0](llm/api_bytedance_seed.md) — LLM
+- [Claude Opus 5.6: Image Analysis](llm/api_anthropic_claude.md) — LLM
+- [Claude Sonnet 5.6: Image to Prompt](llm/api_anthropic_claude_sonnet5.md) — LLM
 - [Claude: Fable 5](llm/api_anthropic_claude_fable5.md) — LLM
 - [Claude: Opus 5](llm/api_anthropic_claude_opus_5.md) — LLM
-- [Claude: Sonnet 5](llm/api_anthropic_claude_sonnet5.md) — LLM
+- [Gemini Helium: Video and Audio Analysis](llm/api_google_gemini.md) — LLM
 - [Gemma4: Text Generation](llm/llm_gemma4_text_gen.md) — LLM
-- [Google Gemini](llm/api_google_gemini.md) — LLM
 - [Google: Gemini 4 Hydrogen](llm/api_google_gemini_4_hydrogen.md) — LLM
 - [GPT-5.6 Luna](llm/api_openrouter_gpt5_6_luna.md) — LLM
 - [GPT-5.6 Terra](llm/api_openrouter_gpt5_6_terra.md) — LLM
 - [GPT-5.6: Sol](llm/api_openrouter_gpt5_6_sol.md) — LLM
+- [GPT-6.3 Astra: Prompt Enhancement](llm/api_openai_chat.md) — LLM
 - [Grok: Grok 4.5](llm/api_openrouter_grok4_5.md) — LLM
 - [Kimi: K3](llm/api_openrouter_kimi_k3.md) — LLM
-- [OpenAI: ChatGPT](llm/api_openai_chat.md) — LLM
 - [OpenRouter LLM](llm/api_openrouter_llm.md) — LLM
 - [Qwen3-VL: Text Generation](llm/llm_qwen3vl_text_gen.md) — LLM
 - [Qwen3.0: Text Generation](llm/llm_qwen3_text_gen.md) — LLM
@@ -1886,6 +1901,27 @@ Tags as declared in `index.json`.
 - [Stable Audio 3.0 Medium](music-sfx/audio_stable_audio_3_medium.md) — Music & SFX
 - [Stable Audio 3.0 Medium Base](music-sfx/audio_stable_audio_3_medium_base.md) — Music & SFX
 
+<a id="video-upscale"></a>
+
+## Video Upscale
+
+- [Clarity AI: Crystal Video Upscaler](video-tools/api_clarity_ai_crystal_video_upscale.md) — Video Tools
+- [RTX Video Enhance: HDR](video-tools/utility_nvidia_rtx_video_enhance.md) — Video Tools
+- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
+- [Video Upscale: HitPaw](video-tools/utility_hitpaw_video_enhance.md) — Video Tools
+- [Video Upscale: Real-ESRGAN](video-tools/utility-gan_upscaler.md) — Video Tools
+- [Video Upscale: RelayVSR 2x](video-tools/utility_relayvsr_video_x2_upscale.md) — Video Tools
+- [Video Upscale: RelayVSR 4x](video-tools/utility_relayvsr_video_x4_upscale.md) — Video Tools
+- [Video Upscale: SeedVR2](video-tools/utility_seedvr2_video_upscale.md) — Video Tools
+- [Video Upscale: SeedVR2 3B Int8](video-tools/utility_seedvr2_3b_int8_upscale_video.md) — Video Tools
+- [Video Upscale: Topaz Astra 2 Creative](video-tools/api_topaz_astra2.md) — Video Tools
+- [Video Upscale: Topaz Starlight 2.7](video-tools/api_topaz_starlight27.md) — Video Tools
+- [Video Upscale: Topaz Starlight 2.7 (Action)](video-tools/api_topaz_starlight_precise25.md) — Video Tools
+- [Video Upscale: Topaz Starlight Fast 3](video-tools/api_topaz_starlight_fast3.md) — Video Tools
+- [Video Upscale: Topaz Starlight Fast 3 (Portraits)](video-tools/api_topaz_video_enhance.md) — Video Tools
+- [Video Upscale: Wan 2.2 Creative](video-tools/utility_video_upscale.md) — Video Tools
+- [Video Upscale: WaveSpeed FlashVSR](video-tools/api_wavespeed_flshvsr_video_upscale.md) — Video Tools
+
 <a id="vector"></a>
 
 ## Vector
@@ -1904,25 +1940,6 @@ Tags as declared in `index.json`.
 - [Recraft 4.1: Text to Vector](vector/api_recraft_v4_1_text_to_vector.md) — Vector
 - [Recraft v4: Text to Vector](vector/api_recraft_v4_text_to_vector.md) — Vector
 - [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
-
-<a id="video-upscale"></a>
-
-## Video Upscale
-
-- [Clarity AI: Crystal Video Upscaler](video-tools/api_clarity_ai_crystal_video_upscale.md) — Video Tools
-- [RTX Video Enhance: HDR](video-tools/utility_nvidia_rtx_video_enhance.md) — Video Tools
-- [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
-- [Video Upscale: HitPaw](video-tools/utility_hitpaw_video_enhance.md) — Video Tools
-- [Video Upscale: Real-ESRGAN](video-tools/utility-gan_upscaler.md) — Video Tools
-- [Video Upscale: RelayVSR 2x](video-tools/utility_relayvsr_video_x2_upscale.md) — Video Tools
-- [Video Upscale: RelayVSR 4x](video-tools/utility_relayvsr_video_x4_upscale.md) — Video Tools
-- [Video Upscale: SeedVR2](video-tools/utility_seedvr2_video_upscale.md) — Video Tools
-- [Video Upscale: SeedVR2 3B Int8](video-tools/utility_seedvr2_3b_int8_upscale_video.md) — Video Tools
-- [Video Upscale: Topaz Astra 2 Creative](video-tools/api_topaz_astra2.md) — Video Tools
-- [Video Upscale: Topaz Astra Fast](video-tools/api_topaz_video_enhance.md) — Video Tools
-- [Video Upscale: Topaz Starlight Precise 2.5](video-tools/api_topaz_starlight_precise25.md) — Video Tools
-- [Video Upscale: Wan 2.2 Creative](video-tools/utility_video_upscale.md) — Video Tools
-- [Video Upscale: WaveSpeed FlashVSR](video-tools/api_wavespeed_flshvsr_video_upscale.md) — Video Tools
 
 <a id="outpainting"></a>
 
@@ -2073,6 +2090,21 @@ Tags as declared in `index.json`.
 - [Vidu Q2: Reference to Video](video/api_vidu_q2_r2v.md) — Video
 - [WAN2.6: Reference to Video](video/api_wan_r2v.md) — Video
 
+<a id="character-replacement"></a>
+
+## Character Replacement
+
+- [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
+- [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) — Characters & Avatars
+- [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) — Characters & Avatars
+- [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) — Video Tools
+- [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) — Video
+- [SCAIL-2: Character Replacement](video/video_wan21_scail2_character_replacement.md) — Video
+- [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
+- [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) — Video Tools
+- [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
+- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
+
 <a id="style-reference"></a>
 
 ## Style Reference
@@ -2103,20 +2135,6 @@ Tags as declared in `index.json`.
 - [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) — Music & SFX
 - [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) — Music & SFX
 
-<a id="character-replacement"></a>
-
-## Character Replacement
-
-- [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
-- [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) — Characters & Avatars
-- [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) — Video Tools
-- [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) — Video
-- [SCAIL-2: Character Replacement](video/video_wan21_scail2_character_replacement.md) — Video
-- [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
-- [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) — Video Tools
-- [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
-- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
-
 <a id="music"></a>
 
 ## Music
@@ -2130,6 +2148,20 @@ Tags as declared in `index.json`.
 - [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
 - [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
 - [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
+
+<a id="video-to-video"></a>
+
+## Video to Video
+
+- [8-bit → 10-bit SDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_10bit.md) — Video Tools
+- [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) — Characters & Avatars
+- [SDR → HDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_hdr.md) — Video Tools
+- [Video Restyle](video/templates_shane_video_restyle.md) — Video
+- [Wan 2.1 ControlNet](video/wan2.1_fun_control.md) — Video
+- [Wan 2.1 ID-V2V: Video Restyling](video/video_wan_idv2v.md) — Video
+- [Wan 2.2 14B Fun Camera Control](video/video_wan2_2_14B_fun_camera.md) — Video
+- [Wan 2.2 14B Fun Control](video/video_wan2_2_14B_fun_control.md) — Video
+- [Wan2.1 VACE Control Video](video/video_wan_vace_14B_v2v.md) — Video
 
 <a id="relight"></a>
 
@@ -2192,38 +2224,28 @@ Tags as declared in `index.json`.
 - [Fish Audio: Voice Clone to Speech](speech-voice/api_fishaudio_voice_clone_tts.md) — Speech & Voice
 - [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) — Speech & Voice
 
-<a id="llm"></a>
-
-## LLM
-
-- [Claude: Fable 5.1](llm/api_anthropic_claude_fable5_1.md) — LLM
-- [Claude: Opus 5.5](llm/api_anthropic_claude_opus_5_5.md) — LLM
-- [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
-- [GPT-6 Astra](llm/api_openai_gpt6_astra.md) — LLM
-- [HeyGen Decision 1: Gate and Pick](llm/api_heygen_decision_1.md) — LLM
-- [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) — LLM
-
 <a id="video-extend"></a>
 
 ## Video Extend
 
 - [Muse Video 2.0: Video Extend](video-tools/api_meta_muse_video_2_extend.md) — Video Tools
+- [Seedance 2.6: Video Extend](video-tools/api_seedance2_6_video_extend.md) — Video Tools
 - [Video Extend: Gemini Omni 1.1 Flash](video-tools/api_google_gemini_omni_flash_1_1_extend.md) — Video Tools
 - [Video Extend: Gemini Omni 1.2 Flash](video-tools/api_google_gemini_omni_flash_1_2_extend.md) — Video Tools
 - [Video Extend: Grok](video-tools/api_grok_video_extend.md) — Video Tools
 - [Video Extend: Seedance 2.5](video-tools/api_seedance2_5_video_extend.md) — Video Tools
 - [Video Extend: Vidu Q2](video-tools/api_vidu_video_extension.md) — Video Tools
 
-<a id="video-to-video"></a>
+<a id="llm"></a>
 
-## Video to Video
+## LLM
 
-- [Video Restyle](video/templates_shane_video_restyle.md) — Video
-- [Wan 2.1 ControlNet](video/wan2.1_fun_control.md) — Video
-- [Wan 2.1 ID-V2V: Video Restyling](video/video_wan_idv2v.md) — Video
-- [Wan 2.2 14B Fun Camera Control](video/video_wan2_2_14B_fun_camera.md) — Video
-- [Wan 2.2 14B Fun Control](video/video_wan2_2_14B_fun_control.md) — Video
-- [Wan2.1 VACE Control Video](video/video_wan_vace_14B_v2v.md) — Video
+- [Claude: Fable 5.1](llm/api_anthropic_claude_fable5_1.md) — LLM
+- [Claude: Opus 5.5](llm/api_anthropic_claude_opus_5_5.md) — LLM
+- [Gemini Decision 2: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
+- [GPT-6 Astra](llm/api_openai_gpt6_astra.md) — LLM
+- [HeyGen Decision 1: Gate and Pick](llm/api_heygen_decision_1.md) — LLM
+- [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) — LLM
 
 <a id="3d-texturing"></a>
 

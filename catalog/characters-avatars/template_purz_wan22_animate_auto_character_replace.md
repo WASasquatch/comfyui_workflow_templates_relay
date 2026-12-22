@@ -25,7 +25,7 @@
 | Author | PurzBeats |
 | Download size | 26.8 GB |
 | Min ComfyUI version | 0.3.60 |
-| Usage | 692 |
+| Usage | 653 |
 | Nodes | 44 |
 
 ## Inputs & outputs

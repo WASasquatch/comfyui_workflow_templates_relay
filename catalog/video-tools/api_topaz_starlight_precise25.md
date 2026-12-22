@@ -1,10 +1,10 @@
-# Video Upscale: Topaz Starlight Precise 2.5
+# Video Upscale: Topaz Starlight 2.7 (Action)
 
 [← Video Tools](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_topaz_starlight_precise25)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_starlight_precise25-1.webp" width="360" alt="Video Upscale: Topaz Starlight Precise 2.5 api_topaz_starlight_precise25-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_starlight_precise25-1.webp" width="360" alt="Video Upscale: Topaz Starlight 2.7 (Action) api_topaz_starlight_precise25-1.webp">
 
-> Upload a video to enhance its resolution using the Topaz Starlight Precise 2.5 model. This workflow produces sharper 4K output with reduced artifacts compared to previous versions.
+> Topaz Starlight 2.7 upscales action footage to 1080p or 4K with adjustable sharpness for fine textures in sports and wildlife videos.
 
 ## Get the workflow
 
@@ -23,9 +23,9 @@
 | Type | API |
 | Date | 2026-03-26 |
 | Author | ComfyUI |
-| Min ComfyUI version | 0.20.2 |
-| Usage | 153 |
-| Nodes | 3 |
+| Min ComfyUI version | 0.50.0 |
+| Usage | 151 |
+| Nodes | 4 |
 
 ## Inputs & outputs
 
@@ -39,5 +39,19 @@
 | Node | Count | Pack |
 |---|---|---|
 | `LoadVideo` | 1 | comfy-core |
+| `MarkdownNote` | 1 |  |
 | `SaveVideo` | 1 | comfy-core |
-| `TopazVideoEnhanceV2` | 1 |  |
+| `TopazVideoEnhanceV3` | 1 |  |
+
+## Notes embedded in the workflow
+
+<details><summary>MarkdownNote</summary>
+
+## Starlight 2.7
+
+**Input Assets**
+- [running_horse.mp4](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/running_horse.mp4) — source video
+
+The 1080p preset uses **sharpness** 5. Lower it if edges develop bright outlines. Frame interpolation is off.
+
+</details>

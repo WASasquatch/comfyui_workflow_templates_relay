@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_t2v-1.webp" width="360" alt="MiniMax H3: Text to Video video_minimax_h3_t2v-1.webp">
 
-> Generate video with native stereo audio directly from a text prompt using MiniMax H3, an omni-modal model that synthesizes voice, sound effects, and music in a single pass. Output is up to 2K resolution, 24fps, and roughly 15 seconds long, with no file inputs required — just a prompt to one video output. Ideal for rapid concept visualization, social media content creation, and audio-synced storytelling.
+> MiniMax H3 generates video with native stereo dialogue, music and sound effects from text for previewing short films and commercials.
 
 ## Get the workflow
 
@@ -24,9 +24,9 @@
 | Date | 2026-08-02 |
 | Author | ComfyUI |
 | Download size | 53.0 GB |
-| Min ComfyUI version | 0.30.0 |
-| Usage | 2493 |
-| Nodes | 26 |
+| Min ComfyUI version | 0.48.0 |
+| Usage | 2422 |
+| Nodes | 40 |
 
 ## Inputs & outputs
 
@@ -39,6 +39,7 @@
 | File | Folder (`ComfyUI/models/…`) | Download |
 |---|---|---|
 | `minimax_h3_fl2va_pruned_int8_convrot.safetensors` | `diffusion_models` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors) |
+| `minimax_h3_latent_upscaler_3d_v1_bf16.safetensors` | `latent_upscale_models` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors) |
 | `minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors` | `loras` | [link](https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors) |
 | `qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors` | `text_encoders` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors) |
 | `minimax_h3_audio_vae_fp32.safetensors` | `vae` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors) |
@@ -46,30 +47,34 @@
 
 ## Subgraphs
 
-- **Image to Video (MiniMax H3)** (21 nodes)
+- **Text to Video (MiniMax H3)** (36 nodes)
 
 ## Nodes used
 
 | Node | Count | Pack |
 |---|---|---|
-| `MarkdownNote` | 3 |  |
-| `ComfySwitchNode` | 2 | comfy-core |
+| `ComfyMathExpression` | 4 | comfy-core |
+| `ComfySwitchNode` | 4 | comfy-core |
+| `PrimitiveBoolean` | 3 | comfy-core |
+| `BasicGuider` | 2 | comfy-core |
+| `MarkdownNote` | 2 |  |
+| `MiniMaxH3ImageToVideo` | 2 | comfy-core |
+| `PrimitiveFloat` | 2 | comfy-core |
 | `PrimitiveInt` | 2 | comfy-core |
+| `SamplerCustomAdvanced` | 2 | comfy-core |
 | `VAELoader` | 2 | comfy-core |
-| `BasicGuider` | 1 | comfy-core |
 | `BasicScheduler` | 1 | comfy-core |
 | `CLIPLoader` | 1 | comfy-core |
-| `ComfyMathExpression` | 1 | comfy-core |
 | `CreateVideo` | 1 | comfy-core |
 | `KSamplerSelect` | 1 | comfy-core |
+| `LatentUpscaleModelLoader` | 1 | comfy-core |
 | `LoraLoaderModelOnly` | 1 | comfy-core |
-| `MiniMaxH3ImageToVideo` | 1 | comfy-core |
-| `PrimitiveBoolean` | 1 | comfy-core |
-| `PrimitiveFloat` | 1 | comfy-core |
+| `MiniMaxH3ContextWindows` | 1 | comfy-core |
+| `MiniMaxH3LatentUpscaleWithModel` | 1 | comfy-core |
 | `RandomNoise` | 1 | comfy-core |
 | `ResolutionSelector` | 1 | comfy-core |
-| `SamplerCustomAdvanced` | 1 | comfy-core |
 | `SaveVideo` | 1 | comfy-core |
+| `SplitSigmas` | 1 | comfy-core |
 | `UNETLoader` | 1 | comfy-core |
 | `VAEDecode` | 1 | comfy-core |
 | `VAEDecodeAudio` | 1 | comfy-core |
@@ -78,21 +83,44 @@
 
 <details><summary>Note: MiniMax H3</summary>
 
-## MiniMax H3
+## [MiniMax H3](https://www.minimax.io/blog/minimax-h3) · Text to Video
 
-[MiniMax H3](https://www.minimax.io/blog/minimax-h3) is MiniMax's general-purpose, omni-modal generation model. It jointly understands text, image, video, and audio, and generates video with **native stereo audio**: voice, sound effects, and music are modeled jointly in a single forward pass, not layered on afterward. Output is up to 2K resolution, 24fps, and up to about 15 seconds.
+Leave both frame inputs empty. Choose a resolution and describe the subject, action, camera and sound.
 
-## ComfyUI links
-- [ComfyUI#15224](https://github.com/Comfy-Org/ComfyUI/pull/15224)
-- [🤗 Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)
+### Quick start
 
-## About this workflow
+H3 supports **4–15 seconds at 24 fps** with native stereo audio.
 
-**Key inputs**
+Set **duration** in seconds on the **Text to Video** node.
 
-- **prompt**: describe the shots, camera moves, and the accompanying audio (dialogue, SFX, music) in one block
-- **width / height**: set via Resolution Selector. H3's native canvas is a 768px short edge, capped at 768x1344 pixels, rounded to a multiple of 32
-- **duration (seconds)**: converted to a valid frame `length` by the Math Expression node, snapping up to the model's 17-frame-per-block (17k+5) grid at 24fps
+| Goal | Settings |
+| --- | --- |
+| First preview | 5 s · Windows off · Upscale off |
+| Faster preview | **turbo_mode** on · 8 steps instead of 20 |
+| Limited VRAM | Windows on · Upscale off |
+| Final detail | Keep duration · Upscale on at 1.5× |
+
+### Context windows
+
+Use **enable_context_windows** to save VRAM. Set clip length with **duration**.
+
+| Parameter | Start | How to tune |
+| --- | --- | --- |
+| `context_length` | 124 | Try 107 to save VRAM |
+| `context_overlap` | 39 | Try 56 to smooth seams |
+| `fuse_method` | pyramid | Blends overlapping frames |
+| `sequential_steps` | 0 | Try 1 for continuous motion |
+| `carry_frames` | 5 | Used with sequential steps |
+
+Adjust length and overlap in steps of 17. Keep overlap below length.
+
+### Latent upscale
+
+1. Once motion looks right, turn on **enable_latent_upscale**.
+2. Select the H3 model in **upscale_model**.
+3. Set **upscale_factor** to **1.5×** (640 × 640 → 960 × 960).
+
+H3 enlarges the video latent and refines it in a second pass. Audio stays unchanged. Higher scales (1–2×) need more VRAM.
 
 </details>
 
@@ -126,6 +154,10 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 - 8 steps:  [minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors](https://huggingface.co/lightx2v/Minimax-h3-Turbo/resolve/main/minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors) (1.82 GB)
 -  4 steps: [minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_fl2v_turbo_4step_v1.0_768p_comfyui_bf16.safetensors) (1.82 GB)
 
+**latent_upscale_models** (required even when upscaling is off)
+
+- [minimax_h3_latent_upscaler_3d_v1_bf16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors) (691 MB)
+
 **embeddings**
 
 - [10 style embeddings](https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/embeddings) (`minimaxh3_*.safetensors`), for example `minimaxh3_art_is_explosion`
@@ -144,6 +176,8 @@ Guide: [Subgraph](https://docs.comfy.org/interface/features/subgraph)
 │   │   └── qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors
 │   ├── 📂 loras/
 │   │   └── minimax_h3_fl2v_turbo_8step_v1.0_comfyui_bf16.safetensors
+│   ├── 📂 latent_upscale_models/
+│   │   └── minimax_h3_latent_upscaler_3d_v1_bf16.safetensors
 │   └── 📂 embeddings/
 │       └── minimaxh3_art_is_explosion.safetensors
 ```
@@ -168,21 +202,5 @@ Note: if this workflow does not run, first make sure ComfyUI is up to date and i
 - Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)
 - UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)
 - Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)
-
-</details>
-
-<details><summary>Note: Size Settings Reference</summary>
-
-| megapixels | Aspect | Output (multiple=32) |
-|---|---|---|
-| 0.2 | 16:9 | 608 x 352 |
-| 0.3 | 16:9 | 736 x 416 |
-| 0.4 | 16:9 | 864 x 480 |
-| 0.5 | 16:9 | 960 x 544 |
-| 0.6 | 16:9 | 1056 x 608 |
-| 0.7 | 16:9 | 1152 x 640 |
-| 0.8 | 16:9 | 1216 x 672 |
-| 0.9 | 16:9 | 1280 x 736 |
-| 0.98 | 16:9 | 1344 x 768 (official 768p) |
 
 </details>

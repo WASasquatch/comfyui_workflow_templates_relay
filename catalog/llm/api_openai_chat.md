@@ -1,10 +1,10 @@
-# OpenAI: ChatGPT
+# GPT-6.3 Astra: Prompt Enhancement
 
 [← LLM](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_openai_chat)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_chat-1.webp" width="360" alt="OpenAI: ChatGPT api_openai_chat-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_chat-1.webp" width="360" alt="GPT-6.3 Astra: Prompt Enhancement api_openai_chat-1.webp">
 
-> Engage with OpenAI's advanced language models for intelligent conversations.
+> GPT-6.3 Astra expands a short brief into a video prompt with camera movement, action and lighting for storyboards and commercial pitches.
 
 ## Get the workflow
 
@@ -21,23 +21,26 @@
 | Models | ChatGPT |
 | Tags | API, Text Generation |
 | Type | API |
-| Date | 2025-03-01 |
+| Date | 2026-12-22 |
 | Author | ComfyUI |
-| Min ComfyUI version | 0.46.4 |
+| Min ComfyUI version | 0.49.0 |
 | Usage | 28 |
 | Nodes | 4 |
-
-## Inputs & outputs
-
-| Direction | Node | Media | File |
-|---|---|---|---|
-| input | `LoadImage` #5 | image | example.png |
 
 ## Nodes used
 
 | Node | Count | Pack |
 |---|---|---|
-| `LoadImage` | 1 | comfy-core |
+| `MarkdownNote` | 1 |  |
 | `OpenAIChatNodeV2` | 1 |  |
 | `PrimitiveStringMultiline` | 1 |  |
 | `SaveText` | 1 |  |
+
+## Notes embedded in the workflow
+
+<details><summary>MarkdownNote</summary>
+
+## From idea to video prompt
+Replace the short idea above, then run the workflow. Copy the result into a text-to-video node. To change the duration or style, edit the system prompt in the advanced settings.
+
+</details>

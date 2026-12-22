@@ -2,14 +2,28 @@
 
 [← Catalog](README.md)
 
-891 templates.
+901 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) | Characters & Avatars | video | MiniMax H3 | Video to Video, Character Replacement, Video Edit, Int8 | 2026-12-22 | open source |
 | [Image Upscale: Kandinsky ImageSR 2.0](image-tools/utility_kandinsky_imagesr_2_0_upscale_image.md) | Image Tools | image | Kandinsky ImageSR 2.0 | Image Upscale, Int8 | 2026-12-22 | open source |
 | [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) | Music & SFX | audio | ACE Music, YuE2 | Music, Text to Music, Int8 | 2026-12-22 | open source |
 | [ACE Music V1 Flash + YuE2: Music Cover](music-sfx/audio_ace_music_flash_cover.md) | Music & SFX | audio | ACE Music, YuE2 | Music, Music Cover, Int8 | 2026-12-22 | open source |
+| [Video Upscale: Topaz Starlight Fast 3](video-tools/api_topaz_starlight_fast3.md) | Video Tools | video | Topaz | API, Video Upscale | 2026-12-22 | API |
+| [Video Upscale: Topaz Starlight 2.7](video-tools/api_topaz_starlight27.md) | Video Tools | video | Topaz | API, Video Upscale | 2026-12-22 | API |
+| [SDR → HDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_hdr.md) | Video Tools | video | Topaz | API, Video to Video | 2026-12-22 | API |
+| [8-bit → 10-bit SDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_10bit.md) | Video Tools | video | Topaz | API, Video to Video | 2026-12-22 | API |
+| [Seedance 2.6: Video Extend](video-tools/api_seedance2_6_video_extend.md) | Video Tools | video | Seedance 2.6 | API, Video Extend | 2026-12-22 | API |
+| [Seedance 2.6 Flash: Video Editing](video-tools/api_seedance2_6_flash_video_editing.md) | Video Tools | video | Seedance 2.6 Flash | API, Video Edit | 2026-12-22 | API |
+| [Seedance 2.6 Flash: Text to Video](video/api_seedance2_6_flash_t2v.md) | Video | video | Seedance 2.6 Flash | API, Text to Video | 2026-12-22 | API |
+| [Seedance 2.6 Flash: Reference to Video](video/api_seedance2_6_flash_r2v.md) | Video | video | Seedance 2.6 Flash | API, Reference to Video | 2026-12-22 | API |
+| [Seedance 2.6 Flash: Image to Video](video/api_seedance2_6_flash_i2v.md) | Video | video | Seedance 2.6 Flash | API, Image to Video | 2026-12-22 | API |
+| [GPT-6.3 Astra: Prompt Enhancement](llm/api_openai_chat.md) | LLM | llm | ChatGPT | API, Text Generation | 2026-12-22 | API |
 | [Meshy: Edit Model](3d-textures/api_meshy_edit_model.md) | 3D & Textures | 3d | Meshy | 3D, API | 2026-12-22 | API |
+| [Gemini Helium: Video and Audio Analysis](llm/api_google_gemini.md) | LLM | llm | Google, Google Gemini | API, Text Generation | 2026-12-22 | API |
+| [Claude Sonnet 5.6: Image to Prompt](llm/api_anthropic_claude_sonnet5.md) | LLM | llm | Claude | API, Text Generation | 2026-12-22 | API |
+| [Claude Opus 5.6: Image Analysis](llm/api_anthropic_claude.md) | LLM | llm | Claude | API, Text Generation | 2026-12-22 | API |
 | [Direct3D-V3: Mesh Refinement](3d-textures/3d_direct3d_v3_refine.md) | 3D & Textures | 3d | Direct3D-V3, BiRefNet v2 | 3D, Mesh Refinement, Int8 | 2026-12-22 | open source |
 | [Wan 2.1 ID-V2V: Video Restyling](video/video_wan_idv2v.md) | Video | video | Wan 2.1 ID-V2V | Style Transfer, Video to Video, Int8 | 2026-12-21 | open source |
 | [Video Remix: Viggle Transparent](video-tools/api_viggle_video_remix_transparent.md) | Video Tools | video | Viggle | API, Motion Transfer, Video Edit | 2026-12-21 | API |
@@ -111,7 +125,7 @@
 | [MAGI-2: Image to Video](video/api_magi2_i2v.md) | Video | video | MAGI-2 | API, Image to Video | 2026-11-28 | API |
 | [Ming Image 0.2 Design: Text to Image](image/image_ming_image_01_design_t2i.md) | Image | image | Ming Image | Int8, Text to Image | 2026-11-26 | open source |
 | [Ming Image 0.2 Design: Image Edit](image/image_ming_image_01_design_image_edit.md) | Image | image | Ming Image | Image Edit | 2026-11-26 | open source |
-| [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) | LLM | llm | Gemini Decision 1, Google | API, Image, LLM | 2026-11-25 | API |
+| [Gemini Decision 2: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) | LLM | llm | Gemini Decision 2, Google | API, Image, LLM | 2026-11-25 | API |
 | [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) | LLM | llm | TypeSafe Jev | API, Image, LLM | 2026-11-24 | API |
 | [Meshy: Image to Relief](3d-textures/api_meshy_image_to_relief.md) | 3D & Textures | 3d | Meshy | 3D, API, Image to 3D | 2026-11-24 | API |
 | [HeyGen Voice 1.0: Instant Clone TTS](speech-voice/api_heygen_voice_1_instant_clone.md) | Speech & Voice | audio | HeyGen Voice 1.0 | API, Text to Speech, Voice Cloning | 2026-11-24 | API |
@@ -372,7 +386,6 @@
 | [GPT-5.6 Terra](llm/api_openrouter_gpt5_6_terra.md) | LLM | llm | ChatGPT | API, Text Generation | 2026-07-22 | API |
 | [GPT-5.6: Sol](llm/api_openrouter_gpt5_6_sol.md) | LLM | llm | ChatGPT | API, Text Generation | 2026-07-22 | API |
 | [GPT-5.6 Luna](llm/api_openrouter_gpt5_6_luna.md) | LLM | llm | ChatGPT | API, Text Generation | 2026-07-22 | API |
-| [Claude: Sonnet 5](llm/api_anthropic_claude_sonnet5.md) | LLM | llm | Claude | API, Text Generation | 2026-07-22 | API |
 | [Claude: Fable 5](llm/api_anthropic_claude_fable5.md) | LLM | llm | Claude | API, Text Generation | 2026-07-22 | API |
 | [Anima Lllite: Image Inpainting](image/image_anima_lllite_image_inpainting.md) | Image | image | Anima | Anime, Inpainting | 2026-07-21 | open source |
 | [Anima Lllite: Depth Control to Image](image/image_anima_lllite_depth_control_to_image.md) | Image | image | Anima | Anime | 2026-07-21 | open source |
@@ -487,7 +500,6 @@
 | [Video Upscale: Topaz Astra 2 Creative](video-tools/api_topaz_astra2.md) | Video Tools | video | Topaz | API, Video Upscale | 2026-05-03 | API |
 | [Seedance 2.0: Text to Video](video/api_seedance2_0_t2v.md) | Video | video | Seedance 2.0 | API, Text to Video, Video | 2026-05-02 | API |
 | [Gemma4: Text Generation](llm/llm_gemma4_text_gen.md) | LLM | llm | Gemma 4 | Text Generation, Int8 | 2026-05-01 | open source |
-| [Anthropic Claude](llm/api_anthropic_claude.md) | LLM | llm | Claude | API, Text Generation | 2026-05-01 | API |
 | [PixelDiT: Text to Image](image/image_pixeldit_t2i.md) | Image | image | PixelDiT | Text to Image | 2026-04-29 | open source |
 | [Video Segmentation: SAM3](video-tools/utility_video_segment_sam3.md) | Video Tools | video | SAM3 | Element Segmentation | 2026-04-27 | open source |
 | [Frame Interpolation: FILM or RIFE](video-tools/utility_video_frame_interpolation.md) | Video Tools | video | FILM, RIFE | Frame Interpolation | 2026-04-27 | open source |
@@ -537,7 +549,7 @@
 | [MelBandRoFormer Audio Separation](music-sfx/audio_melbandroformer_audio_separation.md) | Music & SFX | audio | None | Audio, Audio Editing | 2026-03-30 | open source |
 | [LTX-2.3: ID LoRA](video/video_ltx2_3_id_lora.md) | Video | video | LTX-2.3 | Lip Sync, Video, Voice Cloning | 2026-03-27 | open source |
 | [Qwen3.5: Text Generation](llm/llm_qwen3_5_text_gen.md) | LLM | llm | Qwen3.5 | Text Generation | 2026-03-27 | open source |
-| [Video Upscale: Topaz Starlight Precise 2.5](video-tools/api_topaz_starlight_precise25.md) | Video Tools | video | Topaz | Video Upscale, API | 2026-03-26 | API |
+| [Video Upscale: Topaz Starlight 2.7 (Action)](video-tools/api_topaz_starlight_precise25.md) | Video Tools | video | Topaz | Video Upscale, API | 2026-03-26 | API |
 | [Mask Operations, Combining & Compositing](node-basics/basic_mask_operations_and_compositing.md) | Node Basics | image | None | Node Basics | 2026-03-24 | open source |
 | [Built-in Data Type Conversion Example](node-basics/basic_datatype_conversion.md) | Node Basics | image | None | Node Basics | 2026-03-24 | open source |
 | [Video Extend: Grok](video-tools/api_grok_video_extend.md) | Video Tools | video | Grok | API, Video, Video Extend | 2026-03-24 | API |
@@ -775,7 +787,7 @@
 | [Product Mockup(FLUX.2 Dev FP8)](image/image_flux2_fp8.md) | Image | image | FLUX.2 Dev, FLUX | Text to Image, Image, Image Edit | 2025-11-26 | open source |
 | [FLUX.2 Dev](image/image_flux2.md) | Image | image | FLUX, FLUX.2 Dev | Image, Image Edit, Text to Image | 2025-11-26 | open source |
 | [FLUX.2 Pro](image/api_flux2.md) | Image | image | FLUX.2, FLUX | Image Edit, Image, API, Text to Image | 2025-11-26 | API |
-| [Video Upscale: Topaz Astra Fast](video-tools/api_topaz_video_enhance.md) | Video Tools | video | Topaz | API, Video Upscale | 2025-11-25 | API |
+| [Video Upscale: Topaz Starlight Fast 3 (Portraits)](video-tools/api_topaz_video_enhance.md) | Video Tools | video | Topaz | API, Video Upscale | 2025-11-25 | API |
 | [Image Upscale: Topaz Reimagine](image-tools/api_topaz_image_enhance.md) | Image Tools | image | Reimagine, Topaz | API, Image Upscale | 2025-11-25 | API |
 | [Hunyuan Video 1.5 Text to Video](video/video_hunyuan_video_1.5_720p_t2v.md) | Video | video | Hunyuan Video | Text to Video, Video | 2025-11-21 | open source |
 | [Hunyuan Video 1.5 Image to Video](video/video_hunyuan_video_1.5_720p_i2v.md) | Video | video | Hunyuan Video | Image to Video, Video | 2025-11-21 | open source |
@@ -888,10 +900,8 @@
 | [PixVerse Templates: Image to Video](video/api_pixverse_template_i2v.md) | Video | video | PixVerse | Image to Video, Video, API | 2025-03-01 | API |
 | [PixVerse: Text to Video](video/api_pixverse_t2v.md) | Video | video | PixVerse | Text to Video, Video, API | 2025-03-01 | API |
 | [PixVerse: Image to Video](video/api_pixverse_i2v.md) | Video | video | PixVerse | Image to Video, Video, API | 2025-03-01 | API |
-| [OpenAI: ChatGPT](llm/api_openai_chat.md) | LLM | llm | ChatGPT | API, Text Generation | 2025-03-01 | API |
 | [Luma Photon: Style Reference](image/api_luma_photon_style_ref.md) | Image | image | Luma | API, Image, Text to Image | 2025-03-01 | API |
 | [Luma Photon: Image to Image](image/api_luma_photon_i2i.md) | Image | image | Luma | Image, API, Image Edit | 2025-03-01 | API |
-| [Google Gemini](llm/api_google_gemini.md) | LLM | llm | Google, Google Gemini | API, Text Generation | 2025-03-01 | API |
 | [HY 3D 2.0 MV Turbo](3d-textures/3d_hunyuan3d_multiview_to_model_turbo.md) | 3D & Textures | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |
 | [HY 3D 2.0 MV](3d-textures/3d_hunyuan3d_multiview_to_model.md) | 3D & Textures | 3d | Hunyuan3D, Tencent | 3D, Image to 3D | 2025-03-01 | open source |
 | [HY 3D 2.0](3d-textures/3d_hunyuan3d_image_to_model.md) | 3D & Textures | 3d | Hunyuan3D, Tencent | Image to 3D, 3D | 2025-03-01 | open source |

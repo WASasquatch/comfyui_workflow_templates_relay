@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-891 templates.
+901 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@
 | [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Brand Design, Image Edit | 2026-01-13 | API |
 | [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) | Characters & Avatars | image | Nano Banana 2 | API, Image, Image Edit | 2026-05-21 | API |
 | [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) | Product & Ads | image | Nano Banana Pro, Google | API, Image Edit, Image | 2025-12-06 | API |
+| [8-bit → 10-bit SDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_10bit.md) | Video Tools | video | Topaz | API, Video to Video | 2026-12-22 | API |
 | [ACE Music V1 Flash + YuE2: Music Cover](music-sfx/audio_ace_music_flash_cover.md) | Music & SFX | audio | ACE Music, YuE2 | Music, Music Cover, Int8 | 2026-12-22 | open source |
 | [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) | Music & SFX | audio | ACE Music, YuE2 | Music, Text to Music, Int8 | 2026-12-22 | open source |
 | [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) | Music & SFX | audio | ACE Music | Music, Text to Music | 2026-12-11 | open source |
@@ -44,7 +45,6 @@
 | [Animate Diff High Res Loops](video/template_animate_diff_loops.md) | Video | video | IP Adapter | Image to Video | 2026-03-30 | open source |
 | [AnimateDiff - IPAdapters Looping Animation](video/templates_purz_animatediff_simple_weighted_ipadapters_looping_animation.md) | Video | video | SD1.5 | Video, Image to Video | 2026-03-04 | open source |
 | [Animation Trajectory Control](video/template-Animation_Trajectory_Control_Wan_ATI.md) | Video | video | Wan2.1 | Image to Video | 2025-12-11 | open source |
-| [Anthropic Claude](llm/api_anthropic_claude.md) | LLM | llm | Claude | API, Text Generation | 2026-05-01 | API |
 | [Any Image → Any Aspect Ratio](image-tools/template_sirolim_any_aspect_ratio_nb2.md) | Image Tools | image | Nano Banana 2 | API, Image, Outpainting, Image Edit | 2026-03-08 | API |
 | [Apply Glitch And Distortion Effects](image/templates_purz_image_glitch.md) | Image | image | None | Image, Image Edit | 2026-03-19 | open source |
 | [Apply Texture + Elements to Logo](brand-design/templates-textured_logo_elements.md) | Brand & Design | image | Gemini3 Pro Image Preview, Nano Banana Pro, Google, ByteDance, Seedance | API, Brand Design, Image to Video | 2025-12-11 | API |
@@ -98,11 +98,12 @@
 | [ChronoEdit 14B: Image Edit](image/image_chrono_edit_14B.md) | Image | image | Wan2.1, ChronoEdit, Nvidia | Image Edit | 2025-11-03 | open source |
 | [Clarity AI: Crystal Upscaler](image-tools/api_clarity_ai_crystal_upscale.md) | Image Tools | image | Crystal Upscaler | Image Upscale | 2026-10-07 | API |
 | [Clarity AI: Crystal Video Upscaler](video-tools/api_clarity_ai_crystal_video_upscale.md) | Video Tools | video | Crystal Upscaler | API, Video Upscale | 2026-10-19 | API |
+| [Claude Opus 5.6: Image Analysis](llm/api_anthropic_claude.md) | LLM | llm | Claude | API, Text Generation | 2026-12-22 | API |
+| [Claude Sonnet 5.6: Image to Prompt](llm/api_anthropic_claude_sonnet5.md) | LLM | llm | Claude | API, Text Generation | 2026-12-22 | API |
 | [Claude: Fable 5](llm/api_anthropic_claude_fable5.md) | LLM | llm | Claude | API, Text Generation | 2026-07-22 | API |
 | [Claude: Fable 5.1](llm/api_anthropic_claude_fable5_1.md) | LLM | llm | Claude | API, LLM | 2026-09-04 | API |
 | [Claude: Opus 5](llm/api_anthropic_claude_opus_5.md) | LLM | llm | Claude | API, Text Generation | 2026-07-28 | API |
 | [Claude: Opus 5.5](llm/api_anthropic_claude_opus_5_5.md) | LLM | llm | Claude | API, LLM | 2026-09-23 | API |
-| [Claude: Sonnet 5](llm/api_anthropic_claude_sonnet5.md) | LLM | llm | Claude | API, Text Generation | 2026-07-22 | API |
 | [Color Adjustment Blueprints Showcase](node-basics/basic_image_color_adjustment.md) | Node Basics | image | None | Node Basics | 2026-04-24 | open source |
 | [Comfy Tatami: Image to Material](3d-textures/image_tatami_i2mat.md) | 3D & Textures | 3d | Comfy Tatami, Marigold v2, Qwen-Image-Edit | Image, Image Edit, 3D Texturing | 2026-12-16 | open source |
 | [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) | 3D & Textures | 3d | Comfy Tatami, Marigold v2, Qwen-Image-Edit, MiniMax H3 Image | Image, Text to Image, 3D Texturing | 2026-12-16 | open source |
@@ -202,7 +203,8 @@
 | [Game Asset Style Transfer Sprite Generator](brand-design/templates_3d_match_game_art_style.app.md) | Brand & Design | image | Nano Banana Pro | API, Game, Style Reference | 2026-03-06 | API |
 | [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
 | [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) | Speech & Voice | audio | Google Gemini | Text to Speech, Audio, API | 2026-12-05 | API |
-| [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) | LLM | llm | Gemini Decision 1, Google | API, Image, LLM | 2026-11-25 | API |
+| [Gemini Decision 2: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) | LLM | llm | Gemini Decision 2, Google | API, Image, LLM | 2026-11-25 | API |
+| [Gemini Helium: Video and Audio Analysis](llm/api_google_gemini.md) | LLM | llm | Google, Google Gemini | API, Text Generation | 2026-12-22 | API |
 | [Gemini Omni 1.1 Flash: Image to Video](video/api_google_gemini_omni_flash_1_1_i2v.md) | Video | video | Gemini Omni 1.1 Flash | API, Image to Video | 2026-08-27 | API |
 | [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) | Video | video | Gemini Omni 1.1 Flash | API, Reference to Video | 2026-08-27 | API |
 | [Gemini Omni 1.1 Flash: Text to Video](video/api_google_gemini_omni_flash_1_1_t2v.md) | Video | video | Gemini Omni 1.1 Flash | API, Text to Video | 2026-08-27 | API |
@@ -222,7 +224,6 @@
 | [Generate Realistic Variations](image/templates_rob_realistic_2k_images_quick_variations.app.md) | Image | image | Grok, Z-Image-Turbo | API, Image, Image Upscale | 2026-03-09 | API |
 | [Generate UGC Video With Voice Clone](product-ads/template_image_speech_to_video.md) | Product & Ads | video | ElevenLabs, LTX-2.3 | API, Lip Sync | 2026-04-06 | API |
 | [Geometry Estimation: MoGe 3](image-tools/utility_moge3_geometry_estimation.md) | Image Tools | image | MoGe | Depth Estimation, Normal Estimation | 2026-09-18 | open source |
-| [Google Gemini](llm/api_google_gemini.md) | LLM | llm | Google, Google Gemini | API, Text Generation | 2025-03-01 | API |
 | [Google: Gemini 4 Hydrogen](llm/api_google_gemini_4_hydrogen.md) | LLM | llm | Google, Google Gemini | API, Text Generation | 2026-11-12 | API |
 | [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) | Video | video | LTX-2.3 | Video Edit, LoRA | 2026-05-21 | open source |
 | [GPT Image 2.5 Flare: Image Edit](image/api_openai_gpt_image_25_flare_image_edit.md) | Image | image | GPT Image 2.5 | API, Image Edit | 2026-09-09 | API |
@@ -241,6 +242,7 @@
 | [GPT-5.6 Terra](llm/api_openrouter_gpt5_6_terra.md) | LLM | llm | ChatGPT | API, Text Generation | 2026-07-22 | API |
 | [GPT-5.6: Sol](llm/api_openrouter_gpt5_6_sol.md) | LLM | llm | ChatGPT | API, Text Generation | 2026-07-22 | API |
 | [GPT-6 Astra](llm/api_openai_gpt6_astra.md) | LLM | llm | ChatGPT | API, LLM | 2026-09-05 | API |
+| [GPT-6.3 Astra: Prompt Enhancement](llm/api_openai_chat.md) | LLM | llm | ChatGPT | API, Text Generation | 2026-12-22 | API |
 | [Graphic Design Recomposer](brand-design/templates_graphic_design_recomposer.md) | Brand & Design | image | Nano Banana 2, Nano Banana Pro | API, Brand Design | 2026-03-30 | API |
 | [Graphic Design Recomposer](brand-design/template_graphic_color_remixer.md) | Brand & Design | image | Nano Banana Pro | API, Image Edit, Image | 2026-03-30 | API |
 | [Green Screen: Bria](video-tools/api_bria_video_green_screen.md) | Video Tools | video | BRIA | Remove Background, API | 2026-06-04 | API |
@@ -511,6 +513,7 @@
 | [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) | Image | image | MiniMax H3 | Text to Image, Int8 | 2026-10-27 | open source |
 | [MiniMax H3: Text to Video](video/video_minimax_h3_t2v.md) | Video | video | MiniMax H3 | Text to Video, Int8, Video | 2026-08-02 | open source |
 | [MiniMax H3: Text to Video](video/api_minimax_h3_t2v.md) | Video | video | MiniMax H3 | Text to Video, API, Video | 2026-07-30 | API |
+| [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) | Characters & Avatars | video | MiniMax H3 | Video to Video, Character Replacement, Video Edit, Int8 | 2026-12-22 | open source |
 | [MiniMax Music 3: Text to Music](music-sfx/audio_minimax_music_3.md) | Music & SFX | audio | MiniMax Music 3 | Audio, Text to Music | 2026-08-13 | open source |
 | [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) | Characters & Avatars | image | MiniMax H3 Image | Character Replacement, Image, Image Edit | 2026-11-10 | open source |
 | [MiniMax-H3-Image: Image Edit](image/image_minimax_h3_image_edit.md) | Image | image | MiniMax H3 Image | Image, Image Edit | 2026-11-10 | open source |
@@ -558,7 +561,6 @@
 | [Object Removal: Flux](image-tools/api_flux_erase_image.md) | Image Tools | image | FLUX | API, Inpainting | 2026-06-04 | API |
 | [OmniGen2 Image Edit](image/image_omnigen2_image_edit.md) | Image | image | OmniGen | Image, Image Edit | 2025-06-30 | open source |
 | [OmniGen2: Text to Image](image/image_omnigen2_t2i.md) | Image | image | OmniGen | Image, Text to Image | 2025-06-30 | open source |
-| [OpenAI: ChatGPT](llm/api_openai_chat.md) | LLM | llm | ChatGPT | API, Text Generation | 2025-03-01 | API |
 | [OpenRouter LLM](llm/api_openrouter_llm.md) | LLM | llm | OpenRouter | Text Generation, API | 2026-05-21 | API |
 | [Outfit Application for Character Portraits](product-ads/template_eric_seedance_5_subject_and_outfit_combine.md) | Product & Ads | image | Seedream 4.5 | API, Virtual Try-On | 2026-03-08 | API |
 | [Outpaint to Any Aspect Ratio - Nano Banana Pro](image-tools/template_outpaint_to_any_aspect_ratio_nano_banana_pro.md) | Image Tools | image | Nano Banana Pro | API, Outpainting | 2026-05-04 | API |
@@ -686,6 +688,7 @@
 | [SD3.5 Large Depth](image/sd3.5_large_depth.md) | Image | image | SD3.5, Stability | Image, ControlNet | 2025-03-01 | open source |
 | [SD3.5 Simple](image/sd3.5_simple_example.md) | Image | image | SD3.5, Stability | Text to Image, Image | 2025-03-01 | open source |
 | [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) | Video Tools | video | LTX-2.5 | API, Color, Video | 2026-11-10 | API |
+| [SDR → HDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_hdr.md) | Video Tools | video | Topaz | API, Video to Video | 2026-12-22 | API |
 | [SDXL Refiner Prompt](image/sdxl_refiner_prompt_example.md) | Image | image | SDXL, Stability | Text to Image, Image | 2025-03-01 | open source |
 | [SDXL Revision Text Prompts](image/sdxl_revision_text_prompts.md) | Image | image | SDXL, Stability | Text to Image, Image | 2025-03-01 | open source |
 | [SDXL Simple](image/sdxl_simple_example.md) | Image | image | SDXL, Stability | Text to Image, Image | 2025-03-01 | open source |
@@ -716,10 +719,15 @@
 | [Seedance 2.5: FLF2V](video/api_seedance2_5_flf2v.md) | Video | video | Seedance 2.5 | API, FLF2V | 2026-08-07 | API |
 | [Seedance 2.5: Reference to Video](video/api_seedance2_5_r2v.md) | Video | video | Seedance 2.5 | API, Reference to Video | 2026-08-07 | API |
 | [Seedance 2.5: Text to Video](video/api_seedance2_5_t2v.md) | Video | video | Seedance 2.5 | API, Text to Video | 2026-08-07 | API |
+| [Seedance 2.6 Flash: Image to Video](video/api_seedance2_6_flash_i2v.md) | Video | video | Seedance 2.6 Flash | API, Image to Video | 2026-12-22 | API |
+| [Seedance 2.6 Flash: Reference to Video](video/api_seedance2_6_flash_r2v.md) | Video | video | Seedance 2.6 Flash | API, Reference to Video | 2026-12-22 | API |
+| [Seedance 2.6 Flash: Text to Video](video/api_seedance2_6_flash_t2v.md) | Video | video | Seedance 2.6 Flash | API, Text to Video | 2026-12-22 | API |
+| [Seedance 2.6 Flash: Video Editing](video-tools/api_seedance2_6_flash_video_editing.md) | Video Tools | video | Seedance 2.6 Flash | API, Video Edit | 2026-12-22 | API |
 | [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) | Video | video | Seedance 2.6 | API, Image to Video | 2026-12-18 | API |
 | [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) | Video | video | Seedance 2.6 | API, Reference to Video | 2026-12-18 | API |
 | [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) | Video | video | Seedance 2.6 | API, Text to Video | 2026-12-18 | API |
 | [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) | Video | video | Seedance 2.6 | API, Video Edit | 2026-12-18 | API |
+| [Seedance 2.6: Video Extend](video-tools/api_seedance2_6_video_extend.md) | Video Tools | video | Seedance 2.6 | API, Video Extend | 2026-12-22 | API |
 | [Seedance1.0 Pro: Start End to Video](video/api_bytedance_flf2v.md) | Video | video | Seedance1.0 Pro, ByteDance | API, FLF2V, Video | 2025-10-06 | API |
 | [Seedance1.0 Pro: Text to Video](video/api_bytedance_text_to_video.md) | Video | video | Seedance1.0 Pro, ByteDance | Video, API, Text to Video | 2025-10-06 | API |
 | [Seedance2.0 4K: Reference to Video](video/api_seedance2_0_r2v_4k.md) | Video | video | Seedance 2.0 | API, Image to Video, Reference to Video | 2026-06-30 | API |
@@ -822,8 +830,10 @@
 | [Video Upscale: SeedVR2](video-tools/utility_seedvr2_video_upscale.md) | Video Tools | video | SeedVR2 | Video Upscale | 2026-02-06 | open source |
 | [Video Upscale: SeedVR2 3B Int8](video-tools/utility_seedvr2_3b_int8_upscale_video.md) | Video Tools | video | SeedVR2 | Video Upscale, Int8 | 2026-07-14 | open source |
 | [Video Upscale: Topaz Astra 2 Creative](video-tools/api_topaz_astra2.md) | Video Tools | video | Topaz | API, Video Upscale | 2026-05-03 | API |
-| [Video Upscale: Topaz Astra Fast](video-tools/api_topaz_video_enhance.md) | Video Tools | video | Topaz | API, Video Upscale | 2025-11-25 | API |
-| [Video Upscale: Topaz Starlight Precise 2.5](video-tools/api_topaz_starlight_precise25.md) | Video Tools | video | Topaz | Video Upscale, API | 2026-03-26 | API |
+| [Video Upscale: Topaz Starlight 2.7](video-tools/api_topaz_starlight27.md) | Video Tools | video | Topaz | API, Video Upscale | 2026-12-22 | API |
+| [Video Upscale: Topaz Starlight 2.7 (Action)](video-tools/api_topaz_starlight_precise25.md) | Video Tools | video | Topaz | Video Upscale, API | 2026-03-26 | API |
+| [Video Upscale: Topaz Starlight Fast 3](video-tools/api_topaz_starlight_fast3.md) | Video Tools | video | Topaz | API, Video Upscale | 2026-12-22 | API |
+| [Video Upscale: Topaz Starlight Fast 3 (Portraits)](video-tools/api_topaz_video_enhance.md) | Video Tools | video | Topaz | API, Video Upscale | 2025-11-25 | API |
 | [Video Upscale: Wan 2.2 Creative](video-tools/utility_video_upscale.md) | Video Tools | video | Wan2.2 | Video Upscale | 2026-01-22 | open source |
 | [Video Upscale: WaveSpeed FlashVSR](video-tools/api_wavespeed_flshvsr_video_upscale.md) | Video Tools | video | FlashVSR, WaveSpeed | API, Video Upscale | 2026-01-23 | API |
 | [Vidu Q1: Image to Video](video/api_vidu_image_to_video.md) | Video | video | Vidu Q1, Vidu | Image to Video, Video, API | 2025-08-23 | API |

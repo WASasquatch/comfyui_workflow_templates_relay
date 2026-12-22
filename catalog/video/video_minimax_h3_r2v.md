@@ -4,7 +4,7 @@
 
 <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_r2v-1.webp" width="360" alt="MiniMax H3: Reference to Video video_minimax_h3_r2v-1.webp">
 
-> Generate a new video by feeding MiniMax H3 a reference image, up to nine images, three videos, and three audio clips alongside a text prompt, letting the model match character identity, motion, camera, voice, or style from those sources while producing native stereo audio in a single pass. Output is a single MP4 video at up to 2K resolution and 24fps for roughly 15 seconds. Ideal for character-consistent animation, style-transfer video generation, and audio-synced content creation.
+> MiniMax H3 combines image, video and audio references to guide appearance, movement and sound across shots in character-driven sequences.
 
 ## Get the workflow
 
@@ -24,9 +24,9 @@
 | Date | 2026-08-02 |
 | Author | ComfyUI |
 | Download size | 41.4 GB |
-| Min ComfyUI version | 0.30.0 |
-| Usage | 3432 |
-| Nodes | 29 |
+| Min ComfyUI version | 0.48.0 |
+| Usage | 3202 |
+| Nodes | 41 |
 
 ## Inputs & outputs
 
@@ -41,6 +41,7 @@
 | File | Folder (`ComfyUI/models/…`) | Download |
 |---|---|---|
 | `minimax_h3_ref2va_pruned_int8_convrot.safetensors` | `diffusion_models` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors) |
+| `minimax_h3_latent_upscaler_3d_v1_bf16.safetensors` | `latent_upscale_models` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors) |
 | `minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors` | `loras` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors) |
 | `qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors` | `text_encoders` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors) |
 | `minimax_h3_audio_vae_fp32.safetensors` | `vae` | [link](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors) |
@@ -50,26 +51,30 @@
 
 | Node | Count | Pack |
 |---|---|---|
-| `MarkdownNote` | 3 |  |
-| `ComfySwitchNode` | 2 | comfy-core |
+| `ComfyMathExpression` | 4 | comfy-core |
+| `ComfySwitchNode` | 4 | comfy-core |
+| `PrimitiveBoolean` | 3 | comfy-core |
 | `LoadImage` | 2 | comfy-core |
+| `MarkdownNote` | 2 |  |
+| `PrimitiveFloat` | 2 | comfy-core |
 | `PrimitiveInt` | 2 | comfy-core |
+| `SamplerCustomAdvanced` | 2 | comfy-core |
 | `VAELoader` | 2 | comfy-core |
 | `BasicGuider` | 1 | comfy-core |
 | `BasicScheduler` | 1 | comfy-core |
 | `CLIPLoader` | 1 | comfy-core |
-| `ComfyMathExpression` | 1 | comfy-core |
 | `CreateVideo` | 1 | comfy-core |
 | `KSamplerSelect` | 1 | comfy-core |
+| `LatentUpscaleModelLoader` | 1 | comfy-core |
 | `LoraLoaderModelOnly` | 1 | comfy-core |
+| `MiniMaxH3ContextWindows` | 1 | comfy-core |
+| `MiniMaxH3LatentUpscaleWithModel` | 1 | comfy-core |
 | `MiniMaxH3ReferenceToVideo` | 1 | comfy-core |
-| `PrimitiveBoolean` | 1 | comfy-core |
-| `PrimitiveFloat` | 1 | comfy-core |
 | `PrimitiveStringMultiline` | 1 | comfy-core |
 | `RandomNoise` | 1 | comfy-core |
 | `ResolutionSelector` | 1 | comfy-core |
-| `SamplerCustomAdvanced` | 1 | comfy-core |
 | `SaveVideo` | 1 | comfy-core |
+| `SplitSigmas` | 1 | comfy-core |
 | `UNETLoader` | 1 | comfy-core |
 | `VAEDecode` | 1 | comfy-core |
 | `VAEDecodeAudio` | 1 | comfy-core |
@@ -78,37 +83,49 @@
 
 <details><summary>Note: MiniMax H3</summary>
 
-## MiniMax H3
+## [MiniMax H3](https://www.minimax.io/blog/minimax-h3) · Reference to Video
 
-**Input Assets**
+Connect up to 9 images, 3 videos and 3 audio clips. Cite them in connection order with `<Picture 1>`, `<Video 1>` or `<Audio 1>`. Use **ref_image_size** `match` for previews or `max` for detail.
+
+### Quick start
+
+H3 supports **4–15 seconds at 24 fps** with native stereo audio.
+
+Set **duration** in seconds in **User Inputs**.
+
+| Goal | Settings |
+| --- | --- |
+| First preview | 5 s · Windows off · Upscale off |
+| Faster preview | **Turbo mode** on · 4 steps instead of 20 |
+| Limited VRAM | Windows on · Upscale off |
+| Final detail | Keep duration · Upscale on at 1.5× |
+
+### Context windows
+
+Use **enable context windows** to save VRAM. Set clip length with **duration**.
+
+| Parameter | Start | How to tune |
+| --- | --- | --- |
+| `context_length` | 124 | Try 107 to save VRAM |
+| `context_overlap` | 39 | Try 56 to smooth seams |
+| `fuse_method` | pyramid | Blends overlapping frames |
+| `sequential_steps` | 0 | Try 1 for continuous motion |
+| `carry_frames` | 5 | Used with sequential steps |
+
+Adjust length and overlap in steps of 17. Keep overlap below length.
+
+### Latent upscale
+
+1. Once motion looks right, turn on **enable latent upscale**.
+2. Select the H3 model in **Load Latent Upscale Model**.
+3. Set **upscale factor** to **1.5×** (640 × 640 → 960 × 960).
+
+H3 enlarges the video latent and refines it in a second pass. Audio stays unchanged. Higher scales (1–2×) need more VRAM.
+
+## Input Assets
+
 - [red_superboy_on_city_roof.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/red_superboy_on_city_roof.png) — required workflow input (`input/red_superboy_on_city_roof.png`)
 - [mecha_dragon_lightning.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/mecha_dragon_lightning.png) — required workflow input (`input/mecha_dragon_lightning.png`)
-
-[MiniMax H3](https://www.minimax.io/blog/minimax-h3) is MiniMax's general-purpose, omni-modal generation model. It jointly understands text, image, video, and audio, and generates video with **native stereo audio**: voice, sound effects, and music are modeled jointly in a single forward pass, not layered on afterward. Output is up to 2K resolution, 24fps, and up to about 15 seconds.
-
-## ComfyUI links
-- [ComfyUI#15224](https://github.com/Comfy-Org/ComfyUI/pull/15224)
-- [🤗 Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)
-
-## About this workflow
-
-This template runs the **reference-to-video (ref2va)** task using the `MiniMaxH3ReferenceToVideo` node. It takes any mix of reference images, videos, and standalone audio, and weaves them into the generation to lock in a character's identity, a style, a motion, a camera move, or a voice.
-
-**Key inputs**
-
-- **ref_images / ref_videos / ref_video_audios / ref_audios**: up to 9 reference images, 3 reference videos (each may carry its own paired soundtrack), and 3 standalone reference audio clips
-- **prompt**: reference the inputs by tag, in the exact order they were connected, for example `<Picture 1>`, `<Video 1>`, `<Audio 1>`, then describe the target scene, motion, and audio
-- **ref_image_size**: `match` scales references down to the generation's resolution (faster); `max` keeps up to a 2048px short edge for stronger identity fidelity, at the cost of speed since reference tokens ride along every sampling step
-- **width / height**: set via Resolution Selector.
-- **duration (seconds)**: converted to a valid frame `length` by the Math Expression node
-
-**Sampling and decode**
-
-- Sampler: `res_multistep`. `beta` or `normal` scheduler tends to outperform `simple` for reference-heavy prompts like this one
-- The sampler's joint audio+video `LATENT` output feeds directly into both `VAEDecode` (video, `minimax_h3_video_vae_int8_convrot`) and `VAEDecodeAudio` (audio, `minimax_h3_audio_vae_fp32`); each decode node automatically pulls its own half out of the packed latent. `CreateVideo` then muxes the two into a single MP4 with synced sound
-- The diffusion model here is `minimax_h3_ref2va_pruned_int8_convrot.safetensors`, a different set of weights from the `fl2va` model used by the t2v/i2v templates
-
-Ref2va's output is very sensitive to prompt wording; matching the reference tags precisely and being explicit about which reference drives which part of the shot tends to work best.
 
 </details>
 
@@ -139,6 +156,10 @@ Ref2va's output is very sensitive to prompt wording; matching the reference tags
 
 - 4 steps: [minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/loras/minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors) (1.82 GB)
 
+**latent_upscale_models** (required even when upscaling is off)
+
+- [minimax_h3_latent_upscaler_3d_v1_bf16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/latent_upscale_models/minimax_h3_latent_upscaler_3d_v1_bf16.safetensors) (691 MB)
+
 **embeddings**
 
 - [10 style embeddings](https://huggingface.co/Comfy-Org/MiniMax-H3/tree/main/embeddings) (`minimaxh3_*.safetensors`), for example `minimaxh3_art_is_explosion`
@@ -157,6 +178,8 @@ Ref2va's output is very sensitive to prompt wording; matching the reference tags
 │   │   └── qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors
 │   ├── 📂 loras/
 │   │   └── minimax_h3_ref2v_turbo_4step_v0.1_comfyui_bf16.safetensors
+│   ├── 📂 latent_upscale_models/
+│   │   └── minimax_h3_latent_upscaler_3d_v1_bf16.safetensors
 │   └── 📂 embeddings/
 │       └── minimaxh3_art_is_explosion.safetensors
 ```
@@ -181,21 +204,5 @@ Note: if this workflow does not run, first make sure ComfyUI is up to date and i
 - Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)
 - UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)
 - Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)
-
-</details>
-
-<details><summary>Note: Size Settings Reference</summary>
-
-| megapixels | Aspect | Output (multiple=32) |
-|---|---|---|
-| 0.2 | 16:9 | 608 x 352 |
-| 0.3 | 16:9 | 736 x 416 |
-| 0.4 | 16:9 | 864 x 480 |
-| 0.5 | 16:9 | 960 x 544 |
-| 0.6 | 16:9 | 1056 x 608 |
-| 0.7 | 16:9 | 1152 x 640 |
-| 0.8 | 16:9 | 1216 x 672 |
-| 0.9 | 16:9 | 1280 x 736 |
-| 0.98 | 16:9 | 1344 x 768 (official 768p) |
 
 </details>

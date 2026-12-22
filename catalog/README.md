@@ -1,6 +1,6 @@
 # ComfyUI workflow template catalog
 
-Generated from [`Comfy-Org/workflow_templates@1b384d8`](https://github.com/Comfy-Org/workflow_templates/tree/1b384d88bf5df88ca3e4e3cb17ffd8c2b63e10ce/templates) (upstream commit 2026-12-22).
+Generated from [`Comfy-Org/workflow_templates@cfd1ccf`](https://github.com/Comfy-Org/workflow_templates/tree/cfd1ccfc5f39230b0ce4117c8c14f66c7326c674/templates) (upstream commit 2026-12-23).
 
 ## Categories
 
@@ -8,8 +8,8 @@ Generated from [`Comfy-Org/workflow_templates@1b384d8`](https://github.com/Comfy
 |---|---|---|---|
 | Foundation | [Image](image/README.md) | 245 | image |
 | Foundation | [Image Tools](image-tools/README.md) | 63 | image |
-| Foundation | [Video](video/README.md) | 249 | video |
-| Foundation | [Video Tools](video-tools/README.md) | 71 | video |
+| Foundation | [Video](video/README.md) | 252 | video |
+| Foundation | [Video Tools](video-tools/README.md) | 77 | video |
 | Foundation | [Speech & Voice](speech-voice/README.md) | 35 | audio |
 | Foundation | [Music & SFX](music-sfx/README.md) | 30 | audio |
 | Foundation | [3D & Textures](3d-textures/README.md) | 78 | 3d |
@@ -17,7 +17,7 @@ Generated from [`Comfy-Org/workflow_templates@1b384d8`](https://github.com/Comfy
 | Foundation | [LLM](llm/README.md) | 25 | llm |
 | Foundation | [Node Basics](node-basics/README.md) | 7 | image |
 | Applied | [Product & Ads](product-ads/README.md) | 24 | image |
-| Applied | [Characters & Avatars](characters-avatars/README.md) | 36 | image |
+| Applied | [Characters & Avatars](characters-avatars/README.md) | 37 | image |
 | Applied | [Brand & Design](brand-design/README.md) | 14 | image |
 
 ## Indexes

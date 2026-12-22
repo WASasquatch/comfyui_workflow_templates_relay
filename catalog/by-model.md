@@ -10,7 +10,7 @@ Model families as declared in `index.json`.
 | [Wan](#wan) | 36 |
 | [FLUX](#flux) | 34 |
 | [Google](#google) | 30 |
-| [MiniMax H3](#minimax-h3) | 29 |
+| [MiniMax H3](#minimax-h3) | 30 |
 | [Wan2.1](#wan2-1) | 20 |
 | [Qwen-Image-Edit](#qwen-image-edit) | 18 |
 | [BRIA](#bria) | 17 |
@@ -29,6 +29,7 @@ Model families as declared in `index.json`.
 | [Kling](#kling) | 13 |
 | [None](#none) | 13 |
 | [Recraft](#recraft) | 13 |
+| [Topaz](#topaz) | 13 |
 | [Z-Image-Turbo](#z-image-turbo) | 13 |
 | [Seedance 2.0](#seedance-2-0) | 12 |
 | [Tripo](#tripo) | 12 |
@@ -43,7 +44,6 @@ Model families as declared in `index.json`.
 | [HeyGen](#heygen) | 9 |
 | [Lightricks](#lightricks) | 9 |
 | [LTX-2](#ltx-2) | 9 |
-| [Topaz](#topaz) | 9 |
 | [Kling 3.0](#kling-3-0) | 8 |
 | [VEED](#veed) | 8 |
 | [Fish Audio](#fish-audio) | 7 |
@@ -76,6 +76,7 @@ Model families as declared in `index.json`.
 | [Nano Banana 3](#nano-banana-3) | 5 |
 | [Qwen Image 2.1](#qwen-image-2-1) | 5 |
 | [Seed Audio 1.5](#seed-audio-1-5) | 5 |
+| [Seedance 2.6](#seedance-2-6) | 5 |
 | [Tencent](#tencent) | 5 |
 | [Vidu Q2](#vidu-q2) | 5 |
 | [Capybara](#capybara) | 4 |
@@ -95,7 +96,7 @@ Model families as declared in `index.json`.
 | [Runway](#runway) | 4 |
 | [SD3.5](#sd3-5) | 4 |
 | [SDPose-OOD](#sdpose-ood) | 4 |
-| [Seedance 2.6](#seedance-2-6) | 4 |
+| [Seedance 2.6 Flash](#seedance-2-6-flash) | 4 |
 | [Seedream 5.0](#seedream-5-0) | 4 |
 | [Vidu Q1](#vidu-q1) | 4 |
 | [wan2.2 Animate](#wan2-2-animate) | 4 |
@@ -190,7 +191,7 @@ Model families as declared in `index.json`.
 | [FireRed Image Edit 1.1](#firered-image-edit-1-1) | 1 |
 | [FlashVSR](#flashvsr) | 1 |
 | [FLUX.1 Krea](#flux-1-krea) | 1 |
-| [Gemini Decision 1](#gemini-decision-1) | 1 |
+| [Gemini Decision 2](#gemini-decision-2) | 1 |
 | [Gemini-2.5-Flash](#gemini-2-5-flash) | 1 |
 | [Gemini-3.1-flash-lite](#gemini-3-1-flash-lite) | 1 |
 | [Gemma 4](#gemma-4) | 1 |
@@ -383,9 +384,9 @@ Model families as declared in `index.json`.
 - [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
 - [Character + Clothing (OOTD) Flat Lay to Studio Photoshoot](product-ads/templates-fashion_shoot_vton.md) — Product & Ads
 - [Fashion Editorial Shots](product-ads/templates-2x2_grid-character_bg_product.md) — Product & Ads
-- [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
+- [Gemini Decision 2: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
+- [Gemini Helium: Video and Audio Analysis](llm/api_google_gemini.md) — LLM
 - [Generate Brand Packaging from Dieline](product-ads/templates-assemble_dieline.md) — Product & Ads
-- [Google Gemini](llm/api_google_gemini.md) — LLM
 - [Google: Gemini 4 Hydrogen](llm/api_google_gemini_4_hydrogen.md) — LLM
 - [Image Edit](image/api_google_nano_banana2_image_edit_continuation.md) — Image
 - [Image Upscale: Nano Banana Pro](image-tools/utility_nanobanana_pro_ai_image_fix.md) — Image Tools
@@ -431,6 +432,7 @@ Model families as declared in `index.json`.
 - [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) — Image
 - [MiniMax H3: Text to Video](video/api_minimax_h3_t2v.md) — Video
 - [MiniMax H3: Text to Video](video/video_minimax_h3_t2v.md) — Video
+- [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) — Characters & Avatars
 - [P-H3-Image: Image Edit](image/image_p_h3_image_edit.md) — Image
 - [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) — Image
 - [Pika H3 Flex: FL2VA](video/video_pika_h3_flex_fl2va.md) — Video
@@ -797,6 +799,24 @@ Model families as declared in `index.json`.
 - [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
 - [Style Transfer - Recraft Text-to-Image](image/template-recraft_create_style.md) — Image
 
+<a id="topaz"></a>
+
+## Topaz
+
+- [8-bit → 10-bit SDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_10bit.md) — Video Tools
+- [Image Upscale: Topaz Bloom 2](image-tools/api_topaz_image_enhance_bloom2.md) — Image Tools
+- [Image Upscale: Topaz Illustration](image-tools/utility_topaz_illustration_upscale.md) — Image Tools
+- [Image Upscale: Topaz Reimagine](image-tools/api_topaz_image_enhance.md) — Image Tools
+- [Image Upscale: Topaz Reimagine Landscape](image-tools/utility-topaz_landscape_upscaler.md) — Image Tools
+- [Image Upscale: Topaz Wonder 3.5](image-tools/api_topaz_image_enhance_wonder3_5.md) — Image Tools
+- [Image Upscale: Topaz Wonder 4](image-tools/api_topaz_image_enhance_wonder4.md) — Image Tools
+- [SDR → HDR: Topaz Hyperion 3](video-tools/api_topaz_hyperion3_hdr.md) — Video Tools
+- [Video Upscale: Topaz Astra 2 Creative](video-tools/api_topaz_astra2.md) — Video Tools
+- [Video Upscale: Topaz Starlight 2.7](video-tools/api_topaz_starlight27.md) — Video Tools
+- [Video Upscale: Topaz Starlight 2.7 (Action)](video-tools/api_topaz_starlight_precise25.md) — Video Tools
+- [Video Upscale: Topaz Starlight Fast 3](video-tools/api_topaz_starlight_fast3.md) — Video Tools
+- [Video Upscale: Topaz Starlight Fast 3 (Portraits)](video-tools/api_topaz_video_enhance.md) — Video Tools
+
 <a id="z-image-turbo"></a>
 
 ## Z-Image-Turbo
@@ -858,8 +878,8 @@ Model families as declared in `index.json`.
 - [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
 - [Gemini 3.8 Flash: Text to Dialog](speech-voice/api_gemini_38_flash_text_to_dialog.md) — Speech & Voice
 - [Gemini 3.8 Flash: Text to Speech](speech-voice/api_gemini_38_flash_text_to_speech.md) — Speech & Voice
+- [Gemini Helium: Video and Audio Analysis](llm/api_google_gemini.md) — LLM
 - [Generate Poster/Ad Asset with your Product](product-ads/templates-poster_product_integration.md) — Product & Ads
-- [Google Gemini](llm/api_google_gemini.md) — LLM
 - [Google: Gemini 4 Hydrogen](llm/api_google_gemini_4_hydrogen.md) — LLM
 - [Image to Script to Kling Video Generation](video/template_sirolim_image_script_video.md) — Video
 - [Looped Restyler](video/templates_mjm_looped_restyler.md) — Video
@@ -1013,20 +1033,6 @@ Model families as declared in `index.json`.
 - [LTX-2: Image to Video](video/video_ltx2_i2v.md) — Video
 - [Squish Anything with LTX-2 I2V and LoRA](video/video_ltx2_i2v_lora.md) — Video
 
-<a id="topaz"></a>
-
-## Topaz
-
-- [Image Upscale: Topaz Bloom 2](image-tools/api_topaz_image_enhance_bloom2.md) — Image Tools
-- [Image Upscale: Topaz Illustration](image-tools/utility_topaz_illustration_upscale.md) — Image Tools
-- [Image Upscale: Topaz Reimagine](image-tools/api_topaz_image_enhance.md) — Image Tools
-- [Image Upscale: Topaz Reimagine Landscape](image-tools/utility-topaz_landscape_upscaler.md) — Image Tools
-- [Image Upscale: Topaz Wonder 3.5](image-tools/api_topaz_image_enhance_wonder3_5.md) — Image Tools
-- [Image Upscale: Topaz Wonder 4](image-tools/api_topaz_image_enhance_wonder4.md) — Image Tools
-- [Video Upscale: Topaz Astra 2 Creative](video-tools/api_topaz_astra2.md) — Video Tools
-- [Video Upscale: Topaz Astra Fast](video-tools/api_topaz_video_enhance.md) — Video Tools
-- [Video Upscale: Topaz Starlight Precise 2.5](video-tools/api_topaz_starlight_precise25.md) — Video Tools
-
 <a id="kling-3-0"></a>
 
 ## Kling 3.0
@@ -1177,12 +1183,12 @@ Model families as declared in `index.json`.
 
 ## Claude
 
-- [Anthropic Claude](llm/api_anthropic_claude.md) — LLM
+- [Claude Opus 5.6: Image Analysis](llm/api_anthropic_claude.md) — LLM
+- [Claude Sonnet 5.6: Image to Prompt](llm/api_anthropic_claude_sonnet5.md) — LLM
 - [Claude: Fable 5](llm/api_anthropic_claude_fable5.md) — LLM
 - [Claude: Fable 5.1](llm/api_anthropic_claude_fable5_1.md) — LLM
 - [Claude: Opus 5](llm/api_anthropic_claude_opus_5.md) — LLM
 - [Claude: Opus 5.5](llm/api_anthropic_claude_opus_5_5.md) — LLM
-- [Claude: Sonnet 5](llm/api_anthropic_claude_sonnet5.md) — LLM
 
 <a id="google-gemini-image"></a>
 
@@ -1257,7 +1263,7 @@ Model families as declared in `index.json`.
 - [GPT-5.6 Terra](llm/api_openrouter_gpt5_6_terra.md) — LLM
 - [GPT-5.6: Sol](llm/api_openrouter_gpt5_6_sol.md) — LLM
 - [GPT-6 Astra](llm/api_openai_gpt6_astra.md) — LLM
-- [OpenAI: ChatGPT](llm/api_openai_chat.md) — LLM
+- [GPT-6.3 Astra: Prompt Enhancement](llm/api_openai_chat.md) — LLM
 
 <a id="gemini-omni-1-1-flash"></a>
 
@@ -1378,6 +1384,16 @@ Model families as declared in `index.json`.
 - [Seed Audio 1.5: Text to Audio](speech-voice/api_bytedance_seed_audio1_5_t2a.md) — Speech & Voice
 - [Seed Audio 1.5: Video Dubbing](speech-voice/api_bytedance_seed_audio1_5_video_dubbing.md) — Speech & Voice
 - [Seed Audio 1.5: Video Translation](speech-voice/api_bytedance_seed_audio1_5_video_translation.md) — Speech & Voice
+
+<a id="seedance-2-6"></a>
+
+## Seedance 2.6
+
+- [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) — Video
+- [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) — Video
+- [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) — Video
+- [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
+- [Seedance 2.6: Video Extend](video-tools/api_seedance2_6_video_extend.md) — Video Tools
 
 <a id="tencent"></a>
 
@@ -1552,14 +1568,14 @@ Model families as declared in `index.json`.
 - [Pose Map: SDPose-OOD](image-tools/utility_sdpose_ood_image_to_pose.md) — Image Tools
 - [Pose Map: SDPose-OOD](video-tools/utility_sdpose_ood_video_to_pose_map.md) — Video Tools
 
-<a id="seedance-2-6"></a>
+<a id="seedance-2-6-flash"></a>
 
-## Seedance 2.6
+## Seedance 2.6 Flash
 
-- [Seedance 2.6: Image to Video](video/api_seedance2_6_i2v.md) — Video
-- [Seedance 2.6: Reference to Video](video/api_seedance2_6_r2v.md) — Video
-- [Seedance 2.6: Text to Video](video/api_seedance2_6_t2v.md) — Video
-- [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
+- [Seedance 2.6 Flash: Image to Video](video/api_seedance2_6_flash_i2v.md) — Video
+- [Seedance 2.6 Flash: Reference to Video](video/api_seedance2_6_flash_r2v.md) — Video
+- [Seedance 2.6 Flash: Text to Video](video/api_seedance2_6_flash_t2v.md) — Video
+- [Seedance 2.6 Flash: Video Editing](video-tools/api_seedance2_6_flash_video_editing.md) — Video Tools
 
 <a id="seedream-5-0"></a>
 
@@ -2247,11 +2263,11 @@ Model families as declared in `index.json`.
 
 - [Flux.1 Krea Dev](image/flux1_krea_dev.md) — Image
 
-<a id="gemini-decision-1"></a>
+<a id="gemini-decision-2"></a>
 
-## Gemini Decision 1
+## Gemini Decision 2
 
-- [Gemini Decision 1: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
+- [Gemini Decision 2: Gate, Score, Classify, Pick](llm/api_gemini_decision.md) — LLM
 
 <a id="gemini-2-5-flash"></a>
 

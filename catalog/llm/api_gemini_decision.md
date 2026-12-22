@@ -1,10 +1,10 @@
-# Gemini Decision 1: Gate, Score, Classify, Pick
+# Gemini Decision 2: Gate, Score, Classify, Pick
 
 [← LLM](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=api_gemini_decision)
 
-<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_decision-1.webp" width="360" alt="Gemini Decision 1: Gate, Score, Classify, Pick api_gemini_decision-1.webp">
+<img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_gemini_decision-1.webp" width="360" alt="Gemini Decision 2: Gate, Score, Classify, Pick api_gemini_decision-1.webp">
 
-> Gemini Decision 1 answers a question about text, images, audio or video and hands the answer back as a value the graph can branch on. Four complete cases share one workflow: a yes/no publish gate on a single image, two candidates scored 1-10 against the same question and compared, free-form classification into your own option list, and picking the best image out of a batch. Copy the case you need — each is wired end to end and runs on its own.
+> Gemini Decision 2 evaluates text, images, audio and video. Scores, labels and yes/no decisions can route assets through review or rank batches of candidates.
 
 ## Get the workflow
 
@@ -18,12 +18,12 @@
 | Name | `api_gemini_decision` |
 | Category | Foundation › LLM |
 | Output | llm |
-| Models | Gemini Decision 1, Google |
+| Models | Gemini Decision 2, Google |
 | Tags | API, Image, LLM |
 | Type | API |
 | Date | 2026-11-25 |
 | Author | ComfyUI |
-| Min ComfyUI version | 0.46.2 |
+| Min ComfyUI version | 0.49.3 |
 | Usage | 0 |
 | Nodes | 29 |
 
@@ -57,18 +57,17 @@
 
 <details><summary>MarkdownNote</summary>
 
-# Gemini Decision — four decisions in one graph
+# Gemini Decision 2 — four decisions in one graph
 
 The Gemini decision nodes answer a question about text, images, audio or video and hand the answer back as a value
-the graph can branch on. The same model is exposed four ways; every case below is wired end to end, so copy the
-one you need.
+the graph can branch on. Each branch can run independently.
 
 **Input assets (demo):**
 - [cyclist_in_rain_night_street.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/cyclist_in_rain_night_street.png)
 - [ramen_bowl_top_view.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/ramen_bowl_top_view.png)
 - [girl_red_umbrella_station.png](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/refs/heads/main/input/girl_red_umbrella_station.png)
 
-- **Case 1 · one image, one verdict** — a yes/no question plus the probability behind it. The cheapest gate you can put in front of an expensive node.
+- **Case 1 · one image, one verdict** — a yes/no question plus the probability behind it.
 - **Case 2 · two candidates, one winner** — score both, compare the numbers with a math rule, let a switch pass the winner downstream.
 - **Case 3 · your own options** — classify into a list you write, one option per line.
 - **Case 4 · pick from a batch** — pick the image that matches the prompt, then keep it with `index`.
@@ -86,69 +85,40 @@ All four cases run in one queue. These are API (partner) nodes: sign in with a C
 | **Gemini Decision (Score)** | `result` (BOOLEAN), `score` (1–10) — true when score ≥ threshold, 1–10 |
 
 Connect text (`text`), up to **16 images** (`image_1…image_16`), one or more audio clips (`audio_1…`) and one
-video (`video_1`). Name the sockets in the question, e.g. *"Does image_2 show the same person as image_1?"* —
-the model sees those names.
+video (`video_1`). Refer to each input by its socket name.
 
-## How to use
-
-1. Sign in, or paste an API key.
-2. Swap the demo images in the `Load Image` nodes, or connect audio / video instead.
-3. Ask one thing per node, and phrase it so **"yes"** — or the first option — is the case you act on.
-4. Tune the threshold (0.01–0.99 for yes/no, 1–10 for score) until false positives stop hurting.
-5. Route `result` into `If/Else Switch`, or `index` / `option_index` into a dispatch rule.
-
-**Cost** is per token, so a short question and one image cost a fraction of a cent. Put the decision *before*
-the expensive step and put that step on the accepted branch — the rejected branch then costs nothing.
+Use `result` with **If/Else Switch** or route by the zero-based `index` or `option_index`.
 
 </details>
 
 <details><summary>MarkdownNote</summary>
 
-### Case 1 · one image, one verdict
+### Case 1 (Yes or no)
 
-`Load Image → Gemini (Yes/No) → Preview as Text`
-
-*"Is there a person in the image?"* — `probability` is the confidence in "yes", `result` turns true once it
-clears the threshold (0.5 here). Good for publish gates: subject facing the camera, clean background, watermark or
-logo detection, content checks. Change the question, run it, watch `probability` move — then wire `result` into
-a switch.
+`probability` gives the confidence in a positive answer. The threshold defaults to 0.5. Connect the Boolean `result` to a switch to route subsequent steps.
 
 </details>
 
 <details><summary>MarkdownNote</summary>
 
-### Case 2 · two candidates, one winner
+### Case 2 (Compare scores)
 
-Each image gets its own 1–10 score against the same question; `Math Expression` compares the two floats and
-`If/Else Switch` passes the winner to `Preview Image`.
-
-Rules you can drop into the expression: `a > b` (current) · `a < b` · `a - b > 1` (only when clearly
-better) · `a > 6 and a > b` (good in absolute terms *and* better). Both calls are billed — this is "best of two",
-worth it when the next step is far more expensive.
+Each image receives a score from 1 to 10. **Math Expression** compares the scores using `a > b`. **If/Else Switch** routes the selected image to the preview. Use `a - b > 1` to require a margin greater than one point.
 
 </details>
 
 <details><summary>MarkdownNote</summary>
 
-### Case 3 · classify into your own options
+### Case 3 (Classify by option)
 
-`options` is one option per line (2 to 255 options, max 128 characters each); blank lines are skipped
-and outer whitespace is trimmed, so `option_index` counts the parsed options, not the raw input lines. Add a catch-all such as `other` so an
-input that fits nothing still lands somewhere. `choice` is the text, `option_index` its position from 0 — feed
-that into a switch or a prompt selector.
-
-Swap the list for your own taxonomy: camera angle, shot size, product category, tone of voice, moderation label.
+Enter 2 to 255 choices, one per line, up to 128 characters each. Blank lines are skipped. `choice` returns the selected text and `option_index` gives its position, starting at 0.
 
 </details>
 
 <details><summary>MarkdownNote</summary>
 
-### Case 4 · pick the winner from a batch
+### Case 4 (Select an image)
 
-`Load Image ×2 → Image Batch → Gemini (Pick Image)` — the node sees the batch, `text` carries what you asked for,
-and `index` says which image won (from 0). `Get Image from Batch` takes the same batch plus that `index` (`length` 1) and
-returns the picked image, so the rest of the graph works on one image instead of a batch.
-
-2 to 64 images. Leave `text` empty to ask "which is best" instead of "which matches".
+**Pick Image** accepts a batch of 2 to 64 images. The output `index` starts at 0. Connect it to **Get Image from Batch** with the same batch and a length of 1 to extract the selected image.
 
 </details>
