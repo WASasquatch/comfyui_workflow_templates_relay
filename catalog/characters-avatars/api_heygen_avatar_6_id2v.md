@@ -24,7 +24,7 @@
 | Date | 2026-11-17 |
 | Author | ComfyUI |
 | Min ComfyUI version | 0.46.0 |
-| Usage | 19 |
+| Usage | 18 |
 | Nodes | 7 |
 
 ## Inputs & outputs
@@ -32,7 +32,6 @@
 | Direction | Node | Media | File |
 |---|---|---|---|
 | input | `LoadImage` #7 | image | pink_hair_portrait.png |
-| input | `LoadAudio` #13 | audio | avatar6_voice_sample.mp3 |
 | output | `SaveVideo` #2 | video | api_heygen_avatar_6_id2v.mp4 |
 
 ## Nodes used

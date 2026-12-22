@@ -32,7 +32,6 @@
 | Direction | Node | Media | File |
 |---|---|---|---|
 | input | `LoadImage` #22 | image | red_panda_flat_illustration.png |
-| output | `SaveSVGNode` #20 | image | api_quiver_arrow25_image_to_svg.svg |
 
 ## Nodes used
 

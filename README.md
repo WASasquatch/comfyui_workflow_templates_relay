@@ -2,33 +2,33 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@0805a5f`](https://github.com/Comfy-Org/workflow_templates/tree/0805a5fd8701985515e2893b040d670e897ebdcd/templates) (upstream commit 2026-12-19).
+Generated from [`Comfy-Org/workflow_templates@413543c`](https://github.com/Comfy-Org/workflow_templates/tree/413543c5d469526da711a17f47ca27565c129525/templates) (upstream commit 2026-12-22).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**867 templates** in 13 categories (335 open source, 532 API).
+**891 templates** in 13 categories (340 open source, 551 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 2002 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 867 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 2067 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 891 workflow JSONs in that folder.
 
 ## Categories
 
 | Group | Category | Templates | Output | Gallery |
 |---|---|---|---|---|
-| Foundation | [Image](#dir-image) | 241 | image | [thumbnails](catalog/image/README.md) |
-| Foundation | [Image Tools](#dir-image-tools) | 62 | image | [thumbnails](catalog/image-tools/README.md) |
-| Foundation | [Video](#dir-video) | 244 | video | [thumbnails](catalog/video/README.md) |
-| Foundation | [Video Tools](#dir-video-tools) | 67 | video | [thumbnails](catalog/video-tools/README.md) |
+| Foundation | [Image](#dir-image) | 245 | image | [thumbnails](catalog/image/README.md) |
+| Foundation | [Image Tools](#dir-image-tools) | 63 | image | [thumbnails](catalog/image-tools/README.md) |
+| Foundation | [Video](#dir-video) | 249 | video | [thumbnails](catalog/video/README.md) |
+| Foundation | [Video Tools](#dir-video-tools) | 71 | video | [thumbnails](catalog/video-tools/README.md) |
 | Foundation | [Speech & Voice](#dir-speech-voice) | 35 | audio | [thumbnails](catalog/speech-voice/README.md) |
-| Foundation | [Music & SFX](#dir-music-sfx) | 27 | audio | [thumbnails](catalog/music-sfx/README.md) |
-| Foundation | [3D & Textures](#dir-3d-textures) | 73 | 3d | [thumbnails](catalog/3d-textures/README.md) |
-| Foundation | [Vector](#dir-vector) | 13 | image | [thumbnails](catalog/vector/README.md) |
+| Foundation | [Music & SFX](#dir-music-sfx) | 30 | audio | [thumbnails](catalog/music-sfx/README.md) |
+| Foundation | [3D & Textures](#dir-3d-textures) | 78 | 3d | [thumbnails](catalog/3d-textures/README.md) |
+| Foundation | [Vector](#dir-vector) | 14 | image | [thumbnails](catalog/vector/README.md) |
 | Foundation | [LLM](#dir-llm) | 25 | llm | [thumbnails](catalog/llm/README.md) |
 | Foundation | [Node Basics](#dir-node-basics) | 7 | image | [thumbnails](catalog/node-basics/README.md) |
 | Applied | [Product & Ads](#dir-product-ads) | 24 | image | [thumbnails](catalog/product-ads/README.md) |
-| Applied | [Characters & Avatars](#dir-characters-avatars) | 34 | image | [thumbnails](catalog/characters-avatars/README.md) |
-| Applied | [Brand & Design](#dir-brand-design) | 15 | image | [thumbnails](catalog/brand-design/README.md) |
+| Applied | [Characters & Avatars](#dir-characters-avatars) | 36 | image | [thumbnails](catalog/characters-avatars/README.md) |
+| Applied | [Brand & Design](#dir-brand-design) | 14 | image | [thumbnails](catalog/brand-design/README.md) |
 
 ## Indexes
 
@@ -44,7 +44,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-image"></a>
 
-### Image (241)
+### Image (245)
 
 [Gallery with thumbnails](catalog/image/README.md)
 
@@ -83,6 +83,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [SenseNova U1.6: Image Edit](catalog/image/image_sensenova_u16_image_edit.md) | SenseNova U1.6 | image | open source | 2026-11-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_image_edit.json) |
 | [SenseNova U1.6: Text to Image](catalog/image/image_sensenova_u16_t2i.md) | SenseNova U1.6 | image | open source | 2026-11-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_sensenova_u16_t2i.json) |
 | [MOSS-Image: Image Edit LoRA](catalog/image/image_moss_image_edit.md) | MOSS-Image | image | open source | 2026-10-26 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_moss_image_edit.json) |
+| [MOSS Image: Text to Image (API)](catalog/image/api_moss_image_t2i.md) | MOSS Image | image | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_moss_image_t2i.json) |
+| [MOSS Image: Layout to Image (API)](catalog/image/api_moss_image_layout.md) | MOSS Image | image | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_moss_image_layout.json) |
 | [FLUX 3 Image Klein: Text to Image](catalog/image/image_flux3_klein_t2i.md) | FLUX 3 Image | image | open source | 2026-10-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_flux3_klein_t2i.json) |
 | [Kling 4.0: Image Edit](catalog/image/api_kling4_image_edit.md) | Kling, Kling 4.0 | image | API | 2026-11-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_image_edit.json) |
 | [GPT Image 2.5 Sunburst: Image Edit](catalog/image/api_openai_gpt_image_25_sunburst_image_edit.md) | GPT Image 2.5 | image | API | 2026-09-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_openai_gpt_image_25_sunburst_image_edit.json) |
@@ -151,6 +153,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Ernie Image Turbo: Text To Image](catalog/image/image_ernie_image_turbo.md) | ERNIE-Image | image | open source | 2026-04-14 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ernie_image_turbo.json) |
 | [Ideogram 4.6 Precise Edit](catalog/image/api_ideogram_v4_6_precise_image_edit.md) | Ideogram | image | API | 2026-11-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ideogram_v4_6_precise_image_edit.json) |
 | [Ideogram v4 Int8: Text to Image](catalog/image/image_ideogram4_t2i_int8.md) | Ideogram | image | open source | 2026-07-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_ideogram4_t2i_int8.json) |
+| [Muse Image 2.0: Text to Image](catalog/image/api_meta_muse_image_2_t2i.md) | Muse Image 2.0 | image | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meta_muse_image_2_t2i.json) |
+| [Muse Image 2.0: Image Edit](catalog/image/api_meta_muse_image_2_edit.md) | Muse Image 2.0 | image | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meta_muse_image_2_edit.json) |
 | [Character Turnaround Sheet Generator](catalog/image/api_google_nano_banana_create_turnaround_sheet.md) | Nano Banana | image | API | 2026-09-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_google_nano_banana_create_turnaround_sheet.json) |
 | [Qwen-Image 2512: Fun Union ControlNet](catalog/image/image_qwen_Image_2512_controlnet.md) | Qwen-Image 2512 | image | open source | 2026-02-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_qwen_Image_2512_controlnet.json) |
 | [Bria: Virtual Try-On](catalog/image/api_bria_virtual_try_on.md) | BRIA | image | API | 2026-10-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_virtual_try_on.json) |
@@ -296,7 +300,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-image-tools"></a>
 
-### Image Tools (62)
+### Image Tools (63)
 
 [Gallery with thumbnails](catalog/image-tools/README.md)
 
@@ -306,6 +310,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Image Upscale: SeedVR2 7B Int8](catalog/image-tools/utility_seedvr2_7b_int8_upscale_image.md) | SeedVR2 | image | open source | 2026-07-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_seedvr2_7b_int8_upscale_image.json) |
 | [Layer Decomposition: Nano Banana 3](catalog/image-tools/api_nano_banana_pro_3_layer_split.md) | Nano Banana 3 | image | API | 2026-12-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_layer_split.json) |
 | [Image Upscale: Bria Upscale Exact](catalog/image-tools/utility_bria_upscale_exact.md) | BRIA | image | API | 2026-12-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_bria_upscale_exact.json) |
+| [Image Upscale: Kandinsky ImageSR 2.0](catalog/image-tools/utility_kandinsky_imagesr_2_0_upscale_image.md) | Kandinsky ImageSR 2.0 | image | open source | 2026-12-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_kandinsky_imagesr_2_0_upscale_image.json) |
 | [Remove Background: RMBG 3.0](catalog/image-tools/utility_rmbg3_remove_background.md) | RMBG 3.0 | image | open source | 2026-11-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_rmbg3_remove_background.json) |
 | [Generate Multiple Angles with 3D Camera Node](catalog/image-tools/template_qwen_multiangle.app.md) | Qwen-Image-Edit | image | open source | 2026-10-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_qwen_multiangle.app.json) |
 | [Image Upscale: Z-Image-Turbo 2K](catalog/image-tools/utility_z_image_turbo_2k_upscaler.app.md) | Z-Image-Turbo | image | open source | 2026-02-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_z_image_turbo_2k_upscaler.app.json) |
@@ -369,7 +374,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-video"></a>
 
-### Video (244)
+### Video (249)
 
 [Gallery with thumbnails](catalog/video/README.md)
 
@@ -380,6 +385,12 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [LTX-2.3: Image to Video](catalog/video/video_ltx2_3_i2v.md) | LTX-2.3, Lightricks | video | open source | 2026-03-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_i2v.json) |
 | [LTX-2.5: Image to Video](catalog/video/video_ltx2_5_i2v.md) | LTX-2.5 | video | open source | 2026-08-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_5_i2v.json) |
 | [Wan 2.2 14B Image to Video](catalog/video/video_wan2_2_14B_i2v.md) | Wan, Wan2.2 | video | open source | 2025-07-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan2_2_14B_i2v.json) |
+| [Creatify Boreal-H3: Text to Video](catalog/video/api_creatify_boreal_h3_text_to_video.md) | Creatify Boreal-H3 | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_creatify_boreal_h3_text_to_video.json) |
+| [Creatify Boreal-H3: Image to Video](catalog/video/api_creatify_boreal_h3_image_to_video.md) | Creatify Boreal-H3 | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_creatify_boreal_h3_image_to_video.json) |
+| [Creatify Boreal-H3: Reference to Video](catalog/video/api_creatify_boreal_h3_reference_to_video.md) | Creatify Boreal-H3 | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_creatify_boreal_h3_reference_to_video.json) |
+| [Muse Video 2.0: Text to Video](catalog/video/api_meta_muse_video_2_t2v.md) | Muse Video 2.0 | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meta_muse_video_2_t2v.json) |
+| [Muse Video 2.0: Image to Video](catalog/video/api_meta_muse_video_2_i2v.md) | Muse Video 2.0 | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meta_muse_video_2_i2v.json) |
+| [Muse Video 2.0: Video Editing](catalog/video/api_meta_muse_video_2_edit.md) | Muse Video 2.0 | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meta_muse_video_2_edit.json) |
 | [Seedance 2.6: Text to Video](catalog/video/api_seedance2_6_t2v.md) | Seedance 2.6 | video | API | 2026-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_6_t2v.json) |
 | [Seedance 2.6: Image to Video](catalog/video/api_seedance2_6_i2v.md) | Seedance 2.6 | video | API | 2026-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_6_i2v.json) |
 | [Seedance 2.6: Reference to Video](catalog/video/api_seedance2_6_r2v.md) | Seedance 2.6 | video | API | 2026-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_6_r2v.json) |
@@ -394,6 +405,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Seedance 2.5 Flash: Image to Video](catalog/video/api_bytedance_seedance2_5_flash_i2v.md) | Seedance 2.5 | video | API | 2026-11-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bytedance_seedance2_5_flash_i2v.json) |
 | [Seedance2.5 Draft: Reference to Video](catalog/video/api_seedance2_5_draft_r2v.md) | Seedance 2.5 | video | API | 2026-09-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_seedance2_5_draft_r2v.json) |
 | [Wan2.1 VACE Control Video](catalog/video/video_wan_vace_14B_v2v.md) | Wan2.1, Wan | video | open source | 2025-05-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_vace_14B_v2v.json) |
+| [Wan 2.1 ID-V2V: Video Restyling](catalog/video/video_wan_idv2v.md) | Wan 2.1 ID-V2V | video | open source | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_wan_idv2v.json) |
 | [MAGI-2: Image to Video](catalog/video/api_magi2_i2v.md) | MAGI-2 | video | API | 2026-11-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_magi2_i2v.json) |
 | [Kling 4.0: Image to Video](catalog/video/api_kling4_i2v.md) | Kling 4.0 | video | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_kling4_i2v.json) |
 | [LTX 2.3 IC-LoRA Union Control](catalog/video/video_ltx2_3_ic_lora.md) | LTX-2.3 | video | open source | 2026-04-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx2_3_ic_lora.json) |
@@ -486,8 +498,6 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [LTX-2: Audio to Video](catalog/video/video_ltx_2_audio_to_video.md) | LTX-2 | video | open source | 2026-02-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_ltx_2_audio_to_video.json) |
 | [LTX-2.5 (Pro): Image to Video](catalog/video/api_ltx2_5_i2v.md) | LTX-2.5 | video | API | 2026-08-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_ltx2_5_i2v.json) |
 | [Hunyuan Video 1.5 Image to Video](catalog/video/video_hunyuan_video_1.5_720p_i2v.md) | Hunyuan Video | video | open source | 2025-11-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_hunyuan_video_1.5_720p_i2v.json) |
-| [VEED Lipsync 2.0: Lip Sync](catalog/video/api_veed_lipsync_2_0.md) | VEED | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_lipsync_2_0.json) |
-| [VEED Fabric 1.0: Talking Photo](catalog/video/api_veed_fabric_1_0.md) | VEED | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_1_0.json) |
 | [Pruna P-Video 2: Image to Video](catalog/video/api_pruna_p_video_i2v.md) | P-Video-2 | video | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_i2v.json) |
 | [Pruna P-Video-2 Pro Reference: Put a Subject in Another World](catalog/video/api_pruna_p_video_2_pro_reference.md) | P-Video-2 | video | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_2_pro_reference.json) |
 | [MiniMax H3: FLF2V](catalog/video/api_minimax_h3_flf2v.md) | MiniMax H3 | video | API | 2026-07-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_flf2v.json) |
@@ -624,7 +634,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-video-tools"></a>
 
-### Video Tools (67)
+### Video Tools (71)
 
 [Gallery with thumbnails](catalog/video-tools/README.md)
 
@@ -638,7 +648,10 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Cast Swap: MiniMax H3 Max](catalog/video-tools/api_minimax_h3_max_recast.md) | MiniMax H3 | video | API | 2026-11-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_recast.json) |
 | [HappyWan: Video Edit](catalog/video-tools/api_happywan_video_edit.md) | HappyWan | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_happywan_video_edit.json) |
 | [Recast Pro: Character Replacement](catalog/video-tools/api_fal_recast_pro.md) | Fal Recast Pro | video | API | 2026-12-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_fal_recast_pro.json) |
+| [Video Remix: Viggle](catalog/video-tools/api_viggle_video_remix.md) | Viggle | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_viggle_video_remix.json) |
+| [Video Remix: Viggle Transparent](catalog/video-tools/api_viggle_video_remix_transparent.md) | Viggle | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_viggle_video_remix_transparent.json) |
 | [Video Remake: Viggle](catalog/video-tools/api_viggle_video_remake.md) | Viggle | video | API | 2026-12-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_viggle_video_remake.json) |
+| [Muse Video 2.0: Video Extend](catalog/video-tools/api_meta_muse_video_2_extend.md) | Muse Video 2.0 | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meta_muse_video_2_extend.json) |
 | [Depth Map: Depth Anything 3](catalog/video-tools/utility_depth_anything3_video_depth_estimation.md) | Depth Anything v3 | video | open source | 2026-06-12 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_depth_anything3_video_depth_estimation.json) |
 | [Video Upscale: Topaz Starlight Precise 2.5](catalog/video-tools/api_topaz_starlight_precise25.md) | Topaz | video | API | 2026-03-26 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_starlight_precise25.json) |
 | [Video Upscale: Topaz Astra 2 Creative](catalog/video-tools/api_topaz_astra2.md) | Topaz | video | API | 2026-05-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_topaz_astra2.json) |
@@ -666,6 +679,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Video Edit: Beeble SwitchX](catalog/video-tools/api_beeble_switchx_video_edit.md) | SwitchX | video | API | 2026-05-29 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_beeble_switchx_video_edit.json) |
 | [Frame Interpolation: FILM or RIFE](catalog/video-tools/utility_video_frame_interpolation.md) | FILM, RIFE | video | open source | 2026-04-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/utility_video_frame_interpolation.json) |
 | [VEED Dubbing: Video Translation](catalog/video-tools/api_veed_dubbing.md) | VEED | video | API | 2026-10-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_dubbing.json) |
+| [VEED Lipsync 2.0: Lip Sync](catalog/video-tools/api_veed_lipsync_2_0.md) | VEED | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_lipsync_2_0.json) |
 | [VEED Remove Video Background: Matte Export](catalog/video-tools/api_veed_remove_video_background.md) | VEED | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_remove_video_background.json) |
 | [Green Screen: Bria](catalog/video-tools/api_bria_video_green_screen.md) | BRIA | video | API | 2026-06-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_video_green_screen.json) |
 | [Remove Background: Bria Solid Color](catalog/video-tools/api_bria_remove_video_background.md) | BRIA | video | API | 2026-06-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_bria_remove_video_background.json) |
@@ -748,7 +762,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-music-sfx"></a>
 
-### Music & SFX (27)
+### Music & SFX (30)
 
 [Gallery with thumbnails](catalog/music-sfx/README.md)
 
@@ -756,9 +770,12 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 |---|---|---|---|---|---|
 | [MiniMax Music 3: Text to Music](catalog/music-sfx/audio_minimax_music_3.md) | MiniMax Music 3 | audio | open source | 2026-08-13 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_minimax_music_3.json) |
 | [ACE Music V1 Flash: Text to Music](catalog/music-sfx/audio_ace_music_flash.md) | ACE Music | audio | open source | 2026-12-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_music_flash.json) |
+| [ACE Music V1 Flash + YuE2: Text to Music](catalog/music-sfx/audio_ace_music_flash_yue2.md) | ACE Music, YuE2 | audio | open source | 2026-12-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_music_flash_yue2.json) |
+| [ACE Music V1 Flash + YuE2: Music Cover](catalog/music-sfx/audio_ace_music_flash_cover.md) | ACE Music, YuE2 | audio | open source | 2026-12-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_music_flash_cover.json) |
 | [ACE-Step 1.5XL SFT: Text to Music](catalog/music-sfx/audio_ace_step1_5_xl_sft.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_sft.json) |
 | [Mirelo SFX 2.0: Video to SFX](catalog/music-sfx/api_mirelo_video_to_sfx.md) | Mirelo | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_video_to_sfx.json) |
 | [Mirelo SFX 2.0: Text to SFX](catalog/music-sfx/api_mirelo_text_to_sfx.md) | Mirelo | audio | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_mirelo_text_to_sfx.json) |
+| [Pika: Video to Soundtrack](catalog/music-sfx/api_pika_soundtrack.md) | Pika | video | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pika_soundtrack.json) |
 | [Stable Audio 3.0 Medium](catalog/music-sfx/audio_stable_audio_3_medium.md) | Stable Audio | audio | open source | 2026-05-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium.json) |
 | [Stable Audio 3.0 Medium Base](catalog/music-sfx/audio_stable_audio_3_medium_base.md) | Stable Audio | audio | open source | 2026-05-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_stable_audio_3_medium_base.json) |
 | [ACE-Step 1.5XL Turbo: Text to Music](catalog/music-sfx/audio_ace_step1_5_xl_turbo.md) | ACE-Step | audio | open source | 2026-04-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step1_5_xl_turbo.json) |
@@ -786,7 +803,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-3d-textures"></a>
 
-### 3D & Textures (73)
+### 3D & Textures (78)
 
 [Gallery with thumbnails](catalog/3d-textures/README.md)
 
@@ -797,12 +814,15 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [TripoSplat: Image to Gaussian Splat](catalog/3d-textures/3d_triposplat_image_to_gaussian_splat.md) | TripoSplat | 3d | open source | 2026-06-02 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_triposplat_image_to_gaussian_splat.json) |
 | [Pixal3D & TRELLIS.2: Image to Model](catalog/3d-textures/3d_pixal3d_trellis2_image_to_model.md) | Pixal3D, TRELLIS.2 | 3d | open source | 2026-08-25 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_trellis2_image_to_model.json) |
 | [Tripo H3.5: Image to Model](catalog/3d-textures/api_tripo3_5_image_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_image_to_model.json) |
+| [Direct3D-V3: Mesh Refinement](catalog/3d-textures/3d_direct3d_v3_refine.md) | Direct3D-V3, BiRefNet v2 | 3d | open source | 2026-12-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_direct3d_v3_refine.json) |
 | [UltraTex: Texture a 3D Model](catalog/3d-textures/3d_ultratex_texture_3d_model.md) | UltraTex, FLUX.2 Klein | 3d | open source | 2026-11-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_ultratex_texture_3d_model.json) |
 | [Idol: Image to Gaussian Splat](catalog/3d-textures/3d_idol_image_to_gaussian_splat.md) | Idol, TripoSplat | 3d | open source | 2026-11-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_idol_image_to_gaussian_splat.json) |
 | [Pixal3D: Multi Views to 3D](catalog/3d-textures/3d_pixal3d_multi_views.md) | Pixal3D | 3d | open source | 2026-09-09 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_pixal3d_multi_views.json) |
 | [Hy3D 3.6: Image to Model](catalog/3d-textures/api_hunyuan3d_3_6_image_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_image_to_model.json) |
 | [Tripo H3.5: Multiview to Model](catalog/3d-textures/api_tripo3_5_multiview_to_model.md) | Tripo | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo3_5_multiview_to_model.json) |
 | [Hy3D 3.6: Multiview to Model](catalog/3d-textures/api_hunyuan3d_3_6_multiview_to_model.md) | Hunyuan3D | 3d | API | 2026-11-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_3_6_multiview_to_model.json) |
+| [Meshy: Video to Motion](catalog/3d-textures/api_meshy_video_to_motion.md) | Meshy | 3d | API | 2026-12-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_video_to_motion.json) |
+| [Meshy: Edit Model](catalog/3d-textures/api_meshy_edit_model.md) | Meshy | 3d | API | 2026-12-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_edit_model.json) |
 | [Patina: Material Extract](catalog/3d-textures/api_patina_material_extract.md) | Patina | image | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_extract.json) |
 | [HY 3D 2.1: Single View to Model](catalog/3d-textures/3d_hunyuan3d-v2.1.md) | Hunyuan3D, Tencent | 3d | open source | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_hunyuan3d-v2.1.json) |
 | [Patina: Text to Material](catalog/3d-textures/api_patina_material_t2m.md) | Patina | image | API | 2026-10-27 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_patina_material_t2m.json) |
@@ -842,6 +862,8 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [MoGe: Panorama to Mesh](catalog/3d-textures/3d_moge_panorama_to_mesh.md) | MoGe | 3d | open source | 2026-05-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/3d_moge_panorama_to_mesh.json) |
 | [Meshy 6: Text to Model](catalog/3d-textures/api_meshy_text_to_model.md) | Meshy | 3d | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy_text_to_model.json) |
 | [Rodin Gen2.5: Image to Model](catalog/3d-textures/api_rodin3d_gen2_5_image_to_3d.md) | Rodin | 3d | API | 2026-05-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_gen2_5_image_to_3d.json) |
+| [Rodin 3D: Rigging](catalog/3d-textures/api_rodin3d_rigging.md) | Rodin | 3d | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_rigging.json) |
+| [Rodin 3D: Smart Low-Poly](catalog/3d-textures/api_rodin3d_polygen.md) | Rodin | 3d | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_rodin3d_polygen.json) |
 | [Meshy 7: Text to 3D](catalog/3d-textures/api_meshy7_text_to_model.md) | Meshy | 3d | API | 2026-08-24 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_meshy7_text_to_model.json) |
 | [Tripo 2.5: Multiview to Model](catalog/3d-textures/api_tripo_multiview_to_model.md) | Tripo | 3d | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_tripo_multiview_to_model.json) |
 | [Hy3D: Smart Topology](catalog/3d-textures/api_hunyuan3d_smart_topology.md) | Hunyuan3D | 3d | API | 2026-03-07 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_hunyuan3d_smart_topology.json) |
@@ -870,7 +892,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-vector"></a>
 
-### Vector (13)
+### Vector (14)
 
 [Gallery with thumbnails](catalog/vector/README.md)
 
@@ -881,6 +903,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Recraft 4.1: Text to Vector](catalog/vector/api_recraft_v4_1_text_to_vector.md) | Recraft | image | API | 2026-07-28 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_v4_1_text_to_vector.json) |
 | [Recraft: Vector Generation](catalog/vector/api_recraft_vector_gen.md) | Recraft | image | API | 2025-03-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_vector_gen.json) |
 | [Recraft v4: Text to Vector](catalog/vector/api_recraft_v4_text_to_vector.md) | Recraft | image | API | 2026-02-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_recraft_v4_text_to_vector.json) |
+| [Nano Banana 3: Layered SVG](catalog/vector/api_nano_banana_pro_3_svg_layering.md) | Nano Banana 3 | image | API | 2026-12-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_nano_banana_pro_3_svg_layering.json) |
 | [Arrow 2.5: Image to SVG](catalog/vector/api_quiver_arrow25_image_to_svg.md) | Quiver | image | API | 2026-12-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow25_image_to_svg.json) |
 | [Arrow 2.5: Text to SVG](catalog/vector/api_quiver_arrow25_text_to_svg.md) | Quiver | image | API | 2026-12-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_arrow25_text_to_svg.json) |
 | [Arrow 2.5: Icon Set](catalog/vector/api_quiver_icon_set.md) | Quiver | image | API | 2026-12-17 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_quiver_icon_set.json) |
@@ -983,7 +1006,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-characters-avatars"></a>
 
-### Characters & Avatars (34)
+### Characters & Avatars (36)
 
 [Gallery with thumbnails](catalog/characters-avatars/README.md)
 
@@ -993,6 +1016,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Lip Sync: MiniMax H3 Max](catalog/characters-avatars/api_minimax_h3_max_lipsync.md) | MiniMax H3 | video | API | 2026-11-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_lipsync.json) |
 | [VEED Fabric H3: Talking Photo](catalog/characters-avatars/api_veed_fabric_h3.md) | VEED | video | API | 2026-12-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_h3.json) |
 | [VEED Fabric 2.0: Talking Photo](catalog/characters-avatars/api_veed_fabric_2_0.md) | VEED | video | API | 2026-12-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_2_0.json) |
+| [VEED Fabric 1.0: Talking Photo](catalog/characters-avatars/api_veed_fabric_1_0.md) | VEED | video | API | 2026-10-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_1_0.json) |
 | [Creatify Aurora 2.0: Talking Avatar](catalog/characters-avatars/api_creatify_aurora_2_avatar.md) | Creatify Aurora 2.0 | video | API | 2026-11-20 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_creatify_aurora_2_avatar.json) |
 | [Wan2.2 Animate: Automatic Character Replacement](catalog/characters-avatars/template_purz_wan22_animate_auto_character_replace.md) | wan2.2 Animate | video | open source | 2026-03-08 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_purz_wan22_animate_auto_character_replace.json) |
 | [Audio-Driven Character Lip Sync Video](catalog/characters-avatars/templates-wan2_1_infinitetalk_music.md) | Wan2.1 InfiniteTalk | video | open source | 2026-02-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-wan2_1_infinitetalk_music.json) |
@@ -1023,12 +1047,13 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Isometric Miniatures from a Selfie](catalog/characters-avatars/templates-2x2_grid-iso_miniatures.md) | Nano Banana Pro, Gemini3 Pro Image Preview, Google | image | API | 2026-01-19 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-2x2_grid-iso_miniatures.json) |
 | [Profile Picture Stylized Variations](catalog/characters-avatars/templates-8x8_grid-pfp.md) | Nano Banana Pro, Google, Gemini3 Pro Image Preview | image | API | 2025-12-18 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-8x8_grid-pfp.json) |
 | [Pruna P-Video-2 Pro Avatar: Portrait to Talking Video](catalog/characters-avatars/api_pruna_p_video_2_pro_avatar.md) | P-Video-2 | video | API | 2026-09-16 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_2_pro_avatar.json) |
+| [Sprite Sheet Generator](catalog/characters-avatars/templates-sprite_sheet.md) | Google, Nano Banana Pro | video | API | 2026-02-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-sprite_sheet.json) |
 
 [↑ Top](#categories)
 
 <a id="dir-brand-design"></a>
 
-### Brand & Design (15)
+### Brand & Design (14)
 
 [Gallery with thumbnails](catalog/brand-design/README.md)
 
@@ -1043,7 +1068,6 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | [Apply Texture to Logo](catalog/brand-design/templates-textured_logotype-v2.1.md) | Gemini3 Pro Image Preview, Nano Banana Pro, Google, ByteDance, Seedance | image | API | 2025-12-03 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-textured_logotype-v2.1.json) |
 | [Apply Texture + Elements to Logo](catalog/brand-design/templates-textured_logo_elements.md) | Gemini3 Pro Image Preview, Nano Banana Pro, Google, ByteDance, Seedance | image | API | 2025-12-11 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-textured_logo_elements.json) |
 | [Dynamic 3D Logo Animations](catalog/brand-design/templates-3D_logo_texture_animation.md) | ByteDance, Seedream, Google Gemini, Nano Banana Pro | image | API | 2025-12-15 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-3D_logo_texture_animation.json) |
-| [Sprite Sheet Generator](catalog/brand-design/templates-sprite_sheet.md) | Google, Nano Banana Pro | image | API | 2026-02-05 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-sprite_sheet.json) |
 | [Realistic Poster Redesign With Character Transformation](catalog/brand-design/templates_doc_workbox_poster_recreator.md) | Nano Banana Pro | image | API | 2026-03-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates_doc_workbox_poster_recreator.json) |
 | [YouTube Thumbnail Generator](catalog/brand-design/template_eric_thumbnail_generator.md) | Nano Banana Pro | image | API | 2026-03-21 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_eric_thumbnail_generator.json) |
 | [Graphic Design Recomposer](catalog/brand-design/template_graphic_color_remixer.md) | Nano Banana Pro | image | API | 2026-03-30 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/template_graphic_color_remixer.json) |

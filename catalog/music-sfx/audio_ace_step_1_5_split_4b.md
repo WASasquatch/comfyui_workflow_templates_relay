@@ -2,7 +2,7 @@
 
 [← Music & SFX](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=audio_ace_step_1_5_split_4b)
 
-[▶ audio_ace_step_1_5_split_4b-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_4b-1.mp3)
+[▶ audio_ace_step_1_5_split_4b-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_4b-1.mp3) <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split_4b-1.webp" width="360" alt="ACE-Step 1.5 Music Generation (4B LLM ) audio_ace_step_1_5_split_4b-1.webp">
 
 > Input a text prompt to generate music. This 4B model version offers stronger audio understanding and composition capabilities compared to smaller variants.
 
@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Download size | 13.7 GB |
 | Min ComfyUI version | 0.25.0 |
-| Usage | 31 |
+| Usage | 14 |
 | Nodes | 13 |
 
 ## Model files

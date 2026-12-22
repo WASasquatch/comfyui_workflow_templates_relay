@@ -2,7 +2,7 @@
 
 [← Speech & Voice](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=audio-chatterbox_tts_multilingual)
 
-[▶ audio-chatterbox_tts_multilingual-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual-1.mp3)
+[▶ audio-chatterbox_tts_multilingual-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual-1.mp3) <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts_multilingual-1.webp" width="360" alt="Chatter Box: Multilingual Text-to-Speech with Voice Cloning audio-chatterbox_tts_multilingual-1.webp">
 
 > Upload a short voice sample and input your text prompt. Select a target language to generate spoken audio in multiple languages using the cloned reference voice.
 
@@ -24,7 +24,7 @@
 | Date | 2026-01-22 |
 | Author | PurzBeats |
 | Min ComfyUI version | 0.25.0 |
-| Usage | 63 |
+| Usage | 75 |
 | Nodes | 4 |
 
 ## Inputs & outputs

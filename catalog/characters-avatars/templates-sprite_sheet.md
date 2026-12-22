@@ -1,6 +1,6 @@
 # Sprite Sheet Generator
 
-[← Brand & Design](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=templates-sprite_sheet)
+[← Characters & Avatars](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=templates-sprite_sheet)
 
 <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/templates-sprite_sheet-1.webp" width="360" alt="Sprite Sheet Generator templates-sprite_sheet-1.webp">
 
@@ -16,10 +16,10 @@
 | | |
 |---|---|
 | Name | `templates-sprite_sheet` |
-| Category | Applied › Brand & Design |
-| Output | image |
+| Category | Applied › Characters & Avatars |
+| Output | video |
 | Models | Google, Nano Banana Pro |
-| Tags | API, Video, Image Edit |
+| Tags | API, Image Edit, Video |
 | Type | API |
 | Date | 2026-02-05 |
 | Author | hellorob |
@@ -33,6 +33,30 @@
 |---|---|---|---|
 | input | `LoadImage` #1 | image | input-sprite-1.png |
 | input | `LoadImage` #76 | image | 2x2_grid_image.png |
+| output | `SaveImage` #37 | image | ComfyUI-walk_sheet.png |
+| output | `SaveImage` #42 | image | ComfyUI-idle_sheet.png |
+| output | `SaveVideo` #496 | video | video/ComfyUI-attack_animation.png |
+| output | `SaveImage` #503 | image | ComfyUI-jump-1.png |
+| output | `SaveImage` #504 | image | ComfyUI-jump-2.png |
+| output | `SaveImage` #505 | image | ComfyUI-jump-3.png |
+| output | `SaveImage` #507 | image | ComfyUI-jump-4.png |
+| output | `SaveImage` #492 | image | ComfyUI-attack-1.png |
+| output | `SaveImage` #493 | image | ComfyUI-attack-2.png |
+| output | `SaveImage` #494 | image | ComfyUI-attack-3.png |
+| output | `SaveImage` #495 | image | ComfyUI-attack-4.png |
+| output | `SaveImage` #491 | image | ComfyUI-attack_sheet.png |
+| output | `SaveImage` #480 | image | ComfyUI-jump_sheet.png |
+| output | `SaveImage` #515 | image | ComfyUI-idle-1.png |
+| output | `SaveImage` #516 | image | ComfyUI-idle-2.png |
+| output | `SaveImage` #517 | image | ComfyUI-idle-3.png |
+| output | `SaveImage` #518 | image | ComfyUI-idle-4.png |
+| output | `SaveVideo` #519 | video | video/ComfyUI-idle_animation.png |
+| output | `SaveImage` #526 | image | ComfyUI-walk-1.png |
+| output | `SaveImage` #527 | image | ComfyUI-walk-2.png |
+| output | `SaveImage` #528 | image | ComfyUI-walk-3.png |
+| output | `SaveImage` #529 | image | ComfyUI-walk-4.png |
+| output | `SaveVideo` #530 | video | video/ComfyUI-walk_animation.png |
+| output | `SaveVideo` #506 | video | video/ComfyUI-jump_animation.png |
 
 ## Custom nodes required
 

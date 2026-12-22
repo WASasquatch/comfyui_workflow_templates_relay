@@ -2,7 +2,7 @@
 
 [← Music & SFX](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=audio_ace_step_1_m2m_editing)
 
-[▶ audio_ace_step_1_m2m_editing-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_m2m_editing-1.mp3)
+[▶ audio_ace_step_1_m2m_editing-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_m2m_editing-1.mp3) <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_m2m_editing-1.webp" width="360" alt="ACE Step v1 M2M Editing audio_ace_step_1_m2m_editing-1.webp">
 
 > Edit existing songs to change style and lyrics using ACE-Step v1 M2M.
 
@@ -26,7 +26,7 @@
 | Author | ComfyUI |
 | Download size | 7.2 GB |
 | Min ComfyUI version | 0.25.0 |
-| Usage | 57 |
+| Usage | 62 |
 | Nodes | 12 |
 
 ## Inputs & outputs

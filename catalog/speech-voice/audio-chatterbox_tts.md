@@ -2,7 +2,7 @@
 
 [← Speech & Voice](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=audio-chatterbox_tts)
 
-[▶ audio-chatterbox_tts-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts-1.mp3)
+[▶ audio-chatterbox_tts-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts-1.mp3) <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_tts-1.webp" width="360" alt="Chatter Box: Voice Cloning with TTS audio-chatterbox_tts-1.webp">
 
 > Upload a short voice clip and input text to generate new speech in the cloned voice.
 
@@ -24,7 +24,7 @@
 | Date | 2026-01-22 |
 | Author | PurzBeats |
 | Min ComfyUI version | 0.25.0 |
-| Usage | 425 |
+| Usage | 468 |
 | Nodes | 4 |
 
 ## Inputs & outputs

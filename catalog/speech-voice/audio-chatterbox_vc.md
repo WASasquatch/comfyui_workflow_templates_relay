@@ -2,7 +2,7 @@
 
 [← Speech & Voice](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=audio-chatterbox_vc)
 
-[▶ audio-chatterbox_vc-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc-1.mp3)
+[▶ audio-chatterbox_vc-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc-1.mp3) <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio-chatterbox_vc-1.webp" width="360" alt="Chatter Box: Voice Cloning Audio Conversion audio-chatterbox_vc-1.webp">
 
 > Upload an audio clip and a short voice reference to generate a converted audio output that clones the target voice while preserving the original timing and performance.
 
@@ -24,7 +24,7 @@
 | Date | 2026-01-22 |
 | Author | PurzBeats |
 | Min ComfyUI version | 0.25.0 |
-| Usage | 18 |
+| Usage | 15 |
 | Nodes | 6 |
 
 ## Inputs & outputs

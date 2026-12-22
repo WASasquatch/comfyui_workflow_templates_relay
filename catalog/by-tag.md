@@ -6,53 +6,53 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 528 |
-| [Video](#video) | 161 |
-| [Image Edit](#image-edit) | 132 |
+| [API](#api) | 547 |
+| [Video](#video) | 162 |
+| [Image Edit](#image-edit) | 133 |
+| [Text to Image](#text-to-image) | 126 |
 | [Image](#image) | 123 |
-| [Text to Image](#text-to-image) | 123 |
-| [Image to Video](#image-to-video) | 101 |
-| [3D](#3d) | 66 |
-| [Text to Video](#text-to-video) | 66 |
-| [Int8](#int8) | 53 |
-| [Image to 3D](#image-to-3d) | 42 |
+| [Image to Video](#image-to-video) | 103 |
+| [3D](#3d) | 71 |
+| [Text to Video](#text-to-video) | 68 |
+| [Int8](#int8) | 58 |
+| [Image to 3D](#image-to-3d) | 44 |
+| [Video Edit](#video-edit) | 40 |
 | [Audio](#audio) | 38 |
-| [Video Edit](#video-edit) | 37 |
-| [Image Upscale](#image-upscale) | 31 |
-| [Reference to Video](#reference-to-video) | 31 |
+| [Image Upscale](#image-upscale) | 32 |
+| [Reference to Video](#reference-to-video) | 32 |
 | [FLF2V](#flf2v) | 29 |
 | [ControlNet](#controlnet) | 26 |
 | [Lip Sync](#lip-sync) | 20 |
 | [Text Generation](#text-generation) | 19 |
 | [LoRA](#lora) | 17 |
 | [Text to Audio](#text-to-audio) | 16 |
+| [Vector](#vector) | 14 |
 | [Video Upscale](#video-upscale) | 14 |
 | [Outpainting](#outpainting) | 13 |
 | [Remove Background](#remove-background) | 13 |
 | [Text to 3D](#text-to-3d) | 13 |
-| [Vector](#vector) | 13 |
 | [Text to Speech](#text-to-speech) | 12 |
 | [Inpainting](#inpainting) | 11 |
+| [Motion Control](#motion-control) | 11 |
 | [Voice Cloning](#voice-cloning) | 11 |
+| [Audio Editing](#audio-editing) | 10 |
 | [Character Reference](#character-reference) | 10 |
-| [Motion Control](#motion-control) | 10 |
 | [Style Reference](#style-reference) | 10 |
-| [Audio Editing](#audio-editing) | 9 |
-| [Text to Music](#text-to-music) | 9 |
-| [Character Replacement](#character-replacement) | 8 |
+| [Text to Music](#text-to-music) | 10 |
+| [Character Replacement](#character-replacement) | 9 |
+| [Music](#music) | 9 |
 | [Relight](#relight) | 8 |
 | [Anime](#anime) | 7 |
 | [Brand Design](#brand-design) | 7 |
-| [Music](#music) | 7 |
+| [Style Transfer](#style-transfer) | 7 |
 | [TTS](#tts) | 7 |
 | [LLM](#llm) | 6 |
-| [Style Transfer](#style-transfer) | 6 |
+| [Video Extend](#video-extend) | 6 |
+| [Video to Video](#video-to-video) | 6 |
 | [3D Texturing](#3d-texturing) | 5 |
 | [Audio to Video](#audio-to-video) | 5 |
 | [Portrait](#portrait) | 5 |
 | [Pose Map](#pose-map) | 5 |
-| [Video Extend](#video-extend) | 5 |
-| [Video to Video](#video-to-video) | 5 |
 | [Element Segmentation](#element-segmentation) | 4 |
 | [Layer Decompose](#layer-decompose) | 4 |
 | [Node Basics](#node-basics) | 4 |
@@ -60,10 +60,11 @@ Tags as declared in `index.json`.
 | [Virtual Try-On](#virtual-try-on) | 4 |
 | [Frame Interpolation](#frame-interpolation) | 3 |
 | [Game](#game) | 3 |
+| [Layout](#layout) | 3 |
 | [Speech to Text](#speech-to-text) | 3 |
 | [Batch Generation](#batch-generation) | 2 |
 | [Depth](#depth) | 2 |
-| [Layout](#layout) | 2 |
+| [Music Cover](#music-cover) | 2 |
 | [Normal Estimation](#normal-estimation) | 2 |
 | [Restoration](#restoration) | 2 |
 | [Upscale](#upscale) | 2 |
@@ -75,7 +76,8 @@ Tags as declared in `index.json`.
 | [Depth Estimation](#depth-estimation) | 1 |
 | [Fashion](#fashion) | 1 |
 | [Long Image](#long-image) | 1 |
-| [Music Cover](#music-cover) | 1 |
+| [Mesh Refinement](#mesh-refinement) | 1 |
+| [Motion Transfer](#motion-transfer) | 1 |
 | [Upscaling](#upscaling) | 1 |
 | [Video Extension](#video-extension) | 1 |
 | [Web Design](#web-design) | 1 |
@@ -135,6 +137,9 @@ Tags as declared in `index.json`.
 - [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) — Product & Ads
 - [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
 - [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) — Characters & Avatars
+- [Creatify Boreal-H3: Image to Video](video/api_creatify_boreal_h3_image_to_video.md) — Video
+- [Creatify Boreal-H3: Reference to Video](video/api_creatify_boreal_h3_reference_to_video.md) — Video
+- [Creatify Boreal-H3: Text to Video](video/api_creatify_boreal_h3_text_to_video.md) — Video
 - [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) — Brand & Design
 - [Eleven v4: Text to Dialogue](speech-voice/api_elevenlabs_v4_text_to_dialogue.md) — Speech & Voice
 - [Eleven v4: Text to Speech](speech-voice/api_elevenlabs_v4_text_to_speech.md) — Speech & Voice
@@ -377,7 +382,9 @@ Tags as declared in `index.json`.
 - [Meshy 7: Text to 3D](3d-textures/api_meshy7_text_to_model.md) — 3D & Textures
 - [Meshy T2.5: Image to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_i2m.md) — 3D & Textures
 - [Meshy T2.5: Text to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_t2m.md) — 3D & Textures
+- [Meshy: Edit Model](3d-textures/api_meshy_edit_model.md) — 3D & Textures
 - [Meshy: Image to Relief](3d-textures/api_meshy_image_to_relief.md) — 3D & Textures
+- [Meshy: Video to Motion](3d-textures/api_meshy_video_to_motion.md) — 3D & Textures
 - [MiniMax H3 Max Turbo: Image to Video](video/api_minimax_h3_max_turbo_i2v.md) — Video
 - [MiniMax H3 Max: FLF2V](video/api_minimax_h3_max_flf2v.md) — Video
 - [MiniMax H3 Max: Image to Video](video/api_minimax_h3_max_i2v.md) — Video
@@ -391,8 +398,16 @@ Tags as declared in `index.json`.
 - [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) — Image
 - [Mirelo SFX 2.0: Text to SFX](music-sfx/api_mirelo_text_to_sfx.md) — Music & SFX
 - [Mirelo SFX 2.0: Video to SFX](music-sfx/api_mirelo_video_to_sfx.md) — Music & SFX
+- [MOSS Image: Layout to Image (API)](image/api_moss_image_layout.md) — Image
+- [MOSS Image: Text to Image (API)](image/api_moss_image_t2i.md) — Image
 - [Muse Image 1.0: Image Edit](image/api_meta_muse_image_image_edit.md) — Image
 - [Muse Image 1.0: Text to Image](image/api_meta_muse_image_t2i.md) — Image
+- [Muse Image 2.0: Image Edit](image/api_meta_muse_image_2_edit.md) — Image
+- [Muse Image 2.0: Text to Image](image/api_meta_muse_image_2_t2i.md) — Image
+- [Muse Video 2.0: Image to Video](video/api_meta_muse_video_2_i2v.md) — Video
+- [Muse Video 2.0: Text to Video](video/api_meta_muse_video_2_t2v.md) — Video
+- [Muse Video 2.0: Video Editing](video/api_meta_muse_video_2_edit.md) — Video
+- [Muse Video 2.0: Video Extend](video-tools/api_meta_muse_video_2_extend.md) — Video Tools
 - [Nano Banana](image/api_google_gemini_image.md) — Image
 - [Nano Banana 2 Lite: Image Edit](image/api_nano_banana_2_lite_image_edit.md) — Image
 - [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) — Image
@@ -402,6 +417,7 @@ Tags as declared in `index.json`.
 - [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) — Image
 - [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
 - [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) — Image Tools
+- [Nano Banana 3: Layered SVG](vector/api_nano_banana_pro_3_svg_layering.md) — Vector
 - [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
 - [Nano Banana Pro](image/api_nano_banana_pro.md) — Image
 - [Object Removal: Bria Eraser](image-tools/api_bria_eraser.md) — Image Tools
@@ -419,6 +435,7 @@ Tags as declared in `index.json`.
 - [Pika H3 Flex: Text to Video (API)](video-tools/api_pika_h3_flex_t2v.md) — Video Tools
 - [Pika Music: Text to Music](music-sfx/api_pika_music.md) — Music & SFX
 - [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) — Music & SFX
+- [Pika: Video to Soundtrack](music-sfx/api_pika_soundtrack.md) — Music & SFX
 - [PixVerse 6.0: Image to Video](video/api_pixverse6_i2v.md) — Video
 - [PixVerse 6.0: Reference to Video](video/api_pixverse6_r2v.md) — Video
 - [PixVerse 6.0: Text to Video](video/api_pixverse6_t2v.md) — Video
@@ -463,6 +480,8 @@ Tags as declared in `index.json`.
 - [Remove Background: Bria Solid Color](video-tools/api_bria_remove_video_background.md) — Video Tools
 - [Remove Background: Bria Transparent](video-tools/api_bria_remove_video_background_transparent.md) — Video Tools
 - [Replace Background: Bria](video-tools/api_bria_video_replace_background.md) — Video Tools
+- [Rodin 3D: Rigging](3d-textures/api_rodin3d_rigging.md) — 3D & Textures
+- [Rodin 3D: Smart Low-Poly](3d-textures/api_rodin3d_polygen.md) — 3D & Textures
 - [Rodin Gen2.5: Image to Model](3d-textures/api_rodin3d_gen2_5_image_to_3d.md) — 3D & Textures
 - [Rodin Gen2.5: Text to Model](3d-textures/api_rodin3d_gen2_5_text_to_3d.md) — 3D & Textures
 - [Rodin: Gen-2 Image to Model](3d-textures/api_rodin_gen2.md) — 3D & Textures
@@ -531,7 +550,7 @@ Tags as declared in `index.json`.
 - [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
 - [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) — Music & SFX
 - [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
-- [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
+- [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) — Characters & Avatars
 - [Step 1: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_1.app.md) — Characters & Avatars
 - [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
 - [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) — Characters & Avatars
@@ -564,16 +583,18 @@ Tags as declared in `index.json`.
 - [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
 - [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) — Video Tools
-- [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
+- [VEED Fabric 1.0: Talking Photo](characters-avatars/api_veed_fabric_1_0.md) — Characters & Avatars
 - [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) — Characters & Avatars
 - [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) — Characters & Avatars
-- [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
+- [VEED Lipsync 2.0: Lip Sync](video-tools/api_veed_lipsync_2_0.md) — Video Tools
 - [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) — Video Tools
 - [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) — Video Tools
 - [Video Extend: Gemini Omni 1.2 Flash](video-tools/api_google_gemini_omni_flash_1_2_extend.md) — Video Tools
 - [Video Extend: Grok](video-tools/api_grok_video_extend.md) — Video Tools
 - [Video Extend: Vidu Q2](video-tools/api_vidu_video_extension.md) — Video Tools
 - [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) — Video Tools
+- [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) — Video Tools
+- [Video Remix: Viggle Transparent](video-tools/api_viggle_video_remix_transparent.md) — Video Tools
 - [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) — Video Tools
 - [Video Upscale: ByteDance vCube](video-tools/api_bytedance_vcube_video_enhance.md) — Video Tools
 - [Video Upscale: HitPaw](video-tools/utility_hitpaw_video_enhance.md) — Video Tools
@@ -697,6 +718,7 @@ Tags as declared in `index.json`.
 - [Pika H3 Flex: Reference to Video](video/video_pika_h3_flex_ref2va.md) — Video
 - [Pika H3 Flex: Text to Video](video/video_pika_h3_flex_t2v.md) — Video
 - [Pika H3 Flex: Text to Video (API)](video-tools/api_pika_h3_flex_t2v.md) — Video Tools
+- [Pika: Video to Soundtrack](music-sfx/api_pika_soundtrack.md) — Music & SFX
 - [PixVerse Templates: Image to Video](video/api_pixverse_template_i2v.md) — Video
 - [PixVerse: Image to Video](video/api_pixverse_i2v.md) — Video
 - [PixVerse: Text to Video](video/api_pixverse_t2v.md) — Video
@@ -718,7 +740,7 @@ Tags as declared in `index.json`.
 - [Seedance2.0 Real Human: Reference to Video](video/api_seedance2_0_r2v_real_human.md) — Video
 - [Seedance2.0: First-Last-Frame to Video](video/api_seedance2_0_flf2v.md) — Video
 - [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
-- [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
+- [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) — Characters & Avatars
 - [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
 - [Step 3: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_3.app.md) — Characters & Avatars
 - [SVD Text to Image to Video](video/txt_to_image_to_video.md) — Video
@@ -874,6 +896,7 @@ Tags as declared in `index.json`.
 - [MiniMax-H3-Image: Image Edit (API)](image/api_minimax_h3_image_image_edit.md) — Image
 - [MOSS-Image: Image Edit LoRA](image/image_moss_image_edit.md) — Image
 - [Muse Image 1.0: Image Edit](image/api_meta_muse_image_image_edit.md) — Image
+- [Muse Image 2.0: Image Edit](image/api_meta_muse_image_2_edit.md) — Image
 - [Nano Banana](image/api_google_gemini_image.md) — Image
 - [Nano Banana 2 Lite: Image Edit](image/api_nano_banana_2_lite_image_edit.md) — Image
 - [Nano Banana 2.1: Image Edit](image/api_nano_banana_2_1_image_edit.md) — Image
@@ -909,12 +932,143 @@ Tags as declared in `index.json`.
 - [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 - [SenseNova U1.6: Image Edit](image/image_sensenova_u16_image_edit.md) — Image
 - [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
-- [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
+- [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) — Characters & Avatars
 - [Step 1: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_1.app.md) — Characters & Avatars
 - [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
 - [Virtual Try On with Character - 4 in 1](product-ads/templates_rob_fashion_shoot_vton-4in1.app.md) — Product & Ads
 - [YouTube Thumbnail Generator](brand-design/template_eric_thumbnail_generator.md) — Brand & Design
+
+<a id="text-to-image"></a>
+
+## Text to Image
+
+- [AIrt MAchIne](video/templates_mjm_airt_machIne.md) — Video
+- [Anima Anime Text-to-Image Generation](image/image_anima_preview.md) — Image
+- [Anima Base v1: Text to Image](image/image_anima_base_v1.md) — Image
+- [Boogu Turbo: Text to Image](image/image_boogu_image_0_1_turbo_t2i.md) — Image
+- [Bria: FIBO 2.0 Text to Image](image/api_bria_fibo2_t2i.md) — Image
+- [Capybara: Text to Image](image/Image_capybara_v0_1_text_to_image.md) — Image
+- [Chroma1 Radiance Text to Image](image/image_chroma1_radiance_text_to_image.md) — Image
+- [Chroma: Text to Image](image/image_chroma_text_to_image.md) — Image
+- [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) — 3D & Textures
+- [Depth Estimation: Lotus](image-tools/image_lotus_depth_v1_1.md) — Image Tools
+- [Ernie Image Turbo: Text To Image](image/image_ernie_image_turbo.md) — Image
+- [Ernie Image: Text to Image](image/image_ernie_image.md) — Image
+- [FLUX 3 Image Klein Distilled: Text to Image](image/image_flux3_klein_distilled_t2i.md) — Image
+- [FLUX 3 Image Klein: Text to Image](image/image_flux3_klein_t2i.md) — Image
+- [FLUX 3 Image: Text to Image](image/api_bfl_flux3_t2i.md) — Image
+- [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) — Image
+- [Flux.1 Dev fp8: Text to Image](image/flux_dev_checkpoint_example.md) — Image
+- [Flux.1 Dev: Text to Image](image/flux_dev_full_text_to_image.md) — Image
+- [Flux.1 Krea Dev](image/flux1_krea_dev.md) — Image
+- [Flux.1 Schnell FP8](image/flux_schnell.md) — Image
+- [Flux.1 Schnell Full: Text to Image](image/flux_schnell_full_text_to_image.md) — Image
+- [FLUX.2 [Klein] 4B: Text to Image](image/image_flux2_klein_text_to_image.md) — Image
+- [FLUX.2 [Klein] 9B Distilled: Image Edit](image/image_flux2_klein_image_edit_9b_distilled.md) — Image
+- [FLUX.2 [Klein] 9B: Image Edit](image/image_flux2_klein_image_edit_9b_base.md) — Image
+- [FLUX.2 [Klein] 9B: Text to Image](image/image_flux2_text_to_image_9b.md) — Image
+- [FLUX.2 Dev](image/image_flux2.md) — Image
+- [FLUX.2 Dev Text to Image](image/image_flux2_text_to_image.md) — Image
+- [FLUX.2 Pro](image/api_flux2.md) — Image
+- [GPT Image 2.5 Flare: Text to Image](image/api_openai_gpt_image_25_flare_t2i.md) — Image
+- [GPT Image 2.5 Sunburst: Text to Image](image/api_openai_gpt_image_25_sunburst_t2i.md) — Image
+- [GPT Image 2.6 Flare: Text to Image](image/api_openai_gpt_image_26_flare_t2i.md) — Image
+- [GPT Image 2.6 Sunburst: Text to Image](image/api_openai_gpt_image_26_sunburst_t2i.md) — Image
+- [GPT Image 2: Text to Image](image/api_openai_gpt_image_2_t2i.md) — Image
+- [Grok Imagine Image 2.0: Text to Image](image/api_grok_imagine_image_2_t2i.md) — Image
+- [Grok Imagine Image Quality: Generation](image/api_grok_imagine_image_quality_image_generation.md) — Image
+- [Grok: Text to Image](image/api_grok_text_to_image.md) — Image
+- [HiDream I1 Dev](image/hidream_i1_dev.md) — Image
+- [HiDream I1 Fast](image/hidream_i1_fast.md) — Image
+- [HiDream I1 Full](image/hidream_i1_full.md) — Image
+- [HiDream O1 Dev](image/image_hidream_o1_dev.md) — Image
+- [HiDream O1 Full: Image generation](image/image_hidream_o1.md) — Image
+- [HY Image 3.5 Preview: Text to Image](image/api_tencent_hy_image_3_5_preview_t2i.md) — Image
+- [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) — Image
+- [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
+- [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) — Image
+- [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) — Image
+- [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
+- [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) — Image
+- [Ideogram v4: Text to Image (API)](image/api_ideogram_v4_t2i.md) — Image
+- [Image to Video](video/templates_ohneis_i2v.md) — Video
+- [Kandinsky 5.0 Image Lite: Text to Image](image/image_kandinsky5_t2i.md) — Image
+- [Kling 3.0: Text to Image](image/api_kling_v3_t2i.md) — Image
+- [Kling 4.0: Text to Image](image/api_kling4_image_t2i.md) — Image
+- [Kling O1: Image](image/api_kling_omni_image.md) — Image
+- [Kling O3: Image Generation](image/api_kling_o3_image.md) — Image
+- [Krea 3: Text to Image](image/api_krea3_t2i.md) — Image
+- [Krea-2 Int8: Text to Image](image/image_krea2_turbo_t2i_int8.md) — Image
+- [Krea-2: Text to Image](image/image_krea2_turbo_t2i.md) — Image
+- [Krea2: Text to Image](image/api_krea2_t2i.md) — Image
+- [Lens Turbo: Text to Image](image/image_lens_turbo_t2i.md) — Image
+- [Lens: Text to Image](image/image_lens_t2i.md) — Image
+- [LongCat Image: Text to Image](image/image_longcat_text_to_image.md) — Image
+- [Luma Photon: Style Reference](image/api_luma_photon_style_ref.md) — Image
+- [Mage-Flow Turbo: Text to Image](image/image_mage_flow_turbo_t2i_int8.md) — Image
+- [Mage-Flow: Text to Image](image/image_mage_flow_t2i_int8.md) — Image
+- [Mai Image 2.6 Flash: Text to Image](image/api_openrouter_mai_image_26_flash.md) — Image
+- [Mai Image 2.6: Text to Image](image/api_openrouter_mai_image_26_t2i.md) — Image
+- [Ming Image 0.2 Design: Text to Image](image/image_ming_image_01_design_t2i.md) — Image
+- [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) — Image
+- [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) — Image
+- [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) — Image
+- [MOSS Image: Layout to Image (API)](image/api_moss_image_layout.md) — Image
+- [MOSS Image: Text to Image (API)](image/api_moss_image_t2i.md) — Image
+- [MOSS-Image Base: Layout-Guided Text to Image](image/image_moss_image_base_t2i_bboxes.md) — Image
+- [MOSS-Image Base: Text to Image](image/image_moss_image_base_t2i.md) — Image
+- [MOSS-Image: Layout-Guided Text to Image](image/image_moss_image_t2i_bboxes.md) — Image
+- [MOSS-Image: Text to Image](image/image_moss_image_t2i.md) — Image
+- [Muse Image 1.0: Text to Image](image/api_meta_muse_image_t2i.md) — Image
+- [Muse Image 2.0: Text to Image](image/api_meta_muse_image_2_t2i.md) — Image
+- [Nano Banana](image/api_google_gemini_image.md) — Image
+- [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) — Image
+- [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) — Image
+- [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) — Image
+- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
+- [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) — Image
+- [NewBie Exp0.1: Anime Generation](image/image_newbieimage_exp0_1-t2i.md) — Image
+- [OmniGen2: Text to Image](image/image_omnigen2_t2i.md) — Image
+- [Ovis-Image Text to Image](image/image_ovis_text_to_image.md) — Image
+- [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) — Image
+- [PixelDiT: Text to Image](image/image_pixeldit_t2i.md) — Image
+- [Product Mockup(FLUX.2 Dev FP8)](image/image_flux2_fp8.md) — Image
+- [Qwen Image 2.1 Turbo: Text to Image](image/image_qwen_image_2_1_turbo_t2i.md) — Image
+- [Qwen Image 2.1: Text to Image](image/image_qwen_image_2_1_t2i.md) — Image
+- [Qwen Image 2512](image/image_qwen_Image_2512.md) — Image
+- [Qwen Image 2512: 360 Panorama Image](image/template_qwen_Image_2512_360_lora.md) — Image
+- [Qwen Image 3.0 Pro: Text to Image](image/api_qwen3_t2i.md) — Image
+- [Qwen Image: Gummy Animals LoRA](image/template_sugar_coated_gummy_style_qwen.md) — Image
+- [Qwen Image: Illustration LoRA](image/template_qwen_image_illustration_lora.md) — Image
+- [Qwen-Image 2512 Turbo](image/image_qwen_image_2512_with_2steps_lora.md) — Image
+- [Qwen-Image ControlNet Model Patch](image/image_qwen_image_controlnet_patch.md) — Image
+- [Qwen-Image Union Control](image/image_qwen_image_union_control_lora.md) — Image
+- [Qwen-Image: Text to Image](image/image_qwen_image.md) — Image
+- [Realistic 2k Images - Quick Variations](image/template_rob_realistic_2k_images_quick_variations.md) — Image
+- [Recraft 4.1: Text to Image](image/api_recraft_v4_1_t2i.md) — Image
+- [Recraft v4: Text to Image](image/api_recraft_v4_t2i.md) — Image
+- [Recraft: Color Control Image Generation](image/api_recraft_image_gen_with_color_control.md) — Image
+- [Recraft: Style Control Image Generation](image/api_recraft_image_gen_with_style_control.md) — Image
+- [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
+- [Runway: Text to Image](image/api_runway_text_to_image.md) — Image
+- [SD3.5 Simple](image/sd3.5_simple_example.md) — Image
+- [SDXL Refiner Prompt](image/sdxl_refiner_prompt_example.md) — Image
+- [SDXL Revision Text Prompts](image/sdxl_revision_text_prompts.md) — Image
+- [SDXL Simple](image/sdxl_simple_example.md) — Image
+- [SDXL Turbo](image/sdxlturbo_example.md) — Image
+- [SDXL1.0: Text to Image (Simple)](image/image_sdxl_simple.md) — Image
+- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
+- [Seedream 5.0 Flash: Text to Image](image/api_bytedance_seedream_5_0_flash_t2i.md) — Image
+- [Seedream 5.0 Lite: Text to Image](image/api_bytedance_seedream_5_0_lite_t2i.md) — Image
+- [Seedream 5.0 Pro: Text to Image](image/api_bytedance_seedream_5_0_pro_t2i.md) — Image
+- [Seedream 5.5: Text to Image](image/api_bytedance_seedream_5_5_t2i.md) — Image
+- [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) — Image
+- [Wan2.5: Text to Image](image/api_wan_text_to_image.md) — Image
+- [Z-Image Int8: Text to Image](image/image_z_image_int8.md) — Image
+- [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
+- [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
+- [Z-Image: Text to Image](image/image_z_image.md) — Image
 
 <a id="image"></a>
 
@@ -1044,134 +1198,6 @@ Tags as declared in `index.json`.
 - [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
 - [Z-Image: Text to Image](image/image_z_image.md) — Image
 
-<a id="text-to-image"></a>
-
-## Text to Image
-
-- [AIrt MAchIne](video/templates_mjm_airt_machIne.md) — Video
-- [Anima Anime Text-to-Image Generation](image/image_anima_preview.md) — Image
-- [Anima Base v1: Text to Image](image/image_anima_base_v1.md) — Image
-- [Boogu Turbo: Text to Image](image/image_boogu_image_0_1_turbo_t2i.md) — Image
-- [Bria: FIBO 2.0 Text to Image](image/api_bria_fibo2_t2i.md) — Image
-- [Capybara: Text to Image](image/Image_capybara_v0_1_text_to_image.md) — Image
-- [Chroma1 Radiance Text to Image](image/image_chroma1_radiance_text_to_image.md) — Image
-- [Chroma: Text to Image](image/image_chroma_text_to_image.md) — Image
-- [Comfy Tatami: Text to Material](3d-textures/image_tatami_t2mat.md) — 3D & Textures
-- [Depth Estimation: Lotus](image-tools/image_lotus_depth_v1_1.md) — Image Tools
-- [Ernie Image Turbo: Text To Image](image/image_ernie_image_turbo.md) — Image
-- [Ernie Image: Text to Image](image/image_ernie_image.md) — Image
-- [FLUX 3 Image Klein Distilled: Text to Image](image/image_flux3_klein_distilled_t2i.md) — Image
-- [FLUX 3 Image Klein: Text to Image](image/image_flux3_klein_t2i.md) — Image
-- [FLUX 3 Image: Text to Image](image/api_bfl_flux3_t2i.md) — Image
-- [FLUX 3.1 Image: Text to Image](image/api_bfl_flux3_1_t2i.md) — Image
-- [Flux.1 Dev fp8: Text to Image](image/flux_dev_checkpoint_example.md) — Image
-- [Flux.1 Dev: Text to Image](image/flux_dev_full_text_to_image.md) — Image
-- [Flux.1 Krea Dev](image/flux1_krea_dev.md) — Image
-- [Flux.1 Schnell FP8](image/flux_schnell.md) — Image
-- [Flux.1 Schnell Full: Text to Image](image/flux_schnell_full_text_to_image.md) — Image
-- [FLUX.2 [Klein] 4B: Text to Image](image/image_flux2_klein_text_to_image.md) — Image
-- [FLUX.2 [Klein] 9B Distilled: Image Edit](image/image_flux2_klein_image_edit_9b_distilled.md) — Image
-- [FLUX.2 [Klein] 9B: Image Edit](image/image_flux2_klein_image_edit_9b_base.md) — Image
-- [FLUX.2 [Klein] 9B: Text to Image](image/image_flux2_text_to_image_9b.md) — Image
-- [FLUX.2 Dev](image/image_flux2.md) — Image
-- [FLUX.2 Dev Text to Image](image/image_flux2_text_to_image.md) — Image
-- [FLUX.2 Pro](image/api_flux2.md) — Image
-- [GPT Image 2.5 Flare: Text to Image](image/api_openai_gpt_image_25_flare_t2i.md) — Image
-- [GPT Image 2.5 Sunburst: Text to Image](image/api_openai_gpt_image_25_sunburst_t2i.md) — Image
-- [GPT Image 2.6 Flare: Text to Image](image/api_openai_gpt_image_26_flare_t2i.md) — Image
-- [GPT Image 2.6 Sunburst: Text to Image](image/api_openai_gpt_image_26_sunburst_t2i.md) — Image
-- [GPT Image 2: Text to Image](image/api_openai_gpt_image_2_t2i.md) — Image
-- [Grok Imagine Image 2.0: Text to Image](image/api_grok_imagine_image_2_t2i.md) — Image
-- [Grok Imagine Image Quality: Generation](image/api_grok_imagine_image_quality_image_generation.md) — Image
-- [Grok: Text to Image](image/api_grok_text_to_image.md) — Image
-- [HiDream I1 Dev](image/hidream_i1_dev.md) — Image
-- [HiDream I1 Fast](image/hidream_i1_fast.md) — Image
-- [HiDream I1 Full](image/hidream_i1_full.md) — Image
-- [HiDream O1 Dev](image/image_hidream_o1_dev.md) — Image
-- [HiDream O1 Full: Image generation](image/image_hidream_o1.md) — Image
-- [HY Image 3.5 Preview: Text to Image](image/api_tencent_hy_image_3_5_preview_t2i.md) — Image
-- [Ideogram 4.5: Text to Image](image/api_ideogram_v4_5_t2i.md) — Image
-- [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
-- [Ideogram 4.6: Text to Image](image/api_ideogram_v4_6_t2i.md) — Image
-- [Ideogram P-Image: Text to Image](image/api_ideogram_p_image_t2i.md) — Image
-- [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
-- [Ideogram v4: Text to Image](image/image_ideogram4_t2i.md) — Image
-- [Ideogram v4: Text to Image (API)](image/api_ideogram_v4_t2i.md) — Image
-- [Image to Video](video/templates_ohneis_i2v.md) — Video
-- [Kandinsky 5.0 Image Lite: Text to Image](image/image_kandinsky5_t2i.md) — Image
-- [Kling 3.0: Text to Image](image/api_kling_v3_t2i.md) — Image
-- [Kling 4.0: Text to Image](image/api_kling4_image_t2i.md) — Image
-- [Kling O1: Image](image/api_kling_omni_image.md) — Image
-- [Kling O3: Image Generation](image/api_kling_o3_image.md) — Image
-- [Krea 3: Text to Image](image/api_krea3_t2i.md) — Image
-- [Krea-2 Int8: Text to Image](image/image_krea2_turbo_t2i_int8.md) — Image
-- [Krea-2: Text to Image](image/image_krea2_turbo_t2i.md) — Image
-- [Krea2: Text to Image](image/api_krea2_t2i.md) — Image
-- [Lens Turbo: Text to Image](image/image_lens_turbo_t2i.md) — Image
-- [Lens: Text to Image](image/image_lens_t2i.md) — Image
-- [LongCat Image: Text to Image](image/image_longcat_text_to_image.md) — Image
-- [Luma Photon: Style Reference](image/api_luma_photon_style_ref.md) — Image
-- [Mage-Flow Turbo: Text to Image](image/image_mage_flow_turbo_t2i_int8.md) — Image
-- [Mage-Flow: Text to Image](image/image_mage_flow_t2i_int8.md) — Image
-- [Mai Image 2.6 Flash: Text to Image](image/api_openrouter_mai_image_26_flash.md) — Image
-- [Mai Image 2.6: Text to Image](image/api_openrouter_mai_image_26_t2i.md) — Image
-- [Ming Image 0.2 Design: Text to Image](image/image_ming_image_01_design_t2i.md) — Image
-- [MiniMax H3: Text to Image](image/image_minimax_h3_t2i.md) — Image
-- [MiniMax-H3-Image: Text to Image](image/image_minimax_h3_image_t2i.md) — Image
-- [MiniMax-H3-Image: Text to Image (API)](image/api_minimax_h3_image_t2i.md) — Image
-- [MOSS-Image Base: Layout-Guided Text to Image](image/image_moss_image_base_t2i_bboxes.md) — Image
-- [MOSS-Image Base: Text to Image](image/image_moss_image_base_t2i.md) — Image
-- [MOSS-Image: Layout-Guided Text to Image](image/image_moss_image_t2i_bboxes.md) — Image
-- [MOSS-Image: Text to Image](image/image_moss_image_t2i.md) — Image
-- [Muse Image 1.0: Text to Image](image/api_meta_muse_image_t2i.md) — Image
-- [Nano Banana](image/api_google_gemini_image.md) — Image
-- [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) — Image
-- [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) — Image
-- [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) — Image
-- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
-- [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) — Image
-- [NewBie Exp0.1: Anime Generation](image/image_newbieimage_exp0_1-t2i.md) — Image
-- [OmniGen2: Text to Image](image/image_omnigen2_t2i.md) — Image
-- [Ovis-Image Text to Image](image/image_ovis_text_to_image.md) — Image
-- [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) — Image
-- [PixelDiT: Text to Image](image/image_pixeldit_t2i.md) — Image
-- [Product Mockup(FLUX.2 Dev FP8)](image/image_flux2_fp8.md) — Image
-- [Qwen Image 2.1 Turbo: Text to Image](image/image_qwen_image_2_1_turbo_t2i.md) — Image
-- [Qwen Image 2.1: Text to Image](image/image_qwen_image_2_1_t2i.md) — Image
-- [Qwen Image 2512](image/image_qwen_Image_2512.md) — Image
-- [Qwen Image 2512: 360 Panorama Image](image/template_qwen_Image_2512_360_lora.md) — Image
-- [Qwen Image 3.0 Pro: Text to Image](image/api_qwen3_t2i.md) — Image
-- [Qwen Image: Gummy Animals LoRA](image/template_sugar_coated_gummy_style_qwen.md) — Image
-- [Qwen Image: Illustration LoRA](image/template_qwen_image_illustration_lora.md) — Image
-- [Qwen-Image 2512 Turbo](image/image_qwen_image_2512_with_2steps_lora.md) — Image
-- [Qwen-Image ControlNet Model Patch](image/image_qwen_image_controlnet_patch.md) — Image
-- [Qwen-Image Union Control](image/image_qwen_image_union_control_lora.md) — Image
-- [Qwen-Image: Text to Image](image/image_qwen_image.md) — Image
-- [Realistic 2k Images - Quick Variations](image/template_rob_realistic_2k_images_quick_variations.md) — Image
-- [Recraft 4.1: Text to Image](image/api_recraft_v4_1_t2i.md) — Image
-- [Recraft v4: Text to Image](image/api_recraft_v4_t2i.md) — Image
-- [Recraft: Color Control Image Generation](image/api_recraft_image_gen_with_color_control.md) — Image
-- [Recraft: Style Control Image Generation](image/api_recraft_image_gen_with_style_control.md) — Image
-- [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
-- [Runway: Text to Image](image/api_runway_text_to_image.md) — Image
-- [SD3.5 Simple](image/sd3.5_simple_example.md) — Image
-- [SDXL Refiner Prompt](image/sdxl_refiner_prompt_example.md) — Image
-- [SDXL Revision Text Prompts](image/sdxl_revision_text_prompts.md) — Image
-- [SDXL Simple](image/sdxl_simple_example.md) — Image
-- [SDXL Turbo](image/sdxlturbo_example.md) — Image
-- [SDXL1.0: Text to Image (Simple)](image/image_sdxl_simple.md) — Image
-- [Seedream 4.0: Image Edit](image/api_bytedance_seedream4.md) — Image
-- [Seedream 5.0 Flash: Text to Image](image/api_bytedance_seedream_5_0_flash_t2i.md) — Image
-- [Seedream 5.0 Lite: Text to Image](image/api_bytedance_seedream_5_0_lite_t2i.md) — Image
-- [Seedream 5.0 Pro: Text to Image](image/api_bytedance_seedream_5_0_pro_t2i.md) — Image
-- [Seedream 5.5: Text to Image](image/api_bytedance_seedream_5_5_t2i.md) — Image
-- [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) — Image
-- [Wan2.5: Text to Image](image/api_wan_text_to_image.md) — Image
-- [Z-Image Int8: Text to Image](image/image_z_image_int8.md) — Image
-- [Z-Image-Turbo Int8: Text to Image](image/image_z_image_turbo_int8.md) — Image
-- [Z-Image-Turbo: Text to Image](image/image_z_image_turbo.md) — Image
-- [Z-Image: Text to Image](image/image_z_image.md) — Image
-
 <a id="image-to-video"></a>
 
 ## Image to Video
@@ -1187,6 +1213,7 @@ Tags as declared in `index.json`.
 - [Capybara: Image to Video](video/video_capybara_v0_1_image_to_video.md) — Video
 - [Causal Forcing: Image to Video](video/video_causal_forcing_i2v.md) — Video
 - [Character & Outfit to Fashion Video](product-ads/templates-stitched_vid_contact_sheet.md) — Product & Ads
+- [Creatify Boreal-H3: Image to Video](video/api_creatify_boreal_h3_image_to_video.md) — Video
 - [FastPAN2: World Model](video/video_fastpan2.md) — Video
 - [FastVideo FastH3: Image to Video](video/video_fastvideo_fasth3_i2v.md) — Video
 - [FLUX 3 Max: Image to Video](video/api_flux3_max_i2v.md) — Video
@@ -1231,6 +1258,7 @@ Tags as declared in `index.json`.
 - [MiniMax H3: Image to Video](video/video_minimax_h3_i2v.md) — Video
 - [MiniMax H3: Reference to Video](video/api_minimax_h3_r2v.md) — Video
 - [Multi-Keyframe Video Stitching](video/templates-6-key-frames.md) — Video
+- [Muse Video 2.0: Image to Video](video/api_meta_muse_video_2_i2v.md) — Video
 - [Noise Injected VideoGen](video/templates_mjm_Injected.md) — Video
 - [Phone Image to Product Video: Shoe](product-ads/templates-photo_to_product_vid.md) — Product & Ads
 - [Pika H3 Flex: FL2VA](video/video_pika_h3_flex_fl2va.md) — Video
@@ -1254,7 +1282,7 @@ Tags as declared in `index.json`.
 - [Seedance2.5 Draft: Image to Video](video/api_seedance2_5_draft_i2v.md) — Video
 - [Squish Anything with LTX-2 I2V and LoRA](video/video_ltx2_i2v_lora.md) — Video
 - [Storyboard To Video - Seedance 2.0](video/template_seedance2_storyboard_to_video.md) — Video
-- [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
+- [VEED Fabric 1.0: Talking Photo](characters-avatars/api_veed_fabric_1_0.md) — Characters & Avatars
 - [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) — Characters & Avatars
 - [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) — Characters & Avatars
 - [Vidu Q1: Image to Video](video/api_vidu_image_to_video.md) — Video
@@ -1282,6 +1310,7 @@ Tags as declared in `index.json`.
 
 ## 3D
 
+- [Direct3D-V3: Mesh Refinement](3d-textures/3d_direct3d_v3_refine.md) — 3D & Textures
 - [Equirectangular HDR Skybox Generator](brand-design/templates_text_prompt_to_360hdr.app.md) — Brand & Design
 - [Generate 3D Model From Single Image](3d-textures/templates_mjm_image_to_3d.md) — 3D & Textures
 - [Hi3D 3.0: Image to Model](3d-textures/api_hi3d_image_to_model.md) — 3D & Textures
@@ -1311,7 +1340,9 @@ Tags as declared in `index.json`.
 - [Meshy 7.5: Image to Model](3d-textures/api_meshy7_5_image_to_model.md) — 3D & Textures
 - [Meshy 7.5: Multi-Image to Model](3d-textures/api_meshy7_5_multi_image_to_model.md) — 3D & Textures
 - [Meshy 7: Text to 3D](3d-textures/api_meshy7_text_to_model.md) — 3D & Textures
+- [Meshy: Edit Model](3d-textures/api_meshy_edit_model.md) — 3D & Textures
 - [Meshy: Image to Relief](3d-textures/api_meshy_image_to_relief.md) — 3D & Textures
+- [Meshy: Video to Motion](3d-textures/api_meshy_video_to_motion.md) — 3D & Textures
 - [MoGe: Panorama to Mesh](3d-textures/3d_moge_panorama_to_mesh.md) — 3D & Textures
 - [MoGe: Perspective Geometry Estimation](3d-textures/3d_moge_perspective_to_mesh.md) — 3D & Textures
 - [Patina: Image to Material](3d-textures/api_patina_material_i2m.md) — 3D & Textures
@@ -1321,6 +1352,8 @@ Tags as declared in `index.json`.
 - [Photo to Blueprint to Model](image/api_from_photo_2_miniature.md) — Image
 - [Pixal3D & TRELLIS.2: Image to Model](3d-textures/3d_pixal3d_trellis2_image_to_model.md) — 3D & Textures
 - [Pixal3D: Multi Views to 3D](3d-textures/3d_pixal3d_multi_views.md) — 3D & Textures
+- [Rodin 3D: Rigging](3d-textures/api_rodin3d_rigging.md) — 3D & Textures
+- [Rodin 3D: Smart Low-Poly](3d-textures/api_rodin3d_polygen.md) — 3D & Textures
 - [Rodin Gen2.5: Image to Model](3d-textures/api_rodin3d_gen2_5_image_to_3d.md) — 3D & Textures
 - [Rodin Gen2.5: Text to Model](3d-textures/api_rodin3d_gen2_5_text_to_3d.md) — 3D & Textures
 - [Rodin: Gen-2 Image to Model](3d-textures/api_rodin_gen2.md) — 3D & Textures
@@ -1353,6 +1386,7 @@ Tags as declared in `index.json`.
 
 ## Text to Video
 
+- [Creatify Boreal-H3: Text to Video](video/api_creatify_boreal_h3_text_to_video.md) — Video
 - [FastPAN2: World Model](video/video_fastpan2.md) — Video
 - [FastVideo FastH3: Text to Video](video/video_fastvideo_fasth3_t2v.md) — Video
 - [FLUX 3 Max: Text to Video](video/api_flux3_max_t2v.md) — Video
@@ -1390,6 +1424,7 @@ Tags as declared in `index.json`.
 - [MiniMax H3 Max: Text to Video](video/api_minimax_h3_max_t2v.md) — Video
 - [MiniMax H3: Text to Video](video/api_minimax_h3_t2v.md) — Video
 - [MiniMax H3: Text to Video](video/video_minimax_h3_t2v.md) — Video
+- [Muse Video 2.0: Text to Video](video/api_meta_muse_video_2_t2v.md) — Video
 - [Pika H3 Flex: Text to Video](video/video_pika_h3_flex_t2v.md) — Video
 - [Pika H3 Flex: Text to Video (API)](video-tools/api_pika_h3_flex_t2v.md) — Video Tools
 - [PixVerse 6.0: Text to Video](video/api_pixverse6_t2v.md) — Video
@@ -1424,9 +1459,12 @@ Tags as declared in `index.json`.
 
 ## Int8
 
+- [ACE Music V1 Flash + YuE2: Music Cover](music-sfx/audio_ace_music_flash_cover.md) — Music & SFX
+- [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) — Music & SFX
 - [Albedo Estimation: Marigold V2](image-tools/image_marigold_v2_albedo_estimation.md) — Image Tools
 - [Boogu image 0.1 Edit Int8](image/image_boogu_image_0_1_edit_int8.md) — Image
 - [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) — Image Tools
+- [Direct3D-V3: Mesh Refinement](3d-textures/3d_direct3d_v3_refine.md) — 3D & Textures
 - [FastVideo FastH3: Image to Video](video/video_fastvideo_fasth3_i2v.md) — Video
 - [FastVideo FastH3: Text to Video](video/video_fastvideo_fasth3_t2v.md) — Video
 - [Fibo 2.0 Dev: Image Edit](image/image_fibo2_edit_dev_pe.md) — Image
@@ -1436,6 +1474,7 @@ Tags as declared in `index.json`.
 - [Ideogram 4.6 Dev: Text to Image](image/image_ideogram_4_6_text_to_image.md) — Image
 - [Ideogram v4 Int8: Text to Image](image/image_ideogram4_t2i_int8.md) — Image
 - [Image to Video](video/video_minimax_h3_i2v_continuation.md) — Video
+- [Image Upscale: Kandinsky ImageSR 2.0](image-tools/utility_kandinsky_imagesr_2_0_upscale_image.md) — Image Tools
 - [Image Upscale: SeedVR2 3B Int8](image-tools/utility_seedvr2_3b_int8_upscale_image.md) — Image Tools
 - [Image Upscale: SeedVR2 7B Int8](image-tools/utility_seedvr2_7b_int8_upscale_image.md) — Image Tools
 - [JoyAI Image Edit](image/image_joyai_image_edit.md) — Image
@@ -1471,6 +1510,7 @@ Tags as declared in `index.json`.
 - [SenseNova U1.6: Text to Image](image/image_sensenova_u16_t2i.md) — Image
 - [Surface Normal Estimation: Marigold V2](image-tools/image_marigold_v2_surface_normal_estimation.md) — Image Tools
 - [Video Upscale: SeedVR2 3B Int8](video-tools/utility_seedvr2_3b_int8_upscale_video.md) — Video Tools
+- [Wan 2.1 ID-V2V: Video Restyling](video/video_wan_idv2v.md) — Video
 - [Wan Animate 2 Distilled: Motion Transfer](video/video_wan_animate2_distilled.md) — Video
 - [Wan Animate 2: Motion Transfer](video/video_wan_animate2.md) — Video
 - [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) — Music & SFX
@@ -1506,6 +1546,8 @@ Tags as declared in `index.json`.
 - [MoGe: Perspective Geometry Estimation](3d-textures/3d_moge_perspective_to_mesh.md) — 3D & Textures
 - [Pixal3D & TRELLIS.2: Image to Model](3d-textures/3d_pixal3d_trellis2_image_to_model.md) — 3D & Textures
 - [Pixal3D: Multi Views to 3D](3d-textures/3d_pixal3d_multi_views.md) — 3D & Textures
+- [Rodin 3D: Rigging](3d-textures/api_rodin3d_rigging.md) — 3D & Textures
+- [Rodin 3D: Smart Low-Poly](3d-textures/api_rodin3d_polygen.md) — 3D & Textures
 - [Rodin Gen2.5: Image to Model](3d-textures/api_rodin3d_gen2_5_image_to_3d.md) — 3D & Textures
 - [Rodin: Gen-2 Image to Model](3d-textures/api_rodin_gen2.md) — 3D & Textures
 - [Rodin: Image to Model](3d-textures/api_rodin_image_to_model.md) — 3D & Textures
@@ -1524,6 +1566,51 @@ Tags as declared in `index.json`.
 - [Tripo P2: Image to Model](3d-textures/api_tripo_p2_image_to_model.md) — 3D & Textures
 - [Tripo3.0: Image to Model](3d-textures/api_tripo3_0_image_to_model.md) — 3D & Textures
 - [TripoSplat: Image to Gaussian Splat](3d-textures/3d_triposplat_image_to_gaussian_splat.md) — 3D & Textures
+
+<a id="video-edit"></a>
+
+## Video Edit
+
+- [Aspect Ratio Extend: Kling O3](video-tools/template_horizontal_vertical_extension.md) — Video Tools
+- [Bernini-R: Video Edit](video/video_bernini_r_video_editing.md) — Video
+- [Capybara: Video Edit](video/video_capybara_v0_1_video_edit.md) — Video
+- [Cast Swap: MiniMax H3 Max](video-tools/api_minimax_h3_max_recast.md) — Video Tools
+- [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
+- [Flux Video Edit](video/api_flux_video_edit.md) — Video
+- [Gemini Omni 1.1 Flash: Video Edit](video/api_google_gemini_omni_flash_1_1_edit.md) — Video
+- [Gemini Omni 1.2 Flash: Video Edit](video-tools/api_google_gemini_omni_flash_1_2_edit.md) — Video Tools
+- [Gemini Omni Flash: Video Edit](video/api_google_gemini_omni_flash_video_edit.md) — Video
+- [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) — Video
+- [Grok: Video Edit](video/api_grok_video_edit.md) — Video
+- [HappyHorse: Video Edit](video/api_happyhorse1_0_video_edit.md) — Video
+- [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) — Video Tools
+- [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
+- [Kling 4.0: Video Edit](video/api_kling4_video_edit.md) — Video
+- [Kling O1: Video Edit](video/api_kling_omni_edit_video.md) — Video
+- [Kling O3: Video Edit](video/api_kling_o3_video_edit.md) — Video
+- [Luma Ray 3.2: Video Edit](video/api_luma_ray3_2_video_edit.md) — Video
+- [Muse Video 2.0: Video Editing](video/api_meta_muse_video_2_edit.md) — Video
+- [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) — Video Tools
+- [Remove Object from Video - LTX 2.3 Obscura Remova LoRA](video-tools/template_ltx2_3_obscura_remova_lora_remove_object_from_video.md) — Video Tools
+- [Remove Subtitles from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_lora_remove_subtitles_from_video.md) — Video Tools
+- [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) — Video Tools
+- [Replace Background: Bria](video-tools/api_bria_video_replace_background.md) — Video Tools
+- [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
+- [Runway Aleph2: Video Edit](video/api_runway_aleph2_video_edit.md) — Video
+- [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
+- [Seedance2.5: Video Editing](video/api_seedance2_5_video_editing.md) — Video
+- [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
+- [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
+- [VEED Lipsync 2.0: Lip Sync](video-tools/api_veed_lipsync_2_0.md) — Video Tools
+- [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) — Video Tools
+- [Video Edit: Crossfade Merge](video-tools/templates_purz_crossfade.md) — Video Tools
+- [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) — Video Tools
+- [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) — Video Tools
+- [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) — Video Tools
+- [Video Remix: Viggle Transparent](video-tools/api_viggle_video_remix_transparent.md) — Video Tools
+- [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) — Video Tools
+- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
+- [Wan2.7: Video Edit](video/api_wan2_7_video_edit.md) — Video
 
 <a id="audio"></a>
 
@@ -1568,48 +1655,6 @@ Tags as declared in `index.json`.
 - [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
 
-<a id="video-edit"></a>
-
-## Video Edit
-
-- [Aspect Ratio Extend: Kling O3](video-tools/template_horizontal_vertical_extension.md) — Video Tools
-- [Bernini-R: Video Edit](video/video_bernini_r_video_editing.md) — Video
-- [Capybara: Video Edit](video/video_capybara_v0_1_video_edit.md) — Video
-- [Cast Swap: MiniMax H3 Max](video-tools/api_minimax_h3_max_recast.md) — Video Tools
-- [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) — Video Tools
-- [Flux Video Edit](video/api_flux_video_edit.md) — Video
-- [Gemini Omni 1.1 Flash: Video Edit](video/api_google_gemini_omni_flash_1_1_edit.md) — Video
-- [Gemini Omni 1.2 Flash: Video Edit](video-tools/api_google_gemini_omni_flash_1_2_edit.md) — Video Tools
-- [Gemini Omni Flash: Video Edit](video/api_google_gemini_omni_flash_video_edit.md) — Video
-- [Googly Eyes](video/template_ltx2_3_lora_googly_eyes.md) — Video
-- [Grok: Video Edit](video/api_grok_video_edit.md) — Video
-- [HappyHorse: Video Edit](video/api_happyhorse1_0_video_edit.md) — Video
-- [HappyWan: Video Edit](video-tools/api_happywan_video_edit.md) — Video Tools
-- [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
-- [Kling 4.0: Video Edit](video/api_kling4_video_edit.md) — Video
-- [Kling O1: Video Edit](video/api_kling_omni_edit_video.md) — Video
-- [Kling O3: Video Edit](video/api_kling_o3_video_edit.md) — Video
-- [Luma Ray 3.2: Video Edit](video/api_luma_ray3_2_video_edit.md) — Video
-- [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) — Video Tools
-- [Remove Object from Video - LTX 2.3 Obscura Remova LoRA](video-tools/template_ltx2_3_obscura_remova_lora_remove_object_from_video.md) — Video Tools
-- [Remove Subtitles from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_lora_remove_subtitles_from_video.md) — Video Tools
-- [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) — Video Tools
-- [Replace Background: Bria](video-tools/api_bria_video_replace_background.md) — Video Tools
-- [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) — Video Tools
-- [Runway Aleph2: Video Edit](video/api_runway_aleph2_video_edit.md) — Video
-- [Seedance 2.6: Video Editing](video/api_seedance2_6_video_editing.md) — Video
-- [Seedance2.5: Video Editing](video/api_seedance2_5_video_editing.md) — Video
-- [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
-- [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
-- [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
-- [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) — Video Tools
-- [Video Edit: Crossfade Merge](video-tools/templates_purz_crossfade.md) — Video Tools
-- [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) — Video Tools
-- [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) — Video Tools
-- [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) — Video Tools
-- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
-- [Wan2.7: Video Edit](video/api_wan2_7_video_edit.md) — Video
-
 <a id="image-upscale"></a>
 
 ## Image Upscale
@@ -1620,6 +1665,7 @@ Tags as declared in `index.json`.
 - [Image Upscale: Bria Increase Resolution](image-tools/utility_bria_increase_resolution.md) — Image Tools
 - [Image Upscale: Bria Upscale Exact](image-tools/utility_bria_upscale_exact.md) — Image Tools
 - [Image Upscale: HitPaw Portrait](image-tools/utility_hitpaw_general_image_enhance.md) — Image Tools
+- [Image Upscale: Kandinsky ImageSR 2.0](image-tools/utility_kandinsky_imagesr_2_0_upscale_image.md) — Image Tools
 - [Image Upscale: Magnific Creative](image-tools/api_magnific_image_upscale_creative.md) — Image Tools
 - [Image Upscale: Magnific Precise](image-tools/api_magnific_image_upscale_precise.md) — Image Tools
 - [Image Upscale: Nano Banana Pro](image-tools/utility_nanobanana_pro_ai_image_fix.md) — Image Tools
@@ -1650,6 +1696,7 @@ Tags as declared in `index.json`.
 
 ## Reference to Video
 
+- [Creatify Boreal-H3: Reference to Video](video/api_creatify_boreal_h3_reference_to_video.md) — Video
 - [FastH3 OmniRef: Reference to Video](video/video_fasth3_ominiref_r2v.md) — Video
 - [FLUX 3.1 Video: Reference to Video](video/api_bfl_flux3_1_r2v.md) — Video
 - [Gemini Omni 1.1 Flash: Reference to Video](video/api_google_gemini_omni_flash_1_1_r2v.md) — Video
@@ -1766,10 +1813,10 @@ Tags as declared in `index.json`.
 - [LTX-2.3: Image Audio to Video](video/video_ltx2_3_ia2v.md) — Video
 - [Sync 3: Talking Image](video/api_sync_so_talking_image.md) — Video
 - [Sync 3: Video Lip-Sync](video/api_sync_so_lip_sync_video.md) — Video
-- [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
+- [VEED Fabric 1.0: Talking Photo](characters-avatars/api_veed_fabric_1_0.md) — Characters & Avatars
 - [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) — Characters & Avatars
 - [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) — Characters & Avatars
-- [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
+- [VEED Lipsync 2.0: Lip Sync](video-tools/api_veed_lipsync_2_0.md) — Video Tools
 - [Wan2.7: Text to Video](video/api_wan2_7_t2v.md) — Video
 
 <a id="text-generation"></a>
@@ -1838,6 +1885,25 @@ Tags as declared in `index.json`.
 - [Stable Audio 1.0: Text to Audio](music-sfx/audio_stable_audio_example.md) — Music & SFX
 - [Stable Audio 3.0 Medium](music-sfx/audio_stable_audio_3_medium.md) — Music & SFX
 - [Stable Audio 3.0 Medium Base](music-sfx/audio_stable_audio_3_medium_base.md) — Music & SFX
+
+<a id="vector"></a>
+
+## Vector
+
+- [Arrow 2.5: Icon Set](vector/api_quiver_icon_set.md) — Vector
+- [Arrow 2.5: Image to SVG](vector/api_quiver_arrow25_image_to_svg.md) — Vector
+- [Arrow 2.5: Text to SVG](vector/api_quiver_arrow25_text_to_svg.md) — Vector
+- [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) — Vector
+- [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) — Vector
+- [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) — Vector
+- [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) — Vector
+- [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) — Vector
+- [Ideogram Vector 1: Image to SVG](vector/api_ideogram_vector_1_image_to_svg.md) — Vector
+- [Ideogram Vector 1: Text to SVG](vector/api_ideogram_vector_1_text_to_svg.md) — Vector
+- [Nano Banana 3: Layered SVG](vector/api_nano_banana_pro_3_svg_layering.md) — Vector
+- [Recraft 4.1: Text to Vector](vector/api_recraft_v4_1_text_to_vector.md) — Vector
+- [Recraft v4: Text to Vector](vector/api_recraft_v4_text_to_vector.md) — Vector
+- [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
 
 <a id="video-upscale"></a>
 
@@ -1912,24 +1978,6 @@ Tags as declared in `index.json`.
 - [Tripo P2: Text to Model](3d-textures/api_tripo_p2_text_to_model.md) — 3D & Textures
 - [Tripo3.0: Text to Model](3d-textures/api_tripo3_0_text_to_model.md) — 3D & Textures
 
-<a id="vector"></a>
-
-## Vector
-
-- [Arrow 2.5: Icon Set](vector/api_quiver_icon_set.md) — Vector
-- [Arrow 2.5: Image to SVG](vector/api_quiver_arrow25_image_to_svg.md) — Vector
-- [Arrow 2.5: Text to SVG](vector/api_quiver_arrow25_text_to_svg.md) — Vector
-- [Arrow 2: Image to SVG](vector/api_quiver_image_to_svg.md) — Vector
-- [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) — Vector
-- [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) — Vector
-- [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) — Vector
-- [GPT Image 2.6 Sunburst: Vector SVG](vector/api_openai_gpt_image_26_sunburst_svg.md) — Vector
-- [Ideogram Vector 1: Image to SVG](vector/api_ideogram_vector_1_image_to_svg.md) — Vector
-- [Ideogram Vector 1: Text to SVG](vector/api_ideogram_vector_1_text_to_svg.md) — Vector
-- [Recraft 4.1: Text to Vector](vector/api_recraft_v4_1_text_to_vector.md) — Vector
-- [Recraft v4: Text to Vector](vector/api_recraft_v4_text_to_vector.md) — Vector
-- [Recraft: Vector Generation](vector/api_recraft_vector_gen.md) — Vector
-
 <a id="text-to-speech"></a>
 
 ## Text to Speech
@@ -1963,6 +2011,22 @@ Tags as declared in `index.json`.
 - [Wan 2.1 Inpainting](video/wan2.1_fun_inp.md) — Video
 - [Wan2.1 VACE Inpainting](video/video_wan_vace_inpainting.md) — Video
 
+<a id="motion-control"></a>
+
+## Motion Control
+
+- [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
+- [Kling 3.0: Motion Control](video/api_kling_motion_control3.md) — Video
+- [Kling2.6: Motion Control](video/api_kling_motion_control.md) — Video
+- [Meshy: Video to Motion](3d-textures/api_meshy_video_to_motion.md) — 3D & Textures
+- [Wan Animate 2 Distilled: Motion Transfer](video/video_wan_animate2_distilled.md) — Video
+- [Wan Animate 2: Motion Transfer](video/video_wan_animate2.md) — Video
+- [Wan ATI Motion Control](video/templates_rob_wan_ati_motion_control.md) — Video
+- [Wan-Move Motion-Control Image to Video](video/video_wanmove_480p.md) — Video
+- [Wan2.1 ATI](video/video_wan_ati.md) — Video
+- [Wan2.1 SCAIL](video/video-wan21_scail.md) — Video
+- [WanMove: Daydream Illusion](video/video_wanmove_480p_hallucination.md) — Video
+
 <a id="voice-cloning"></a>
 
 ## Voice Cloning
@@ -1979,6 +2043,21 @@ Tags as declared in `index.json`.
 - [HeyGen Voice 1.0: Voice Clone to Speech](speech-voice/api_heygen_voice_1.md) — Speech & Voice
 - [LTX-2.3: ID LoRA](video/video_ltx2_3_id_lora.md) — Video
 
+<a id="audio-editing"></a>
+
+## Audio Editing
+
+- [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) — Music & SFX
+- [Audio Separation](music-sfx/utility-audioseparation.md) — Music & SFX
+- [Chatter Box: Voice Cloning Audio Conversion](speech-voice/audio-chatterbox_vc.md) — Speech & Voice
+- [ElevenLabs: Voice Isolation](speech-voice/api_elevenlabs_voice_isolation.md) — Speech & Voice
+- [MelBandRoFormer Audio Separation](music-sfx/audio_melbandroformer_audio_separation.md) — Music & SFX
+- [Pika: Video to Soundtrack](music-sfx/api_pika_soundtrack.md) — Music & SFX
+- [Seed Audio 1.0: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_0_ta2a.md) — Speech & Voice
+- [Seed Audio 1.5: Stem Separation](speech-voice/api_bytedance_seed_audio1_5_stem_separation.md) — Speech & Voice
+- [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) — Speech & Voice
+- [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
+
 <a id="character-reference"></a>
 
 ## Character Reference
@@ -1993,21 +2072,6 @@ Tags as declared in `index.json`.
 - [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
 - [Vidu Q2: Reference to Video](video/api_vidu_q2_r2v.md) — Video
 - [WAN2.6: Reference to Video](video/api_wan_r2v.md) — Video
-
-<a id="motion-control"></a>
-
-## Motion Control
-
-- [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
-- [Kling 3.0: Motion Control](video/api_kling_motion_control3.md) — Video
-- [Kling2.6: Motion Control](video/api_kling_motion_control.md) — Video
-- [Wan Animate 2 Distilled: Motion Transfer](video/video_wan_animate2_distilled.md) — Video
-- [Wan Animate 2: Motion Transfer](video/video_wan_animate2.md) — Video
-- [Wan ATI Motion Control](video/templates_rob_wan_ati_motion_control.md) — Video
-- [Wan-Move Motion-Control Image to Video](video/video_wanmove_480p.md) — Video
-- [Wan2.1 ATI](video/video_wan_ati.md) — Video
-- [Wan2.1 SCAIL](video/video-wan21_scail.md) — Video
-- [WanMove: Daydream Illusion](video/video_wanmove_480p_hallucination.md) — Video
 
 <a id="style-reference"></a>
 
@@ -2024,24 +2088,11 @@ Tags as declared in `index.json`.
 - [Runway: Reference to Image](image/api_runway_reference_to_image.md) — Image
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
 
-<a id="audio-editing"></a>
-
-## Audio Editing
-
-- [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) — Music & SFX
-- [Audio Separation](music-sfx/utility-audioseparation.md) — Music & SFX
-- [Chatter Box: Voice Cloning Audio Conversion](speech-voice/audio-chatterbox_vc.md) — Speech & Voice
-- [ElevenLabs: Voice Isolation](speech-voice/api_elevenlabs_voice_isolation.md) — Speech & Voice
-- [MelBandRoFormer Audio Separation](music-sfx/audio_melbandroformer_audio_separation.md) — Music & SFX
-- [Seed Audio 1.0: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_0_ta2a.md) — Speech & Voice
-- [Seed Audio 1.5: Stem Separation](speech-voice/api_bytedance_seed_audio1_5_stem_separation.md) — Speech & Voice
-- [Seed Audio 1.5: Text + Audio to Audio](speech-voice/api_bytedance_seed_audio1_5_ta2a.md) — Speech & Voice
-- [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
-
 <a id="text-to-music"></a>
 
 ## Text to Music
 
+- [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) — Music & SFX
 - [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) — Music & SFX
 - [ACE-Step 1.5XL Base: Text to Music](music-sfx/audio_ace_step1_5_xl_base.md) — Music & SFX
 - [ACE-Step 1.5XL SFT: Text to Music](music-sfx/audio_ace_step1_5_xl_sft.md) — Music & SFX
@@ -2062,8 +2113,23 @@ Tags as declared in `index.json`.
 - [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) — Video
 - [SCAIL-2: Character Replacement](video/video_wan21_scail2_character_replacement.md) — Video
 - [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
+- [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) — Video Tools
 - [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
 - [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
+
+<a id="music"></a>
+
+## Music
+
+- [ACE Music V1 Flash + YuE2: Music Cover](music-sfx/audio_ace_music_flash_cover.md) — Music & SFX
+- [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) — Music & SFX
+- [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) — Music & SFX
+- [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) — Music & SFX
+- [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
+- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
+- [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
 
 <a id="relight"></a>
 
@@ -2102,17 +2168,17 @@ Tags as declared in `index.json`.
 - [LED Billboard Message](brand-design/templates-led_billboard.md) — Brand & Design
 - [Magazine Cover & Package Design](brand-design/template-multistyle-magazine-cover-nanobananapro.md) — Brand & Design
 
-<a id="music"></a>
+<a id="style-transfer"></a>
 
-## Music
+## Style Transfer
 
-- [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) — Music & SFX
-- [ACE-Step 1.5 Music Generation (4B LLM )](music-sfx/audio_ace_step_1_5_split_4b.md) — Music & SFX
-- [ACE-Step 1.5 Music Generation AIO](music-sfx/audio_ace_step_1_5_checkpoint.md) — Music & SFX
-- [ACE-Step 1.5 Music Generation Workflow](music-sfx/audio_ace_step_1_5_split.md) — Music & SFX
-- [ACE-Step 1.5XL Turbo: Text to Music](music-sfx/audio_ace_step1_5_xl_turbo.md) — Music & SFX
-- [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) — Music & SFX
-- [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) — Music & SFX
+- [1 input and multiple editing model comparison](image/templates_all_in_one_image_edit_models.app.md) — Image
+- [Illustration to Realism](image/templates-image_to_real.md) — Image
+- [Pixel Sort Glitch Effect Image Transformation](image/templates_purz_pixel_sort_image.md) — Image
+- [Product Ad Cinematic Sequence Generator](product-ads/template_sferro21_product_ad.app.md) — Product & Ads
+- [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) — Product & Ads
+- [Style Transfer - Recraft Text-to-Image](image/template-recraft_create_style.md) — Image
+- [Wan 2.1 ID-V2V: Video Restyling](video/video_wan_idv2v.md) — Video
 
 <a id="tts"></a>
 
@@ -2137,16 +2203,27 @@ Tags as declared in `index.json`.
 - [HeyGen Decision 1: Gate and Pick](llm/api_heygen_decision_1.md) — LLM
 - [TypeSafe Jev: Gate, Score, Classify, Pick](llm/api_typesafe_jev_decision.md) — LLM
 
-<a id="style-transfer"></a>
+<a id="video-extend"></a>
 
-## Style Transfer
+## Video Extend
 
-- [1 input and multiple editing model comparison](image/templates_all_in_one_image_edit_models.app.md) — Image
-- [Illustration to Realism](image/templates-image_to_real.md) — Image
-- [Pixel Sort Glitch Effect Image Transformation](image/templates_purz_pixel_sort_image.md) — Image
-- [Product Ad Cinematic Sequence Generator](product-ads/template_sferro21_product_ad.app.md) — Product & Ads
-- [Product Scene Transformation](product-ads/templates_product_scene_transformation.md) — Product & Ads
-- [Style Transfer - Recraft Text-to-Image](image/template-recraft_create_style.md) — Image
+- [Muse Video 2.0: Video Extend](video-tools/api_meta_muse_video_2_extend.md) — Video Tools
+- [Video Extend: Gemini Omni 1.1 Flash](video-tools/api_google_gemini_omni_flash_1_1_extend.md) — Video Tools
+- [Video Extend: Gemini Omni 1.2 Flash](video-tools/api_google_gemini_omni_flash_1_2_extend.md) — Video Tools
+- [Video Extend: Grok](video-tools/api_grok_video_extend.md) — Video Tools
+- [Video Extend: Seedance 2.5](video-tools/api_seedance2_5_video_extend.md) — Video Tools
+- [Video Extend: Vidu Q2](video-tools/api_vidu_video_extension.md) — Video Tools
+
+<a id="video-to-video"></a>
+
+## Video to Video
+
+- [Video Restyle](video/templates_shane_video_restyle.md) — Video
+- [Wan 2.1 ControlNet](video/wan2.1_fun_control.md) — Video
+- [Wan 2.1 ID-V2V: Video Restyling](video/video_wan_idv2v.md) — Video
+- [Wan 2.2 14B Fun Camera Control](video/video_wan2_2_14B_fun_camera.md) — Video
+- [Wan 2.2 14B Fun Control](video/video_wan2_2_14B_fun_control.md) — Video
+- [Wan2.1 VACE Control Video](video/video_wan_vace_14B_v2v.md) — Video
 
 <a id="3d-texturing"></a>
 
@@ -2187,26 +2264,6 @@ Tags as declared in `index.json`.
 - [Pose Map: DWPose OpenPose](video-tools/utility-openpose-video.md) — Video Tools
 - [Pose Map: SDPose-OOD](image-tools/utility_sdpose_ood_image_to_pose.md) — Image Tools
 - [Pose Map: SDPose-OOD](video-tools/utility_sdpose_ood_video_to_pose_map.md) — Video Tools
-
-<a id="video-extend"></a>
-
-## Video Extend
-
-- [Video Extend: Gemini Omni 1.1 Flash](video-tools/api_google_gemini_omni_flash_1_1_extend.md) — Video Tools
-- [Video Extend: Gemini Omni 1.2 Flash](video-tools/api_google_gemini_omni_flash_1_2_extend.md) — Video Tools
-- [Video Extend: Grok](video-tools/api_grok_video_extend.md) — Video Tools
-- [Video Extend: Seedance 2.5](video-tools/api_seedance2_5_video_extend.md) — Video Tools
-- [Video Extend: Vidu Q2](video-tools/api_vidu_video_extension.md) — Video Tools
-
-<a id="video-to-video"></a>
-
-## Video to Video
-
-- [Video Restyle](video/templates_shane_video_restyle.md) — Video
-- [Wan 2.1 ControlNet](video/wan2.1_fun_control.md) — Video
-- [Wan 2.2 14B Fun Camera Control](video/video_wan2_2_14B_fun_camera.md) — Video
-- [Wan 2.2 14B Fun Control](video/video_wan2_2_14B_fun_control.md) — Video
-- [Wan2.1 VACE Control Video](video/video_wan_vace_14B_v2v.md) — Video
 
 <a id="element-segmentation"></a>
 
@@ -2269,6 +2326,14 @@ Tags as declared in `index.json`.
 - [Game Asset Style Transfer Sprite Generator](brand-design/templates_3d_match_game_art_style.app.md) — Brand & Design
 - [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) — Brand & Design
 
+<a id="layout"></a>
+
+## Layout
+
+- [MOSS Image: Layout to Image (API)](image/api_moss_image_layout.md) — Image
+- [MOSS-Image Base: Layout-Guided Text to Image](image/image_moss_image_base_t2i_bboxes.md) — Image
+- [MOSS-Image: Layout-Guided Text to Image](image/image_moss_image_t2i_bboxes.md) — Image
+
 <a id="speech-to-text"></a>
 
 ## Speech to Text
@@ -2291,12 +2356,12 @@ Tags as declared in `index.json`.
 - [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) — Image Tools
 - [MOSS-Image: Color & Depth Control](image/image_moss_image_color_depth_control.md) — Image
 
-<a id="layout"></a>
+<a id="music-cover"></a>
 
-## Layout
+## Music Cover
 
-- [MOSS-Image Base: Layout-Guided Text to Image](image/image_moss_image_base_t2i_bboxes.md) — Image
-- [MOSS-Image: Layout-Guided Text to Image](image/image_moss_image_t2i_bboxes.md) — Image
+- [ACE Music V1 Flash + YuE2: Music Cover](music-sfx/audio_ace_music_flash_cover.md) — Music & SFX
+- [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) — Music & SFX
 
 <a id="normal-estimation"></a>
 
@@ -2367,11 +2432,17 @@ Tags as declared in `index.json`.
 
 - [Kling 4.0: Long Image (Webpage)](image/api_kling4_long_image.md) — Image
 
-<a id="music-cover"></a>
+<a id="mesh-refinement"></a>
 
-## Music Cover
+## Mesh Refinement
 
-- [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) — Music & SFX
+- [Direct3D-V3: Mesh Refinement](3d-textures/3d_direct3d_v3_refine.md) — 3D & Textures
+
+<a id="motion-transfer"></a>
+
+## Motion Transfer
+
+- [Video Remix: Viggle Transparent](video-tools/api_viggle_video_remix_transparent.md) — Video Tools
 
 <a id="upscaling"></a>
 

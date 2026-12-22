@@ -2,7 +2,7 @@
 
 [← Music & SFX](README.md) · [All categories](../README.md) · [All templates](../all.md) · [Open in browser](https://wasasquatch.github.io/comfyui_workflow_templates_relay/#t=audio_ace_step_1_5_split)
 
-[▶ audio_ace_step_1_5_split-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split-1.mp3)
+[▶ audio_ace_step_1_5_split-1.mp3](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split-1.mp3) <img src="https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/audio_ace_step_1_5_split-1.webp" width="360" alt="ACE-Step 1.5 Music Generation Workflow audio_ace_step_1_5_split-1.webp">
 
 > Input a text prompt describing the music style and optional lyrics. Generate a full, high-quality audio song in under 10 seconds on consumer hardware.
 
@@ -25,7 +25,7 @@
 | Author | ComfyUI |
 | Download size | 10.0 GB |
 | Min ComfyUI version | 0.25.0 |
-| Usage | 29 |
+| Usage | 22 |
 | Nodes | 13 |
 
 ## Model files

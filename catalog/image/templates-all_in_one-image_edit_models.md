@@ -25,7 +25,7 @@
 | Author | hellorob |
 | Download size | 124.8 GB |
 | Min ComfyUI version | 0.44.1 |
-| Usage | 18 |
+| Usage | 14 |
 | Nodes | 64 |
 
 ## Inputs & outputs

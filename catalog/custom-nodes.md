@@ -83,7 +83,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 - [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) — Brand & Design
 - [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
 - [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) — Image Tools
-- [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
+- [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) — Characters & Avatars
 - [Video Restyle](video/templates_shane_video_restyle.md) — Video
 - [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) — Video Tools
 - [Virtual Try On with Character - 4 in 1](product-ads/templates_rob_fashion_shoot_vton-4in1.app.md) — Product & Ads
@@ -121,7 +121,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 - [Single Image to Animated Sprite Sheet](brand-design/template_purz_nb2_single_image_sprite_sheet.md) — Brand & Design
 - [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
 - [Skin Enhancer + Upscaler](image-tools/templates_hellorob_facegen_skindetail_upscale.md) — Image Tools
-- [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
+- [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) — Characters & Avatars
 - [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
 - [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) — Video Tools
 - [Virtual Try On with Character - 4 in 1](product-ads/templates_rob_fashion_shoot_vton-4in1.app.md) — Product & Ads
@@ -307,7 +307,7 @@ Packs from `requiresCustomNodes` in `index.json` plus non-core `cnr_id`s found o
 ## [comfyui_layerstyle](https://registry.comfy.org/nodes/comfyui_layerstyle)
 
 - [Aspect Ratio Extend: Kling O3](video-tools/template_horizontal_vertical_extension.md) — Video Tools
-- [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
+- [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) — Characters & Avatars
 
 <a id="controlaltai-nodes"></a>
 

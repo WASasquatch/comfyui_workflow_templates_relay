@@ -15,6 +15,7 @@ Model families as declared in `index.json`.
 | [Qwen-Image-Edit](#qwen-image-edit) | 18 |
 | [BRIA](#bria) | 17 |
 | [Gemini3 Pro Image Preview](#gemini3-pro-image-preview) | 16 |
+| [Meshy](#meshy) | 16 |
 | [Wan2.2](#wan2-2) | 16 |
 | [Grok](#grok) | 15 |
 | [LTX-2.3](#ltx-2-3) | 15 |
@@ -22,7 +23,6 @@ Model families as declared in `index.json`.
 | [Hunyuan3D](#hunyuan3d) | 14 |
 | [Ideogram](#ideogram) | 14 |
 | [LTX-2.5](#ltx-2-5) | 14 |
-| [Meshy](#meshy) | 14 |
 | [Nano Banana 2](#nano-banana-2) | 14 |
 | [Seedance 2.5](#seedance-2-5) | 14 |
 | [FLUX.1](#flux-1) | 13 |
@@ -54,6 +54,7 @@ Model families as declared in `index.json`.
 | [Kling 4.0](#kling-4-0) | 7 |
 | [Kling O3](#kling-o3) | 7 |
 | [Quiver](#quiver) | 7 |
+| [Rodin](#rodin) | 7 |
 | [SeedVR2](#seedvr2) | 7 |
 | [Claude](#claude) | 6 |
 | [Google Gemini Image](#google-gemini-image) | 6 |
@@ -72,8 +73,8 @@ Model families as declared in `index.json`.
 | [Magnific](#magnific) | 5 |
 | [Marigold v2](#marigold-v2) | 5 |
 | [Nano Banana](#nano-banana) | 5 |
+| [Nano Banana 3](#nano-banana-3) | 5 |
 | [Qwen Image 2.1](#qwen-image-2-1) | 5 |
-| [Rodin](#rodin) | 5 |
 | [Seed Audio 1.5](#seed-audio-1-5) | 5 |
 | [Tencent](#tencent) | 5 |
 | [Vidu Q2](#vidu-q2) | 5 |
@@ -88,7 +89,7 @@ Model families as declared in `index.json`.
 | [Mage-Flow](#mage-flow) | 4 |
 | [Mai Image 2.6](#mai-image-2-6) | 4 |
 | [MoGe](#moge) | 4 |
-| [Nano Banana 3](#nano-banana-3) | 4 |
+| [Muse Video 2.0](#muse-video-2-0) | 4 |
 | [P-Video-2](#p-video-2) | 4 |
 | [Patina](#patina) | 4 |
 | [Runway](#runway) | 4 |
@@ -99,7 +100,10 @@ Model families as declared in `index.json`.
 | [Vidu Q1](#vidu-q1) | 4 |
 | [wan2.2 Animate](#wan2-2-animate) | 4 |
 | [Wan2.7](#wan2-7) | 4 |
+| [YuE2](#yue2) | 4 |
+| [ACE Music](#ace-music) | 3 |
 | [Boogu](#boogu) | 3 |
+| [Creatify Boreal-H3](#creatify-boreal-h3) | 3 |
 | [FLUX 3.1 Image](#flux-3-1-image) | 3 |
 | [FLUX 3.1 Video](#flux-3-1-video) | 3 |
 | [Gemini Omni](#gemini-omni) | 3 |
@@ -109,6 +113,7 @@ Model families as declared in `index.json`.
 | [Kandinsky](#kandinsky) | 3 |
 | [MAGI-2](#magi-2) | 3 |
 | [OmniGen](#omnigen) | 3 |
+| [Pika](#pika) | 3 |
 | [Qwen-Image 2512](#qwen-image-2512) | 3 |
 | [SAM3](#sam3) | 3 |
 | [SD1.5](#sd1-5) | 3 |
@@ -120,6 +125,7 @@ Model families as declared in `index.json`.
 | [Stable Audio](#stable-audio) | 3 |
 | [Tripo P1](#tripo-p1) | 3 |
 | [Tripo P2](#tripo-p2) | 3 |
+| [Viggle](#viggle) | 3 |
 | [Wan2.1 VACE](#wan2-1-vace) | 3 |
 | [Wan2.5](#wan2-5) | 3 |
 | [Wan2.6](#wan2-6) | 3 |
@@ -127,6 +133,7 @@ Model families as declared in `index.json`.
 | [WaveSpeed](#wavespeed) | 3 |
 | [(none)](#none) | 2 |
 | [Bernini-R](#bernini-r) | 2 |
+| [BiRefNet v2](#birefnet-v2) | 2 |
 | [Chroma](#chroma) | 2 |
 | [Comfy Tatami](#comfy-tatami) | 2 |
 | [Crystal Upscaler](#crystal-upscaler) | 2 |
@@ -147,10 +154,11 @@ Model families as declared in `index.json`.
 | [Luma UNI-1](#luma-uni-1) | 2 |
 | [Ming Image](#ming-image) | 2 |
 | [Mirelo](#mirelo) | 2 |
+| [MOSS Image](#moss-image) | 2 |
 | [Muse Image](#muse-image) | 2 |
+| [Muse Image 2.0](#muse-image-2-0) | 2 |
 | [OpenAI](#openai) | 2 |
 | [P-H3-Image](#p-h3-image) | 2 |
-| [Pika](#pika) | 2 |
 | [Pixal3D](#pixal3d) | 2 |
 | [Qwen](#qwen) | 2 |
 | [Qwen 3.0](#qwen-3-0) | 2 |
@@ -169,15 +177,13 @@ Model families as declared in `index.json`.
 | [Vidu Q4](#vidu-q4) | 2 |
 | [Wan Animate](#wan-animate) | 2 |
 | [Wan2.1 InfiniteTalk](#wan2-1-infinitetalk) | 2 |
-| [YuE2](#yue2) | 2 |
 | [Z-Image](#z-image) | 2 |
-| [ACE Music](#ace-music) | 1 |
 | [BiRefNet](#birefnet) | 1 |
-| [BiRefNet v2](#birefnet-v2) | 1 |
 | [Breeze Blue](#breeze-blue) | 1 |
 | [ChronoEdit](#chronoedit) | 1 |
 | [Creatify Aurora 2.0](#creatify-aurora-2-0) | 1 |
 | [Depth Anything v2](#depth-anything-v2) | 1 |
+| [Direct3D-V3](#direct3d-v3) | 1 |
 | [DWPose](#dwpose) | 1 |
 | [Fal Recast Pro](#fal-recast-pro) | 1 |
 | [FILM](#film) | 1 |
@@ -197,6 +203,7 @@ Model families as declared in `index.json`.
 | [Idol](#idol) | 1 |
 | [IP Adapter](#ip-adapter) | 1 |
 | [JoyAI Image Edit](#joyai-image-edit) | 1 |
+| [Kandinsky ImageSR 2.0](#kandinsky-imagesr-2-0) | 1 |
 | [Kimi K3](#kimi-k3) | 1 |
 | [LivePortrait](#liveportrait) | 1 |
 | [LongCat](#longcat) | 1 |
@@ -229,8 +236,8 @@ Model families as declared in `index.json`.
 | [TRELLIS.2](#trellis-2) | 1 |
 | [TypeSafe Jev](#typesafe-jev) | 1 |
 | [UltraTex](#ultratex) | 1 |
-| [Viggle](#viggle) | 1 |
 | [VOID](#void) | 1 |
+| [Wan 2.1 ID-V2V](#wan-2-1-id-v2v) | 1 |
 | [Wan ATI](#wan-ati) | 1 |
 | [Wan2.1 SCAIL](#wan2-1-scail) | 1 |
 | [WeVisOne-VL](#wevisone-vl) | 1 |
@@ -274,7 +281,7 @@ Model families as declared in `index.json`.
 - [Realistic Poster Redesign With Character Transformation](brand-design/templates_doc_workbox_poster_recreator.md) — Brand & Design
 - [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 - [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
-- [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
+- [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) — Characters & Avatars
 - [Step 1: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_1.app.md) — Characters & Avatars
 - [Step 2: Contact Sheet Workflow](characters-avatars/template_contact_sheet-step_2.app.md) — Characters & Avatars
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
@@ -393,7 +400,7 @@ Model families as declared in `index.json`.
 - [Poster Scene Mockups](brand-design/templates-poster_to_2x2_mockups-v2.0.md) — Brand & Design
 - [Profile Picture Stylized Variations](characters-avatars/templates-8x8_grid-pfp.md) — Characters & Avatars
 - [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
-- [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) — Brand & Design
+- [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) — Characters & Avatars
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
 
@@ -521,6 +528,27 @@ Model families as declared in `index.json`.
 - [Selfie + Text Prompt to Studio Photoshoot Doodle](product-ads/templates-fashion_shoot_prompt_doodle.md) — Product & Ads
 - [Swap Product in Character’s Hand, UGC Style](product-ads/templates-subject_product_swap.app.md) — Product & Ads
 - [Swap Product Into a Reference AD](product-ads/templates-product_ad-v2.0.md) — Product & Ads
+
+<a id="meshy"></a>
+
+## Meshy
+
+- [Generate 3D Model From Single Image](3d-textures/templates_mjm_image_to_3d.md) — 3D & Textures
+- [Meshy 6: Image to Model](3d-textures/api_meshy_image_to_model.md) — 3D & Textures
+- [Meshy 6: Multi-Image to Model](3d-textures/api_meshy_multi_image_to_model.md) — 3D & Textures
+- [Meshy 6: Text to Model](3d-textures/api_meshy_text_to_model.md) — 3D & Textures
+- [Meshy 7.1: Image to 3D](3d-textures/api_meshy7_1_image_to_model.md) — 3D & Textures
+- [Meshy 7.1: Text to Model](3d-textures/api_meshy7_1_text_to_model.md) — 3D & Textures
+- [Meshy 7.5: Image to Model](3d-textures/api_meshy7_5_image_to_model.md) — 3D & Textures
+- [Meshy 7.5: Multi-Image to Model](3d-textures/api_meshy7_5_multi_image_to_model.md) — 3D & Textures
+- [Meshy 7.5: Text to Model](3d-textures/api_meshy7_5_text_to_model.md) — 3D & Textures
+- [Meshy 7: Image to 3D](3d-textures/api_meshy7_image_to_model.md) — 3D & Textures
+- [Meshy 7: Text to 3D](3d-textures/api_meshy7_text_to_model.md) — 3D & Textures
+- [Meshy T2.5: Image to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_i2m.md) — 3D & Textures
+- [Meshy T2.5: Text to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_t2m.md) — 3D & Textures
+- [Meshy: Edit Model](3d-textures/api_meshy_edit_model.md) — 3D & Textures
+- [Meshy: Image to Relief](3d-textures/api_meshy_image_to_relief.md) — 3D & Textures
+- [Meshy: Video to Motion](3d-textures/api_meshy_video_to_motion.md) — 3D & Textures
 
 <a id="wan2-2"></a>
 
@@ -658,25 +686,6 @@ Model families as declared in `index.json`.
 - [SDR to HDR: LTX VFX](video-tools/api_ltx_video_sdr2hdr.md) — Video Tools
 - [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
 - [Upscale: LTX VFX](video-tools/api_ltx_video_upscale.md) — Video Tools
-
-<a id="meshy"></a>
-
-## Meshy
-
-- [Generate 3D Model From Single Image](3d-textures/templates_mjm_image_to_3d.md) — 3D & Textures
-- [Meshy 6: Image to Model](3d-textures/api_meshy_image_to_model.md) — 3D & Textures
-- [Meshy 6: Multi-Image to Model](3d-textures/api_meshy_multi_image_to_model.md) — 3D & Textures
-- [Meshy 6: Text to Model](3d-textures/api_meshy_text_to_model.md) — 3D & Textures
-- [Meshy 7.1: Image to 3D](3d-textures/api_meshy7_1_image_to_model.md) — 3D & Textures
-- [Meshy 7.1: Text to Model](3d-textures/api_meshy7_1_text_to_model.md) — 3D & Textures
-- [Meshy 7.5: Image to Model](3d-textures/api_meshy7_5_image_to_model.md) — 3D & Textures
-- [Meshy 7.5: Multi-Image to Model](3d-textures/api_meshy7_5_multi_image_to_model.md) — 3D & Textures
-- [Meshy 7.5: Text to Model](3d-textures/api_meshy7_5_text_to_model.md) — 3D & Textures
-- [Meshy 7: Image to 3D](3d-textures/api_meshy7_image_to_model.md) — 3D & Textures
-- [Meshy 7: Text to 3D](3d-textures/api_meshy7_text_to_model.md) — 3D & Textures
-- [Meshy T2.5: Image to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_i2m.md) — 3D & Textures
-- [Meshy T2.5: Text to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_t2m.md) — 3D & Textures
-- [Meshy: Image to Relief](3d-textures/api_meshy_image_to_relief.md) — 3D & Textures
 
 <a id="nano-banana-2"></a>
 
@@ -1038,10 +1047,10 @@ Model families as declared in `index.json`.
 - [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) — Speech & Voice
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
 - [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) — Video Tools
-- [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) — Video
+- [VEED Fabric 1.0: Talking Photo](characters-avatars/api_veed_fabric_1_0.md) — Characters & Avatars
 - [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) — Characters & Avatars
 - [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) — Characters & Avatars
-- [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) — Video
+- [VEED Lipsync 2.0: Lip Sync](video-tools/api_veed_lipsync_2_0.md) — Video Tools
 - [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) — Video Tools
 
 <a id="fish-audio"></a>
@@ -1139,6 +1148,18 @@ Model families as declared in `index.json`.
 - [Arrow 2: Text to SVG](vector/api_quiver_text_to_svg.md) — Vector
 - [Arrow2: Image to SVG](vector/api_quiver_arrow2_image_to_svg.md) — Vector
 - [Arrow2: Text to SVG](vector/api_quiver_arrow2_text_to_svg.md) — Vector
+
+<a id="rodin"></a>
+
+## Rodin
+
+- [Rodin 3D: Rigging](3d-textures/api_rodin3d_rigging.md) — 3D & Textures
+- [Rodin 3D: Smart Low-Poly](3d-textures/api_rodin3d_polygen.md) — 3D & Textures
+- [Rodin Gen2.5: Image to Model](3d-textures/api_rodin3d_gen2_5_image_to_3d.md) — 3D & Textures
+- [Rodin Gen2.5: Text to Model](3d-textures/api_rodin3d_gen2_5_text_to_3d.md) — 3D & Textures
+- [Rodin: Gen-2 Image to Model](3d-textures/api_rodin_gen2.md) — 3D & Textures
+- [Rodin: Image to Model](3d-textures/api_rodin_image_to_model.md) — 3D & Textures
+- [Rodin: Multiview to Model](3d-textures/api_rodin_multiview_to_model.md) — 3D & Textures
 
 <a id="seedvr2"></a>
 
@@ -1328,6 +1349,16 @@ Model families as declared in `index.json`.
 - [Nano Banana 2.1: Image Edit](image/api_nano_banana_2_1_image_edit.md) — Image
 - [Nano Banana 2.1: Text to Image](image/api_nano_banana_2_1_t2i.md) — Image
 
+<a id="nano-banana-3"></a>
+
+## Nano Banana 3
+
+- [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
+- [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
+- [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) — Image Tools
+- [Nano Banana 3: Layered SVG](vector/api_nano_banana_pro_3_svg_layering.md) — Vector
+- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
+
 <a id="qwen-image-2-1"></a>
 
 ## Qwen Image 2.1
@@ -1337,16 +1368,6 @@ Model families as declared in `index.json`.
 - [Qwen Image 2.1: Image Edit](image/image_qwen_image_2_1_image_edit.md) — Image
 - [Qwen Image 2.1: Text to Image](image/image_qwen_image_2_1_t2i.md) — Image
 - [Remove Background: Qwen Image 2.1](image-tools/image_qwen_image_2_1_background_removal.md) — Image Tools
-
-<a id="rodin"></a>
-
-## Rodin
-
-- [Rodin Gen2.5: Image to Model](3d-textures/api_rodin3d_gen2_5_image_to_3d.md) — 3D & Textures
-- [Rodin Gen2.5: Text to Model](3d-textures/api_rodin3d_gen2_5_text_to_3d.md) — 3D & Textures
-- [Rodin: Gen-2 Image to Model](3d-textures/api_rodin_gen2.md) — 3D & Textures
-- [Rodin: Image to Model](3d-textures/api_rodin_image_to_model.md) — 3D & Textures
-- [Rodin: Multiview to Model](3d-textures/api_rodin_multiview_to_model.md) — 3D & Textures
 
 <a id="seed-audio-1-5"></a>
 
@@ -1477,14 +1498,14 @@ Model families as declared in `index.json`.
 - [MoGe: Panorama to Mesh](3d-textures/3d_moge_panorama_to_mesh.md) — 3D & Textures
 - [MoGe: Perspective Geometry Estimation](3d-textures/3d_moge_perspective_to_mesh.md) — 3D & Textures
 
-<a id="nano-banana-3"></a>
+<a id="muse-video-2-0"></a>
 
-## Nano Banana 3
+## Muse Video 2.0
 
-- [Layer Decomposition: Nano Banana 3](image-tools/api_nano_banana_pro_3_layer_split.md) — Image Tools
-- [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) — Image
-- [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) — Image Tools
-- [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) — Image
+- [Muse Video 2.0: Image to Video](video/api_meta_muse_video_2_i2v.md) — Video
+- [Muse Video 2.0: Text to Video](video/api_meta_muse_video_2_t2v.md) — Video
+- [Muse Video 2.0: Video Editing](video/api_meta_muse_video_2_edit.md) — Video
+- [Muse Video 2.0: Video Extend](video-tools/api_meta_muse_video_2_extend.md) — Video Tools
 
 <a id="p-video-2"></a>
 
@@ -1576,6 +1597,23 @@ Model families as declared in `index.json`.
 - [Wan2.7: Text to Video](video/api_wan2_7_t2v.md) — Video
 - [Wan2.7: Video Edit](video/api_wan2_7_video_edit.md) — Video
 
+<a id="yue2"></a>
+
+## YuE2
+
+- [ACE Music V1 Flash + YuE2: Music Cover](music-sfx/audio_ace_music_flash_cover.md) — Music & SFX
+- [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) — Music & SFX
+- [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) — Music & SFX
+- [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) — Music & SFX
+
+<a id="ace-music"></a>
+
+## ACE Music
+
+- [ACE Music V1 Flash + YuE2: Music Cover](music-sfx/audio_ace_music_flash_cover.md) — Music & SFX
+- [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) — Music & SFX
+- [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) — Music & SFX
+
 <a id="boogu"></a>
 
 ## Boogu
@@ -1583,6 +1621,14 @@ Model families as declared in `index.json`.
 - [Boogu image 0.1 Edit](image/image_boogu_image_0_1_edit.md) — Image
 - [Boogu image 0.1 Edit Int8](image/image_boogu_image_0_1_edit_int8.md) — Image
 - [Boogu Turbo: Text to Image](image/image_boogu_image_0_1_turbo_t2i.md) — Image
+
+<a id="creatify-boreal-h3"></a>
+
+## Creatify Boreal-H3
+
+- [Creatify Boreal-H3: Image to Video](video/api_creatify_boreal_h3_image_to_video.md) — Video
+- [Creatify Boreal-H3: Reference to Video](video/api_creatify_boreal_h3_reference_to_video.md) — Video
+- [Creatify Boreal-H3: Text to Video](video/api_creatify_boreal_h3_text_to_video.md) — Video
 
 <a id="flux-3-1-image"></a>
 
@@ -1655,6 +1701,14 @@ Model families as declared in `index.json`.
 - [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) — Image
 - [OmniGen2 Image Edit](image/image_omnigen2_image_edit.md) — Image
 - [OmniGen2: Text to Image](image/image_omnigen2_t2i.md) — Image
+
+<a id="pika"></a>
+
+## Pika
+
+- [Pika Music: Text to Music](music-sfx/api_pika_music.md) — Music & SFX
+- [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) — Music & SFX
+- [Pika: Video to Soundtrack](music-sfx/api_pika_soundtrack.md) — Music & SFX
 
 <a id="qwen-image-2512"></a>
 
@@ -1744,6 +1798,14 @@ Model families as declared in `index.json`.
 - [Tripo P2: Multiview to Model](3d-textures/api_tripo_p2_multiview_to_model.md) — 3D & Textures
 - [Tripo P2: Text to Model](3d-textures/api_tripo_p2_text_to_model.md) — 3D & Textures
 
+<a id="viggle"></a>
+
+## Viggle
+
+- [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) — Video Tools
+- [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) — Video Tools
+- [Video Remix: Viggle Transparent](video-tools/api_viggle_video_remix_transparent.md) — Video Tools
+
 <a id="wan2-1-vace"></a>
 
 ## Wan2.1 VACE
@@ -1797,6 +1859,13 @@ Model families as declared in `index.json`.
 
 - [Bernini-R: Image Edit](image/video_bernini_r_image_editing.md) — Image
 - [Bernini-R: Video Edit](video/video_bernini_r_video_editing.md) — Video
+
+<a id="birefnet-v2"></a>
+
+## BiRefNet v2
+
+- [Direct3D-V3: Mesh Refinement](3d-textures/3d_direct3d_v3_refine.md) — 3D & Textures
+- [Remove Background: BiRefNet v2](image-tools/utility_birefnet_v2_remove_background.md) — Image Tools
 
 <a id="chroma"></a>
 
@@ -1938,12 +2007,26 @@ Model families as declared in `index.json`.
 - [Mirelo SFX 2.0: Text to SFX](music-sfx/api_mirelo_text_to_sfx.md) — Music & SFX
 - [Mirelo SFX 2.0: Video to SFX](music-sfx/api_mirelo_video_to_sfx.md) — Music & SFX
 
+<a id="moss-image"></a>
+
+## MOSS Image
+
+- [MOSS Image: Layout to Image (API)](image/api_moss_image_layout.md) — Image
+- [MOSS Image: Text to Image (API)](image/api_moss_image_t2i.md) — Image
+
 <a id="muse-image"></a>
 
 ## Muse Image
 
 - [Muse Image 1.0: Image Edit](image/api_meta_muse_image_image_edit.md) — Image
 - [Muse Image 1.0: Text to Image](image/api_meta_muse_image_t2i.md) — Image
+
+<a id="muse-image-2-0"></a>
+
+## Muse Image 2.0
+
+- [Muse Image 2.0: Image Edit](image/api_meta_muse_image_2_edit.md) — Image
+- [Muse Image 2.0: Text to Image](image/api_meta_muse_image_2_t2i.md) — Image
 
 <a id="openai"></a>
 
@@ -1958,13 +2041,6 @@ Model families as declared in `index.json`.
 
 - [P-H3-Image: Image Edit](image/image_p_h3_image_edit.md) — Image
 - [P-H3-Image: Text to Image](image/image_p_h3_t2i.md) — Image
-
-<a id="pika"></a>
-
-## Pika
-
-- [Pika Music: Text to Music](music-sfx/api_pika_music.md) — Music & SFX
-- [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) — Music & SFX
 
 <a id="pixal3d"></a>
 
@@ -2092,13 +2168,6 @@ Model families as declared in `index.json`.
 - [Audio-Driven Character Lip Sync Video](characters-avatars/templates-wan2_1_infinitetalk_music.md) — Characters & Avatars
 - [InfiniteTalk: Audio-Driven Full-Body Video Dubbing](video/video_wan2_1_infinitetalk.md) — Video
 
-<a id="yue2"></a>
-
-## YuE2
-
-- [YuE2: Music Cover](music-sfx/audio_yue2_music_cover.md) — Music & SFX
-- [YuE2: Text to Music](music-sfx/audio_yue2_text2music.md) — Music & SFX
-
 <a id="z-image"></a>
 
 ## Z-Image
@@ -2106,23 +2175,11 @@ Model families as declared in `index.json`.
 - [Z-Image Int8: Text to Image](image/image_z_image_int8.md) — Image
 - [Z-Image: Text to Image](image/image_z_image.md) — Image
 
-<a id="ace-music"></a>
-
-## ACE Music
-
-- [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) — Music & SFX
-
 <a id="birefnet"></a>
 
 ## BiRefNet
 
 - [Remove Background: BiRefNet](image-tools/utility_birefnet_remove_background.md) — Image Tools
-
-<a id="birefnet-v2"></a>
-
-## BiRefNet v2
-
-- [Remove Background: BiRefNet v2](image-tools/utility_birefnet_v2_remove_background.md) — Image Tools
 
 <a id="breeze-blue"></a>
 
@@ -2147,6 +2204,12 @@ Model families as declared in `index.json`.
 ## Depth Anything v2
 
 - [Depth Map: Depth Anything v2](video-tools/utility-depthAnything-v2-relative-video.md) — Video Tools
+
+<a id="direct3d-v3"></a>
+
+## Direct3D-V3
+
+- [Direct3D-V3: Mesh Refinement](3d-textures/3d_direct3d_v3_refine.md) — 3D & Textures
 
 <a id="dwpose"></a>
 
@@ -2261,6 +2324,12 @@ Model families as declared in `index.json`.
 ## JoyAI Image Edit
 
 - [JoyAI Image Edit](image/image_joyai_image_edit.md) — Image
+
+<a id="kandinsky-imagesr-2-0"></a>
+
+## Kandinsky ImageSR 2.0
+
+- [Image Upscale: Kandinsky ImageSR 2.0](image-tools/utility_kandinsky_imagesr_2_0_upscale_image.md) — Image Tools
 
 <a id="kimi-k3"></a>
 
@@ -2454,17 +2523,17 @@ Model families as declared in `index.json`.
 
 - [UltraTex: Texture a 3D Model](3d-textures/3d_ultratex_texture_3d_model.md) — 3D & Textures
 
-<a id="viggle"></a>
-
-## Viggle
-
-- [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) — Video Tools
-
 <a id="void"></a>
 
 ## VOID
 
 - [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) — Video Tools
+
+<a id="wan-2-1-id-v2v"></a>
+
+## Wan 2.1 ID-V2V
+
+- [Wan 2.1 ID-V2V: Video Restyling](video/video_wan_idv2v.md) — Video
 
 <a id="wan-ati"></a>
 

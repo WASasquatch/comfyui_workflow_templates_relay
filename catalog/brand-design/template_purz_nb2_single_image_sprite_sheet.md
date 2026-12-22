@@ -24,7 +24,7 @@
 | Date | 2026-03-08 |
 | Author | PurzBeats |
 | Min ComfyUI version | 0.20.3 |
-| Usage | 15 |
+| Usage | 37 |
 | Nodes | 43 |
 
 ## Inputs & outputs

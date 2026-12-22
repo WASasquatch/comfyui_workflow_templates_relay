@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-867 templates.
+891 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,8 @@
 | [3x3 Brand Icon Assets Grid](brand-design/templates-3x3_grid_brand_icons.md) | Brand & Design | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Brand Design, Image Edit | 2026-01-13 | API |
 | [3x3 Contact Sheet](characters-avatars/template_3x3_contact_sheet.md) | Characters & Avatars | image | Nano Banana 2 | API, Image, Image Edit | 2026-05-21 | API |
 | [3x3 Grid For Product Ads](product-ads/templates-9grid_social_media-v2.0.md) | Product & Ads | image | Nano Banana Pro, Google | API, Image Edit, Image | 2025-12-06 | API |
+| [ACE Music V1 Flash + YuE2: Music Cover](music-sfx/audio_ace_music_flash_cover.md) | Music & SFX | audio | ACE Music, YuE2 | Music, Music Cover, Int8 | 2026-12-22 | open source |
+| [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) | Music & SFX | audio | ACE Music, YuE2 | Music, Text to Music, Int8 | 2026-12-22 | open source |
 | [ACE Music V1 Flash: Text to Music](music-sfx/audio_ace_music_flash.md) | Music & SFX | audio | ACE Music | Music, Text to Music | 2026-12-11 | open source |
 | [ACE Step v1 M2M Editing](music-sfx/audio_ace_step_1_m2m_editing.md) | Music & SFX | audio | ACE-Step | Audio Editing, Audio | 2025-03-01 | open source |
 | [ACE Step v1 Text to Song](music-sfx/audio_ace_step_1_t2a_song.md) | Music & SFX | audio | ACE-Step | Text to Audio, Audio | 2025-03-01 | open source |
@@ -107,12 +109,16 @@
 | [Composite your Product + Scene and Relight](product-ads/templates-product_scene_relight.md) | Product & Ads | image | ByteDance, Seedream | API, Image Edit, Relight | 2025-12-15 | API |
 | [Compositing: LTX VFX](video-tools/api_ltx_video_compositing.md) | Video Tools | video | LTX-2.5 | API, Video, Video Edit | 2026-12-03 | API |
 | [Creatify Aurora 2.0: Talking Avatar](characters-avatars/api_creatify_aurora_2_avatar.md) | Characters & Avatars | video | Creatify Aurora 2.0 | API, Lip Sync, Video | 2026-11-20 | API |
+| [Creatify Boreal-H3: Image to Video](video/api_creatify_boreal_h3_image_to_video.md) | Video | video | Creatify Boreal-H3 | API, Image to Video | 2026-12-21 | API |
+| [Creatify Boreal-H3: Reference to Video](video/api_creatify_boreal_h3_reference_to_video.md) | Video | video | Creatify Boreal-H3 | API, Reference to Video | 2026-12-21 | API |
+| [Creatify Boreal-H3: Text to Video](video/api_creatify_boreal_h3_text_to_video.md) | Video | video | Creatify Boreal-H3 | API, Text to Video | 2026-12-21 | API |
 | [Depth Estimation: Depth Anything 3](image-tools/utility_depth_anything3_image_depth_estimation.md) | Image Tools | image | Depth Anything v3 | ControlNet | 2026-06-12 | open source |
 | [Depth Estimation: Lotus](image-tools/image_lotus_depth_v1_1.md) | Image Tools | image | SD1.5, Stability | Image, Text to Image | 2025-05-21 | open source |
 | [Depth Estimation: Marigold V2](image-tools/image_marigold_v2_depth_estimation.md) | Image Tools | image | Marigold v2 | Depth, Int8 | 2026-09-14 | open source |
 | [Depth Estimation: MoGe](image-tools/utility_moge_depth_estimation.md) | Image Tools | image | MoGe | ControlNet | 2026-05-20 | open source |
 | [Depth Map: Depth Anything 3](video-tools/utility_depth_anything3_video_depth_estimation.md) | Video Tools | video | Depth Anything v3 | ControlNet | 2026-06-12 | open source |
 | [Depth Map: Depth Anything v2](video-tools/utility-depthAnything-v2-relative-video.md) | Video Tools | video | Depth Anything v2 | ControlNet | 2026-01-12 | open source |
+| [Direct3D-V3: Mesh Refinement](3d-textures/3d_direct3d_v3_refine.md) | 3D & Textures | 3d | Direct3D-V3, BiRefNet v2 | 3D, Mesh Refinement, Int8 | 2026-12-22 | open source |
 | [Dynamic 3D Logo Animations](brand-design/templates-3D_logo_texture_animation.md) | Brand & Design | image | ByteDance, Seedream, Google Gemini, Nano Banana Pro | API, Brand Design, FLF2V | 2025-12-15 | API |
 | [Eleven v4: Text to Dialogue](speech-voice/api_elevenlabs_v4_text_to_dialogue.md) | Speech & Voice | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
 | [Eleven v4: Text to Speech](speech-voice/api_elevenlabs_v4_text_to_speech.md) | Speech & Voice | audio | ElevenLabs | Text to Speech, Audio, API | 2026-10-02 | API |
@@ -343,6 +349,7 @@
 | [Image Upscale: Bria Increase Resolution](image-tools/utility_bria_increase_resolution.md) | Image Tools | image | BRIA | API, Image Upscale | 2026-09-02 | API |
 | [Image Upscale: Bria Upscale Exact](image-tools/utility_bria_upscale_exact.md) | Image Tools | image | BRIA | API, Image Upscale | 2026-12-01 | API |
 | [Image Upscale: HitPaw Portrait](image-tools/utility_hitpaw_general_image_enhance.md) | Image Tools | image | HitPaw | API, Image Upscale | 2026-02-02 | API |
+| [Image Upscale: Kandinsky ImageSR 2.0](image-tools/utility_kandinsky_imagesr_2_0_upscale_image.md) | Image Tools | image | Kandinsky ImageSR 2.0 | Image Upscale, Int8 | 2026-12-22 | open source |
 | [Image Upscale: Magnific Creative](image-tools/api_magnific_image_upscale_creative.md) | Image Tools | image | Magnific | API, Image Upscale | 2026-02-13 | API |
 | [Image Upscale: Magnific Precise](image-tools/api_magnific_image_upscale_precise.md) | Image Tools | image | Magnific | API, Image Upscale | 2026-02-13 | API |
 | [Image Upscale: Nano Banana Pro](image-tools/utility_nanobanana_pro_ai_image_fix.md) | Image Tools | image | Google, Nano Banana Pro | API, Image Upscale | 2026-02-02 | API |
@@ -484,7 +491,9 @@
 | [Meshy 7: Text to 3D](3d-textures/api_meshy7_text_to_model.md) | 3D & Textures | 3d | Meshy | API, 3D | 2026-08-24 | API |
 | [Meshy T2.5: Image to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_i2m.md) | 3D & Textures | 3d | Meshy | API, Image to 3D | 2026-10-23 | API |
 | [Meshy T2.5: Text to Model (Smart Topology)](3d-textures/api_meshy_t2_5_smart_topology_t2m.md) | 3D & Textures | 3d | Meshy | API, Text to 3D | 2026-10-23 | API |
+| [Meshy: Edit Model](3d-textures/api_meshy_edit_model.md) | 3D & Textures | 3d | Meshy | 3D, API | 2026-12-22 | API |
 | [Meshy: Image to Relief](3d-textures/api_meshy_image_to_relief.md) | 3D & Textures | 3d | Meshy | 3D, API, Image to 3D | 2026-11-24 | API |
+| [Meshy: Video to Motion](3d-textures/api_meshy_video_to_motion.md) | 3D & Textures | 3d | Meshy | 3D, API, Motion Control | 2026-12-20 | API |
 | [Ming Image 0.2 Design: Image Edit](image/image_ming_image_01_design_image_edit.md) | Image | image | Ming Image | Image Edit | 2026-11-26 | open source |
 | [Ming Image 0.2 Design: Text to Image](image/image_ming_image_01_design_t2i.md) | Image | image | Ming Image | Int8, Text to Image | 2026-11-26 | open source |
 | [MiniMax H3 Fun ControlNet Union](video/video_minimax_h3_fun_controlnet_union.md) | Video | video | MiniMax H3 | ControlNet, Int8 | 2026-09-07 | open source |
@@ -512,6 +521,8 @@
 | [Mirelo SFX 2.0: Video to SFX](music-sfx/api_mirelo_video_to_sfx.md) | Music & SFX | video | Mirelo | Video, Audio, API | 2026-10-22 | API |
 | [MoGe: Panorama to Mesh](3d-textures/3d_moge_panorama_to_mesh.md) | 3D & Textures | 3d | MoGe | 3D, Image to 3D | 2026-05-19 | open source |
 | [MoGe: Perspective Geometry Estimation](3d-textures/3d_moge_perspective_to_mesh.md) | 3D & Textures | 3d | MoGe | 3D, Image to 3D | 2026-05-15 | open source |
+| [MOSS Image: Layout to Image (API)](image/api_moss_image_layout.md) | Image | image | MOSS Image | API, Text to Image, Layout | 2026-12-21 | API |
+| [MOSS Image: Text to Image (API)](image/api_moss_image_t2i.md) | Image | image | MOSS Image | API, Text to Image | 2026-12-21 | API |
 | [MOSS-Image Base: Layout-Guided Text to Image](image/image_moss_image_base_t2i_bboxes.md) | Image | image | MOSS-Image | Text to Image, Layout | 2026-10-17 | open source |
 | [MOSS-Image Base: Text to Image](image/image_moss_image_base_t2i.md) | Image | image | MOSS-Image | Text to Image | 2026-10-17 | open source |
 | [MOSS-Image: Color & Depth Control](image/image_moss_image_color_depth_control.md) | Image | image | MOSS-Image | Depth, Image | 2026-10-26 | open source |
@@ -521,6 +532,12 @@
 | [Multi-Keyframe Video Stitching](video/templates-6-key-frames.md) | Video | video | Wan2.2 | FLF2V, Image to Video | 2025-12-03 | open source |
 | [Muse Image 1.0: Image Edit](image/api_meta_muse_image_image_edit.md) | Image | image | Muse Image | API, Image Edit | 2026-09-04 | API |
 | [Muse Image 1.0: Text to Image](image/api_meta_muse_image_t2i.md) | Image | image | Muse Image | API, Text to Image | 2026-09-04 | API |
+| [Muse Image 2.0: Image Edit](image/api_meta_muse_image_2_edit.md) | Image | image | Muse Image 2.0 | API, Image Edit | 2026-12-21 | API |
+| [Muse Image 2.0: Text to Image](image/api_meta_muse_image_2_t2i.md) | Image | image | Muse Image 2.0 | API, Text to Image | 2026-12-21 | API |
+| [Muse Video 2.0: Image to Video](video/api_meta_muse_video_2_i2v.md) | Video | video | Muse Video 2.0 | API, Image to Video | 2026-12-21 | API |
+| [Muse Video 2.0: Text to Video](video/api_meta_muse_video_2_t2v.md) | Video | video | Muse Video 2.0 | API, Text to Video | 2026-12-21 | API |
+| [Muse Video 2.0: Video Editing](video/api_meta_muse_video_2_edit.md) | Video | video | Muse Video 2.0 | API, Video Edit | 2026-12-21 | API |
+| [Muse Video 2.0: Video Extend](video-tools/api_meta_muse_video_2_extend.md) | Video Tools | video | Muse Video 2.0 | API, Video Extend | 2026-12-21 | API |
 | [Nano Banana](image/api_google_gemini_image.md) | Image | image | Gemini-2.5-Flash, Nano Banana, Google | Image Edit, Image, API, Text to Image | 2025-08-27 | API |
 | [Nano Banana 2 Lite: Image Edit](image/api_nano_banana_2_lite_image_edit.md) | Image | image | Nano Banana 2 | API, Image Edit | 2026-06-30 | API |
 | [Nano Banana 2 Lite: Text to Image](image/api_nano_banana_2_lite_t2i.md) | Image | image | Nano Banana 2 | API, Text to Image | 2026-06-30 | API |
@@ -530,6 +547,7 @@
 | [Nano Banana 2: Text to Image](image/api_google_nano_banana2_text_to_image.md) | Image | image | Nano Banana 2 | API, Text to Image | 2026-06-16 | API |
 | [Nano Banana 3: Image Edit](image/api_nano_banana_pro_3_image_edit.md) | Image | image | Nano Banana 3 | API, Image, Image Edit | 2026-12-08 | API |
 | [Nano Banana 3: Image Upscale](image-tools/api_nano_banana_3_upscale.md) | Image Tools | image | Nano Banana 3 | API, Image Upscale | 2026-12-16 | API |
+| [Nano Banana 3: Layered SVG](vector/api_nano_banana_pro_3_svg_layering.md) | Vector | image | Nano Banana 3 | API, Vector | 2026-12-21 | API |
 | [Nano Banana 3: Text to Image](image/api_nano_banana_pro_3_t2i.md) | Image | image | Nano Banana 3 | API, Image, Text to Image | 2026-12-08 | API |
 | [Nano Banana Pro](image/api_nano_banana_pro.md) | Image | image | Gemini3 Pro Image Preview, Google, Nano Banana Pro | API, Image, Image Edit | 2025-11-21 | API |
 | [NetaYume Lumina Text to Image](image/image_netayume_lumina_t2i.md) | Image | image | OmniGen | Anime, Image, Text to Image | 2025-10-10 | open source |
@@ -559,6 +577,7 @@
 | [Pika H3 Flex: Text to Video (API)](video-tools/api_pika_h3_flex_t2v.md) | Video Tools | video | Pika H3 Flex, MiniMax H3 | API, Text to Video, Video | 2026-11-04 | API |
 | [Pika Music: Text to Music](music-sfx/api_pika_music.md) | Music & SFX | audio | Pika | API, Audio, Text to Music | 2026-11-09 | API |
 | [Pika: Text to Sound Effects](music-sfx/api_pika_sfx.md) | Music & SFX | audio | Pika | API, Audio, Text to Audio | 2026-11-09 | API |
+| [Pika: Video to Soundtrack](music-sfx/api_pika_soundtrack.md) | Music & SFX | video | Pika | API, Audio Editing, Video | 2026-12-21 | API |
 | [Pixal3D & TRELLIS.2: Image to Model](3d-textures/3d_pixal3d_trellis2_image_to_model.md) | 3D & Textures | 3d | Pixal3D, TRELLIS.2 | 3D, Image to 3D, Int8 | 2026-08-25 | open source |
 | [Pixal3D: Multi Views to 3D](3d-textures/3d_pixal3d_multi_views.md) | 3D & Textures | 3d | Pixal3D | 3D, Image to 3D, Int8 | 2026-09-09 | open source |
 | [Pixel Sort Glitch Effect Image Transformation](image/templates_purz_pixel_sort_image.md) | Image | image | None | Image, Style Transfer | 2026-03-21 | open source |
@@ -647,6 +666,8 @@
 | [Remove Watermark from Video - LTX 2.3 LoRA](video-tools/template_ltx2_3_remove_watermark_from_video.md) | Video Tools | video | LTX-2.3 | Video Edit, Video, LoRA | 2026-05-21 | open source |
 | [Replace Background: Bria](video-tools/api_bria_video_replace_background.md) | Video Tools | video | BRIA | API, Video Edit, Remove Background | 2026-06-10 | API |
 | [Restore Archival Footage - LTX 2.3 Dearchive LoRA](video-tools/template_ltx2_3_lora_restore_archival_footage.md) | Video Tools | video | LTX-2.3 | Video Edit, LoRA | 2026-05-21 | open source |
+| [Rodin 3D: Rigging](3d-textures/api_rodin3d_rigging.md) | 3D & Textures | 3d | Rodin | 3D, API, Image to 3D | 2026-12-21 | API |
+| [Rodin 3D: Smart Low-Poly](3d-textures/api_rodin3d_polygen.md) | 3D & Textures | 3d | Rodin | 3D, API, Image to 3D | 2026-12-21 | API |
 | [Rodin Gen2.5: Image to Model](3d-textures/api_rodin3d_gen2_5_image_to_3d.md) | 3D & Textures | 3d | Rodin | 3D, API, Image to 3D | 2026-05-23 | API |
 | [Rodin Gen2.5: Text to Model](3d-textures/api_rodin3d_gen2_5_text_to_3d.md) | 3D & Textures | 3d | Rodin | 3D, API, Text to 3D | 2026-05-23 | API |
 | [Rodin: Gen-2 Image to Model](3d-textures/api_rodin_gen2.md) | 3D & Textures | 3d | Rodin | 3D, API, Image to 3D | 2025-09-27 | API |
@@ -731,7 +752,7 @@
 | [Sonilo Music 1.5: Lyrics to Song](music-sfx/api_sonilo_music1_5.md) | Music & SFX | audio | Sonilo | API, Audio, Music, Text to Music | 2026-11-03 | API |
 | [Sonilo: Text to Music Generation](music-sfx/api_sonilo_t2m.md) | Music & SFX | audio | Sonilo | API, Audio, Text to Music | 2026-04-12 | API |
 | [Sonilo: Video Soundtrack Generation](music-sfx/api_sonilo_v2m.md) | Music & SFX | audio | Sonilo | API, Audio, Music | 2026-04-12 | API |
-| [Sprite Sheet Generator](brand-design/templates-sprite_sheet.md) | Brand & Design | image | Google, Nano Banana Pro | API, Video, Image Edit | 2026-02-05 | API |
+| [Sprite Sheet Generator](characters-avatars/templates-sprite_sheet.md) | Characters & Avatars | video | Google, Nano Banana Pro | API, Image Edit, Video | 2026-02-05 | API |
 | [Squish Anything with LTX-2 I2V and LoRA](video/video_ltx2_i2v_lora.md) | Video | video | LTX-2 | Image to Video | 2026-02-09 | open source |
 | [Stable Audio 1.0: Text to Audio](music-sfx/audio_stable_audio_example.md) | Music & SFX | audio | Stability, Stable Audio | Audio, Text to Audio | 2025-03-01 | open source |
 | [Stable Audio 3.0 Medium](music-sfx/audio_stable_audio_3_medium.md) | Music & SFX | audio | Stable Audio | Text to Audio | 2026-05-20 | open source |
@@ -773,10 +794,10 @@
 | [VEED Clean Audio: Speech Cleanup](speech-voice/api_veed_clean_audio.md) | Speech & Voice | audio | VEED | API, Audio, Audio Editing | 2026-10-22 | API |
 | [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) | Video Tools | video | VEED | API, Audio, Video Edit | 2026-10-22 | API |
 | [VEED Dubbing: Video Translation](video-tools/api_veed_dubbing.md) | Video Tools | video | VEED | API, Video | 2026-10-28 | API |
-| [VEED Fabric 1.0: Talking Photo](video/api_veed_fabric_1_0.md) | Video | video | VEED | API, Image to Video, Lip Sync | 2026-10-22 | API |
+| [VEED Fabric 1.0: Talking Photo](characters-avatars/api_veed_fabric_1_0.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-10-22 | API |
 | [VEED Fabric 2.0: Talking Photo](characters-avatars/api_veed_fabric_2_0.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-16 | API |
 | [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-01 | API |
-| [VEED Lipsync 2.0: Lip Sync](video/api_veed_lipsync_2_0.md) | Video | video | VEED | API, Lip Sync, Video Edit | 2026-10-22 | API |
+| [VEED Lipsync 2.0: Lip Sync](video-tools/api_veed_lipsync_2_0.md) | Video Tools | video | VEED | API, Lip Sync, Video Edit | 2026-10-22 | API |
 | [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) | Video Tools | video | VEED | API, Remove Background, Video | 2026-10-22 | API |
 | [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) | Video Tools | video | SwitchX | API, Video Edit | 2026-05-29 | API |
 | [Video Edit: Crossfade Merge](video-tools/templates_purz_crossfade.md) | Video Tools | video | None | Video, Video Edit | 2026-03-19 | open source |
@@ -787,6 +808,8 @@
 | [Video Extend: Vidu Q2](video-tools/api_vidu_video_extension.md) | Video Tools | video | Vidu Q2, Vidu | Video, Video Extend, API | 2026-02-01 | API |
 | [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) | Video Tools | video | VOID | Video Edit, Inpainting | 2026-05-14 | open source |
 | [Video Remake: Viggle](video-tools/api_viggle_video_remake.md) | Video Tools | video | Viggle | API, Video Edit | 2026-12-07 | API |
+| [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) | Video Tools | video | Viggle | API, Character Replacement, Video Edit | 2026-12-21 | API |
+| [Video Remix: Viggle Transparent](video-tools/api_viggle_video_remix_transparent.md) | Video Tools | video | Viggle | API, Motion Transfer, Video Edit | 2026-12-21 | API |
 | [Video Restyle](video/templates_shane_video_restyle.md) | Video | video | Wan2.1 VACE | Video, Video to Video | 2026-03-03 | open source |
 | [Video Segmentation: SAM3](video-tools/utility_video_segment_sam3.md) | Video Tools | video | SAM3 | Element Segmentation | 2026-04-27 | open source |
 | [Video to Seamless Loop Converter](video-tools/template_sirolim_seamless_loop.md) | Video Tools | video | Wan2.1 VACE | API, Video Edit | 2026-03-08 | API |
@@ -821,6 +844,7 @@
 | [Wan 2.1 FLF2V 720p F16](video/wan2.1_flf2v_720_f16.md) | Video | video | Wan2.1, Wan | FLF2V, Video | 2025-04-15 | open source |
 | [Wan 2.1 Fun Camera 1.3B](video/video_wan2.1_fun_camera_v1.1_1.3B.md) | Video | video | Wan2.1, Wan | Video, Image to Video | 2025-04-15 | open source |
 | [Wan 2.1 Fun Camera 14B](video/video_wan2.1_fun_camera_v1.1_14B.md) | Video | video | Wan2.1, Wan | Video, Image to Video | 2025-04-15 | open source |
+| [Wan 2.1 ID-V2V: Video Restyling](video/video_wan_idv2v.md) | Video | video | Wan 2.1 ID-V2V | Style Transfer, Video to Video, Int8 | 2026-12-21 | open source |
 | [Wan 2.1 Image to Video](video/image_to_video_wan.md) | Video | video | Wan2.1, Wan | Text to Video, Video | 2025-03-01 | open source |
 | [Wan 2.1 Inpainting](video/wan2.1_fun_inp.md) | Video | video | Wan2.1, Wan | Inpainting, Video | 2025-04-15 | open source |
 | [Wan 2.1 Text to Video](video/text_to_video_wan.md) | Video | video | Wan2.1, Wan | Text to Video, Video | 2025-03-01 | open source |
