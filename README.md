@@ -2,7 +2,7 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@413543c`](https://github.com/Comfy-Org/workflow_templates/tree/413543c5d469526da711a17f47ca27565c129525/templates) (upstream commit 2026-12-22).
+Generated from [`Comfy-Org/workflow_templates@1b384d8`](https://github.com/Comfy-Org/workflow_templates/tree/1b384d88bf5df88ca3e4e3cb17ffd8c2b63e10ce/templates) (upstream commit 2026-12-22).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
@@ -10,7 +10,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 **891 templates** in 13 categories (340 open source, 551 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 2067 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 891 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 2068 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 891 workflow JSONs in that folder.
 
 ## Categories
 
