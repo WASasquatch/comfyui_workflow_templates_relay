@@ -89,7 +89,7 @@ Kandinsky ImageSR 2.0 enhances an image without a text prompt. This template use
 
 - **Upscale factor** — choose 1 to enhance at the original size, 2 or 4 to enlarge. At 4×, the output has 16 times as many pixels.
 - **Creativity** (0–8) — start at 4. Higher values can invent detail. Lower it for text, faces or logos and check them in **Compare Images**.
-- **Enable tiling** reduces peak memory use. Start with 1024 px tiles and 256 px overlap to soften seams.
+- **Enable tiling** is on for Original 4B. For large outputs, keep 1024 × 1024 px tiles with 256 px overlap so the sampler also runs per tile.
 - Lower **Color match strength** to keep more of the model's colors.
 
 Use **Enter subgraph** to inspect each step.

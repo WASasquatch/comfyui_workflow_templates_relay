@@ -1,6 +1,6 @@
 # ComfyUI workflow template catalog
 
-Generated from [`Comfy-Org/workflow_templates@cfd1ccf`](https://github.com/Comfy-Org/workflow_templates/tree/cfd1ccfc5f39230b0ce4117c8c14f66c7326c674/templates) (upstream commit 2026-12-23).
+Generated from [`Comfy-Org/workflow_templates@7ee25ce`](https://github.com/Comfy-Org/workflow_templates/tree/7ee25ce4459f546c2b336958a3bc98a100bde9d2/templates) (upstream commit 2026-12-23).
 
 ## Categories
 
