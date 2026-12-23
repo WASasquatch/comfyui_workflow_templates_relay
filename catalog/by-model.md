@@ -60,6 +60,7 @@ Model families as declared in `index.json`.
 | [Google Gemini Image](#google-gemini-image) | 6 |
 | [MiniMax H3 Image](#minimax-h3-image) | 6 |
 | [MOSS-Image](#moss-image) | 6 |
+| [P-Video-2](#p-video-2) | 6 |
 | [SDXL](#sdxl) | 6 |
 | [Seedream](#seedream) | 6 |
 | [Anima](#anima) | 5 |
@@ -91,7 +92,6 @@ Model families as declared in `index.json`.
 | [Mai Image 2.6](#mai-image-2-6) | 4 |
 | [MoGe](#moge) | 4 |
 | [Muse Video 2.0](#muse-video-2-0) | 4 |
-| [P-Video-2](#p-video-2) | 4 |
 | [Patina](#patina) | 4 |
 | [Runway](#runway) | 4 |
 | [SD3.5](#sd3-5) | 4 |
@@ -1223,6 +1223,17 @@ Model families as declared in `index.json`.
 - [MOSS-Image: Layout-Guided Text to Image](image/image_moss_image_t2i_bboxes.md) — Image
 - [MOSS-Image: Text to Image](image/image_moss_image_t2i.md) — Image
 
+<a id="p-video-2"></a>
+
+## P-Video-2
+
+- [Lip Sync: Pruna P-Video-2 Pro Lipsync](characters-avatars/api_pruna_p_video_2_pro_lipsync.md) — Characters & Avatars
+- [Pruna P-Video 2: Image to Video](video/api_pruna_p_video_i2v.md) — Video
+- [Pruna P-Video 2: Text to Video](video/api_pruna_p_video_t2v.md) — Video
+- [Pruna P-Video-2 Pro Avatar: Portrait to Talking Video](characters-avatars/api_pruna_p_video_2_pro_avatar.md) — Characters & Avatars
+- [Pruna P-Video-2 Pro Reference: Put a Subject in Another World](video/api_pruna_p_video_2_pro_reference.md) — Video
+- [Video Character Replacement: Pruna P-Video-2 Pro Replace](characters-avatars/api_pruna_p_video_2_pro_replace.md) — Characters & Avatars
+
 <a id="sdxl"></a>
 
 ## SDXL
@@ -1522,15 +1533,6 @@ Model families as declared in `index.json`.
 - [Muse Video 2.0: Text to Video](video/api_meta_muse_video_2_t2v.md) — Video
 - [Muse Video 2.0: Video Editing](video/api_meta_muse_video_2_edit.md) — Video
 - [Muse Video 2.0: Video Extend](video-tools/api_meta_muse_video_2_extend.md) — Video Tools
-
-<a id="p-video-2"></a>
-
-## P-Video-2
-
-- [Pruna P-Video 2: Image to Video](video/api_pruna_p_video_i2v.md) — Video
-- [Pruna P-Video 2: Text to Video](video/api_pruna_p_video_t2v.md) — Video
-- [Pruna P-Video-2 Pro Avatar: Portrait to Talking Video](characters-avatars/api_pruna_p_video_2_pro_avatar.md) — Characters & Avatars
-- [Pruna P-Video-2 Pro Reference: Put a Subject in Another World](video/api_pruna_p_video_2_pro_reference.md) — Video
 
 <a id="patina"></a>
 

@@ -2,7 +2,7 @@
 
 [← Catalog](README.md)
 
-901 templates.
+903 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
@@ -429,6 +429,7 @@
 | [Light Migration for Character Portrait](characters-avatars/templates-portrait_light_migration.md) | Characters & Avatars | image | Qwen, Qwen-Image-Edit | Relight, LoRA, Portrait | 2026-01-13 | open source |
 | [Lineart Map: LineArt Preprocessor](video-tools/utility-lineart-video.md) | Video Tools | video | None | ControlNet | 2026-01-12 | open source |
 | [Lip Sync: MiniMax H3 Max](characters-avatars/api_minimax_h3_max_lipsync.md) | Characters & Avatars | video | MiniMax H3 | API, Lip Sync, Video | 2026-11-04 | API |
+| [Lip Sync: Pruna P-Video-2 Pro Lipsync](characters-avatars/api_pruna_p_video_2_pro_lipsync.md) | Characters & Avatars | video | P-Video-2 | API, Lip Sync, Video Edit | 2026-12-23 | API |
 | [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) | Characters & Avatars | image | LivePortrait | Video, Lip Sync | 2026-03-06 | open source |
 | [LongCat Image Edit](image/image_longcat_image_edit.md) | Image | image | LongCat Image Edit | Image, Image Edit | 2026-03-23 | open source |
 | [LongCat Image: Text to Image](image/image_longcat_text_to_image.md) | Image | image | LongCat | Image, Text to Image | 2026-03-02 | open source |
@@ -807,6 +808,7 @@
 | [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) | Characters & Avatars | video | VEED | API, Image to Video, Lip Sync | 2026-12-01 | API |
 | [VEED Lipsync 2.0: Lip Sync](video-tools/api_veed_lipsync_2_0.md) | Video Tools | video | VEED | API, Lip Sync, Video Edit | 2026-10-22 | API |
 | [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) | Video Tools | video | VEED | API, Remove Background, Video | 2026-10-22 | API |
+| [Video Character Replacement: Pruna P-Video-2 Pro Replace](characters-avatars/api_pruna_p_video_2_pro_replace.md) | Characters & Avatars | video | P-Video-2 | API, Character Replacement, Video Edit | 2026-12-23 | API |
 | [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) | Video Tools | video | SwitchX | API, Video Edit | 2026-05-29 | API |
 | [Video Edit: Crossfade Merge](video-tools/templates_purz_crossfade.md) | Video Tools | video | None | Video, Video Edit | 2026-03-19 | open source |
 | [Video Extend: Gemini Omni 1.1 Flash](video-tools/api_google_gemini_omni_flash_1_1_extend.md) | Video Tools | video | Gemini Omni 1.1 Flash | Video Extend | 2026-08-27 | API |

@@ -6,7 +6,7 @@ Tags as declared in `index.json`.
 
 | | Templates |
 |---|---|
-| [API](#api) | 556 |
+| [API](#api) | 558 |
 | [Video](#video) | 162 |
 | [Image Edit](#image-edit) | 133 |
 | [Text to Image](#text-to-image) | 126 |
@@ -16,13 +16,13 @@ Tags as declared in `index.json`.
 | [Text to Video](#text-to-video) | 69 |
 | [Int8](#int8) | 59 |
 | [Image to 3D](#image-to-3d) | 44 |
-| [Video Edit](#video-edit) | 42 |
+| [Video Edit](#video-edit) | 44 |
 | [Audio](#audio) | 38 |
 | [Reference to Video](#reference-to-video) | 33 |
 | [Image Upscale](#image-upscale) | 32 |
 | [FLF2V](#flf2v) | 29 |
 | [ControlNet](#controlnet) | 26 |
-| [Lip Sync](#lip-sync) | 20 |
+| [Lip Sync](#lip-sync) | 21 |
 | [Text Generation](#text-generation) | 19 |
 | [LoRA](#lora) | 17 |
 | [Text to Audio](#text-to-audio) | 16 |
@@ -32,12 +32,12 @@ Tags as declared in `index.json`.
 | [Remove Background](#remove-background) | 13 |
 | [Text to 3D](#text-to-3d) | 13 |
 | [Text to Speech](#text-to-speech) | 12 |
+| [Character Replacement](#character-replacement) | 11 |
 | [Inpainting](#inpainting) | 11 |
 | [Motion Control](#motion-control) | 11 |
 | [Voice Cloning](#voice-cloning) | 11 |
 | [Audio Editing](#audio-editing) | 10 |
 | [Character Reference](#character-reference) | 10 |
-| [Character Replacement](#character-replacement) | 10 |
 | [Style Reference](#style-reference) | 10 |
 | [Text to Music](#text-to-music) | 10 |
 | [Music](#music) | 9 |
@@ -352,6 +352,7 @@ Tags as declared in `index.json`.
 - [Layout to Render: LTX VFX](video-tools/api_ltx_video_layout_to_render.md) — Video Tools
 - [LED Billboard Message](brand-design/templates-led_billboard.md) — Brand & Design
 - [Lip Sync: MiniMax H3 Max](characters-avatars/api_minimax_h3_max_lipsync.md) — Characters & Avatars
+- [Lip Sync: Pruna P-Video-2 Pro Lipsync](characters-avatars/api_pruna_p_video_2_pro_lipsync.md) — Characters & Avatars
 - [Looped Restyler](video/templates_mjm_looped_restyler.md) — Video
 - [LTX-2.5 (Pro): FLF2V](video/api_ltx2_5_flf2v.md) — Video
 - [LTX-2.5 (Pro): Image to Video](video/api_ltx2_5_i2v.md) — Video
@@ -595,6 +596,7 @@ Tags as declared in `index.json`.
 - [VEED Fabric H3: Talking Photo](characters-avatars/api_veed_fabric_h3.md) — Characters & Avatars
 - [VEED Lipsync 2.0: Lip Sync](video-tools/api_veed_lipsync_2_0.md) — Video Tools
 - [VEED Remove Video Background: Matte Export](video-tools/api_veed_remove_video_background.md) — Video Tools
+- [Video Character Replacement: Pruna P-Video-2 Pro Replace](characters-avatars/api_pruna_p_video_2_pro_replace.md) — Characters & Avatars
 - [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) — Video Tools
 - [Video Extend: Gemini Omni 1.2 Flash](video-tools/api_google_gemini_omni_flash_1_2_extend.md) — Video Tools
 - [Video Extend: Grok](video-tools/api_grok_video_extend.md) — Video Tools
@@ -1600,6 +1602,7 @@ Tags as declared in `index.json`.
 - [Kling 4.0: Video Edit](video/api_kling4_video_edit.md) — Video
 - [Kling O1: Video Edit](video/api_kling_omni_edit_video.md) — Video
 - [Kling O3: Video Edit](video/api_kling_o3_video_edit.md) — Video
+- [Lip Sync: Pruna P-Video-2 Pro Lipsync](characters-avatars/api_pruna_p_video_2_pro_lipsync.md) — Characters & Avatars
 - [Luma Ray 3.2: Video Edit](video/api_luma_ray3_2_video_edit.md) — Video
 - [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) — Characters & Avatars
 - [Muse Video 2.0: Video Editing](video/api_meta_muse_video_2_edit.md) — Video
@@ -1616,6 +1619,7 @@ Tags as declared in `index.json`.
 - [Shot Edit: LTX VFX](video-tools/api_ltx_video_shot_edit.md) — Video Tools
 - [VEED Clean Audio: Video Speech Cleanup](video-tools/api_veed_clean_audio_video.md) — Video Tools
 - [VEED Lipsync 2.0: Lip Sync](video-tools/api_veed_lipsync_2_0.md) — Video Tools
+- [Video Character Replacement: Pruna P-Video-2 Pro Replace](characters-avatars/api_pruna_p_video_2_pro_replace.md) — Characters & Avatars
 - [Video Edit: Beeble SwitchX](video-tools/api_beeble_switchx_video_edit.md) — Video Tools
 - [Video Edit: Crossfade Merge](video-tools/templates_purz_crossfade.md) — Video Tools
 - [Video Inpainting: VOID](video-tools/utility_void_video_inpainting.md) — Video Tools
@@ -1823,6 +1827,7 @@ Tags as declared in `index.json`.
 - [HeyGen: Video Translate](video/api_heygen_video_translate.md) — Video
 - [InfiniteTalk: Audio-Driven Full-Body Video Dubbing](video/video_wan2_1_infinitetalk.md) — Video
 - [Lip Sync: MiniMax H3 Max](characters-avatars/api_minimax_h3_max_lipsync.md) — Characters & Avatars
+- [Lip Sync: Pruna P-Video-2 Pro Lipsync](characters-avatars/api_pruna_p_video_2_pro_lipsync.md) — Characters & Avatars
 - [LivePortrait for Facial Expression](characters-avatars/templates_liveportrait.app.md) — Characters & Avatars
 - [LTX-2.3: ID LoRA](video/video_ltx2_3_id_lora.md) — Video
 - [LTX-2.3: Image Audio to Video](video/video_ltx2_3_ia2v.md) — Video
@@ -2012,6 +2017,22 @@ Tags as declared in `index.json`.
 - [HeyGen: Text to Speech](speech-voice/api_heygen_text_to_speech.md) — Speech & Voice
 - [Seed TTS 3.0: Text to Speech](speech-voice/api_bytedance_seed_tts3.md) — Speech & Voice
 
+<a id="character-replacement"></a>
+
+## Character Replacement
+
+- [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
+- [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) — Characters & Avatars
+- [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) — Characters & Avatars
+- [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) — Video Tools
+- [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) — Video
+- [SCAIL-2: Character Replacement](video/video_wan21_scail2_character_replacement.md) — Video
+- [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
+- [Video Character Replacement: Pruna P-Video-2 Pro Replace](characters-avatars/api_pruna_p_video_2_pro_replace.md) — Characters & Avatars
+- [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) — Video Tools
+- [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
+- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
+
 <a id="inpainting"></a>
 
 ## Inpainting
@@ -2089,21 +2110,6 @@ Tags as declared in `index.json`.
 - [Single Image to Multiple Consistent Shots](characters-avatars/templates-multiple_consistent_shots-nb_pro.md) — Characters & Avatars
 - [Vidu Q2: Reference to Video](video/api_vidu_q2_r2v.md) — Video
 - [WAN2.6: Reference to Video](video/api_wan_r2v.md) — Video
-
-<a id="character-replacement"></a>
-
-## Character Replacement
-
-- [Higgsfield Genjutsu: Motion Transfer](video/api_higgsfield_genjutsu_motion_transfer.md) — Video
-- [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) — Characters & Avatars
-- [MiniMax-H3-Image: Character Swap](characters-avatars/image_minimax_h3_image_character_swap.md) — Characters & Avatars
-- [Recast Pro: Character Replacement](video-tools/api_fal_recast_pro.md) — Video Tools
-- [SCAIL-2 Int8: Character Replacement](video/video_wan21_scail2_character_replacement_int8.md) — Video
-- [SCAIL-2: Character Replacement](video/video_wan21_scail2_character_replacement.md) — Video
-- [Seedance 2.0: Viral Videos Character Swap](characters-avatars/template_seedance2_0_viral_videos_character_swap.md) — Characters & Avatars
-- [Video Remix: Viggle](video-tools/api_viggle_video_remix.md) — Video Tools
-- [Wan Animate 2.2 Character Replacement Workflow](characters-avatars/templates_purz_wan22_animate_auto_full_scene.md) — Characters & Avatars
-- [Wan2.2 Animate: Automatic Character Replacement](characters-avatars/template_purz_wan22_animate_auto_character_replace.md) — Characters & Avatars
 
 <a id="style-reference"></a>
 

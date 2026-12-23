@@ -1,6 +1,6 @@
 # ComfyUI workflow template catalog
 
-Generated from [`Comfy-Org/workflow_templates@7ee25ce`](https://github.com/Comfy-Org/workflow_templates/tree/7ee25ce4459f546c2b336958a3bc98a100bde9d2/templates) (upstream commit 2026-12-23).
+Generated from [`Comfy-Org/workflow_templates@466c383`](https://github.com/Comfy-Org/workflow_templates/tree/466c383e4c32dd4f1d9c803f2fbff8c04e1a13cc/templates) (upstream commit 2026-12-24).
 
 ## Categories
 
@@ -17,7 +17,7 @@ Generated from [`Comfy-Org/workflow_templates@7ee25ce`](https://github.com/Comfy
 | Foundation | [LLM](llm/README.md) | 25 | llm |
 | Foundation | [Node Basics](node-basics/README.md) | 7 | image |
 | Applied | [Product & Ads](product-ads/README.md) | 24 | image |
-| Applied | [Characters & Avatars](characters-avatars/README.md) | 37 | image |
+| Applied | [Characters & Avatars](characters-avatars/README.md) | 39 | image |
 | Applied | [Brand & Design](brand-design/README.md) | 14 | image |
 
 ## Indexes

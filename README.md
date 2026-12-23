@@ -2,15 +2,15 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@7ee25ce`](https://github.com/Comfy-Org/workflow_templates/tree/7ee25ce4459f546c2b336958a3bc98a100bde9d2/templates) (upstream commit 2026-12-23).
+Generated from [`Comfy-Org/workflow_templates@466c383`](https://github.com/Comfy-Org/workflow_templates/tree/466c383e4c32dd4f1d9c803f2fbff8c04e1a13cc/templates) (upstream commit 2026-12-24).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
 Search, filter by model / tag / media type, preview, and download any workflow in one click.
 
-**901 templates** in 13 categories (341 open source, 560 API).
+**903 templates** in 13 categories (341 open source, 562 API).
 
-> **Nothing is truncated here.** Upstream `templates/` holds 2088 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 901 workflow JSONs in that folder.
+> **Nothing is truncated here.** Upstream `templates/` holds 2092 files (workflow JSONs plus their thumbnails, previews and index files), so GitHub's folder view stops at 1,000 and hides the rest. This README lists every one of the 903 workflow JSONs in that folder.
 
 ## Categories
 
@@ -27,7 +27,7 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 | Foundation | [LLM](#dir-llm) | 25 | llm | [thumbnails](catalog/llm/README.md) |
 | Foundation | [Node Basics](#dir-node-basics) | 7 | image | [thumbnails](catalog/node-basics/README.md) |
 | Applied | [Product & Ads](#dir-product-ads) | 24 | image | [thumbnails](catalog/product-ads/README.md) |
-| Applied | [Characters & Avatars](#dir-characters-avatars) | 37 | image | [thumbnails](catalog/characters-avatars/README.md) |
+| Applied | [Characters & Avatars](#dir-characters-avatars) | 39 | image | [thumbnails](catalog/characters-avatars/README.md) |
 | Applied | [Brand & Design](#dir-brand-design) | 14 | image | [thumbnails](catalog/brand-design/README.md) |
 
 ## Indexes
@@ -1015,13 +1015,15 @@ Search, filter by model / tag / media type, preview, and download any workflow i
 
 <a id="dir-characters-avatars"></a>
 
-### Characters & Avatars (37)
+### Characters & Avatars (39)
 
 [Gallery with thumbnails](catalog/characters-avatars/README.md)
 
 | Template | Models | Output | Type | Date | JSON |
 |---|---|---|---|---|---|
 | [MiniMax-H3-Image: Character Swap](catalog/characters-avatars/image_minimax_h3_image_character_swap.md) | MiniMax H3 Image | image | open source | 2026-11-10 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_minimax_h3_image_character_swap.json) |
+| [Video Character Replacement: Pruna P-Video-2 Pro Replace](catalog/characters-avatars/api_pruna_p_video_2_pro_replace.md) | P-Video-2 | video | API | 2026-12-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_2_pro_replace.json) |
+| [Lip Sync: Pruna P-Video-2 Pro Lipsync](catalog/characters-avatars/api_pruna_p_video_2_pro_lipsync.md) | P-Video-2 | video | API | 2026-12-23 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_pruna_p_video_2_pro_lipsync.json) |
 | [MiniMax H3: Video Character Swap](catalog/characters-avatars/video_minimax_h3_character_swap.md) | MiniMax H3 | video | open source | 2026-12-22 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/video_minimax_h3_character_swap.json) |
 | [Lip Sync: MiniMax H3 Max](catalog/characters-avatars/api_minimax_h3_max_lipsync.md) | MiniMax H3 | video | API | 2026-11-04 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_minimax_h3_max_lipsync.json) |
 | [VEED Fabric H3: Talking Photo](catalog/characters-avatars/api_veed_fabric_h3.md) | VEED | video | API | 2026-12-01 | [json](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/api_veed_fabric_h3.json) |

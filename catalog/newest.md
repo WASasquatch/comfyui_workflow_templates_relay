@@ -2,10 +2,12 @@
 
 [← Catalog](README.md)
 
-901 templates.
+903 templates.
 
 | Template | Category | Output | Models | Tags | Date | Type |
 |---|---|---|---|---|---|---|
+| [Video Character Replacement: Pruna P-Video-2 Pro Replace](characters-avatars/api_pruna_p_video_2_pro_replace.md) | Characters & Avatars | video | P-Video-2 | API, Character Replacement, Video Edit | 2026-12-23 | API |
+| [Lip Sync: Pruna P-Video-2 Pro Lipsync](characters-avatars/api_pruna_p_video_2_pro_lipsync.md) | Characters & Avatars | video | P-Video-2 | API, Lip Sync, Video Edit | 2026-12-23 | API |
 | [MiniMax H3: Video Character Swap](characters-avatars/video_minimax_h3_character_swap.md) | Characters & Avatars | video | MiniMax H3 | Video to Video, Character Replacement, Video Edit, Int8 | 2026-12-22 | open source |
 | [Image Upscale: Kandinsky ImageSR 2.0](image-tools/utility_kandinsky_imagesr_2_0_upscale_image.md) | Image Tools | image | Kandinsky ImageSR 2.0 | Image Upscale, Int8 | 2026-12-22 | open source |
 | [ACE Music V1 Flash + YuE2: Text to Music](music-sfx/audio_ace_music_flash_yue2.md) | Music & SFX | audio | ACE Music, YuE2 | Music, Text to Music, Int8 | 2026-12-22 | open source |
