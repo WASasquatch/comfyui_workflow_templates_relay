@@ -2,7 +2,7 @@
 
 A Markdown mirror of every template in [Comfy-Org/workflow_templates](https://github.com/Comfy-Org/workflow_templates/tree/main/templates), regenerated automatically by a scheduled GitHub Action. GitHub's web UI truncates that folder (it holds well over 1,000 files), so this repo gives each template its own page, grouped by category, with thumbnails, models, required custom nodes, model download links and the notes embedded in the workflow.
 
-Generated from [`Comfy-Org/workflow_templates@466c383`](https://github.com/Comfy-Org/workflow_templates/tree/466c383e4c32dd4f1d9c803f2fbff8c04e1a13cc/templates) (upstream commit 2026-12-24).
+Generated from [`Comfy-Org/workflow_templates@0b7d926`](https://github.com/Comfy-Org/workflow_templates/tree/0b7d926a3ea5e40a26e930dae06813d79c572b45/templates) (upstream commit 2026-12-24).
 
 ### [🔎 Open the interactive template browser →](https://wasasquatch.github.io/comfyui_workflow_templates_relay/)
 
